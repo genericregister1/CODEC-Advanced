@@ -1,0 +1,21 @@
+id: PRES-M08
+module: M08
+title: AD Post-Compromise Attacks
+version: "0.1.0"
+status: draft
+owner: module-owner
+audience:
+  - student
+source: slides.md
+speaker_notes: speaker-notes.md
+assets: assets
+theme: course-default
+horizontal_separator: "^---$"
+vertical_separator: "^--$"
+notes_separator: "^Note:"
+reveal:
+  hash: true
+  controls: true
+  progress: true
+  center: true
+  transition: slide

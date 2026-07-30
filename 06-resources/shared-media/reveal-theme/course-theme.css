@@ -1,0 +1,8 @@
+:root {
+  --r-heading-text-transform: none;
+  --r-heading-font: system-ui, sans-serif;
+  --r-main-font: system-ui, sans-serif;
+}
+.reveal pre code { max-height: 520px; }
+.reveal .slides { text-align: left; }
+.reveal h1, .reveal h2 { text-align: center; }

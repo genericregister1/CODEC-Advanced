@@ -1,0 +1,22 @@
+version: "1.0.0"
+default: deny
+labs:
+  LAB-01:
+    include:
+      - LAB-01-file-transfers/02-quick-reference.md
+      - LAB-01-file-transfers/assets/cover.png
+  LAB-02:
+    include:
+      - LAB-02-scanning-enumeration-exploitation/02-quick-reference.md
+      - LAB-02-scanning-enumeration-exploitation/assets/cover.png
+  LAB-03:
+    include:
+      - LAB-03-play-ground/02-quick-reference.md
+      - LAB-03-play-ground/assets/cover.png
+  LAB-04:
+    include:
+      - LAB-04-proving-grounds/02-quick-reference.md
+      - LAB-04-proving-grounds/assets/cover.png
+shared:
+  include:
+    - shared/common-cheatsheets/**/*.md

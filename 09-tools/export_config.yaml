@@ -1,0 +1,19 @@
+profiles:
+  standard:
+    formats: [markdown, html, pdf]
+    include_presentations: true
+    presentation_profile: standalone-student
+  markdown-only:
+    formats: [markdown]
+    include_presentations: true
+    presentation_profile: app-import
+  phase-1-only:
+    formats: [markdown, html]
+    include_presentations: true
+    presentation_profile: standalone-student
+    exclude_modules: [M13, M14]
+settings:
+  output_root: dist/student-exports
+  fail_on_missing_metadata: true
+  fail_on_cadre_link: true
+  pandoc_command: pandoc

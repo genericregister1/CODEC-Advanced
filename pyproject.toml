@@ -1,0 +1,9 @@
+[project]
+name = "cybersecurity-course-tools"
+version = "0.1.0"
+description = "Validation, export, and reveal.js build tools for the cybersecurity course vault"
+requires-python = ">=3.11"
+dependencies = ["PyYAML>=6.0"]
+
+[tool.ruff]
+line-length = 100

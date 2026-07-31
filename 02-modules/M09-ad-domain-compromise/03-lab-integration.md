@@ -5,12 +5,14 @@ type: lab-integration
 status: draft
 version: "0.1.0"
 owner: course-owner
-audience: [cadre]
+audience:
+- cadre
 export: exclude
-last_reviewed: 2026-07-29
+last_reviewed: '2026-07-31'
 tags: []
 module: M09
-labs: ['LAB-04']
+labs:
+- LAB-03
 ---
 # Lab Integration
 

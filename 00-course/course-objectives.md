@@ -226,4 +226,4 @@ Remain within authorized scope, apply appropriate operational safeguards, explai
 | CO-15 | M14 and Phase 2 |
 | CO-16 | Phase 2 integrated scenario exercise |
 
-The detailed mapping between objectives, modules, labs, checks, POI blocks, and deliverables is maintained in [[01-program/course-traceability-matrix|Course Traceability Matrix]].
+Cadre maintain the detailed mapping between objectives, modules, labs, checks, POI blocks, and deliverables in the controlled course traceability matrix.

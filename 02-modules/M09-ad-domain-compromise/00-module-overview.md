@@ -5,16 +5,20 @@ type: module-overview
 status: draft
 version: "0.1.0"
 owner: course-owner
-audience: [cadre, student]
+audience:
+- cadre
+- student
 export: include
-last_reviewed: 2026-07-29
+last_reviewed: '2026-07-31'
 tags: []
 module: M09
 phase: phase-1
 capability_area: domain-compromise
 optional: false
-course_objectives: ['CO-10']
-labs: ['LAB-04']
+course_objectives:
+- CO-10
+labs:
+- LAB-03
 module_objectives: []
 ---
 # M09 — AD Domain Compromise
@@ -49,11 +53,11 @@ Record planning duration only. The POI owns actual scheduling.
 
 ## Course Objective Mapping
 
-- [[../../00-course/course-objectives#CO-XX|CO-XX]]
+- [[../../00-course/course-objectives#CO-10 — Domain Compromise and Controlled Privileged Impact|CO-10 — Domain Compromise and Controlled Privileged Impact]]
 
 ## Laboratories
 
-- [[../../03-labs/LAB-04-proving-grounds/02-quick-reference|LAB-04]]
+- [[../../03-labs/LAB-03-play-ground/02-quick-reference|LAB-03]]
 
 ## Completion Criteria
 

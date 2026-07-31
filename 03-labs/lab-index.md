@@ -8,7 +8,7 @@ owner: course-owner
 audience:
   - cadre
 export: exclude
-last_reviewed: 2026-07-29
+last_reviewed: 2026-07-31
 tags: []
 ---
 
@@ -39,7 +39,7 @@ tags: []
 ### Common Cheatsheets
 
 > [!tip] Cross-lab reference library
-> [[labs/shared/common-cheatsheets/00-Common-Cheatsheets-Index|Open the Common Cheatsheets Index]] for networking, scanning, service enumeration, file transfers, NetExec, Impacket, Active Directory, Kerberos, Responder, WinRM, BloodHound, ACL abuse, AD CS, host enumeration, packet analysis, and evidence handling.
+> [[03-labs/shared/common-cheatsheets/00-common-cheatsheets-index|Open the Common Cheatsheets Index]] for networking, scanning, service enumeration, file transfers, NetExec, Impacket, Active Directory, Kerberos, Responder, WinRM, BloodHound, ACL abuse, AD CS, host enumeration, packet analysis, and evidence handling.
 
 ### Lab-Specific Documentation
 
@@ -255,7 +255,7 @@ The **Play Ground** lab is an introductory Active Directory penetration-testing 
 
 It is intended to introduce domain discovery, Windows and Active Directory enumeration, SMB access, Kerberos-related weaknesses, local administrator relationships, stored credentials, and common insecure enterprise configurations.
 
-This lab is used in AD theory and practical exercises - M05-M11;
+This lab directly supports practical activity for M06-M11. M05 has no dedicated lab, but its Active Directory concepts are reinforced during later LAB-03 activity.
 
 ### Environment
 

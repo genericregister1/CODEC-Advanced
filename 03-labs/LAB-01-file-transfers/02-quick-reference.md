@@ -3,16 +3,16 @@ id: LAB-01-QUICK
 title: LAB-01 Quick Reference
 type: lab-quick-reference
 status: in-review
-version: 0.9.0
+version: "0.9.0"
 owner: course-owner
 audience:
-  - student
+- student
 export: include
-last_reviewed: 2026-07-29
+last_reviewed: '2026-07-31'
 tags: []
 lab: LAB-01
 modules:
-  - M02
+- M02
 ---
 
 # File Transfers — Quick Reference

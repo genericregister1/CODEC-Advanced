@@ -3,16 +3,16 @@ id: LAB-01-GUIDE
 title: LAB-01 Lab Guide
 type: lab-guide
 status: in-review
-version: 0.9.0
+version: "0.9.0"
 owner: course-owner
 audience:
-  - cadre
+- cadre
 export: exclude
-last_reviewed: 2026-07-29
+last_reviewed: '2026-07-31'
 tags: []
 lab: LAB-01
 modules:
-  - M02
+- M02
 ---
 # Transfer Practice Lab
 

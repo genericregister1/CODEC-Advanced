@@ -26,20 +26,20 @@ phase: course-wide
 
 ## Course and Governance Terms
 
-| Term or abbreviation | Course definition | Reference authority |
-|---|---|---|
-| CODEC Advanced | The TCOD-owned practical penetration-testing course defined by this repository. | Internal course definition |
-| CODEC Adv. | Approved short title for CODEC Advanced. | Internal course definition |
-| TCOD | Permanent course owner, content authority, and release approval authority. | Internal course definition |
-| Cadre | The collective instructional, range, backend, and designated control personnel supporting the course. | Internal course definition |
-| Chief instructor | The senior instructor who controls execution, adaptations, staffing, milestones, completion decisions, and operational go/no-go decisions for an active delivery. | Internal course definition |
-| Hosting organization | The partner or organization that sponsors delivery and provides local administrative support and facilities. | Internal course definition |
-| Program of Instruction (POI) | The authoritative cohort-specific delivery schedule, milestones, assignments, and revision log. | Internal course definition |
-| Course baseline | The TCOD-approved objectives, policy, requirements, architecture, and release state applicable to supported deliveries. | Internal course definition |
-| Cohort | A group of students participating in one scheduled course delivery. | Internal course definition |
-| Student package | The generated, allowlisted, student-safe export of approved course material. | Internal course definition |
-| Complete | Final non-numerical outcome indicating that all course-completion criteria were satisfied. | Internal course definition |
-| Incomplete | Final non-numerical outcome indicating that one or more course-completion criteria remained unsatisfied at closeout. | Internal course definition |
+| Term or abbreviation         | Course definition                                                                                                                                                 | Reference authority        |
+| ---------------------------- | ----------------------------------------------------------------------------------------------------------------------------------------------------------------- | -------------------------- |
+| CODEC Advanced               | The TCOD-owned practical penetration-testing course defined by this repository.                                                                                   | Internal course definition |
+| CODEC Adv.                   | Approved short title for CODEC Advanced.                                                                                                                          | Internal course definition |
+| TCOD                         | Permanent course owner, content authority, and release approval authority.                                                                                        | Internal course definition |
+| Cadre                        | The collective instructional, range, backend, and designated control personnel supporting the course.                                                             | Internal course definition |
+| Chief instructor             | The senior instructor who controls execution, adaptations, staffing, milestones, completion decisions, and operational go/no-go decisions for an active delivery. | Internal course definition |
+| Hosting organization         | The partner or organization that sponsors delivery and provides local administrative support and facilities.                                                      | Internal course definition |
+| Program of Instruction (POI) | The authoritative cohort-specific delivery schedule, milestones, assignments, and revision log.                                                                   | Internal course definition |
+| Course baseline              | The TCOD-approved objectives, policy, requirements, architecture, and release state applicable to supported deliveries.                                           | Internal course definition |
+| Cohort                       | A group of students participating in one scheduled course delivery.                                                                                               | Internal course definition |
+| Student package              | The generated, allowlisted, student-safe export of approved course material.                                                                                      | Internal course definition |
+| Complete                     | Final non-numerical outcome indicating that all course-completion criteria were satisfied.                                                                        | Internal course definition |
+| Incomplete                   | Final non-numerical outcome indicating that one or more course-completion criteria remained unsatisfied at closeout.                                              | Internal course definition |
 
 ## Course Structure Terms
 
@@ -60,20 +60,21 @@ phase: course-wide
 
 ## Environment and Scope Terms
 
-| Term or abbreviation | Course definition | Reference authority |
-|---|---|---|
-| Lab | An isolated Phase 1 technical environment and its authoritative setup, validation, reset, and troubleshooting documentation. | Internal course definition |
-| Range | The shared Phase 2 cyber environment that supports scenario operations and integrated effects. | Internal course definition |
-| Host | Any addressed computer or virtual machine in the approved environment. | Internal course definition |
-| System | A host, service, platform, network component, or combined technical capability under discussion. | Internal course definition |
-| Target | An approved host, service, application, account, or component designated for authorized testing. A host is not a target until the applicable activity authorizes it. | Internal course definition |
-| Source system | The approved workstation, host, service, or network location from which an activity originates. | Internal course definition |
-| Scope | The explicitly authorized systems, sources, identities, time windows, techniques, and effects for an activity. | Internal course definition; NIST terminology context |
-| Rules of engagement (ROE) | The activity-specific permissions, constraints, coordination requirements, and stop conditions governing authorized actions. | Internal course definition; NIST terminology context |
-| Stop condition | A technical, safety, policy, scope, or operational state that requires immediate suspension or modification of activity. | Internal course definition |
-| Disposable target | A designated system that may be disrupted, destroyed, or reset under written scenario authorization without affecting non-target services. | Internal course definition |
-| Host-only network | A virtualization network that permits communication among designated host and guest systems without routing to external networks unless separately configured. | Virtualization platform documentation |
-| Pivot | A compromised system or established tunnel used to route authorized assessment traffic toward an otherwise unreachable approved target. | Internal course definition; penetration-testing usage |
+| Term or abbreviation                      | Course definition                                                                                                                                                                                                                  | Reference authority                                   |
+| ----------------------------------------- | ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ----------------------------------------------------- |
+| Lab                                       | An isolated Phase 1 technical environment and its authoritative setup, validation, reset, and troubleshooting documentation.                                                                                                       | Internal course definition                            |
+| Range                                     | The shared Phase 2 cyber environment that supports scenario operations and integrated effects.                                                                                                                                     | Internal course definition                            |
+| Host                                      | Any addressed computer or virtual machine in the approved environment.                                                                                                                                                             | Internal course definition                            |
+| System                                    | A host, service, platform, network component, or combined technical capability under discussion.                                                                                                                                   | Internal course definition                            |
+| Target                                    | An approved host, service, application, account, or component designated for authorized testing. A host is not a target until the applicable activity authorizes it.                                                               | Internal course definition                            |
+| Source system                             | The approved workstation, host, service, or network location from which an activity originates.                                                                                                                                    | Internal course definition                            |
+| Attack host / attack machine / attack box | The approved system used by a student or operator to conduct assessment activities against authorized targets. It serves as the primary source system for tools, commands, connections, evidence collection, and supporting files. | Internal course definition                            |
+| Scope                                     | The explicitly authorized systems, sources, identities, time windows, techniques, and effects for an activity.                                                                                                                     | Internal course definition; NIST terminology context  |
+| Rules of engagement (ROE)                 | The activity-specific permissions, constraints, coordination requirements, and stop conditions governing authorized actions.                                                                                                       | Internal course definition; NIST terminology context  |
+| Stop condition                            | A technical, safety, policy, scope, or operational state that requires immediate suspension or modification of activity.                                                                                                           | Internal course definition                            |
+| Disposable target                         | A designated system that may be disrupted, destroyed, or reset under written scenario authorization without affecting non-target services.                                                                                         | Internal course definition                            |
+| Host-only network                         | A virtualization network that permits communication among designated host and guest systems without routing to external networks unless separately configured.                                                                     | Virtualization platform documentation                 |
+| Pivot                                     | A compromised system or established tunnel used to route authorized assessment traffic toward an otherwise unreachable approved target.                                                                                            | Internal course definition; penetration-testing usage |
 
 ## Evidence and Reporting Terms
 

@@ -5,17 +5,43 @@ type: module-overview
 status: draft
 version: "0.1.0"
 owner: course-owner
-audience: [cadre, student]
+audience:
+- cadre
+- student
 export: include
-last_reviewed: 2026-07-29
+last_reviewed: '2026-07-31'
 tags: []
 module: M12
 phase: phase-1-final-practical
 capability_area: integrated-practical
 optional: false
-course_objectives: ['CO-02', 'CO-04', 'CO-05', 'CO-06', 'CO-07', 'CO-08', 'CO-09', 'CO-10', 'CO-11', 'CO-12']
-labs: ['LAB-04']
+course_objectives:
+- CO-13
+- CO-01
+- CO-02
+- CO-04
+- CO-05
+- CO-06
+- CO-07
+- CO-08
+- CO-09
+- CO-10
+- CO-12
+labs:
+- LAB-04
 module_objectives: []
+primary_course_objective: CO-13
+reinforced_course_objectives:
+- CO-01
+- CO-02
+- CO-04
+- CO-05
+- CO-06
+- CO-07
+- CO-08
+- CO-09
+- CO-10
+- CO-12
 ---
 # M12 — AD Full Mission Profile
 
@@ -49,7 +75,8 @@ Record planning duration only. The POI owns actual scheduling.
 
 ## Course Objective Mapping
 
-- [[../../00-course/course-objectives#CO-XX|CO-XX]]
+- Primary: [[../../00-course/course-objectives#CO-13 — Individual Active Directory Full Mission Profile|CO-13 — Individual Active Directory Full Mission Profile]]
+- Reinforces CO-01, CO-02, CO-04 through CO-10, and CO-12.
 
 ## Laboratories
 

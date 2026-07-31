@@ -3,20 +3,16 @@ id: LAB-04-VALIDATE
 title: LAB-04 Validation Checklist
 type: lab-validation
 status: in-review
-version: 0.9.0
+version: "0.9.0"
 owner: course-owner
 audience:
-  - cadre
+- cadre
 export: exclude
-last_reviewed: 2026-07-29
+last_reviewed: '2026-07-31'
 tags: []
 lab: LAB-04
 modules:
-  - M08
-  - M09
-  - M10
-  - M11
-  - M12
+- M12
 ---
 
 # Proving Grounds — Validation Checklist

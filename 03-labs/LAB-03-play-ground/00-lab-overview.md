@@ -3,24 +3,27 @@ id: LAB-03-OVERVIEW
 title: LAB-03 — Play Ground
 type: lab-overview
 status: draft
-version: 0.1.0
+version: "0.1.0"
 owner: course-owner
 audience:
 - cadre
 export: exclude
-last_reviewed: 2026-07-29
+last_reviewed: '2026-07-31'
 tags: []
 lab: LAB-03
 modules:
-- M05
 - M06
 - M07
+- M08
+- M09
+- M10
+- M11
 ---
 # LAB-03 — Play Ground
 
 ## Purpose
 
-Authoritative laboratory capability supporting: M05, M06, M07.
+Authoritative laboratory capability supporting: M06, M07, M08, M09, M10, M11.
 
 ## Documents
 

@@ -56,7 +56,7 @@ Formal certifications are welcomed but not mandatory. The chief instructor asses
 - Active Directory penetration-testing experience.
 - Linux and Windows administration.
 - Networking and service-enumeration fundamentals.
-- VirtualBox, lab, and endpoint troubleshooting.
+- VirtualBox, Proxmox, lab, and endpoint troubleshooting.
 - Evidence collection and concise technical reporting.
 - Familiarity with the approved course toolset and labs.
 

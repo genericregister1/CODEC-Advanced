@@ -7,7 +7,7 @@ version: "0.9.0"
 owner: TCOD
 audience: [cadre, student]
 export: include
-last_reviewed: 2026-07-30
+last_reviewed: 2026-07-31
 tags: [course-definition, overview]
 course_code: COD-ADV-SVK-01
 course_title_short: CODEC Adv.
@@ -18,15 +18,15 @@ phase: course-wide
 
 ## Course Identity
 
-| Field | Value |
-|---|---|
-| Official title | CODEC Advanced |
-| Approved short title | CODEC Adv. |
-| Catalogue entry | `COD-ADV-SVK-01` |
-| Permanent course owner | TCOD |
-| Formal context | Military and government partner training |
-| Delivery language | English, US usage |
-| Formal outcome | Certificate of Completion |
+| Field                  | Value                                      |
+| ---------------------- | ------------------------------------------ |
+| Official title         | CODEC Advanced                             |
+| Approved short title   | CODEC Adv.                                 |
+| Catalogue entry        | `COD-ADV-SVK-01`                           |
+| Permanent course owner | TCOD                                       |
+| Formal context         | Military and government partner training   |
+| Delivery language      | English, US usage, Ukrainian (interpreted) |
+| Formal outcome         | Certificate of Completion                  |
 
 ## Course Aim
 
@@ -53,7 +53,7 @@ The course is designed for military personnel working in IT, cyber, SOF, or rela
 
 ## Delivery Baseline
 
-CODEC Advanced is an intensive course planned for approximately three weeks. The active [[01-program/program-of-instruction|Program of Instruction]] owns exact dates, block durations, and cohort-specific adaptations.
+CODEC Advanced is an intensive course planned for approximately three weeks. The active cohort schedule owns exact dates, block durations, and cohort-specific adaptations; the student-safe reference structure is described in [[01-program/program-overview|Program Overview]].
 
 - Five to six instructional days may be scheduled each week.
 - Saturdays are part of the standard intensive-delivery model.
@@ -61,7 +61,7 @@ CODEC Advanced is an intensive course planned for approximately three weeks. The
 - Administrative in-processing, graduation, setup, teardown, and instructor AAR periods are not counted as instructional hours.
 - The Phase 2 range may remain available continuously for approximately seven to nine days; teams manage shifts, handovers, and rest rather than working continuously.
 
-A representative delivery pattern is maintained in [[01-program/schedule-variants|Schedule Variants]] and instantiated in the active POI.
+Cadre maintain approved schedule variants and instantiate the selected pattern in the active cohort schedule.
 
 ## Course Structure
 
@@ -73,7 +73,7 @@ Phase 1 concludes with [[02-modules/M12-ad-full-mission-profile/00-module-overvi
 
 ### Phase 2 — Integrated Scenario Exercise
 
-Phase 2 is a seven-to-nine-day team exercise conducted on a shared cyber range. Students plan and execute a scenario-based penetration test, coordinate with supporting exercise elements, collect and communicate evidence and intelligence, adapt to changing conditions, and produce daily and final team reporting. [[02-modules/M13-web-application-enumeration/00-module-overview|M13 — Web Application Enumeration]] and [[02-modules/M14-find-and-exploit-common-web-vulnerabilities/00-module-overview|M14 — Find and Exploit Common Web Vulnerabilities]] may be delivered as embedded instructional blocks when operationally appropriate.
+Phase 2 is a seven-to-nine-day team exercise conducted on a shared cyber range. Students plan and execute a scenario-based penetration test, coordinate with supporting exercise elements, collect and communicate evidence and intelligence, adapt to changing conditions, and produce daily and final team reporting. [[02-modules/M13-web-application-enumeration/00-module-overview|M13 — Web Application Enumeration]] and [[02-modules/M14-find-and-exploit-common-web-vulnerabilities/00-module-overview|M14 — Find and Exploit Common Web Vulnerabilities]] are delivered during the Phase 2 window as a controlled instructional pause at a scenario-appropriate point; scenario operations then resume.
 
 ## Major Capability Areas
 
@@ -157,7 +157,7 @@ CODEC Advanced is strictly unclassified controlled training material.
 - Public or external onward redistribution requires TCOD approval.
 - Personal names, internal approval discussions, cadre-only notes, source-control details, credentials, lab appliances, and scenario-control material must not be included in the student export.
 
-See [[00-course/course-policies|Course Policies]] and [[00-course/release-information|Release Information]] for the controlling rules.
+See [[00-course/course-policies|Course Policies]] for student-applicable controls. Cadre maintain the controlling release and approval record separately.
 
 ## Framework Context
 

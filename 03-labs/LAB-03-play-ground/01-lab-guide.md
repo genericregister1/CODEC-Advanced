@@ -3,18 +3,21 @@ id: LAB-03-GUIDE
 title: LAB-03 Lab Guide
 type: lab-guide
 status: in-review
-version: 0.9.0
+version: "0.9.0"
 owner: course-owner
 audience:
-  - cadre
+- cadre
 export: exclude
-last_reviewed: 2026-07-29
+last_reviewed: '2026-07-31'
 tags: []
 lab: LAB-03
 modules:
-  - M05
-  - M06
-  - M07
+- M06
+- M07
+- M08
+- M09
+- M10
+- M11
 ---
 # Los Pollos Hermanos - Introduction to AD penetration testing lab
 

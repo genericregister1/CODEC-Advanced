@@ -5,16 +5,20 @@ type: module-overview
 status: draft
 version: "0.1.0"
 owner: course-owner
-audience: [cadre, student]
+audience:
+- cadre
+- student
 export: include
-last_reviewed: 2026-07-29
+last_reviewed: '2026-07-31'
 tags: []
 module: M08
 phase: phase-1
 capability_area: credential-access
 optional: false
-course_objectives: ['CO-09']
-labs: ['LAB-04']
+course_objectives:
+- CO-09
+labs:
+- LAB-03
 module_objectives: []
 ---
 # M08 — AD Post-Compromise Attacks
@@ -49,11 +53,11 @@ Record planning duration only. The POI owns actual scheduling.
 
 ## Course Objective Mapping
 
-- [[../../00-course/course-objectives#CO-XX|CO-XX]]
+- [[../../00-course/course-objectives#CO-09 — Active Directory Post-Compromise Attacks|CO-09 — Active Directory Post-Compromise Attacks]]
 
 ## Laboratories
 
-- [[../../03-labs/LAB-04-proving-grounds/02-quick-reference|LAB-04]]
+- [[../../03-labs/LAB-03-play-ground/02-quick-reference|LAB-03]]
 
 ## Completion Criteria
 

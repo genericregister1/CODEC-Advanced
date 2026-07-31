@@ -5,16 +5,20 @@ type: module-overview
 status: draft
 version: "0.1.0"
 owner: course-owner
-audience: [cadre, student]
+audience:
+- cadre
+- student
 export: include
-last_reviewed: 2026-07-29
+last_reviewed: '2026-07-31'
 tags: []
 module: M07
 phase: phase-1
 capability_area: ad-enumeration
 optional: false
-course_objectives: ['CO-08']
-labs: ['LAB-03']
+course_objectives:
+- CO-08
+labs:
+- LAB-03
 module_objectives: []
 ---
 # M07 — AD Post-Compromise Enumeration

@@ -1,31 +1,77 @@
 ---
 id: DOC-022
-title: Module Catalog
+title: CODEC Advanced Module Catalog
 type: module-catalog
-status: draft
-version: "0.1.0"
-owner: course-owner
+status: in-review
+version: "0.9.0"
+owner: TCOD
 audience: [cadre, student]
 export: include
-last_reviewed: 2026-07-29
-tags: []
+last_reviewed: 2026-07-31
+tags: [modules, catalog, planning, maturity]
+phase: course-wide
 ---
-# Module Catalog
 
-| ID  | Module                                                                                                                            | Phase                   | Capability area      | Optional | Primary lab | Status | Version |
-| --- | --------------------------------------------------------------------------------------------------------------------------------- | ----------------------- | -------------------- | -------: | ----------- | ------ | ------- |
-| M00 | [[../02-modules/M00-course-introduction/00-module-overview \| Course Introduction]]                                               | phase-1                 | foundations          |    false | —           | draft  | 0.1.0   |
-| M01 | [[../02-modules/M01-information-gathering/00-module-overview \| Information Gathering]]                                           | phase-1                 | reconnaissance       |    false | —           | draft  | 0.1.0   |
-| M02 | [[../02-modules/M02-file-transfers/00-module-overview \| File Transfers]]                                                         | phase-1                 | operations           |    false | LAB-01      | draft  | 0.1.0   |
-| M03 | [[../02-modules/M03-scanning-and-enumeration/00-module-overview \| Scanning & Enumeration]]                                       | phase-1                 | enumeration          |    false | LAB-02      | draft  | 0.1.0   |
-| M04 | [[../02-modules/M04-exploitation-basics/00-module-overview \| Exploitation Basics]]                                               | phase-1                 | exploitation         |    false | LAB-02      | draft  | 0.1.0   |
-| M05 | [[../02-modules/M05-active-directory-overview/00-module-overview \| Active Directory Overview]]                                   | phase-1                 | active-directory     |    false | LAB-03      | draft  | 0.1.0   |
-| M06 | [[../02-modules/M06-ad-initial-attack-vectors/00-module-overview \| AD Initial Attack Vectors]]                                   | phase-1                 | initial-access       |    false | LAB-03      | draft  | 0.1.0   |
-| M07 | [[../02-modules/M07-ad-post-compromise-enumeration/00-module-overview \| AD Post-Compromise Enumeration]]                         | phase-1                 | ad-enumeration       |    false | LAB-03      | draft  | 0.1.0   |
-| M08 | [[../02-modules/M08-ad-post-compromise-attacks/00-module-overview \| AD Post-Compromise Attacks]]                                 | phase-1                 | credential-access    |    false | LAB-03      | draft  | 0.1.0   |
-| M09 | [[../02-modules/M09-ad-domain-compromise/00-module-overview \| AD Domain Compromise]]                                             | phase-1                 | domain-compromise    |    false | LAB-03      | draft  | 0.1.0   |
-| M10 | [[../02-modules/M10-additional-ad-attacks/00-module-overview \| Additional AD Attacks]]                                           | phase-1                 | active-directory     |     true | LAB-03      | draft  | 0.1.0   |
-| M11 | [[../02-modules/M11-post-exploitation/00-module-overview \| Post Exploitation]]                                                   | phase-1                 | post-exploitation    |    false | LAB-03      | draft  | 0.1.0   |
-| M12 | [[../02-modules/M12-ad-full-mission-profile/00-module-overview \| AD Full Mission Profile]]                                       | phase-1-final-practical | integrated-practical |    false | LAB-04      | draft  | 0.1.0   |
-| M13 | [[../02-modules/M13-web-application-enumeration/00-module-overview \| Web Application Enumeration]]                               | phase-2-embedded        | web-security         |    false | TBD         | draft  | 0.1.0   |
-| M14 | [[../02-modules/M14-find-and-exploit-common-web-vulnerabilities/00-module-overview \| Find & Exploit Common Web Vulnerabilities]] | phase-2-embedded        | web-security         |    false | TBD         | draft  | 0.1.0   |
+# CODEC Advanced Module Catalog
+
+## Catalog Use
+
+This catalog records the approved program architecture and the current implementation maturity of each module source. The linked module-overview files are the authoritative source for module names and paths. The reference duration is a net planning allocation and excludes daily recap, breaks, closeout, cross-module integration, remediation, and cohort-specific adaptation.
+
+> [!warning] Module-development status
+> The program mapping is approved for the 0.9.0 review baseline, but most module content remains at the 0.1.0 draft scaffold stage. Final module learning objectives and detailed instructional content will be developed in the module workstream.
+
+## Module Catalog
+
+| ID  | Authoritative module                                                                                                           | Phase                       | Primary CO | Net planning time | Required | Authoritative lab / environment       | Source status | Source version |
+| --- | ------------------------------------------------------------------------------------------------------------------------------ | --------------------------- | ---------- | ----------------: | -------- | ------------------------------------- | ------------- | -------------- |
+| M00 | [[02-modules/M00-course-introduction/00-module-overview\|Course Introduction]]                                                 | Phase 1                     | CO-01      |               4 h | Yes      | —                                     | draft         | `0.1.0`        |
+| M01 | [[02-modules/M01-information-gathering/00-module-overview\|Information Gathering]]                                             | Phase 1                     | CO-02      |               2 h | Yes      | —                                     | draft         | `0.1.0`        |
+| M02 | [[02-modules/M02-file-transfers/00-module-overview\|File Transfers]]                                                           | Phase 1                     | CO-03      |               3 h | Yes      | LAB-01                                | draft         | `0.1.0`        |
+| M03 | [[02-modules/M03-scanning-and-enumeration/00-module-overview \| Scanning & Enumeration]]                                       | Phase 1                     | CO-04      |               4 h | Yes      | LAB-02                                | draft         | `0.1.0`        |
+| M04 | [[02-modules/M04-exploitation-basics/00-module-overview\|Exploitation Basics]]                                                 | Phase 1                     | CO-05      |               3 h | Yes      | LAB-02                                | draft         | `0.1.0`        |
+| M05 | [[02-modules/M05-active-directory-overview/00-module-overview\|Active Directory Overview]]                                     | Phase 1                     | CO-06      |               1 h | Yes      | No dedicated lab                      | draft         | `0.1.0`        |
+| M06 | [[02-modules/M06-ad-initial-attack-vectors/00-module-overview\|AD Initial Attack Vectors]]                                     | Phase 1                     | CO-07      |               3 h | Yes      | LAB-03                                | draft         | `0.1.0`        |
+| M07 | [[02-modules/M07-ad-post-compromise-enumeration/00-module-overview\|AD Post-Compromise Enumeration]]                           | Phase 1                     | CO-08      |               5 h | Yes      | LAB-03                                | draft         | `0.1.0`        |
+| M08 | [[02-modules/M08-ad-post-compromise-attacks/00-module-overview\|AD Post-Compromise Attacks]]                                   | Phase 1                     | CO-09      |               5 h | Yes      | LAB-03                                | draft         | `0.1.0`        |
+| M09 | [[02-modules/M09-ad-domain-compromise/00-module-overview\|AD Domain Compromise]]                                               | Phase 1                     | CO-10      |               4 h | Yes      | LAB-03                                | draft         | `0.1.0`        |
+| M10 | [[02-modules/M10-additional-ad-attacks/00-module-overview\|Additional AD Attacks]]                                             | Phase 1                     | CO-11      |               2 h | Yes      | LAB-03                                | draft         | `0.1.0`        |
+| M11 | [[02-modules/M11-post-exploitation/00-module-overview\|Post Exploitation]]                                                     | Phase 1                     | CO-12      |               2 h | Yes      | LAB-03                                | draft         | `0.1.0`        |
+| M12 | [[02-modules/M12-ad-full-mission-profile/00-module-overview\|AD Full Mission Profile]]                                         | Phase 1 final practical     | CO-13      |            8–10 h | Yes      | LAB-04                                | draft         | `0.1.0`        |
+| M13 | [[02-modules/M13-web-application-enumeration/00-module-overview\|Web Application Enumeration]]                                 | Phase 2 instructional pause | CO-14      |               4 h | Yes      | `TBD` web lab/application environment | draft         | `0.1.0`        |
+| M14 | [[02-modules/M14-find-and-exploit-common-web-vulnerabilities/00-module-overview \| Find & Exploit Common Web Vulnerabilities]] | Phase 2 instructional pause | CO-15      |               4 h | Yes      | `TBD` web lab/application environment | draft         | `0.1.0`        |
+
+## Laboratory Relationship Baseline
+
+| Laboratory                                                                                                             | Direct module relationship   | Program role                                                                               |
+| ---------------------------------------------------------------------------------------------------------------------- | ---------------------------- | ------------------------------------------------------------------------------------------ |
+| [[03-labs/LAB-01-file-transfers/02-quick-reference\|LAB-01 — File Transfers]]                                          | M02                          | Controlled file-transfer practice                                                          |
+| [[03-labs/LAB-02-scanning-enumeration-exploitation/02-quick-reference\|LAB-02 — Scanning, Enumeration & Exploitation]] | M03, M04                     | Network discovery, enumeration, vulnerability validation, and introductory exploitation    |
+| [[03-labs/LAB-03-play-ground/02-quick-reference\|LAB-03 — Play Ground]]                                                | M06, M07, M08, M09, M10, M11 | Active Directory initial access through post-exploitation, including the required M10 core |
+| [[03-labs/LAB-04-proving-grounds/02-quick-reference "LAB-04 — Proving Grounds]]"                                       | M12                          | Dedicated individual full mission profile and reset state                                  |
+| M13/M14 technical environment                                                                                          | `TBD`                        | Dedicated or shared vulnerable web application capability required before `1.0.0`          |
+
+M05 has no dedicated lab relationship. Its concepts are reinforced when students later operate in LAB-03.
+
+## M10 Baseline Control
+
+M10 is required and owns the primary implementation of CO-11. Its two-hour reference allocation contains the mandatory minimum core. Additional vulnerability examples, demonstrations, or extended practice may be added as enrichment; enrichment is the first M10 content reduced when schedule pressure requires adaptation. The core may not be omitted from a normal delivery.
+
+## M13/M14 Release Dependency
+
+The approved technical model for M13 and M14 has not yet been selected. Candidate designs may include a self-hosted vulnerable application on each student workstation, a shared classroom application, or a dedicated range capability. Until TCOD approves and validates the design:
+
+- no existing lab is designated as authoritative for M13 or M14;
+- the dependency remains explicitly `TBD` in program, module, and lab metadata;
+- every future Phase 2 scenario must reserve a scenario-relevant web application requirement; and
+- the course cannot pass the M13/M14 technical-environment gate for release `1.0.0`.
+
+## Maturity Interpretation
+
+| Status | Program interpretation |
+|---|---|
+| `draft / 0.1.0` | Module source remains under development; catalog mapping is not evidence that instructional content is complete. |
+| `in-review` | Module content is complete enough for structured technical and editorial review. |
+| `validated` | Module has required validation, reviewers, approval, and release evidence. |
+
+The catalog document itself is `in-review / 0.9.0` because the program architecture is fully specified for review, while the listed source files retain their own independent maturity values.

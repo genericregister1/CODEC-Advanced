@@ -7,7 +7,7 @@ version: "0.1.0"
 owner: course-owner
 audience: [cadre]
 export: exclude
-last_reviewed: 2026-07-29
+last_reviewed: 2026-07-31
 tags: []
 ---
 
@@ -16,10 +16,10 @@ tags: []
 ## Required Characteristics
 
 - Multi-day integrated exercise.
-- Teams of three to five students.
+- Uses cadre-assigned syndicates; at least two are required and three are preferred when cohort size, staffing, and range design permit.
 - Uses capabilities developed in Phase 1.
 - Supports adaptive instructor intervention.
-- Allows M13 and M14 to be taught during the scenario without tying them to injects.
+- Provides a scenario-relevant web capability and supports the mandatory M13/M14 instructional pause during the Phase 2 window without tying delivery to one fixed inject.
 - Has separate spoiler-bearing cadre control and sanitized student brief.
 
 ## Required Files

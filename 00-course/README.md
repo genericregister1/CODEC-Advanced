@@ -7,7 +7,7 @@ version: "0.9.0"
 owner: TCOD
 audience: [cadre]
 export: exclude
-last_reviewed: 2026-07-30
+last_reviewed: 2026-07-31
 tags: [course-governance, course-home]
 target_release: "1.0.0"
 target_approval_date: 2026-08-31
@@ -32,9 +32,9 @@ This directory is the authoritative course-wide policy and definition layer for 
 | Release status | In review |
 | Target production version | `1.0.0` |
 | Target approval date | 2026-08-31 |
-| Last course-level review | 2026-07-30 |
-| Validation state | Content complete; repository integration pending |
-| Active development phase | Course-wide baseline review |
+| Last course-level review | 2026-07-31 |
+| Validation state | Structural validation and Markdown-only export QA pass; course and program baselines are complete for review; downstream implementation and final human export inspection remain pending |
+| Active development phase | Program baseline review and module-development preparation |
 | Supported production version | Latest TCOD-approved release only |
 
 ## Course Definition
@@ -51,15 +51,15 @@ This directory is the authoritative course-wide policy and definition layer for 
 
 ## Repository Role Entry Points
 
-| Role | Primary entry point | Purpose |
-|---|---|---|
-| Course owner | [[00-course/release-information|Release Information]] | Baseline approval, release governance, and support lifecycle |
-| Chief instructor | [[01-program/program-of-instruction|Program of Instruction]] | Cohort execution, adaptations, milestones, and delivery decisions |
-| Instructor cadre | [[06-resources/instructor-operations/README|Instructor Operations]] | Preparation, daily operations, student support, and contingencies |
-| Module lead | [[02-modules/README|Module Index]] | Module-specific instruction, demonstrations, checks, and presentations |
-| Range and backend personnel | [[03-labs/README|Laboratory Index]] | Device, network, lab, and range readiness and recovery |
-| Assessment coordinator | [[04-assessments/README|Assessment Index]] | Evidence, practical observations, and completion support |
-| Scenario control | [[05-scenarios/README|Scenario Index]] | Phase 2 planning, control, observation, and reporting |
+| Role                        | Primary entry point                                                    | Purpose                                                                |
+| --------------------------- | ---------------------------------------------------------------------- | ---------------------------------------------------------------------- |
+| Course owner                | [[00-course/release-information \| Release Information]]               | Baseline approval, release governance, and support lifecycle           |
+| Chief instructor            | [[01-program/program-of-instruction \| Program of Instruction]]        | Cohort execution, adaptations, milestones, and delivery decisions      |
+| Instructor cadre            | [[06-resources/instructor-operations/README \| Instructor Operations]] | Preparation, daily operations, student support, and contingencies      |
+| Module lead                 | [[02-modules/README \| Module Index]]                                  | Module-specific instruction, demonstrations, checks, and presentations |
+| Range and backend personnel | [[03-labs/README \| Laboratory Index]]                                 | Device, network, lab, and range readiness and recovery                 |
+| Assessment coordinator      | [[04-assessments/README \| Assessment Index]]                          | Evidence, practical observations, and completion support               |
+| Scenario control            | [[05-scenarios/README \| Scenario Index]]                              | Phase 2 planning, control, observation, and reporting                  |
 
 ## Governance Boundaries
 
@@ -80,9 +80,9 @@ This directory is the authoritative course-wide policy and definition layer for 
 
 The following items must be resolved before `1.0.0` approval:
 
-- Align module frontmatter and the course traceability matrix with the approved sixteen-objective architecture.
-- Normalize authoritative lab mappings for M08–M14 across the module catalog, lab metadata, and traceability records.
-- Replace unsupported or legacy status values and remove or archive legacy lab files that fail repository validation.
+- Complete and approve module learning objectives and detailed module traceability for M00–M14.
+- Provide and validate the authoritative M13/M14 web application environment and supporting lab package.
+- Complete M12, Phase 2 assessment, scenario, reporting, and instructor-operations artifacts.
 - Complete technical validation of all student-facing commands, demonstrations, labs, presentations, and alternative activities.
 - Approve an issue-reporting route and replace the current `TBD` control.
 - Record the formal approval decision and source/build traceability for the release candidate.
@@ -114,7 +114,7 @@ TABLE WITHOUT ID
   last_reviewed AS "Last reviewed",
   export AS "Export"
 FROM "00-course"
-WHERE file.extension = "md"
+WHERE file.ext = "md"
 SORT file.name ASC
 ```
 

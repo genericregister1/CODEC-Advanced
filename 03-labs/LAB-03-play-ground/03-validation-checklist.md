@@ -3,18 +3,21 @@ id: LAB-03-VALIDATE
 title: LAB-03 Validation Checklist
 type: lab-validation
 status: in-review
-version: 0.9.0
+version: "0.9.0"
 owner: course-owner
 audience:
-  - cadre
+- cadre
 export: exclude
-last_reviewed: 2026-07-29
+last_reviewed: '2026-07-31'
 tags: []
 lab: LAB-03
 modules:
-  - M05
-  - M06
-  - M07
+- M06
+- M07
+- M08
+- M09
+- M10
+- M11
 ---
 
 # Play Ground — Validation Checklist

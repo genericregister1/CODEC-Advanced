@@ -3,20 +3,16 @@ id: LAB-04-GUIDE
 title: LAB-04 Lab Guide
 type: lab-guide
 status: in-review
-version: 0.9.0
+version: "0.9.0"
 owner: course-owner
 audience:
-  - cadre
+- cadre
 export: exclude
-last_reviewed: 2026-07-29
+last_reviewed: '2026-07-31'
 tags: []
 lab: LAB-04
 modules:
-  - M08
-  - M09
-  - M10
-  - M11
-  - M12
+- M12
 ---
 # Temps Commission Active Directory Pentesting Lab
 
@@ -1324,27 +1320,226 @@ This creates the initial foothold user profile.
 
 ## 18. Configure Initial Capture Trigger on `COM-FIELD01`
 
-Log in as `dot` and open:
+Log in as an admin, for example:
 
-```text
-shell:startup
+```
+TEMPS-COMMISSION\Administrator
 ```
 
-Create a batch file, for example:
+or another local admin on `COM-FIELD01`.
 
-```text
+---
+
+### Create script folder
+
+On `COM-FIELD01`, create:
+
+```
+C:\ProgramData\BriefcaseSync
+```
+
+---
+
+### Create the batch file
+
+Inside:
+
+```
+C:\ProgramData\BriefcaseSync
+```
+
+create:
+
+```
 briefcase-check.bat
 ```
 
 Content:
 
-```bat
+```
 @echo off
-timeout /t 10 /nobreak >nul
+timeout /t 45 /nobreak >nul
 dir \\briefcase-sync\dropbox >nul 2>&1
+exit /b
 ```
 
-Do **not** create a DNS record for `briefcase-sync`.
+Use a delay like `45` seconds so the network stack, DNS client, and domain services have time to initialize after boot.
+
+---
+
+### Open Task Scheduler
+
+Open:
+
+```
+Start > Task Scheduler
+```
+
+Then click:
+
+```
+Task Scheduler Library
+```
+
+Right-click and select:
+
+```
+Create Task
+```
+
+Do **not** use “Create Basic Task”. Use **Create Task**.
+
+---
+
+### General tab
+
+Set:
+
+```
+Name: Briefcase Sync Check
+Description: Checks Briefcase synchronization path at startup.
+```
+
+Set security options:
+
+```
+Run whether user is logged on or not
+```
+
+Check:
+
+```
+Run with highest privileges
+```
+
+Set:
+
+```
+Configure for: Windows 10 / Windows Server 2019 or later
+```
+
+Now click:
+
+```
+Change User or Group
+```
+
+Enter:
+
+```
+TEMPS-COMMISSION\dot
+```
+
+Click **Check Names**, then **OK**.
+
+Important: when you save the task, Windows will ask for `dot`’s password.
+
+---
+
+### Triggers tab
+
+Go to **Triggers**.
+
+Click:
+
+```
+New
+```
+
+Set:
+
+```
+Begin the task: At startup
+Delay task for: 1 minute
+Repeat task every: 2 minutes
+For a duration of Indefinitely
+```
+
+
+Enable:
+
+```
+Enabled
+```
+
+Click **OK**.
+
+---
+
+### Actions tab
+
+Go to **Actions**.
+
+Click:
+
+```
+New
+```
+
+Set:
+
+```
+Action: Start a program
+```
+
+Program/script:
+
+```
+C:\ProgramData\BriefcaseSync\briefcase-check.bat
+```
+
+Start in:
+
+```
+C:\ProgramData\BriefcaseSync
+```
+
+Click **OK**.
+
+---
+
+### Conditions tab
+
+Go to **Conditions**.
+
+Uncheck:
+
+```
+Start the task only if the computer is on AC power
+```
+
+Optional:
+
+```
+Start only if the following network connection is available
+```
+
+I usually leave this unchecked for labs, because the `timeout` in the script already handles delay.
+
+---
+
+### Settings tab
+
+Go to **Settings**.
+
+Enable:
+
+```
+Allow task to be run on demand
+Run task as soon as possible after a scheduled start is missed
+If the task fails, restart every: 1 minute
+Attempt restart up to: 3 times
+```
+
+Set:
+
+```
+Stop the task if it runs longer than: 5 minutes
+```
+
+Click **OK**.
+
+When prompted, enter `dot`’s password.
 
 This causes Windows to try to resolve a nonexistent internal host, supporting LLMNR/NBT-NS/WebDAV capture in the lab.
 

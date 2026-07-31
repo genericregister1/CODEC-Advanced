@@ -3,20 +3,16 @@ id: LAB-04-QUICK
 title: LAB-04 Quick Reference
 type: lab-quick-reference
 status: in-review
-version: 0.9.0
+version: "0.9.0"
 owner: course-owner
 audience:
-  - student
+- student
 export: include
-last_reviewed: 2026-07-29
+last_reviewed: '2026-07-31'
 tags: []
 lab: LAB-04
 modules:
-  - M08
-  - M09
-  - M10
-  - M11
-  - M12
+- M12
 ---
 
 # Proving Grounds — Quick Reference

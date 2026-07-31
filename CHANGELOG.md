@@ -1,28 +1,85 @@
 ---
 id: DOC-002
-title: Course Changelog
+title: CODEC Advanced Course Changelog
 type: changelog
-status: draft
-version: "0.1.0"
-owner: course-owner
+status: in-review
+version: "0.9.0"
+owner: TCOD
 audience: [cadre]
 export: exclude
-last_reviewed: 2026-07-29
-tags: []
+last_reviewed: 2026-07-31
+tags: [changelog, release, governance]
 ---
 
-# Course Changelog
+# CODEC Advanced Course Changelog
 
-All notable approved changes to the course baseline are recorded here.
+All notable changes to the controlled course repository are recorded here. Pre-release entries describe the development baseline and do not constitute production approval. Production status is controlled by [[00-course/release-information|Release Information]].
 
 ## Unreleased
+
+### Planned
+
+- Develop and validate M00–M14 module content and final module learning objectives.
+- Approve and validate the M13/M14 web technical environment.
+- Develop and approve M12, Phase 2 assessment, and scenario-control packages.
+- Complete technical, presentation, export, and delivery validation for `1.0.0`.
+
+## 0.9.0 — 2026-07-31 — Pre-release
+
+### Added
+
+- Complete 0.9.0 course-definition and governance baseline in `00-course`.
+- Complete 0.9.0 program architecture in `01-program`.
+- Fully populated 18-day relative reference POI with stable activity identifiers and cohort activation controls.
+- Approved seven-, eight-, and nine-day Phase 2 schedule patterns.
+- Detailed sixteen-objective traceability to modules, program activities, environments, observations, evidence, and deliverables.
+- Cadre-assigned syndicate model with balanced seating and designated cadre coordinators.
+- Explicit M13/M14 Phase 2 instructional-pause and scenario-resume model.
+- Repository status and release-priority documentation at the root level.
+
+### Changed
+
+- Aligned module ownership to the stable sixteen-objective architecture:
+  - M10 → CO-11;
+  - M11 → CO-12;
+  - M12 → CO-13 as its primary objective;
+  - M13 → CO-14;
+  - M14 → CO-15; and
+  - Phase 2 Integrated Scenario → CO-16.
+- Made M10 required, with a protected mandatory core and reducible enrichment only.
+- Established the reference delivery as nine days for M00–M11, one full M12 day, and eight Phase 2 days.
+- Established net module-planning durations for M00–M14.
+- Normalized direct lab relationships:
+  - LAB-01 → M02;
+  - LAB-02 → M03 and M04;
+  - LAB-03 → M06 through M11; and
+  - LAB-04 → M12.
+- Removed LAB-02 as an assumed environment for M13/M14 and recorded the web environment as `TBD` until approved.
+- Distinguished the main-branch reference POI from the delivery-branch cohort operating POI.
+- Updated root and course-home maturity and release-blocker statements to reflect directory-by-directory development.
+
+### Fixed
+
+- Added controlled frontmatter and documentation to the Markdown lab export manifest note.
+- Converted two empty migration-staging legacy files into explicit archived placeholders with valid metadata.
+- Corrected the stale common-cheatsheet Wikilink in the lab index.
+- Resolved program, module, and lab metadata contradictions covered by the approved 0.9.0 program decisions.
+- Updated the student-package exporter to derive the controlled course title, code, owner, and version from root repository metadata instead of hard-coded scaffold values.
+- Excluded the unapproved S01 placeholder student brief from generated student packages.
+- Validated the Markdown-only student export boundary and all generated reveal.js app-import presentation packages.
+
+### Known Release Blockers
+
+- Final module learning objectives and detailed module traceability are pending module development.
+- The authoritative M13/M14 technical environment is not yet selected or validated.
+- Phase 2 scenario, M12, reporting, observation, and instructor-operations packages remain incomplete or at scaffold maturity.
+- Technical validation and final human inspection of release-candidate student exports remain required.
+- Formal TCOD approval for `1.0.0` remains pending.
+
+## 0.1.0 — 2026-07-29 — Initial Scaffold
 
 ### Added
 
 - Initial module-centric repository scaffold.
-- Normalized laboratory identifiers and metadata.
+- Normalized laboratory identifiers and baseline metadata.
 - Reveal.js-compatible Markdown presentation workflow.
-
-## 0.1.0 — 2026-07-29
-
-- Initial scaffold release.

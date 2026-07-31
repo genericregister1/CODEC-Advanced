@@ -5,16 +5,20 @@ type: module-overview
 status: draft
 version: "0.1.0"
 owner: course-owner
-audience: [cadre, student]
+audience:
+- cadre
+- student
 export: include
-last_reviewed: 2026-07-29
+last_reviewed: '2026-07-31'
 tags: []
 module: M06
 phase: phase-1
 capability_area: initial-access
 optional: false
-course_objectives: ['CO-07']
-labs: ['LAB-03']
+course_objectives:
+- CO-07
+labs:
+- LAB-03
 module_objectives: []
 ---
 # M06 — AD Initial Attack Vectors

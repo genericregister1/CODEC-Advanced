@@ -5,16 +5,19 @@ type: module-overview
 status: draft
 version: "0.1.0"
 owner: course-owner
-audience: [cadre, student]
+audience:
+- cadre
+- student
 export: include
-last_reviewed: 2026-07-29
+last_reviewed: '2026-07-31'
 tags: []
 module: M05
 phase: phase-1
 capability_area: active-directory
 optional: false
-course_objectives: ['CO-06']
-labs: ['LAB-03']
+course_objectives:
+- CO-06
+labs: []
 module_objectives: []
 ---
 # M05 — Active Directory Overview
@@ -49,11 +52,11 @@ Record planning duration only. The POI owns actual scheduling.
 
 ## Course Objective Mapping
 
-- [[../../00-course/course-objectives#CO-XX|CO-XX]]
+- [[../../00-course/course-objectives#CO-06 — Active Directory Fundamentals|CO-06 — Active Directory Fundamentals]]
 
 ## Laboratories
 
-- [[../../03-labs/LAB-03-play-ground/02-quick-reference|LAB-03]]
+- No dedicated laboratory. M05 concepts are reinforced during later LAB-03 activity.
 
 ## Completion Criteria
 

@@ -1,9 +1,37 @@
+# Python virtual environments
+.venv/
+venv/
+env/
+
+# Python cache and tooling
+__pycache__/
+*.py[cod]
+.cache/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Python coverage
+.coverage
+coverage.xml
+htmlcov/
+
+# Generated build/export output
 dist/
 build/
-.cache/
-__pycache__/
-*.pyc
+
+# Operating system files
 .DS_Store
 Thumbs.db
+
+# Local Obsidian workspace state
 .obsidian/workspace.json
 .obsidian/workspace-mobile.json
+# Python packaging metadata
+*.egg-info/
+
+# Local Obsidian graph state
+.obsidian/graph.json
+
+# Installed third-party plugin binaries
+.obsidian/plugins/dataview/

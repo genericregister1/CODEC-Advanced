@@ -5,23 +5,28 @@ type: module-overview
 status: draft
 version: "0.1.0"
 owner: course-owner
-audience: [cadre, student]
+audience:
+- cadre
+- student
 export: include
-last_reviewed: 2026-07-29
+last_reviewed: '2026-07-31'
 tags: []
 module: M10
 phase: phase-1
 capability_area: active-directory
-optional: true
-course_objectives: ['CO-09', 'CO-10']
-labs: ['LAB-04']
+optional: false
+course_objectives:
+- CO-11
+labs:
+- LAB-03
 module_objectives: []
+primary_course_objective: CO-11
 ---
 # M10 — Additional AD Attacks
 
 ## Summary
 
-Introduce additional Active Directory attack techniques selected for cohort needs and available time.
+Cover the required vulnerability-based Active Directory and Windows attack core for CO-11. Separately identified enrichment may be adjusted to cohort needs and available time.
 
 ## Scope
 
@@ -49,11 +54,11 @@ Record planning duration only. The POI owns actual scheduling.
 
 ## Course Objective Mapping
 
-- [[../../00-course/course-objectives#CO-XX|CO-XX]]
+- [[../../00-course/course-objectives#CO-11 — Vulnerability-Based Active Directory and Windows Attacks|CO-11 — Vulnerability-Based Active Directory and Windows Attacks]]
 
 ## Laboratories
 
-- [[../../03-labs/LAB-04-proving-grounds/02-quick-reference|LAB-04]]
+- [[../../03-labs/LAB-03-play-ground/02-quick-reference|LAB-03]]
 
 ## Completion Criteria
 

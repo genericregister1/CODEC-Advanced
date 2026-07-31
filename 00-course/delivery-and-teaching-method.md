@@ -7,7 +7,7 @@ version: "0.9.0"
 owner: TCOD
 audience: [cadre, student]
 export: include
-last_reviewed: 2026-07-30
+last_reviewed: 2026-07-31
 tags: [delivery, teaching-method, practical-training]
 phase: course-wide
 ---
@@ -68,7 +68,7 @@ Every instructional day includes:
 - a daily closeout or debrief of at least 10 minutes; and
 - next-day preparation, unresolved-question review, and cadre coordination.
 
-The first day replaces the prior-day recap with course opening, access checks, policy review, and operating-baseline confirmation. Detailed daily controls are maintained in [[06-resources/instructor-operations/README|Instructor Operations]] and instantiated in the active [[01-program/program-of-instruction|Program of Instruction]].
+The first day replaces the prior-day recap with course opening, access checks, policy review, and operating-baseline confirmation. Cadre maintain detailed daily controls and instantiate them in the active cohort schedule.
 
 ## Progressive Independence
 
@@ -97,9 +97,9 @@ Full solutions are permitted in normal modules, M12, and Phase 2. They do not au
 
 ## Instructor Organization
 
-The course normally uses six cadre members for a ten-student cohort, including range and backend personnel. During practical blocks, the desired availability is approximately one student-facing cadre member for every two students. Dedicated range and backend personnel count toward total staffing but are not the primary student-support capacity.
+The course normally uses minimum of six cadre members for a ten-student cohort, including range and backend personnel. During practical blocks, the desired availability is approximately one student-facing cadre member for every two students. Dedicated range and backend personnel count toward total staffing but are not the primary student-support capacity.
 
-Assistant instructors are encouraged to lead approved demonstrations or practical blocks. Module-delivery approval and role requirements are defined in [[00-course/instructor-requirements|Instructor Requirements]].
+Assistant instructors are encouraged to lead approved demonstrations or practical blocks. Cadre authorization and role requirements are controlled separately by the chief instructor and course owner.
 
 ## Adaptation Authority
 
@@ -123,7 +123,7 @@ The Phase 2 range may be available continuously, but individual students are not
 - The chief instructor may direct stand-down or rest periods for safety, performance, or exercise coordination.
 - Fatigue never overrides scope, safety, evidence, or reporting requirements.
 - Each team has a designated cadre coordinator who observes progress, supports deconfliction, and connects the team to scenario control.
-- M13 and M14 may be inserted when they support learning progression, but they are not dependent on a specific scenario inject.
+- M13 and M14 are delivered during the Phase 2 window at a scenario-appropriate point. Scenario operations pause for instruction and practical activity, then resume. Delivery is mandatory in a normal course and is not dependent on one fixed scenario inject.
 
 ## Offensive and Defensive Context
 

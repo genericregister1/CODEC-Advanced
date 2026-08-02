@@ -16,42 +16,55 @@ phase: course-wide
 
 ## Catalog Use
 
-This catalog records the approved program architecture and the current implementation maturity of each module source. The linked module-overview files are the authoritative source for module names and paths. The reference duration is a net planning allocation and excludes daily recap, breaks, closeout, cross-module integration, remediation, and cohort-specific adaptation.
+This catalog records the approved program architecture, reference-day placement, net planning allocation, and current implementation maturity of each module source. The linked module-overview files are authoritative for module names and paths. The POI owns actual scheduling.
+
+Reference durations exclude prior-day recap, cross-module transitions, immediate-feedback checks, daily closeout, flexible breaks, remediation, and cohort-specific adaptations.
 
 > [!warning] Module-development status
-> The program mapping is approved for the 0.9.0 review baseline, but most module content remains at the 0.1.0 draft scaffold stage. Final module learning objectives and detailed instructional content will be developed in the module workstream.
+> The program mapping is approved for the 0.9.0 review baseline, but most module content remains at the 0.1.0 draft scaffold stage. Final module learning objectives, topic boundaries, and detailed instructional content will be developed in the module workstream.
 
 ## Module Catalog
 
-| ID  | Authoritative module                                                                                                           | Phase                       | Primary CO | Net planning time | Required | Authoritative lab / environment       | Source status | Source version |
-| --- | ------------------------------------------------------------------------------------------------------------------------------ | --------------------------- | ---------- | ----------------: | -------- | ------------------------------------- | ------------- | -------------- |
-| M00 | [[02-modules/M00-course-introduction/00-module-overview\|Course Introduction]]                                                 | Phase 1                     | CO-01      |               4 h | Yes      | —                                     | draft         | `0.1.0`        |
-| M01 | [[02-modules/M01-information-gathering/00-module-overview\|Information Gathering]]                                             | Phase 1                     | CO-02      |               2 h | Yes      | —                                     | draft         | `0.1.0`        |
-| M02 | [[02-modules/M02-file-transfers/00-module-overview\|File Transfers]]                                                           | Phase 1                     | CO-03      |               3 h | Yes      | LAB-01                                | draft         | `0.1.0`        |
-| M03 | [[02-modules/M03-scanning-and-enumeration/00-module-overview \| Scanning & Enumeration]]                                       | Phase 1                     | CO-04      |               4 h | Yes      | LAB-02                                | draft         | `0.1.0`        |
-| M04 | [[02-modules/M04-exploitation-basics/00-module-overview\|Exploitation Basics]]                                                 | Phase 1                     | CO-05      |               3 h | Yes      | LAB-02                                | draft         | `0.1.0`        |
-| M05 | [[02-modules/M05-active-directory-overview/00-module-overview\|Active Directory Overview]]                                     | Phase 1                     | CO-06      |               1 h | Yes      | No dedicated lab                      | draft         | `0.1.0`        |
-| M06 | [[02-modules/M06-ad-initial-attack-vectors/00-module-overview\|AD Initial Attack Vectors]]                                     | Phase 1                     | CO-07      |               3 h | Yes      | LAB-03                                | draft         | `0.1.0`        |
-| M07 | [[02-modules/M07-ad-post-compromise-enumeration/00-module-overview\|AD Post-Compromise Enumeration]]                           | Phase 1                     | CO-08      |               5 h | Yes      | LAB-03                                | draft         | `0.1.0`        |
-| M08 | [[02-modules/M08-ad-post-compromise-attacks/00-module-overview\|AD Post-Compromise Attacks]]                                   | Phase 1                     | CO-09      |               5 h | Yes      | LAB-03                                | draft         | `0.1.0`        |
-| M09 | [[02-modules/M09-ad-domain-compromise/00-module-overview\|AD Domain Compromise]]                                               | Phase 1                     | CO-10      |               4 h | Yes      | LAB-03                                | draft         | `0.1.0`        |
-| M10 | [[02-modules/M10-additional-ad-attacks/00-module-overview\|Additional AD Attacks]]                                             | Phase 1                     | CO-11      |               2 h | Yes      | LAB-03                                | draft         | `0.1.0`        |
-| M11 | [[02-modules/M11-post-exploitation/00-module-overview\|Post Exploitation]]                                                     | Phase 1                     | CO-12      |               2 h | Yes      | LAB-03                                | draft         | `0.1.0`        |
-| M12 | [[02-modules/M12-ad-full-mission-profile/00-module-overview\|AD Full Mission Profile]]                                         | Phase 1 final practical     | CO-13      |            8–10 h | Yes      | LAB-04                                | draft         | `0.1.0`        |
-| M13 | [[02-modules/M13-web-application-enumeration/00-module-overview\|Web Application Enumeration]]                                 | Phase 2 instructional pause | CO-14      |               4 h | Yes      | `TBD` web lab/application environment | draft         | `0.1.0`        |
-| M14 | [[02-modules/M14-find-and-exploit-common-web-vulnerabilities/00-module-overview \| Find & Exploit Common Web Vulnerabilities]] | Phase 2 instructional pause | CO-15      |               4 h | Yes      | `TBD` web lab/application environment | draft         | `0.1.0`        |
+| ID | Authoritative module | Reference placement | Phase | Primary CO | Net planning time | Required | Authoritative lab / environment | Source status | Source version |
+|---|---|---|---|---|---:|---|---|---|---|
+| M00 | [[02-modules/M00-course-introduction/00-module-overview|Course Introduction]] | Day 1 | Phase 1 | CO-01 | 8 h | Yes | Classroom, student workstation, approved course systems | draft | `0.1.0` |
+| M01 | [[02-modules/M01-information-gathering/00-module-overview|Information Gathering]] | Day 2 | Phase 1 | CO-02 | 1.5 h | Yes | Approved research and classroom systems | draft | `0.1.0` |
+| M02 | [[02-modules/M02-file-transfers/00-module-overview|File Transfers]] | Day 2 | Phase 1 | CO-03 | 2.5 h | Yes | LAB-01 | draft | `0.1.0` |
+| M03 | [[02-modules/M03-scanning-and-enumeration/00-module-overview|Scanning & Enumeration]] | Day 2 | Phase 1 | CO-04 | 3.5 h | Yes | LAB-02 | draft | `0.1.0` |
+| M04 | [[02-modules/M04-exploitation-basics/00-module-overview|Exploitation Basics]] | Day 3 | Phase 1 | CO-05 | 3 h | Yes | LAB-02 | draft | `0.1.0` |
+| M05 | [[02-modules/M05-active-directory-overview/00-module-overview|Active Directory Overview]] | Day 3 | Phase 1 | CO-06 | 45 min | Yes | No dedicated lab | draft | `0.1.0` |
+| M06 | [[02-modules/M06-ad-initial-attack-vectors/00-module-overview|AD Initial Attack Vectors]] | Day 3 | Phase 1 | CO-07 | 3.5 h | Yes | LAB-03 | draft | `0.1.0` |
+| M07 | [[02-modules/M07-ad-post-compromise-enumeration/00-module-overview|AD Post-Compromise Enumeration]] | Day 4 | Phase 1 | CO-08 | 3 h | Yes | LAB-03 | draft | `0.1.0` |
+| M08 | [[02-modules/M08-ad-post-compromise-attacks/00-module-overview|AD Post-Compromise Attacks]] | Day 4 | Phase 1 | CO-09 | 4.5 h | Yes | LAB-03 | draft | `0.1.0` |
+| M09 | [[02-modules/M09-ad-domain-compromise/00-module-overview|AD Domain Compromise]] | Day 5 | Phase 1 | CO-10 | 3 h | Yes | LAB-03 | draft | `0.1.0` |
+| M10 | [[02-modules/M10-additional-ad-attacks/00-module-overview|Additional AD Attacks]] | Day 5 | Phase 1 | CO-11 | 2 h | Yes | LAB-03 | draft | `0.1.0` |
+| M11 | [[02-modules/M11-post-exploitation/00-module-overview|Post Exploitation]] | Day 5 | Phase 1 | CO-12 | 2 h | Yes | LAB-03 | draft | `0.1.0` |
+| M12 | [[02-modules/M12-ad-full-mission-profile/00-module-overview|AD Full Mission Profile]] | Day 7 | Phase 1 final practical | CO-13 | 8 h maximum | Yes | LAB-04 | draft | `0.1.0` |
+| M13 | [[02-modules/M13-web-application-enumeration/00-module-overview|Web Application Enumeration]] | Day 9 | Phase 2 instructional pause | CO-14 | 4 h | Yes | `TBD` web lab/application environment | draft | `0.1.0` |
+| M14 | [[02-modules/M14-find-and-exploit-common-web-vulnerabilities/00-module-overview|Find & Exploit Common Web Vulnerabilities]] | Day 9 | Phase 2 instructional pause | CO-15 | 4 h | Yes | `TBD` web lab/application environment | draft | `0.1.0` |
+
+The M00–M11 reference allocations total **37.25 net module hours** across Days 1–5.
 
 ## Laboratory Relationship Baseline
 
-| Laboratory                                                                                                             | Direct module relationship   | Program role                                                                               |
-| ---------------------------------------------------------------------------------------------------------------------- | ---------------------------- | ------------------------------------------------------------------------------------------ |
-| [[03-labs/LAB-01-file-transfers/02-quick-reference\|LAB-01 — File Transfers]]                                          | M02                          | Controlled file-transfer practice                                                          |
-| [[03-labs/LAB-02-scanning-enumeration-exploitation/02-quick-reference\|LAB-02 — Scanning, Enumeration & Exploitation]] | M03, M04                     | Network discovery, enumeration, vulnerability validation, and introductory exploitation    |
-| [[03-labs/LAB-03-play-ground/02-quick-reference\|LAB-03 — Play Ground]]                                                | M06, M07, M08, M09, M10, M11 | Active Directory initial access through post-exploitation, including the required M10 core |
-| [[03-labs/LAB-04-proving-grounds/02-quick-reference "LAB-04 — Proving Grounds]]"                                       | M12                          | Dedicated individual full mission profile and reset state                                  |
-| M13/M14 technical environment                                                                                          | `TBD`                        | Dedicated or shared vulnerable web application capability required before `1.0.0`          |
+| Laboratory | Direct module relationship | Program role |
+|---|---|---|
+| [[03-labs/LAB-01-file-transfers/02-quick-reference|LAB-01 — File Transfers]] | M02 | Controlled file-transfer practice |
+| [[03-labs/LAB-02-scanning-enumeration-exploitation/02-quick-reference|LAB-02 — Scanning, Enumeration & Exploitation]] | M03, M04 | Network discovery, enumeration, vulnerability validation, and introductory exploitation |
+| [[03-labs/LAB-03-play-ground/02-quick-reference|LAB-03 — Play Ground]] | M06, M07, M08, M09, M10, M11 | Active Directory initial access through post-exploitation, including the required M10 core |
+| [[03-labs/LAB-04-proving-grounds/02-quick-reference|LAB-04 — Proving Grounds]] | M12 | Dedicated individual full mission profile and reset state |
+| M13/M14 technical environment | `TBD` | Dedicated or shared vulnerable web application capability required before `1.0.0` |
 
 M05 has no dedicated lab relationship. Its concepts are reinforced when students later operate in LAB-03.
+
+## Timing Control
+
+- Day 2 follows the protected order M01 → M02 → M03.
+- Day 3 follows M04 → M05 → M06; M05 is limited to a concise 45-minute AD foundation block.
+- Day 4 follows M07 → M08 and includes a controlled spillover path into the opening of Day 5 when required.
+- Day 5 follows M09 → M10 → M11. M10 enrichment is reduced before any mandatory core content.
+- M12 is fixed at eight hours maximum in the reference schedule.
+- Day 9 protects four hours for M13 and four hours for M14.
 
 ## M10 Baseline Control
 
@@ -74,4 +87,4 @@ The approved technical model for M13 and M14 has not yet been selected. Candidat
 | `in-review` | Module content is complete enough for structured technical and editorial review. |
 | `validated` | Module has required validation, reviewers, approval, and release evidence. |
 
-The catalog document itself is `in-review / 0.9.0` because the program architecture is fully specified for review, while the listed source files retain their own independent maturity values.
+The catalog document itself is `in-review / 0.9.0` because the program architecture is specified for review, while the listed source files retain their own independent maturity values.

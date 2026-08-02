@@ -55,9 +55,11 @@ The repository is being developed directory by directory. A directory-level 0.9.
 
 ## Delivery Model
 
-- **Phase 1:** nine scheduled days for M00–M11, followed by M12 as a full-day individual final practical in LAB-04.
-- **Phase 2:** a reference eight-day integrated scenario, with approved seven- and nine-day variants.
-- M13 and M14 are mandatory and occur during a controlled instructional pause after initial Phase 2 scenario activity; scenario operations then resume.
+- **Days 1–5:** M00–M11 are delivered in the protected daily sequence defined by [[01-program/program-of-instruction|the reference POI]].
+- **Day 6:** planned stand-down, with controlled activation only for material recovery, safety-driven rescheduling, prerequisite completion, or required lab restoration.
+- **Day 7:** M12 is an eight-hour-maximum individual final practical in LAB-04, followed by a 45–60-minute Phase 2 scenario introduction.
+- **Days 8–16:** the reference Phase 2 delivery window contains eight scenario-operating days and the formal Day 9 M13/M14 instructional pause. Detailed scenario cycles remain provisional until an approved scenario package is developed.
+- **Day 17:** course AAR, evidence/account/workstation cleanup, equipment return, feedback, and graduation. The Phase 2 AAR occurs at the end of Day 16.
 - The active cohort [[01-program/program-of-instruction|Program of Instruction]] owns calendar dates, instructor assignments, execution blocks, milestones, and delivery-specific adaptations.
 - Course days are not content containers. Modules retain stable identifiers and paths when timing changes.
 

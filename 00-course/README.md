@@ -110,7 +110,6 @@ TABLE WITHOUT ID
   file.link AS "Document",
   status AS "Status",
   version AS "Version",
-  owner AS "Owner",
   last_reviewed AS "Last reviewed",
   export AS "Export"
 FROM "00-course"

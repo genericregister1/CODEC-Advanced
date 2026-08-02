@@ -30,84 +30,117 @@ flowchart LR
   M09 --> M10[M10 Additional AD Attacks]
   M10 --> M11[M11 Post Exploitation]
   M11 --> M12[M12 AD Full Mission Profile]
-  M12 --> P2S[Phase 2 scenario start]
-  P2S --> P2O1[Initial planning and scenario operations]
-  P2O1 --> WEB[Scenario-relevant web capability encountered]
-  WEB --> PAUSE[Scenario operations pause]
+  M12 --> INTRO[Day 7 scenario introduction]
+  INTRO --> P2S[Day 8 Phase 2 start]
+  P2S --> P2O1[Initial planning and scenario activity]
+  P2O1 --> PAUSE[Day 9 formal scenario pause]
   PAUSE --> M13[M13 Web Application Enumeration]
   M13 --> M14[M14 Common Web Vulnerabilities]
-  M14 --> RESUME[Scenario operations resume]
-  RESUME --> P2O2[Adaptive syndicate operations and reporting]
-  P2O2 --> CLOSE[Final report, briefing, and closeout]
+  M14 --> RESUME[Scenario resume brief]
+  RESUME --> P2O2[Days 10–16 scenario operations]
+  P2O2 --> P2AAR[Day 16 Phase 2 AAR]
+  P2AAR --> CLOSE[Day 17 course closeout and graduation]
 ```
 
-M13 and M14 occur during the Phase 2 delivery window. They are not post-scenario modules and are not ordinary scenario injects. The chief instructor and scenario control pause scenario operations at an appropriate point, deliver both required modules and their practical work, then resume scenario operations.
+M13 and M14 occur during the Phase 2 delivery window. They are not post-scenario modules and are not ordinary scenario injects. The reference schedule pauses scenario operations on Day 9, delivers both required modules and their practical work, then resumes scenario operations.
+
+## Reference Day Placement
+
+| Day | Protected sequence | Primary purpose |
+|---:|---|---|
+| 1 | M00 | Course onboarding, Linux/networking revisit, Cyber Kill Chain, lab rules/setup, notes, screenshots, evidence, and reporting |
+| 2 | M01 → M02 → M03 | Information gathering, file transfers, then scanning and enumeration |
+| 3 | M04 → M05 → M06 | Exploitation basics, concise AD overview, then AD initial attack vectors |
+| 4 | M07 → M08 | Post-compromise enumeration followed by post-compromise attacks |
+| 5 | M09 → M10 → M11 | Domain compromise, additional AD attacks, and post exploitation |
+| 6 | Planned stand-down | Rest/recovery; controlled activation only for approved recovery needs |
+| 7 | M12 → scenario introduction | Individual final practical followed by a 45–60-minute scenario introduction |
+| 8 | Phase 2 start | Detailed planning and initial scenario activity |
+| 9 | M13 → M14 | Formal instructional pause and scenario-resume brief |
+| 10–16 | Phase 2 operations | Scenario-controlled activity; Phase 2 AAR at the end of Day 16 |
+| 17 | Course closeout | Course AAR, cleanup, feedback, equipment return, and graduation |
 
 ## Sequence Control
 
 | Module / activity | Required prior capability | Control rationale |
 |---|---|---|
-| M00 | None | Establish authorization, scope, safety, evidence, access, and course operating discipline before technical activity |
+| M00 | None | Establish authorization, scope, safety, Linux/networking baseline, Cyber Kill Chain framing, evidence, access, and course operating discipline before technical activity |
 | M01 | M00 operating discipline | Information collection and communication support all later work |
 | M02 | M00–M01 | Safe file handling and transfer capability supports later tools and evidence |
 | M03 | M00–M02 | Discovery and enumeration must precede vulnerability selection and exploitation |
 | M04 | M03 | Students require identified hosts, services, and candidate vulnerabilities |
-| M05 | M00–M04 foundation | Establish Active Directory concepts before domain attack workflows |
-| M06 | M05 | Initial-access methods require basic AD, identity, and authentication understanding |
+| M05 | M00–M04 foundation | Establish concise Active Directory concepts before domain attack workflows |
+| M06 | M05 | Initial-access methods require basic AD, identity, authentication, and remote-access understanding |
 | M07 | M06 or an instructor-provided authorized foothold | Post-compromise enumeration requires credentials, a session, or equivalent access |
 | M08 | M07 | Post-compromise attacks depend on enumeration, relationships, privileges, and evidence |
 | M09 | M07–M08 | Domain-compromise paths depend on post-compromise findings and controlled attack execution |
 | M10 | M05–M09 | Vulnerability-based AD and Windows attacks require prior architecture, exploitation, and impact context |
-| M11 | M06–M10 | Pivoting, cleanup, and restoration follow established foothold and post-compromise activity |
+| M11 | M06–M10 | Session continuity, pivoting, cleanup, and restoration follow established foothold and post-compromise activity |
 | M12 | Required M00–M11 core | Individual integration requires the complete Phase 1 operating model |
+| Scenario introduction | M12 complete | Students receive context and syndicate assignments only after the individual practical |
 | Phase 2 start | M12 complete and go/no-go approved | Scenario activity requires individual baseline capability and validated range readiness |
-| M13 | Initial Phase 2 planning and scenario-relevant web exposure | Web enumeration is introduced after students understand the scenario context and encounter the web capability |
+| M13 | Day 8 scenario context and initial activity | Web enumeration is introduced after students understand the scenario and encounter the web requirement |
 | M14 | M13 | Vulnerability testing requires an enumerated application, technologies, requests, inputs, and attack surface |
 | Phase 2 resume | M13 and M14 practical activity complete | Syndicates apply the new web capability within the approved scenario |
 
 ## Approved Adaptation Boundaries
 
-The chief instructor may reorder or split modules when all prerequisites remain satisfied and the active POI records material changes.
+The chief instructor may reorder or split blocks only when all prerequisites remain satisfied and the active POI records material changes.
 
 ### Normally Flexible
 
-- M01 and M02 may be distributed across early instructional days.
-- M03 and M04 may share a day or be separated according to LAB-02 readiness.
-- M05 may be delivered immediately before M06 because it has a one-hour reference allocation.
-- M08–M11 may be divided across multiple LAB-03 blocks when the attack path or lab reset model requires it.
-- Additional integration, remediation, or evidence blocks may be inserted at any prerequisite-compatible point.
-- The exact Phase 2 day for the M13/M14 pause is selected by the chief instructor and scenario control.
+- Internal pacing and breaks may move within a day while the protected module order remains intact.
+- M03 and M04 may use coordinated LAB-02 state across Days 2 and 3.
+- Day 4 may use a controlled spillover of up to 30 minutes at the opening of Day 5 when M08 completion, evidence, or safe reset requires it.
+- Additional integration, remediation, or evidence blocks may be inserted at a prerequisite-compatible point.
+- Scenario-controlled operational blocks on Days 8 and 10–16 remain provisional until an approved scenario package defines them.
+- The Day 9 pause may move only through a documented scenario-driven cohort adaptation approved by the chief instructor and scenario control.
 
 ### Fixed or Protected
 
-- M00 policy and safety baseline precedes offensive technical activity.
-- M04 follows M03.
-- M06 follows M05.
-- M07 precedes M08–M11.
+- M00 owns the entire Day 1 onboarding and technical-baseline block.
+- Day 2 follows M01 → M02 → M03.
+- M04 follows M03; M05 and M06 then follow on Day 3.
+- M07 precedes M08 on Day 4.
+- M09 precedes M10 and M11 on Day 5.
 - M10 is required; only separately identified enrichment may be reduced or omitted.
-- M12 follows the required M00–M11 core and remains an individual practical.
-- Phase 2 does not begin before M12 and the delivery go/no-go decision.
-- M13 precedes M14.
-- Both M13 and M14 occur before scenario operations resume from the web instructional pause.
+- Day 6 is a planned stand-down and may not be used for scope expansion.
+- M12 follows the required M00–M11 core, remains an individual practical, and is limited to eight hours in the reference POI.
+- Phase 2 operations do not begin before M12 and the delivery go/no-go decision.
+- M13 precedes M14 during the formal instructional pause.
+- Phase 2 AAR occurs by the end of Day 16; Day 17 is the course-level closeout day.
 
 ## Phase 2 Scenario Dependency
 
 Every approved Phase 2 scenario must:
 
+- support a Day 7 introduction and Day 8 operating start;
 - include an authorized and technically suitable web application or web asset;
-- permit students to encounter that capability after initial scenario orientation and activity;
-- support a controlled pause without forcing the modules to depend on one fixed inject;
-- preserve the web capability for post-instruction scenario application; and
+- permit students to encounter that capability during initial scenario activity;
+- support the formal Day 9 pause without forcing the modules to depend on one fixed inject;
+- preserve the web capability for post-instruction scenario application;
+- support final activity, reporting, handback, and Phase 2 AAR by the end of Day 16; and
 - coordinate with the final authoritative M13/M14 technical environment once approved.
 
 The current `S01-scenario-name` directory is a scaffold and is not referenced as an approved scenario. Program documents use the generic activity name **Phase 2 Integrated Scenario** until a scenario receives approval.
+
+## Module Workstream Placement Decisions
+
+The following content questions are intentionally deferred to the relevant module-development chats and must not be silently resolved in the POI:
+
+1. determine whether the Samba 2.2 / `trans2open` / Kioptrix exploit execution belongs in M03 or M04 after M03 performs vulnerability research;
+2. introduce SMB enumeration in M03 and define the distinct domain-context revisit required in M07;
+3. classify PlumHound and PingCastle as mandatory, enrichment, demonstration-only, or excluded in M07;
+4. define an approved current-vulnerability selection model for M10 instead of a static “recent CVE” list;
+5. constrain M11 “maintaining access” to authorized session continuity, reversible activity, cleanup, and restoration rather than unrestricted persistence; and
+6. constrain M02 “evading detection” to controlled transfer-method awareness and authorized lab behavior rather than production-control evasion.
 
 ## Activity and Day Independence
 
 Stable program activity identifiers remain unchanged when the calendar moves. Cohort execution identifiers may change with the active schedule. For example:
 
 - stable activity: `P1-M04-LAB`;
-- reference execution block: `P1-D04-B03`; and
-- revised cohort execution block: `P1-D05-B02`.
+- reference execution block: `P1-D03-B03`; and
+- revised cohort execution block: `P1-D04-B02`.
 
 The active POI records the relationship and the reason for material changes.

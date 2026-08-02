@@ -7,10 +7,9 @@ version: "0.9.0"
 owner: TCOD
 audience: [cadre]
 export: exclude
-last_reviewed: 2026-07-31
+last_reviewed: 2026-08-02
 tags: [changelog, release, governance]
 ---
-
 # CODEC Advanced Course Changelog
 
 All notable changes to the controlled course repository are recorded here. Pre-release entries describe the development baseline and do not constitute production approval. Production status is controlled by [[00-course/release-information|Release Information]].
@@ -19,10 +18,28 @@ All notable changes to the controlled course repository are recorded here. Pre-r
 
 ### Planned
 
+- Replace the controlled M04 operational placeholders with validated cadre content before M04 enters formal review or release-candidate use.
 - Develop and validate M00–M14 module content and final module learning objectives.
 - Approve and validate the M13/M14 web technical environment.
 - Develop and approve M12, Phase 2 assessment, and scenario-control packages.
 - Complete technical, presentation, export, and delivery validation for `1.0.0`.
+
+### Added
+
+- Established M04 Exploitation Basics as the first `0.9.0` benchmark module while preserving the canonical six-file module structure and separate Reveal.js presentation package.
+- Added controlled M04 asset records under `assets/demonstrations` and `assets/exercise-files` for proof-of-concept provenance, source pinning, package integrity, authentication demonstrations, expected behavior, troubleshooting, and export handling.
+- Added stable, descriptive placeholders for exact exploit commands, payload selections, target and callback values, credentials, repository commits, checksums, expected outputs, and other cadre-only operational details.
+
+### Changed
+
+- Designated the current M04 benchmark as a placeholder-safe development baseline; exact operational content remains intentionally excluded until it is inserted, technically validated, and approved before formal review.
+- Confirmed that controlled demonstration packages and exact authentication inputs remain excluded from standing student exports, while presentation-specific assets remain under `06-presentation/assets`.
+- Corrected the reference POI from the earlier generated 18-day model to the approved 17-day calendar.
+- Consolidated M00–M11 into Days 1–5, established Day 6 as a controlled stand-down, fixed M12 at eight hours maximum on Day 7, and placed the scenario introduction immediately after M12.
+- Established Days 8–16 as the nine-day Phase 2 delivery window, with Day 9 protected for the formal M13/M14 instructional pause and the Phase 2 AAR protected at the end of Day 16.
+- Reserved Day 17 for course-level AAR, evidence and account cleanup, equipment return, student feedback, and graduation.
+- Updated module reference allocations and day placement, including an eight-hour M00, 45-minute M05, three-hour M07, four-and-a-half-hour M08, and controlled Day 4 spillover.
+- Deferred detailed scenario cycles and flagged module-topic placement decisions to the appropriate future module and scenario workstreams.
 
 ## 0.9.0 — 2026-07-31 — Pre-release
 

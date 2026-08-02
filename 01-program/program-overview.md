@@ -22,28 +22,35 @@ The exact calendar and daily start times are published in the active cohort Prog
 
 ## Reference Delivery Model
 
-| Segment | Reference allocation | Purpose |
-|---|---:|---|
-| Phase 1 — M00 to M11 | 9 scheduled days | Foundation instruction, demonstrations, guided practice, independent practice, and lab integration |
-| Phase 1 final practical — M12 | 1 full day | Individual Active Directory full mission profile in LAB-04 |
-| Phase 2 integrated scenario | 8 days | Syndicate planning, scenario operations, coordination, evidence, reporting, and final briefing |
-| Total reference delivery | 18 scheduled days | Approximately three intensive weeks |
+| Segment | Reference placement | Purpose |
+|---|---|---|
+| Phase 1 — M00 to M11 | Days 1–5 | Foundation instruction, demonstrations, guided practice, practical activity, and lab integration |
+| Planned stand-down | Day 6 | Rest and recovery; controlled activation only for approved recovery needs |
+| Phase 1 final practical — M12 | Day 7 | Eight-hour-maximum individual Active Directory full mission profile in LAB-04 |
+| Scenario introduction | Day 7 after M12 | Scenario context, syndicate assignments, initial roles, high-level rules, next-day reporting time, and immediate preparation |
+| Phase 2 delivery window | Days 8–16 | Eight scenario-operating days plus the formal Day 9 M13/M14 instructional pause |
+| Course closeout | Day 17 | Course AAR, evidence and account cleanup, equipment return, feedback, and graduation |
+| Total reference calendar | 17 numbered days | Approximately three intensive weeks |
 
-Phase 2 may be approved for seven, eight, or nine days. The active POI records the selected duration and any execution changes.
+The reference POI uses relative blocks and durations rather than fixed clock times. The cohort-specific POI assigns actual start and end times while keeping normal elapsed days within a ten-hour planning ceiling and preserving approximately eight to nine hours of net instructional or operational activity where applicable.
 
 ## Phase 1 — Foundation, Practice, and Individual Integration
 
-Students complete the following progression:
+The reference progression is:
 
-1. **M00–M04:** authorization and course discipline, information gathering, file transfers, network discovery, scanning, enumeration, and introductory exploitation;
-2. **M05–M11:** Active Directory fundamentals, initial access, post-compromise enumeration and attacks, domain compromise, vulnerability-based attacks, pivoting, cleanup, and restoration; and
-3. **M12:** an individual end-to-end Active Directory practical using the methods, references, tools, and evidence practices developed during Phase 1.
+1. **Day 1 — M00:** course introduction; authorization, scope, safety, and lab rules; Linux and networking revisit; Cyber Kill Chain framing; workstation and lab setup; note taking, screenshots, evidence, and reporting workflow.
+2. **Day 2 — M01, M02, M03:** information gathering, file transfers, then scanning and enumeration.
+3. **Day 3 — M04, M05, M06:** exploitation basics, Active Directory overview, then AD initial attack vectors.
+4. **Day 4 — M07, M08:** AD post-compromise enumeration followed by AD post-compromise attacks.
+5. **Day 5 — M09, M10, M11:** AD domain compromise, additional AD attacks, and post exploitation.
+6. **Day 6:** planned stand-down, available only for chief-instructor-approved recovery activation.
+7. **Day 7 — M12:** individual final practical, followed by a short Phase 2 scenario introduction.
 
-The nine-day M00–M11 period includes scheduled module time plus integration exercises, lab consolidation, remediation, evidence practice, and M12 preparation. A module may span more than one day, and several compatible modules may share a day.
+The M00–M11 reference allocations total 37.25 net module hours. Recaps, transitions, immediate-feedback checks, closeouts, flexible breaks, and any controlled Day 4 spillover are scheduled separately in the active POI.
 
 ## Phase 2 — Integrated Scenario Exercise
 
-Phase 2 begins only after M12 and required readiness checks are complete. Students operate in **syndicates**, meaning cadre-assigned student teams that plan and execute the scenario activity.
+Phase 2 operations begin on Day 8 after M12 and required readiness checks are complete. Students operate in **syndicates**, meaning cadre-assigned student teams that plan and execute the scenario activity.
 
 ### Syndicate Formation
 
@@ -63,35 +70,40 @@ Syndicates:
 - conduct authorized network, host, web, and Active Directory activity;
 - coordinate information, access, requests, and effects with supporting exercise elements;
 - reassess and adapt as evidence and scenario conditions change; and
-- submit daily reports, a final report, and a final briefing.
+- submit directed reports, a final report, and a final briefing.
+
+The detailed scenario cycles, injects, operational milestones, reporting cadence, and supporting-element interactions are intentionally deferred to the future approved scenario package.
 
 ### M13 and M14 During Phase 2
 
-M13 and M14 are mandatory in every normal delivery and occur **during the Phase 2 delivery window**, but they are delivered as a controlled instructional pause rather than as ordinary scenario operations.
+M13 and M14 are mandatory in every normal delivery. In the reference schedule, Day 9 is a formal instructional pause:
 
-The reference sequence is:
+1. Day 8 introduces the scenario, detailed planning, and initial activity.
+2. Scenario operations pause on Day 9.
+3. Instructors deliver **M13 — Web Application Enumeration** and its practical activity.
+4. Instructors deliver **M14 — Find & Exploit Common Web Vulnerabilities** and its practical activity.
+5. Day 9 closes with a controlled scenario-resume brief.
+6. Scenario operations continue on Days 10–16 using the new capability.
 
-1. Phase 2 scenario introduction, syndicate planning, and initial activity;
-2. students encounter an authorized scenario-relevant web application or web asset;
-3. scenario operations pause;
-4. instructors deliver **M13 — Web Application Enumeration** and its practical activity;
-5. instructors deliver **M14 — Find & Exploit Common Web Vulnerabilities** and its practical activity; and
-6. scenario operations resume so syndicates can apply the new capability.
+The authoritative M13/M14 technical environment is currently `TBD` and must be approved before release `1.0.0`.
 
-The chief instructor and scenario control select the exact point. Delivery is not dependent on a single fixed inject, but every approved scenario must provide a suitable web capability. The authoritative M13/M14 technical environment is currently `TBD` and must be approved before release `1.0.0`.
+### Phase 2 and Course Closeout
+
+- Phase 2 final activity, reporting, handback, and the Phase 2 AAR occur by the end of Day 16.
+- Day 17 is reserved for the course AAR, outstanding evidence submission, account and workstation cleanup, equipment return, student feedback, administrative closeout, and graduation.
 
 ## Daily Rhythm
 
-Every instructional day normally includes:
+Every active instructional or operational day normally includes:
 
-- a prior-day recap of at least 15 minutes, except the first day;
+- a prior-day recap of at least 15 minutes, except Day 1 and where a specific readiness brief replaces it;
 - one or more instructional or operational cycles;
 - flexible breaks directed by the chief instructor;
 - a closeout or debrief of at least 10 minutes;
 - evidence and cleanup review where applicable; and
 - confirmation of next-day requirements.
 
-Normal days may run approximately 8–10 hours. The Phase 2 range may remain continuously available, but students are not expected to operate continuously; syndicates manage shifts, handovers, and rest under cadre direction.
+Normal elapsed days may run up to ten scheduled hours. Day 6 is a planned stand-down and is not automatically available for scope expansion. The Phase 2 range may remain continuously available, but students are not expected to operate continuously; syndicates manage shifts, handovers, and rest under cadre direction.
 
 ## Evidence and Completion
 

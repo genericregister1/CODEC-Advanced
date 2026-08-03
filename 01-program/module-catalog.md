@@ -7,7 +7,7 @@ version: "0.9.0"
 owner: TCOD
 audience: [cadre, student]
 export: include
-last_reviewed: 2026-07-31
+last_reviewed: 2026-08-03
 tags: [modules, catalog, planning, maturity]
 phase: course-wide
 ---
@@ -21,13 +21,13 @@ This catalog records the approved program architecture, reference-day placement,
 Reference durations exclude prior-day recap, cross-module transitions, immediate-feedback checks, daily closeout, flexible breaks, remediation, and cohort-specific adaptations.
 
 > [!warning] Module-development status
-> The program mapping is approved for the 0.9.0 review baseline, but most module content remains at the 0.1.0 draft scaffold stage. Final module learning objectives, topic boundaries, and detailed instructional content will be developed in the module workstream.
+> The program mapping is approved for the 0.9.0 review baseline. M00 and M04 have 0.9.0 in-review implementations; most remaining module content is still at the 0.1.0 draft scaffold stage. Final objectives and detailed content remain controlled by each module workstream.
 
 ## Module Catalog
 
 | ID | Authoritative module | Reference placement | Phase | Primary CO | Net planning time | Required | Authoritative lab / environment | Source status | Source version |
 |---|---|---|---|---|---:|---|---|---|---|
-| M00 | [[02-modules/M00-course-introduction/00-module-overview|Course Introduction]] | Day 1 | Phase 1 | CO-01 | 8 h | Yes | Classroom, student workstation, approved course systems | draft | `0.1.0` |
+| M00 | [[02-modules/M00-course-introduction/00-module-overview|Course Introduction]] | Day 1 | Phase 1 | CO-01 | 8 h | Yes | Classroom, bare-metal Kali workstation, approved services, embedded readiness practical | in-review | `0.9.0` |
 | M01 | [[02-modules/M01-information-gathering/00-module-overview|Information Gathering]] | Day 2 | Phase 1 | CO-02 | 1.5 h | Yes | Approved research and classroom systems | draft | `0.1.0` |
 | M02 | [[02-modules/M02-file-transfers/00-module-overview|File Transfers]] | Day 2 | Phase 1 | CO-03 | 2.5 h | Yes | LAB-01 | draft | `0.1.0` |
 | M03 | [[02-modules/M03-scanning-and-enumeration/00-module-overview|Scanning & Enumeration]] | Day 2 | Phase 1 | CO-04 | 3.5 h | Yes | LAB-02 | draft | `0.1.0` |

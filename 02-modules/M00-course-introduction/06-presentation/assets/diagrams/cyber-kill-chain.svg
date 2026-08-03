@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1900" height="600" viewBox="0 0 1900 600">
+<rect width="100%" height="100%" fill="#ffffff"/>
+<text x="950.0" y="55" text-anchor="middle" font-family="sans-serif" font-size="34" font-weight="700" fill="#111827">Cyber Kill Chain</text>
+<rect x="50.0" y="120" width="240.0" height="360" rx="18" fill="#f3f4f6" stroke="#374151" stroke-width="3"/>
+<text x="170.0" y="175" text-anchor="middle" font-family="sans-serif" font-size="24" font-weight="700" fill="#111827">Recon</text>
+<text x="74.0" y="225" font-family="sans-serif" font-size="20" fill="#1f2937">Gather</text>
+<text x="74.0" y="263" font-family="sans-serif" font-size="20" fill="#1f2937">information</text>
+<line x1="293.0" y1="300" x2="307.0" y2="300" stroke="#111827" stroke-width="4"/>
+<polygon points="307.0,292 307.0,308 317.0,300" fill="#111827"/>
+<rect x="310.0" y="120" width="240.0" height="360" rx="18" fill="#f3f4f6" stroke="#374151" stroke-width="3"/>
+<text x="430.0" y="175" text-anchor="middle" font-family="sans-serif" font-size="24" font-weight="700" fill="#111827">Weaponize</text>
+<text x="334.0" y="225" font-family="sans-serif" font-size="20" fill="#1f2937">Prepare</text>
+<text x="334.0" y="263" font-family="sans-serif" font-size="20" fill="#1f2937">method</text>
+<line x1="553.0" y1="300" x2="567.0" y2="300" stroke="#111827" stroke-width="4"/>
+<polygon points="567.0,292 567.0,308 577.0,300" fill="#111827"/>
+<rect x="570.0" y="120" width="240.0" height="360" rx="18" fill="#f3f4f6" stroke="#374151" stroke-width="3"/>
+<text x="690.0" y="175" text-anchor="middle" font-family="sans-serif" font-size="24" font-weight="700" fill="#111827">Deliver</text>
+<text x="594.0" y="225" font-family="sans-serif" font-size="20" fill="#1f2937">Reach</text>
+<text x="594.0" y="263" font-family="sans-serif" font-size="20" fill="#1f2937">target</text>
+<line x1="813.0" y1="300" x2="827.0" y2="300" stroke="#111827" stroke-width="4"/>
+<polygon points="827.0,292 827.0,308 837.0,300" fill="#111827"/>
+<rect x="830.0" y="120" width="240.0" height="360" rx="18" fill="#f3f4f6" stroke="#374151" stroke-width="3"/>
+<text x="950.0" y="175" text-anchor="middle" font-family="sans-serif" font-size="24" font-weight="700" fill="#111827">Exploit</text>
+<text x="854.0" y="225" font-family="sans-serif" font-size="20" fill="#1f2937">Gain</text>
+<text x="854.0" y="263" font-family="sans-serif" font-size="20" fill="#1f2937">execution</text>
+<line x1="1073.0" y1="300" x2="1087.0" y2="300" stroke="#111827" stroke-width="4"/>
+<polygon points="1087.0,292 1087.0,308 1097.0,300" fill="#111827"/>
+<rect x="1090.0" y="120" width="240.0" height="360" rx="18" fill="#f3f4f6" stroke="#374151" stroke-width="3"/>
+<text x="1210.0" y="175" text-anchor="middle" font-family="sans-serif" font-size="24" font-weight="700" fill="#111827">Install</text>
+<text x="1114.0" y="225" font-family="sans-serif" font-size="20" fill="#1f2937">Establish</text>
+<text x="1114.0" y="263" font-family="sans-serif" font-size="20" fill="#1f2937">foothold</text>
+<line x1="1333.0" y1="300" x2="1347.0" y2="300" stroke="#111827" stroke-width="4"/>
+<polygon points="1347.0,292 1347.0,308 1357.0,300" fill="#111827"/>
+<rect x="1350.0" y="120" width="240.0" height="360" rx="18" fill="#f3f4f6" stroke="#374151" stroke-width="3"/>
+<text x="1470.0" y="175" text-anchor="middle" font-family="sans-serif" font-size="24" font-weight="700" fill="#111827">C2</text>
+<text x="1374.0" y="225" font-family="sans-serif" font-size="20" fill="#1f2937">Maintain</text>
+<text x="1374.0" y="263" font-family="sans-serif" font-size="20" fill="#1f2937">control</text>
+<line x1="1593.0" y1="300" x2="1607.0" y2="300" stroke="#111827" stroke-width="4"/>
+<polygon points="1607.0,292 1607.0,308 1617.0,300" fill="#111827"/>
+<rect x="1610.0" y="120" width="240.0" height="360" rx="18" fill="#f3f4f6" stroke="#374151" stroke-width="3"/>
+<text x="1730.0" y="175" text-anchor="middle" font-family="sans-serif" font-size="24" font-weight="700" fill="#111827">Objectives</text>
+<text x="1634.0" y="225" font-family="sans-serif" font-size="20" fill="#1f2937">Create</text>
+<text x="1634.0" y="263" font-family="sans-serif" font-size="20" fill="#1f2937">impact</text>
+</svg>

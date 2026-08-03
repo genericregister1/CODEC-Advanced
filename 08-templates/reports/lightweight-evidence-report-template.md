@@ -1,3 +1,6 @@
+
+# CODEC Advanced — Controlled Training Material
+
 # Lightweight Evidence Report
 
 ## Activity
@@ -6,19 +9,72 @@
 |---|---|
 | Student or team |  |
 | Module / exercise |  |
-| Date and time |  |
-| Approved target |  |
+| Date and local time |  |
+| Source system / interface |  |
+| Approved target or context |  |
+| Objective |  |
 
-## Evidence Entries
+## Evidence Entry
 
-| Time | Target/service | Action or command | Relevant result | Interpretation |
-|---|---|---|---|---|
-|  |  |  |  |  |
+**Evidence filename or raw-output reference:**
 
-## Outcome
+```text
+DD-MM-YYYY_HH-mm_<SOURCE>_<TARGET>_<TOOL>_<PURPOSE>.<EXT>
+```
 
-Summarize what was validated and any limitations.
+**Exact command or action:**
 
-## Cleanup
+```text
 
-Record reset, logout, file removal, or other directed cleanup.
+```
+
+**Relevant output or result:**
+
+```text
+
+```
+
+Use `<SNIP>` only in this report for an irrelevant omitted section. Preserve the raw output file exactly.
+
+**Observation — what the evidence directly shows:**
+
+
+**Hypothesis — possible explanation requiring validation, if relevant:**
+
+
+**Interpretation — what the observation means in context:**
+
+
+**Result — what has or has not been established:**
+
+
+**Limitation or uncertainty:**
+
+
+**Corrective action or next step:**
+
+
+**Material assistance, if relevant:**
+
+
+## Cleanup / Reset / Final State
+
+Complete when required by the activity:
+
+- [ ] Temporary listeners or services stopped.
+- [ ] Temporary files or tools removed or secured.
+- [ ] Accounts, permissions, routes, adapters, or configuration restored.
+- [ ] Session logged out or target reset as directed.
+- [ ] Final state verified.
+
+Details:
+
+
+## Quality Check
+
+- [ ] Authorization, source, target, and path are clear.
+- [ ] Exact values and commands are preserved.
+- [ ] Observation and interpretation are separated.
+- [ ] Unsupported conclusions are avoided.
+- [ ] Evidence is minimum sufficient.
+- [ ] Sensitive material is handled correctly.

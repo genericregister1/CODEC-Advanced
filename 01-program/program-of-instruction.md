@@ -7,7 +7,7 @@ version: "0.9.0"
 owner: TCOD
 audience: [cadre]
 export: generated
-last_reviewed: 2026-07-31
+last_reviewed: 2026-08-03
 tags: [poi, schedule, cohort-control, delivery]
 course_version: "0.9.0"
 poi_mode: reference
@@ -91,7 +91,7 @@ Reference block durations are relative and do not assign fixed clock times. The 
 
 | Milestone | Reference point | Cohort date | Readiness authority | Status / notes |
 |---|---|---|---|---|
-| M00 operating baseline complete | End of Day 1 | `TBD` | Chief instructor | Required before continued technical activity |
+| M00 operating baseline complete | End of Day 1 | Individual M00 workstation-readiness record, sampled lightweight evidence entry, and consolidated instructor readiness decision | Chief instructor | Required before continued technical activity; remediation or infrastructure recovery recorded |
 | M00–M11 core complete | End of Day 5 | `TBD` | Chief instructor and module leads | Required before M12 |
 | Stand-down / recovery decision | Before Day 6 | `TBD` | Chief instructor | Day 6 remains off unless controlled activation is approved |
 | M12 go/no-go | Before Day 7 | `TBD` | Chief instructor and range master | LAB-04 must be reset and validated |
@@ -117,7 +117,7 @@ Reference block durations are relative and do not assign fixed clock times. The 
 | `P1-D01-B03` | `P1-M00-01` | 3.0 h | Linux revisit | Refresh navigation, files, permissions, processes, services, package/tool handling, pipes, redirection, and troubleshooting | Student workstation | Majority of Day 1 remains technical-baseline refresh |
 | `P1-D01-B04` | `P1-M00-01` | 2.0 h | Networking revisit | Refresh addressing, subnets, routes, ports, protocols, name resolution, client/server behavior, and traffic-flow reasoning | Classroom / student workstation | Use controlled examples and immediate checks |
 | `P1-D01-B05` | `P1-M00-01` | 0.5 h | Cyber Kill Chain and course methodology | Frame how reconnaissance, access, exploitation, actions, evidence, and reporting connect across the course | Classroom | Methodology only; module-specific techniques follow later |
-| `P1-D01-B06` | `P1-M00-01` | 1.0 h | Note taking, screenshots, evidence, and reporting workflow | Establish Greenshot, Obsidian, evidence naming, source/target records, and submission expectations | Student workstation / classroom platform | Validate the cohort submission route |
+| `P1-D01-B06` | `P1-M00-01` | 1.0 h | Note taking, screenshots, evidence, and reporting workflow | Establish Kali/XFCE regional screenshots, Obsidian, evidence naming, source/target records, and submission expectations | Student workstation / classroom platform | Validate the cohort submission route |
 | `P1-D01-B07` | `P1-M00-01` | 0.25 h | Lab setup and access validation | Confirm approved tools, student package, credentials, network access, and support path | Student workstation | Resolve blockers before Day 2 |
 | `P1-D01-B99` | `P1-DAILY-CLOSE` | 0.25 h | Daily closeout | Review operating baseline, unresolved access issues, evidence location, and Day 2 preparation | Classroom | Minimum 10 minutes; 15 minutes planned |
 

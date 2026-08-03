@@ -2,32 +2,56 @@
 id: PRES-M00-README
 title: M00 Presentation
 type: presentation-readme
-status: draft
-version: "0.1.0"
-owner: course-owner
+status: in-review
+version: "0.9.0"
+owner: TCOD
 audience: [cadre]
 export: exclude
-last_reviewed: 2026-07-29
-tags: []
+last_reviewed: 2026-08-03
+tags: [m00, presentation, revealjs]
 module: M00
 ---
-# Presentation
 
-`slides.md` is the authoritative student-safe reveal.js source. `speaker-notes.md` is cadre-only.
+# M00 Presentation
 
-## Preview Locally
+`slides.md` is the authoritative student-safe Reveal.js source. `speaker-notes.md` is cadre-only and keyed to stable slide identifiers. Original diagrams under `assets/diagrams/` are course-owned and contain no cohort-specific values.
+
+## Validate
+
+```bash
+cd ../../../09-tools/presentations
+python validate_presentations.py
+```
+
+## Preview Cadre Deck
 
 ```bash
 cd ../../../09-tools/presentations
 npm install
 python build_presentations.py --module M00 --profile standalone-cadre
-python -m http.server 8000 --directory ../../../dist/presentations
+python -m http.server 8000 --directory ../../dist/presentations
 ```
 
-## Import Package
+Open the generated M00 deck from `http://localhost:8000/`.
+
+## Student Deck
+
+```bash
+python build_presentations.py --module M00 --profile standalone-student
+```
+
+## Web-App Import
 
 ```bash
 python build_presentations.py --module M00 --profile app-import
 ```
 
-The ZIP is written under `dist/presentations/app-import`.
+The app-import ZIP contains the student-safe Markdown, manifest, and referenced assets. It must not contain `speaker-notes.md`.
+
+## Delivery Notes
+
+- The deck supports approximately 32–40 slides and extensive live demonstrations.
+- Complete commands and examples remain in student notes and the instructor guide.
+- Use the cohort environment brief for actual services, accounts, addresses, and support routes.
+- Live demonstrations require prepared-output fallback.
+- Consecutive interpretation requires short speaking units and deliberate pauses.

@@ -1,0 +1,9 @@
+CODEC Advanced M00 Linux practice data
+2026-08-03 INFO workstation=kali-01 service=obsidian state=ready
+2026-08-03 INFO workstation=kali-01 service=virtualbox state=ready
+2026-08-03 WARN workstation=kali-02 service=burp state=check
+2026-08-03 INFO workstation=kali-02 service=obsidian state=ready
+2026-08-03 ERROR workstation=kali-03 service=virtualbox state=blocked
+2026-08-03 INFO workstation=kali-03 service=firefox state=ready
+2026-08-03 WARN workstation=kali-04 service=storage state=check
+2026-08-03 INFO workstation=kali-04 service=terminal state=ready

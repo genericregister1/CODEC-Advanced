@@ -3,11 +3,11 @@ id: DOC-100
 title: Templates
 type: template-index
 status: draft
-version: "0.1.0"
+version: "0.9.0"
 owner: course-owner
 audience: [cadre]
 export: exclude
-last_reviewed: 2026-07-29
+last_reviewed: 2026-08-03
 tags: []
 ---
 # Templates
@@ -16,7 +16,7 @@ Templates match the current architecture and are used by Templater or the scaffo
 
 - `modules/`
 - `presentations/`
-- `course/`
+- `course/` — course document, objective, and cohort environment brief templates
 - `program/`
 - `assessments/`
 - `scenarios/`

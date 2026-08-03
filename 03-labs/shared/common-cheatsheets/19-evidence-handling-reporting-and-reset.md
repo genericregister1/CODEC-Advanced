@@ -2,34 +2,38 @@
 id: CHEAT-19
 title: Evidence Handling, Reporting and Reset
 type: shared-cheatsheet
-status: draft
-version: "0.1.0"
-owner: course-owner
+status: in-review
+version: "0.9.0"
+owner: TCOD
 audience: [student]
 export: include
-last_reviewed: 2026-07-29
-tags: []
+last_reviewed: 2026-08-03
+tags: [evidence, reporting, reset, traceability]
 ---
 
 # Evidence Handling, Reporting and Reset
 
 ## Workspace Template
 
+Adapt the root to the approved cohort evidence location:
+
 ```bash
-mkdir -p ~/labs/<LAB_NAME>/{scans,protocols,hashes,bloodhound,pcap,loot,notes,screenshots}
+mkdir -p ~/labs/<LAB_NAME>/{scans,protocols,hashes,bloodhound,pcap,loot,notes,screenshots,reports}
 ```
 
 Recommended naming:
 
 ```text
-YYYYMMDD-HHMM_<SOURCE>_<TARGET>_<TOOL>_<PURPOSE>.<EXT>
+DD-MM-YYYY_HH-mm_<SOURCE>_<TARGET>_<TOOL>_<PURPOSE>.<EXT>
 ```
 
 Example:
 
 ```text
-20260727-1030_kali_dc01_nmap_fulltcp.xml
+03-08-2026_10-30_kali-dc01_nmap_fulltcp.xml
 ```
+
+Organize by module or lab first, then timestamp individual artifacts.
 
 ## Save Command Output
 
@@ -51,24 +55,41 @@ Start-Transcript -Path C:\Temp\validation-transcript.txt
 Stop-Transcript
 ```
 
-Use transcripts only where the exercise permits target-side files.
+Use transcripts only where the activity permits target-side files.
 
 ## Evidence Record
 
 | Field | Value |
 |---|---|
-| Date/time |  |
-| Operator |  |
+| Student/team |  |
+| Module/activity |  |
+| Date and local time |  |
 | Lab/snapshot version |  |
 | Source system/interface |  |
-| Target |  |
-| Credential context |  |
-| Exact command |  |
+| Approved target/context |  |
+| Objective |  |
+| Credential context, when relevant |  |
+| Exact command/action |  |
 | Raw output file |  |
-| Finding |  |
-| Security impact |  |
-| Confidence |  |
-| Reset action |  |
+| Observation |  |
+| Hypothesis, when relevant |  |
+| Interpretation |  |
+| Result/finding |  |
+| Security impact, when relevant |  |
+| Limitation/uncertainty |  |
+| Corrective action/next step |  |
+| Material assistance, when relevant |  |
+| Reset/final state, when required |  |
+
+## Preserve Raw Output
+
+Do not edit raw output to improve readability or insert handling markings. In a report, an irrelevant omitted section may be represented as:
+
+```text
+<SNIP>
+```
+
+Keep the complete original separately.
 
 ## Integrity
 
@@ -86,19 +107,31 @@ Windows:
 Get-FileHash <FILE> -Algorithm SHA256
 ```
 
+Use integrity hashes when directed or when evidence transfer, handover, or later validation requires them.
+
 ## Screenshots
 
 Capture:
 
 ```text
-Relevant window only
-Visible target identity
-Visible command/result
+Relevant region or window only
+Visible target/system context where required
+Visible result or state
 No unrelated personal information
-No unnecessary credentials/hashes
+No unnecessary credentials or hashes
 ```
 
-Prefer text output over screenshots for searchable evidence.
+Prefer text output over screenshots for exact searchable evidence. Use screenshots for GUI state, spatial context, or transient conditions. Use PNG for text-heavy captures. Annotate only a copy and preserve the original where integrity matters.
+
+## Handling Marking
+
+Formal reports and the containing evidence package use:
+
+```text
+CODEC Advanced — Controlled Training Material
+```
+
+Raw tool output remains unchanged.
 
 ## Secrets Handling
 
@@ -126,6 +159,17 @@ Use placeholders in reusable notes:
 <TARGET>
 ```
 
+## Distinguish Observations
+
+```text
+Observation       directly supported by evidence
+Hypothesis        possible explanation requiring validation
+Interpretation    meaning assigned in the activity context
+Result/finding    what has or has not been established
+Limitation        what remains uncertain or untested
+Exploit proof     controlled action demonstrating impact
+```
+
 ## Finding Structure
 
 ```text
@@ -138,16 +182,8 @@ Security impact
 Preconditions
 Reproduction steps
 Remediation
+Limitation
 Validation/reset status
-```
-
-## Distinguish Observations
-
-```text
-Observed fact      directly supported by evidence
-Inference          logical conclusion from facts
-Hypothesis         requires further validation
-Exploit proof      controlled action demonstrating impact
 ```
 
 ## Change Log
@@ -159,24 +195,24 @@ Object/file/task/service
 Original value or ACL
 Planned change
 Purpose
-Rollback command
+Rollback command or reset method
 ```
 
 ## Reset Categories
 
 ### Network
 
-- Remove temporary NAT/bridged adapters.
-- Disable temporary DHCP.
-- Restore static addressing.
+- Remove temporary NAT/bridged adapters only when the activity authorized their creation.
+- Disable temporary DHCP when directed.
+- Restore approved addressing and routes.
 - Stop temporary listeners.
 
 ### Files
 
-- Remove uploaded tools.
-- Delete exercise payloads and output.
-- Restore original scripts/configuration.
-- Clear upload/received directories.
+- Remove uploaded tools and exercise payloads when required.
+- Secure or delete sensitive output according to course policy.
+- Restore original scripts or configuration.
+- Clear approved upload/received directories.
 
 ### Windows/AD
 
@@ -188,10 +224,10 @@ Rollback command
 
 ### Linux
 
-- Stop temporary servers.
-- Remove temporary accounts/files.
-- Restore firewall/service configuration.
-- Clear course-generated logs only when the guide requires it.
+- Stop temporary servers/listeners.
+- Remove temporary accounts/files when the activity created them.
+- Restore approved firewall/service configuration.
+- Do not clear system logs unless the guide specifically requires it.
 
 ### BloodHound
 
@@ -201,19 +237,22 @@ Rollback command
 ## Snapshot Rules
 
 ```text
-Use meaningful milestone names
-Shut down cleanly before final snapshot
+Use only instructor-approved snapshot names and sequence
+Shut down cleanly before a directed snapshot
 Record snapshot dependency/order for AD systems
 Do not revert only one AD machine carelessly
 Validate trust and time after restore
+Students do not create, delete, or rename snapshots unless assigned
 ```
 
 ## Final Acceptance
 
-- [ ] Evidence is complete and hashed.
-- [ ] Findings distinguish fact from inference.
+- [ ] Evidence is minimum sufficient and traceable.
+- [ ] Raw output is preserved.
+- [ ] Findings distinguish observation, hypothesis, interpretation, and result.
 - [ ] Sensitive material is removed or secured.
-- [ ] All modified objects/files are restored.
-- [ ] Temporary services and adapters are removed.
-- [ ] Clean snapshot is restored.
-- [ ] Lab validation checklist passes.
+- [ ] Required modified objects/files are restored.
+- [ ] Temporary services, listeners, routes, and adapters are closed or restored.
+- [ ] Snapshot/reset direction is complete.
+- [ ] Limitations and material assistance are recorded where relevant.
+- [ ] The required final state is confirmed.

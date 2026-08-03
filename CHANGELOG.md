@@ -7,7 +7,7 @@ version: "0.9.0"
 owner: TCOD
 audience: [cadre]
 export: exclude
-last_reviewed: 2026-08-02
+last_reviewed: 2026-08-03
 tags: [changelog, release, governance]
 ---
 # CODEC Advanced Course Changelog
@@ -26,12 +26,20 @@ All notable changes to the controlled course repository are recorded here. Pre-r
 
 ### Added
 
+- Fully developed M00 Course Introduction as an eight-hour `0.9.0` in-review benchmark with eight objective–condition–standard learning objectives.
+- Added beginner-friendly M00 student notes using the approved Obsidian callout, checkpoint, example, warning, and readiness pattern.
+- Added student-safe workstation-readiness and evidence-practice records, Linux practice data, and cadre-only fallback outputs and failure scenarios.
+- Added original M00 Reveal.js diagrams and a reusable cohort environment brief template.
 - Established M04 Exploitation Basics as the first `0.9.0` benchmark module while preserving the canonical six-file module structure and separate Reveal.js presentation package.
 - Added controlled M04 asset records under `assets/demonstrations` and `assets/exercise-files` for proof-of-concept provenance, source pinning, package integrity, authentication demonstrations, expected behavior, troubleshooting, and export handling.
 - Added stable, descriptive placeholders for exact exploit commands, payload selections, target and callback values, credentials, repository commits, checksums, expected outputs, and other cadre-only operational details.
 
 ### Changed
 
+- Replaced Greenshot with the Kali/XFCE `xfce4-screenshooter` regional-capture workflow in M00 and the POI.
+- Aligned evidence requirements, lightweight report, report template, and shared evidence cheatsheet to `DD-MM-YYYY_HH-mm_<SOURCE>_<TARGET>_<TOOL>_<PURPOSE>.<EXT>`.
+- Expanded the evidence model with source/interface context, objective, observation, hypothesis, interpretation, result, limitation, corrective action, material assistance, and conditional final-state confirmation.
+- Updated M00 catalog, POI milestone, and course traceability entries to the `0.9.0` implementation.
 - Designated the current M04 benchmark as a placeholder-safe development baseline; exact operational content remains intentionally excluded until it is inserted, technically validated, and approved before formal review.
 - Confirmed that controlled demonstration packages and exact authentication inputs remain excluded from standing student exports, while presentation-specific assets remain under `06-presentation/assets`.
 - Corrected the reference POI from the earlier generated 18-day model to the approved 17-day calendar.

@@ -4,334 +4,259 @@ title: LAB-01 Validation Checklist
 type: lab-validation
 status: in-review
 version: "0.9.0"
-owner: course-owner
-audience:
-- cadre
+owner: TCOD
+audience: [cadre]
 export: exclude
-last_reviewed: '2026-07-31'
-tags: []
+last_reviewed: 2026-08-03
+tags: [file-transfer, validation, lab-01, m02]
 lab: LAB-01
-modules:
-- M02
+modules: [M02]
 ---
 
-# File Transfers — Validation Checklist
+# LAB-01 — Validation Checklist
 
-> [!danger] Instructor-only
-> This document explicitly identifies intended attack-path objects and reset requirements. Do not distribute it as a student handout.
-
-**Authoritative guide:** [[03-labs/LAB-01-file-transfers/01-lab-guide|File Transfers Lab Guide]]
+> [!danger] Cadre-only
+> Validate the environment before delivery. Do not expose service credentials, backend decisions, or expected outputs beyond the approved student reference.
 
 ## Validation Record
 
 | Item | Value |
 |---|---|
 | Validator |  |
-| Date |  |
-| Package version |  |
+| Date/time/timezone |  |
+| Repository commit |  |
+| LAB-01 package/version |  |
 | VirtualBox version |  |
-| SHA-256 verified | Yes / No |
+| Kali release |  |
+| Windows build |  |
+| Ubuntu image | 20.04 fixed image |
 | Final result | Pass / Conditional pass / Fail |
+| Limitations |  |
 
-## 1. VirtualBox and Isolation
+## 1. Isolation and Addressing
 
 - [ ] Ubuntu and Windows appliances are present.
-- [ ] Both VMs use the same Host-only Adapter.
-- [ ] The network is `10.10.8.0/24`.
-- [ ] Kali uses `10.10.8.30/24` on `vboxnet0`.
-- [ ] VirtualBox DHCP is disabled.
+- [ ] Both VMs use the same host-only network.
+- [ ] Network is `10.10.8.0/24`.
+- [ ] Kali has `10.10.8.30/24` on the deployment-selected host-only interface.
+- [ ] Ubuntu has `10.10.8.10/24`.
+- [ ] Windows has `10.10.8.20/24`.
 - [ ] No bridged adapter is attached.
-- [ ] Temporary NAT adapters are disabled or removed.
-- [ ] No default gateway is configured on a lab interface.
-- [ ] No external DNS server is configured.
-- [ ] Shared folders and clipboard are disabled unless required.
+- [ ] Temporary NAT is removed or disabled.
+- [ ] No default gateway or external DNS is configured on the lab path.
+- [ ] Shared folders and clipboard integration are disabled.
+- [ ] The actual host-only interface name is recorded; no document or automation requires a fixed name.
 
-Kali verification:
-
-```bash
-ip -brief address show vboxnet0
-ip route | grep 10.10.8.0
-ip route | grep '^default'
-```
-
-Expected route:
-
-```text
-10.10.8.0/24 dev vboxnet0 ... src 10.10.8.30
-```
-
-## 2. Topology and Reachability
-
-| System | Hostname | Expected address |
-|---|---|---:|
-| Kali | Existing hostname | `10.10.8.30/24` |
-| Ubuntu | `ubu-ws` | `10.10.8.10/24` |
-| Windows | `WINDOWS-TRANSFER` | `10.10.8.20/24` |
-
-From Kali:
+Kali:
 
 ```bash
-ping -c 2 10.10.8.10
-ping -c 2 10.10.8.20
-sudo nmap -n -Pn -sV \
-  -p 21,22,80,139,443,445,8080 \
-  10.10.8.10 10.10.8.20 \
-  -oA file-transfer-validation
-```
-
-- [ ] Ubuntu responds at `10.10.8.10`.
-- [ ] Windows responds at `10.10.8.20`.
-- [ ] No duplicate address exists.
-
-Ubuntu:
-
-```bash
-hostname
 ip -brief address
-ip route
-getent hosts ubu-ws
-getent hosts WINDOWS-TRANSFER
+ip route get 10.10.8.10
+ip route get 10.10.8.20
+ip route | grep '^default' || true
 ```
 
-- [ ] Hostname is `ubu-ws`.
-- [ ] Address is `10.10.8.10/24`.
-- [ ] No default route exists on the lab interface.
-- [ ] `/etc/hosts` contains mappings for both VMs.
-- [ ] No conflicting Netplan file configures the same interface.
+## 2. Baseline Snapshots and Accounts
+
+- [ ] Ubuntu `baseline` snapshot restores successfully.
+- [ ] Windows `baseline` snapshot restores successfully.
+- [ ] `ubuntu/ubuntu` authenticates to Ubuntu SSH.
+- [ ] `windows/windows` provides the intended Windows local account state.
+- [ ] Temporary service credential `ubuntu/ubuntu` is not a Kali OS account requirement.
+- [ ] Replacement or validated instructor demonstration VM is available.
+
+## 3. Controlled Files
+
+From the module source:
+
+```bash
+cd 02-modules/M02-file-transfers/assets/exercise-files
+sha256sum -c SHA256SUMS
+```
+
+- [ ] All manifest entries report `OK`.
+- [ ] Files contain no malware, exploit, credential, or sensitive system content.
+- [ ] Script-shaped files are benign and labelled transfer-only.
+- [ ] Archive contents are listed and benign.
+- [ ] Instructor workspace is created with controlled permissions.
+- [ ] Public downloads are not required.
+
+## 4. Required Tool Versions
+
+Record output:
+
+```bash
+python3 --version
+curl --version | head -1
+wget --version | head -1
+ssh -V
+impacket-smbserver -h | head
+raven -h | head
+python3 -m pyftpdlib -h | head
+openssl version
+stunnel4 -version 2>&1 | head
+```
 
 Windows:
 
 ```powershell
-hostname
-Get-NetIPConfiguration
-Get-NetIPAddress -AddressFamily IPv4
-Get-NetRoute -AddressFamily IPv4
-Get-NetConnectionProfile
+$PSVersionTable.PSVersion
+curl.exe --version | Select-Object -First 1
+Get-Command ssh.exe,scp.exe,certutil.exe | Select-Object Name,Source
+Get-Service sshd -ErrorAction SilentlyContinue
 ```
 
-- [ ] Hostname is `WINDOWS-TRANSFER`.
-- [ ] Address is `10.10.8.20/24`.
-- [ ] No gateway is configured.
-- [ ] The network profile is Private.
-- [ ] The Windows hosts file contains both VM mappings.
-- [ ] Windows answers ICMP from `10.10.8.0/24`.
+- [ ] Windows PowerShell 5.1 is available.
+- [ ] `curl.exe` is available.
+- [ ] Windows OpenSSH client/server are installed for the optional challenge.
+- [ ] Endpoint protection is enabled in the approved configuration.
 
-## 3. Ubuntu Service Baseline
+## 5. Required HTTP Smoke Test
+
+Kali:
 
 ```bash
-sudo systemctl --no-pager --full status ssh smbd vsftpd apache2
-sudo ss -lntp
-sudo ufw status numbered
+python3 -m http.server 8000 \
+  --bind 10.10.8.30 \
+  --directory "$HOME/CODEC-M02/http"
 ```
 
-- [ ] SSH is enabled and TCP/22 is listening.
-- [ ] Samba is enabled and TCP/445 is listening.
-- [ ] `vsftpd` is enabled and TCP/21 is listening.
-- [ ] Apache HTTP is available on TCP/80.
-- [ ] Apache HTTPS is available on TCP/443.
-- [ ] UFW is enabled.
-- [ ] UFW rules are restricted to `10.10.8.0/24`.
-- [ ] FTP passive ports `40000-40100/tcp` are allowed.
+- [ ] Listener binds only to `10.10.8.30:8000`.
+- [ ] Only the controlled directory is served.
+- [ ] Ubuntu `curl` downloads the note file.
+- [ ] Ubuntu `wget` comparison command works.
+- [ ] Windows `Invoke-WebRequest -UseBasicParsing` downloads the binary file.
+- [ ] Windows `curl.exe` comparison command works.
+- [ ] Source and destination SHA-256 values match.
+- [ ] HTTP 404 and wrong destination-path behavior are understood and documented.
+- [ ] Service stops cleanly.
 
-SMB:
+## 6. Required `certutil` Demonstration
 
-```bash
-testparm -s
-smbclient -L //10.10.8.10 -U ubuntu
-```
+- [ ] Benign local HTTP file downloads with the documented syntax on the delivered Windows image, or prepared fallback output is approved.
+- [ ] Endpoint-control response is recorded.
+- [ ] No control is disabled or bypassed.
+- [ ] Destination SHA-256 is verified.
+- [ ] Temporary file is removed.
 
-- [ ] The `transfer` share exists.
-- [ ] Authentication succeeds.
-- [ ] Read succeeds.
-- [ ] Write succeeds.
+## 7. Required SCP Smoke Test
 
-FTP:
+- [ ] Ubuntu SSH is listening on TCP/22.
+- [ ] Kali can authenticate using `ubuntu/ubuntu`.
+- [ ] Required Kali-to-Ubuntu transfer succeeds.
+- [ ] Reverse-direction syntax is validated.
+- [ ] Host-key behavior is documented.
+- [ ] Destination permissions are appropriate.
+- [ ] Source and destination SHA-256 values match.
+- [ ] Student directory can be removed or reset.
 
-```bash
-curl --fail --user ubuntu:ubuntu ftp://10.10.8.10/
-```
+## 8. Required SMB Smoke Test
 
-- [ ] Listing succeeds.
-- [ ] Download succeeds.
-- [ ] Upload succeeds.
-- [ ] Passive transfer succeeds.
+- [ ] TCP/445 is free before Impacket starts.
+- [ ] Conflicting Samba service is stopped only when required.
+- [ ] Documented `impacket-smbserver` syntax works on the delivered package.
+- [ ] SMB2 support is negotiated.
+- [ ] Disposable credentials are required; guest access is not used.
+- [ ] Windows maps or accesses `\\10.10.8.30\share`.
+- [ ] Windows downloads the controlled archive.
+- [ ] Windows uploads a benign student-ID file.
+- [ ] Source and destination hashes match in both directions.
+- [ ] Mapping disconnects cleanly.
+- [ ] Impacket stops and no temporary TCP/445 listener remains.
 
-HTTP and HTTPS:
+## 9. Required Troubleshooting Cases
 
-```bash
-curl --fail http://10.10.8.10/files/ubuntu-http.txt
-curl --fail --insecure https://10.10.8.10/files/ubuntu-http.txt
-```
+Validate at least one safe correction for each class:
 
-- [ ] HTTP download succeeds.
-- [ ] HTTPS download succeeds with the expected self-signed warning.
+- [ ] wrong address or URL;
+- [ ] service not running;
+- [ ] wrong port;
+- [ ] wrong destination path;
+- [ ] permission denied;
+- [ ] incorrect credential or stale mapping;
+- [ ] partial or incorrect file/hash mismatch;
+- [ ] port conflict;
+- [ ] endpoint-control alert;
+- [ ] listener exposed beyond approved address.
 
-WebDAV:
+Corrections must not broaden permissions, bind all interfaces, disable controls, or delete identity records blindly.
 
-```bash
-curl --fail --location --user ubuntu:ubuntu \
-  http://10.10.8.10/webdav/
+## 10. Evidence and Cleanup
 
-curl --fail --user ubuntu:ubuntu \
-  http://10.10.8.10/webdav/webdav-test.txt
-```
+- [ ] Lightweight evidence report supports source, destination, direction, service context, result, size/hash, troubleshooting, cleanup, and final state.
+- [ ] Student filename pattern is available.
+- [ ] Passwords and keys are excluded from evidence.
+- [ ] Screenshots are optional; text output is preferred.
+- [ ] Python and Impacket processes stop.
+- [ ] Windows mappings disconnect.
+- [ ] Temporary Ubuntu and Windows directories are removed as directed.
+- [ ] Kali upload/received directories are cleared or retained only through the approved evidence route.
+- [ ] `baseline` reset procedure restores expected state.
 
-Upload test:
+## 11. Optional Expansion Validation
 
-```bash
-printf 'validation upload\n' > /tmp/validation-webdav.txt
-curl --fail --user ubuntu:ubuntu \
-  --upload-file /tmp/validation-webdav.txt \
-  http://10.10.8.10/webdav/validation-webdav.txt
-```
+Complete only for methods that may be delivered.
 
-- [ ] `/webdav/` is reachable with the trailing slash.
-- [ ] Authentication succeeds.
-- [ ] Read succeeds.
-- [ ] Write succeeds.
-- [ ] HTTP errors are not silently saved as files.
+### Archive
 
-## 4. Windows Service Baseline
+- [ ] ZIP/TAR creation, listing, extraction, and hash verification work with benign files.
 
-```powershell
-Get-Service sshd,W3SVC,FTPSVC,WebClient,LanmanServer -ErrorAction SilentlyContinue
-Get-NetTCPConnection -State Listen |
-  Sort-Object LocalPort |
-  Format-Table LocalAddress,LocalPort,OwningProcess -AutoSize
-```
+### Windows SCP
 
-- [ ] OpenSSH Server is installed and running.
-- [ ] TCP/22 is listening.
-- [ ] `sshd.exe -t` reports no error.
-- [ ] Windows file sharing is enabled.
-- [ ] TCP/445 is listening.
-- [ ] IIS HTTP is available on TCP/80.
-- [ ] IIS HTTPS is available on TCP/443.
-- [ ] IIS FTP is available on TCP/21.
-- [ ] WebClient is available for WebDAV UNC testing.
-- [ ] Required firewall rules are scoped to `10.10.8.0/24`.
-- [ ] SMB1 remains disabled.
+- [ ] OpenSSH service/account/path behavior is validated on the fixed Windows image.
 
-SMB:
+### Raven HTTP upload
 
-```powershell
-Get-SmbShare -Name transfer -ErrorAction SilentlyContinue
-```
+- [ ] Raven binds to `10.10.8.30`.
+- [ ] `--allowed-ip`, `--upload-dir`, and `--organize-uploads` work.
+- [ ] Installed multipart field is recorded; the current course workflow expects `files`.
+- [ ] Windows `curl.exe -F` upload succeeds.
+- [ ] Uploaded file hash matches and cleanup succeeds.
 
-From Kali:
+### Raven plus Stunnel
 
-```bash
-smbclient //10.10.8.20/transfer -U windows
-```
+- [ ] Raven binds to `127.0.0.1:8080` only.
+- [ ] Stunnel binds to `10.10.8.30:8443`.
+- [ ] Known self-signed certificate behavior is documented.
+- [ ] `-k` is constrained to the optional lab exercise.
+- [ ] Both processes and temporary certificate/configuration files clean up.
 
-- [ ] The `transfer` share exists.
-- [ ] The `windows` account can read and write.
-- [ ] Share and NTFS permissions are both correct.
+### FTP
 
-OpenSSH:
+- [ ] pyftpdlib binds to `10.10.8.30:2121`.
+- [ ] Disposable authenticated account works.
+- [ ] Anonymous write is disabled.
+- [ ] Selected Linux or Windows workflow succeeds.
+- [ ] Plaintext limitation is explicitly briefed.
+- [ ] Service and files clean up.
 
-```powershell
-Get-Service sshd
-Get-NetTCPConnection -LocalPort 22 -State Listen
-& "$env:WINDIR\System32\OpenSSH\sshd.exe" -t
-```
+### Base64
 
-From Kali:
+- [ ] Small benign file encodes and decodes on selected systems.
+- [ ] Decoded SHA-256 matches.
+- [ ] Student material states encoding is not encryption.
 
-```bash
-ssh windows@10.10.8.20
-```
+## 12. Presentation and Export
 
-- [ ] SSH authentication succeeds.
-- [ ] SCP upload succeeds.
-- [ ] SCP download succeeds.
-- [ ] Host key ownership and ACLs are valid.
+- [ ] Vault validator passes.
+- [ ] Presentation validator passes.
+- [ ] M02 app-import package builds.
+- [ ] Student export builds.
+- [ ] Student export includes M02 overview, student notes, presentation, exercise assets, and LAB-01 quick reference as intended.
+- [ ] Student export excludes instructor guide, instructor checks, speaker notes, troubleshooting scenarios, lab guide, and validation checklist.
+- [ ] Generated packages are manually inspected.
 
-IIS:
+## Final Decision
 
-```bash
-curl --fail http://10.10.8.20/
-curl --fail --insecure https://10.10.8.20/
-curl --fail --user windows:windows ftp://10.10.8.20/
-```
-
-- [ ] HTTP responds.
-- [ ] HTTPS responds.
-- [ ] FTP login and listing succeed.
-- [ ] IIS WebDAV read and write work where intended.
-
-## 5. Kali Tooling
-
-```bash
-command -v impacket-smbserver
-command -v wsgidav
-command -v raven
-python3 -m pyftpdlib --help >/dev/null
-command -v stunnel
-command -v openssl
-command -v nc
-sudo ss -lntp
-```
-
-- [ ] Required commands are installed.
-- [ ] `~/transfer-lab/` exists.
-- [ ] Standard subdirectories and test files exist.
-- [ ] No stale listener owns a required port.
-- [ ] Kali Samba is stopped before Impacket binds TCP/445.
-
-## 6. Cross-System Smoke Tests
-
-| Category | Required test | Result |
+| Gate | Result | Notes |
 |---|---|---|
-| HTTP | Kali → Ubuntu download | Pass / Fail |
-| HTTP | Kali → Windows download | Pass / Fail |
-| HTTPS | Self-signed HTTPS download | Pass / Fail |
-| SMB | Kali server → Ubuntu | Pass / Fail |
-| SMB | Kali server → Windows | Pass / Fail |
-| SMB | Ubuntu server → Kali | Pass / Fail |
-| SMB | Windows server → Kali | Pass / Fail |
-| FTP | Kali server → Ubuntu | Pass / Fail |
-| FTP | Kali server → Windows | Pass / Fail |
-| WebDAV | Kali server → Windows WebClient | Pass / Fail |
-| WebDAV | Ubuntu Apache read/write | Pass / Fail |
-| SSH/SCP | Kali ↔ Ubuntu | Pass / Fail |
-| SSH/SCP | Kali ↔ Windows | Pass / Fail |
-| Raven | Ubuntu upload | Pass / Fail |
-| Raven | Windows upload | Pass / Fail |
-| Windows native | PowerShell, BITS, or Certutil | Pass / Fail |
-| Linux native | `curl`, `wget`, or `/dev/tcp` | Pass / Fail |
-| Raw transfer | Netcat or OpenSSL | Pass / Fail |
+| Isolation and addressing | Pass / Conditional / Fail |  |
+| Core HTTP | Pass / Conditional / Fail |  |
+| SCP | Pass / Conditional / Fail |  |
+| SMB | Pass / Conditional / Fail |  |
+| Integrity and evidence | Pass / Conditional / Fail |  |
+| Cleanup/reset | Pass / Conditional / Fail |  |
+| Presentation/export | Pass / Conditional / Fail |  |
+| Optional expansions selected | Pass / Not selected / Fail |  |
 
-## 7. Reset and Snapshot
-
-- [ ] Foreground Kali listeners are stopped.
-- [ ] No temporary service remains bound.
-- [ ] `~/transfer-lab/uploads/` is cleared.
-- [ ] `~/transfer-lab/received/` is cleared.
-- [ ] Temporary files are removed from Ubuntu and Windows.
-- [ ] No NAT adapter was re-enabled.
-- [ ] The final clean snapshot is restored or recreated.
-
-Suggested snapshots:
-
-```text
-UBU-WS_TRANSFER_READY
-WINDOWS-TRANSFER_SERVICES_READY
-FILE-TRANSFER-LAB_READY
-```
-
-## 8. Acceptance
-
-- [ ] Isolation passes.
-- [ ] Addressing and naming pass.
-- [ ] Required services pass.
-- [ ] Required read/write smoke tests pass.
-- [ ] No unexplained listener conflict remains.
-- [ ] The clean starting state is restored.
-- [ ] Lab approved for delivery.
-
-### Notes
-
-```text
-
-```
+A conditional pass must identify the unavailable observation, approved fallback, owner, and resolution point. A fail blocks normal M02 practical delivery.

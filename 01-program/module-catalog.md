@@ -21,7 +21,7 @@ This catalog records the approved program architecture, reference-day placement,
 Reference durations exclude prior-day recap, cross-module transitions, immediate-feedback checks, daily closeout, flexible breaks, remediation, and cohort-specific adaptations.
 
 > [!warning] Module-development status
-> The program mapping is approved for the 0.9.0 review baseline. M00 and M04 have 0.9.0 in-review implementations; most remaining module content is still at the 0.1.0 draft scaffold stage. Final objectives and detailed content remain controlled by each module workstream.
+> The program mapping is approved for the 0.9.0 review baseline. M00, M02, and M04 have 0.9.0 in-review implementations; most remaining module content is still at the 0.1.0 draft scaffold stage. Final objectives and detailed content remain controlled by each module workstream.
 
 ## Module Catalog
 
@@ -29,7 +29,7 @@ Reference durations exclude prior-day recap, cross-module transitions, immediate
 |---|---|---|---|---|---:|---|---|---|---|
 | M00 | [[02-modules/M00-course-introduction/00-module-overview|Course Introduction]] | Day 1 | Phase 1 | CO-01 | 8 h | Yes | Classroom, bare-metal Kali workstation, approved services, embedded readiness practical | in-review | `0.9.0` |
 | M01 | [[02-modules/M01-information-gathering/00-module-overview|Information Gathering]] | Day 2 | Phase 1 | CO-02 | 1.5 h | Yes | Approved research and classroom systems | draft | `0.1.0` |
-| M02 | [[02-modules/M02-file-transfers/00-module-overview|File Transfers]] | Day 2 | Phase 1 | CO-03 | 2.5 h | Yes | LAB-01 | draft | `0.1.0` |
+| M02 | [[02-modules/M02-file-transfers/00-module-overview|File Transfers]] | Day 2 | Phase 1 | CO-03 | 2.5 h | Yes | LAB-01 | in-review | `0.9.0` |
 | M03 | [[02-modules/M03-scanning-and-enumeration/00-module-overview|Scanning & Enumeration]] | Day 2 | Phase 1 | CO-04 | 3.5 h | Yes | LAB-02 | draft | `0.1.0` |
 | M04 | [[02-modules/M04-exploitation-basics/00-module-overview|Exploitation Basics]] | Day 3 | Phase 1 | CO-05 | 3 h | Yes | LAB-02 | draft | `0.1.0` |
 | M05 | [[02-modules/M05-active-directory-overview/00-module-overview|Active Directory Overview]] | Day 3 | Phase 1 | CO-06 | 45 min | Yes | No dedicated lab | draft | `0.1.0` |

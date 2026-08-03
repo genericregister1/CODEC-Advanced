@@ -14,7 +14,7 @@ tags: [changelog, release, governance]
 
 All notable changes to the controlled course repository are recorded here. Pre-release entries describe the development baseline and do not constitute production approval. Production status is controlled by [[00-course/release-information|Release Information]].
 
-## Unreleased
+## 0.9.0 — 2026-08-03 — Pre-release
 
 ### Planned
 
@@ -33,11 +33,22 @@ All notable changes to the controlled course repository are recorded here. Pre-r
 - Established M04 Exploitation Basics as the first `0.9.0` benchmark module while preserving the canonical six-file module structure and separate Reveal.js presentation package.
 - Added controlled M04 asset records under `assets/demonstrations` and `assets/exercise-files` for proof-of-concept provenance, source pinning, package integrity, authentication demonstrations, expected behavior, troubleshooting, and export handling.
 - Added stable, descriptive placeholders for exact exploit commands, payload selections, target and callback values, credentials, repository commits, checksums, expected outputs, and other cadre-only operational details.
+- Fully developed M02 File Transfers as a `0.9.0` in-review fundamentals module with six objective–condition–standard learning objectives and authoritative LAB-01 integration.
+- Added benign M02 text, binary, archive, and script-shaped transfer files with a controlled SHA-256 manifest; no malware, exploit, credential, sensitive-file, or download-and-execute content is included.
+- Added complete M02 student notes, instructor delivery guidance, readiness checks, technical references, fallback outputs, troubleshooting scenarios, and a Reveal.js presentation package with original role, decision-model, and troubleshooting diagrams.
 
 ### Changed
 
 - Replaced Greenshot with the Kali/XFCE `xfce4-screenshooter` regional-capture workflow in M00 and the POI.
+- Established the M02 core portfolio as Python HTTP to Linux and Windows, authenticated SCP, authenticated SMB, SHA-256 verification, systematic troubleshooting, evidence, and cleanup within the approved 150-minute allocation.
+- Classified `certutil` as the single required living-off-the-land demonstration; classified archive transfer, Windows SCP, Raven, Stunnel, FTP, and base64 as optional expansion; and excluded fileless execution, public payloads, WebDAV practical work, evasion, sensitive-file transfer, and control bypass.
+- Narrowed the LAB-01 student quick reference and validation baseline to M02 readiness while retaining nonconflicting optional infrastructure for later lab review.
+- Removed the resolved M00 downstream warning about stale Kali-VM lab assumptions after LAB-01 was normalized to the bare-metal Kali delivery model.
+- Removed fixed `vboxnet0` assumptions from active LAB-01 delivery controls and introduced a deployment-resolved host-only interface variable.
+- Made M00 the only blocking M02 prerequisite while preserving the Day 2 M01 → M02 → M03 delivery order and requiring instructor-supplied transfer context when M01 is incomplete.
+- Updated M02 module catalog and CO-03 traceability entries to the `0.9.0` in-review implementation.
 - Aligned evidence requirements, lightweight report, report template, and shared evidence cheatsheet to `DD-MM-YYYY_HH-mm_<SOURCE>_<TARGET>_<TOOL>_<PURPOSE>.<EXT>`.
+- Extended the lightweight evidence report and reusable template with destination/context, transfer direction or relationship, artifact identity, and service/listener/authentication context fields without creating an M02-specific reporting framework.
 - Expanded the evidence model with source/interface context, objective, observation, hypothesis, interpretation, result, limitation, corrective action, material assistance, and conditional final-state confirmation.
 - Updated M00 catalog, POI milestone, and course traceability entries to the `0.9.0` implementation.
 - Designated the current M04 benchmark as a placeholder-safe development baseline; exact operational content remains intentionally excluded until it is inserted, technically validated, and approved before formal review.

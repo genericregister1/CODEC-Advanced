@@ -1,0 +1,3 @@
+CODEC Advanced M02 controlled transfer file
+Purpose: demonstrate approved file transfer, integrity verification, evidence, and cleanup.
+This file contains no executable instructions, credentials, or sensitive information.

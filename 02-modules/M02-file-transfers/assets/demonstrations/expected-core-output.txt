@@ -1,0 +1,31 @@
+CODEC Advanced M02 — instructor fallback output
+
+Python HTTP service
+-------------------
+Serving HTTP on 10.10.8.30 port 8000 (http://10.10.8.30:8000/) ...
+10.10.8.10 - - [03/Aug/2026 14:20:00] "GET /m02-transfer-note.txt HTTP/1.1" 200 -
+10.10.8.20 - - [03/Aug/2026 14:23:00] "GET /m02-transfer-sample.bin HTTP/1.1" 200 -
+
+Linux hash
+----------
+4060fb0093bdf6713b5e8e638045d2bec1a3c84b006e5c7eb89f0dfd35eeeda7  m02-transfer-note.txt
+
+Windows hash
+------------
+Algorithm : SHA256
+Hash      : 33BC8AAB40703678C3EBE94D2DD8F2AFFF285DD901F9234E841E4679F8204FD5
+Path      : C:\Users\Public\Documents\CODEC-M02\m02-transfer-sample.bin
+
+SCP
+---
+m02-transfer-note.txt                         100%  222   220.0KB/s   00:00
+
+SMB mapping
+-----------
+The command completed successfully.
+        1 file(s) copied.
+
+Notes
+-----
+Controlled hashes match assets/exercise-files/SHA256SUMS.
+This file supports continuity when infrastructure prevents observation; it is not a permanent substitute for feasible practical performance.

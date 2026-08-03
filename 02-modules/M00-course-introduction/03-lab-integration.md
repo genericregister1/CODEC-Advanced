@@ -184,7 +184,3 @@ When VirtualBox or target infrastructure is unavailable:
 5. schedule an individual recovery check when infrastructure is restored.
 
 Prepared material supports continuity but does not permanently replace a feasible practical readiness check.
-
-## Known Downstream Dependency
-
-Draft lab documentation contains stale Kali-VM assumptions and must be normalized to bare-metal Kali in a separate laboratory-development workstream. M00 deliberately avoids reproducing those assumptions and records the dependency in the improvement backlog.

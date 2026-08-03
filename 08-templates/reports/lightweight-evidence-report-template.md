@@ -11,7 +11,10 @@
 | Module / exercise |  |
 | Date and local time |  |
 | Source system / interface |  |
-| Approved target or context |  |
+| Destination / approved target or context |  |
+| Direction / relationship |  |
+| Artifact / file / tool identity |  |
+| Service / listener / authentication context (no secrets) |  |
 | Objective |  |
 
 ## Evidence Entry
@@ -72,7 +75,7 @@ Details:
 
 ## Quality Check
 
-- [ ] Authorization, source, target, and path are clear.
+- [ ] Authorization, source, destination/target, direction, and path are clear.
 - [ ] Exact values and commands are preserved.
 - [ ] Observation and interpretation are separated.
 - [ ] Unsupported conclusions are avoided.

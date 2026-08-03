@@ -1,0 +1,21 @@
+=== Normal SYN scan ===
+# Nmap 7.99 scan initiated Mon Aug  3 20:48:07 2026 as: /usr/lib/nmap/nmap -n -Pn -sS --reason -p 8080 -oA scans/linuxservices-8080-syn 10.10.7.20
+Nmap scan report for 10.10.7.20
+Host is up, received arp-response (0.00093s latency).
+
+PORT     STATE    SERVICE    REASON
+8080/tcp filtered http-proxy no-response
+MAC Address: 08:00:27:8A:1D:8F (Oracle VirtualBox virtual NIC)
+
+# Nmap done at Mon Aug  3 20:48:08 2026 -- 1 IP address (1 host up) scanned in 0.34 seconds
+
+=== Approved SYN+URG demonstration ===
+# Nmap 7.99 scan initiated Mon Aug  3 20:48:14 2026 as: /usr/lib/nmap/nmap -n -Pn -sS --scanflags SYNURG --reason -p 8080 -oA scans/linuxservices-8080-synurg 10.10.7.20
+Nmap scan report for 10.10.7.20
+Host is up, received arp-response (0.00085s latency).
+
+PORT     STATE SERVICE    REASON
+8080/tcp open  http-proxy syn-ack ttl 64
+MAC Address: 08:00:27:8A:1D:8F (Oracle VirtualBox virtual NIC)
+
+# Nmap done at Mon Aug  3 20:48:14 2026 -- 1 IP address (1 host up) scanned in 0.14 seconds

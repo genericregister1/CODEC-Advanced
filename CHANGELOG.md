@@ -26,6 +26,9 @@ All notable changes to the controlled course repository are recorded here. Pre-r
 
 ### Added
 
+- Fully developed M03 Scanning & Enumeration as a `0.9.0` in-review fundamentals module with six objective–condition–standard learning objectives, a 75-minute concept block, and a 135-minute LAB-02 practical.
+- Added M03 student notes, instructor delivery guidance, observation checks, LAB-02 integration, technical references, Reveal.js presentation content, student-safe evidence/candidate/handoff templates, sanitized validated outputs, and troubleshooting scenarios.
+- Added validated LAB-02 target baselines for Windows, LinuxServices, Kioptrix, selected UDP behavior, and the instructor-led TCP/8080 SYN-versus-SYN+URG comparison.
 - Fully developed M00 Course Introduction as an eight-hour `0.9.0` in-review benchmark with eight objective–condition–standard learning objectives.
 - Added beginner-friendly M00 student notes using the approved Obsidian callout, checkpoint, example, warning, and readiness pattern.
 - Added student-safe workstation-readiness and evidence-practice records, Linux practice data, and cadre-only fallback outputs and failure scenarios.
@@ -39,6 +42,10 @@ All notable changes to the controlled course repository are recorded here. Pre-r
 
 ### Changed
 
+- Established M03 core as source/scope validation, local discovery, selected/common-port and complete TCP scanning, service/version interpretation, focused unauthenticated enumeration, exact-term Searchsploit research, evidence, troubleshooting, and M04 handoff.
+- Classified selected UDP, SYN-versus-connect, OS detection, reviewed NSE, vulnerability-candidate interpretation, and TCP/8080 packet/filter behavior as required demonstrations; excluded credential attacks, exploitation, public scanning, broad evasion instruction, and unreviewed automation from M03.
+- Normalized LAB-02 to the bare-metal Kali source model at `10.10.7.1/24` recommended, retained the existing three-target architecture and snapshots, removed stale `10.10.7.50` classroom assumptions, revised the student quick reference, and separated M03 and M04 ownership.
+- Updated the M03 module catalog and CO-04 traceability entries to the `0.9.0` in-review implementation and corrected the stale M04 catalog maturity entry.
 - Replaced Greenshot with the Kali/XFCE `xfce4-screenshooter` regional-capture workflow in M00 and the POI.
 - Established the M02 core portfolio as Python HTTP to Linux and Windows, authenticated SCP, authenticated SMB, SHA-256 verification, systematic troubleshooting, evidence, and cleanup within the approved 150-minute allocation.
 - Classified `certutil` as the single required living-off-the-land demonstration; classified archive transfer, Windows SCP, Raven, Stunnel, FTP, and base64 as optional expansion; and excluded fileless execution, public payloads, WebDAV practical work, evasion, sensitive-file transfer, and control bypass.

@@ -1,0 +1,117 @@
+# Nmap 7.99 scan initiated Mon Aug  3 20:48:20 2026 as: /usr/lib/nmap/nmap -n -Pn -sV -O --reason -p 22,80,111,139,443,445,32768 --script banner,http-title,http-headers,http-server-header,ssl-cert,ssl-enum-ciphers,smb-os-discovery,smb-protocols,rpcinfo -oA scans/kioptrix-focused 10.10.7.30
+Nmap scan report for 10.10.7.30
+Host is up, received arp-response (0.00089s latency).
+
+PORT      STATE  SERVICE      REASON         VERSION
+22/tcp    open   ssh          syn-ack ttl 64 OpenSSH 2.9p2 (protocol 1.99)
+|_banner: SSH-1.99-OpenSSH_2.9p2
+80/tcp    open   http         syn-ack ttl 64 Apache httpd 1.3.20 ((Unix)  (Red-Hat/Linux) mod_ssl/2.8.4 OpenSSL/0.9.6b)
+|_http-server-header: Apache/1.3.20 (Unix)  (Red-Hat/Linux) mod_ssl/2.8.4 OpenSSL/0.9.6b
+|_http-title: Test Page for the Apache Web Server on Red Hat Linux
+| http-headers: 
+|   Date: Mon, 03 Aug 2026 21:48:27 GMT
+|   Server: Apache/1.3.20 (Unix)  (Red-Hat/Linux) mod_ssl/2.8.4 OpenSSL/0.9.6b
+|   Last-Modified: Thu, 06 Sep 2001 03:12:46 GMT
+|   ETag: "8805-b4a-3b96e9ae"
+|   Accept-Ranges: bytes
+|   Content-Length: 2890
+|   Connection: close
+|   Content-Type: text/html
+|   
+|_  (Request type: HEAD)
+111/tcp   open   rpcbind      syn-ack ttl 64 2 (RPC #100000)
+| rpcinfo: 
+|   program version    port/proto  service
+|   100000  2            111/tcp   rpcbind
+|_  100000  2            111/udp   rpcbind
+139/tcp   open   netbios-ssn  syn-ack ttl 64 Samba smbd (workgroup: MYGROUP)
+443/tcp   open   ssl/https    syn-ack ttl 64 Apache/1.3.20 (Unix)  (Red-Hat/Linux) mod_ssl/2.8.4 OpenSSL/0.9.6b
+| ssl-cert: Subject: commonName=localhost.localdomain/organizationName=SomeOrganization/stateOrProvinceName=SomeState/countryName=--
+| Issuer: commonName=localhost.localdomain/organizationName=SomeOrganization/stateOrProvinceName=SomeState/countryName=--
+| Public Key type: rsa
+| Public Key bits: 1024
+| Signature Algorithm: md5WithRSAEncryption
+| Not valid before: 2009-09-26T09:32:06
+| Not valid after:  2010-09-26T09:32:06
+| MD5:     78ce 5293 4723 e7fe c28d 74ab 42d7 02f1
+| SHA-1:   9c42 91c3 bed2 a95b 983d 10ac f766 ecb9 8766 1d33
+|_SHA-256: b4fe 0d8f 6d76 db37 b168 9244 898c 355c 9c09 d834 c51b 95a1 cb48 df9f 7d18 d35c
+| ssl-enum-ciphers: 
+|   SSLv3: 
+|     ciphers: 
+|       TLS_DHE_RSA_EXPORT_WITH_DES40_CBC_SHA (dh 512) - F
+|       TLS_DHE_RSA_WITH_3DES_EDE_CBC_SHA (dh 1024) - F
+|       TLS_DHE_RSA_WITH_DES_CBC_SHA (dh 1024) - F
+|       TLS_RSA_EXPORT1024_WITH_DES_CBC_SHA (rsa 1024) - F
+|       TLS_RSA_EXPORT1024_WITH_RC2_CBC_56_MD5 (rsa 1024) - F
+|       TLS_RSA_EXPORT1024_WITH_RC4_56_MD5 (rsa 1024) - F
+|       TLS_RSA_EXPORT1024_WITH_RC4_56_SHA (rsa 1024) - F
+|       TLS_RSA_EXPORT_WITH_DES40_CBC_SHA (rsa 64) - F
+|       TLS_RSA_EXPORT_WITH_RC2_CBC_40_MD5 (rsa 64) - F
+|       TLS_RSA_EXPORT_WITH_RC4_40_MD5 (rsa 64) - F
+|       TLS_RSA_WITH_3DES_EDE_CBC_SHA (rsa 1024) - F
+|       TLS_RSA_WITH_DES_CBC_SHA (rsa 1024) - F
+|       TLS_RSA_WITH_RC4_128_MD5 (rsa 1024) - F
+|       TLS_RSA_WITH_RC4_128_SHA (rsa 1024) - F
+|     compressors: 
+|       NULL
+|     cipher preference: client
+|     warnings: 
+|       64-bit block cipher 3DES vulnerable to SWEET32 attack
+|       64-bit block cipher DES vulnerable to SWEET32 attack
+|       64-bit block cipher DES40 vulnerable to SWEET32 attack
+|       64-bit block cipher RC2 vulnerable to SWEET32 attack
+|       Broken cipher RC4 is deprecated by RFC 7465
+|       CBC-mode cipher in SSLv3 (CVE-2014-3566)
+|       Ciphersuite uses MD5 for message integrity
+|       Export key exchange
+|       Insecure certificate signature (MD5), score capped at F
+|   TLSv1.0: 
+|     ciphers: 
+|       TLS_DHE_RSA_EXPORT_WITH_DES40_CBC_SHA (dh 512) - F
+|       TLS_DHE_RSA_WITH_3DES_EDE_CBC_SHA (dh 1024) - F
+|       TLS_DHE_RSA_WITH_DES_CBC_SHA (dh 1024) - F
+|       TLS_RSA_EXPORT1024_WITH_DES_CBC_SHA (rsa 1024) - F
+|       TLS_RSA_EXPORT1024_WITH_RC2_CBC_56_MD5 (rsa 1024) - F
+|       TLS_RSA_EXPORT1024_WITH_RC4_56_MD5 (rsa 1024) - F
+|       TLS_RSA_EXPORT1024_WITH_RC4_56_SHA (rsa 1024) - F
+|       TLS_RSA_EXPORT_WITH_DES40_CBC_SHA (rsa 64) - F
+|       TLS_RSA_EXPORT_WITH_RC2_CBC_40_MD5 (rsa 64) - F
+|       TLS_RSA_EXPORT_WITH_RC4_40_MD5 (rsa 64) - F
+|       TLS_RSA_WITH_3DES_EDE_CBC_SHA (rsa 1024) - F
+|       TLS_RSA_WITH_DES_CBC_SHA (rsa 1024) - F
+|       TLS_RSA_WITH_RC4_128_MD5 (rsa 1024) - F
+|       TLS_RSA_WITH_RC4_128_SHA (rsa 1024) - F
+|     compressors: 
+|       NULL
+|     cipher preference: client
+|     warnings: 
+|       64-bit block cipher 3DES vulnerable to SWEET32 attack
+|       64-bit block cipher DES vulnerable to SWEET32 attack
+|       64-bit block cipher DES40 vulnerable to SWEET32 attack
+|       64-bit block cipher RC2 vulnerable to SWEET32 attack
+|       Broken cipher RC4 is deprecated by RFC 7465
+|       Ciphersuite uses MD5 for message integrity
+|       Export key exchange
+|       Insecure certificate signature (MD5), score capped at F
+|_  least strength: F
+|_http-server-header: Apache/1.3.20 (Unix)  (Red-Hat/Linux) mod_ssl/2.8.4 OpenSSL/0.9.6b
+| http-headers: 
+|   Date: Mon, 03 Aug 2026 21:48:28 GMT
+|   Server: Apache/1.3.20 (Unix)  (Red-Hat/Linux) mod_ssl/2.8.4 OpenSSL/0.9.6b
+|   Connection: close
+|   Content-Type: text/html; charset=iso-8859-1
+|   
+|_  (Request type: GET)
+|_http-title: 400 Bad Request
+445/tcp   closed microsoft-ds reset ttl 255
+32768/tcp open   status       syn-ack ttl 64 1 (RPC #100024)
+MAC Address: 08:00:27:0E:6A:B8 (Oracle VirtualBox virtual NIC)
+Device type: general purpose
+Running: Linux 2.4.X
+OS CPE: cpe:/o:linux:linux_kernel:2.4
+OS details: Linux 2.4.9 - 2.4.18 (likely embedded)
+Network Distance: 1 hop
+
+OS and Service detection performed. Please report any incorrect results at https://nmap.org/submit/ .
+# Nmap done at Mon Aug  3 20:48:43 2026 -- 1 IP address (1 host up) scanned in 23.35 seconds

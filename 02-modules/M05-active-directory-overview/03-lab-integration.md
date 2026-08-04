@@ -56,11 +56,11 @@ M05 materials must not expose:
 
 ## Downstream Reinforcement
 
-| Environment | Modules | M05 concepts reinforced |
-|---|---|---|
-| [[../../03-labs/LAB-03-play-ground/00-lab-overview|LAB-03 — Play Ground]] | M06–M11 | Domain identity, DNS, authentication, services, users, groups, computers, permissions, directory relationships, DC significance |
-| [[../../03-labs/LAB-04-proving-grounds/00-lab-overview|LAB-04 — Proving Grounds]] | M12 | Independent recognition of AD architecture and access relationships |
-| Phase 2 range | Integrated scenario | Operational communication and reasoning using consistent enterprise identity terminology |
+| Environment                                                                        | Modules             | M05 concepts reinforced                                                                                                         |
+| ---------------------------------------------------------------------------------- | ------------------- | ------------------------------------------------------------------------------------------------------------------------------- |
+| [[../../03-labs/LAB-03-play-ground/00-lab-overview\|LAB-03 — Play Ground]]         | M06–M11             | Domain identity, DNS, authentication, services, users, groups, computers, permissions, directory relationships, DC significance |
+| [[../../03-labs/LAB-04-proving-grounds/00-lab-overview\|LAB-04 — Proving Grounds]] | M12<br>             | Independent recognition of AD architecture and access relationships<br>                                                         |
+| Phase 2 range                                                                      | Integrated scenario | Operational communication and reasoning using consistent enterprise identity terminology                                        |
 
 LAB-03 and LAB-04 procedures remain authoritative within their own module and lab documents. M05 must not duplicate or pre-teach their operational workflows.
 

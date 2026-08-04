@@ -21,6 +21,9 @@ All notable changes to the controlled course repository are recorded here. Pre-r
 - Fully developed M05 Active Directory Overview as a theory-only `0.9.0` in-review foundation module with four objective–condition–standard learning objectives and a protected 45-minute classroom allocation.
 - Added beginner-focused M05 student notes, minute-level instructor delivery guidance, four oral readiness checks, explicit no-lab integration, technical references, ten core Reveal.js slides, two optional appendix slides, and five original Active Directory diagrams.
 - Added a coherent `lospollos.local` mental model covering centralized identity, local/domain accounts, domain controllers and member systems, forest/domain/OU/object relationships, authentication/authorization, group-based access, introductory ACL/ACE terminology, DNS, supporting services, policy, delegation, and trust awareness.
+- Fully developed M06 AD Initial Attack Vectors as a sanitized `0.9.0` in-review module with six objective–condition–standard learning objectives and the authoritative 210-minute allocation.
+- Added instructor-ready and student-ready coverage of LLMNR poisoning and password recovery, SMB relay, Metasploit and PsExec password/hash shell paths, IPv6 DNS takeover via mitm6, printer passback, mitigations, evidence, troubleshooting, stop conditions, and the M07 handoff.
+- Added a compact eleven-slide Reveal.js package, cadre speaker notes, placeholder register, individual-practical observation checks, fallback-output requirements, and a module-owned LAB-03 interface without rebuilding LAB-03.
 
 ### Changed
 
@@ -28,6 +31,8 @@ All notable changes to the controlled course repository are recorded here. Pre-r
 - Deferred schema detail, directory-storage internals, DACL/SACL mechanics, named high-impact AD rights, administration, enumeration, credential attacks, attack-path tooling, and domain-compromise workflows to later modules.
 - Updated the M05 catalog and CO-06 traceability entries to `0.9.0` in-review and confirmed that M05 has no dedicated lab, live demonstration, command sequence, submitted evidence, or scenario dependency.
 - Clarified glossary definitions for forest, domain, domain controller, local/domain accounts, authentication, authorization, ACL, ACE, Group Policy, trust, Kerberos, and NTLM.
+- Updated the M06 catalog and CO-07 traceability entries to `0.9.0` in-review, reinforced CO-01 and CO-02, and recorded M06-to-M07 foothold/evidence ownership.
+- Preserved and normalized the supplied M06 sanitized placeholders, removed all editorial bug callouts, classified alternate branches by delivery priority, and recorded pre-pilot LAB-03 and technical-validation dependencies in the improvement backlog.
 
 ## 0.9.0 — 2026-08-03 — Pre-release
 

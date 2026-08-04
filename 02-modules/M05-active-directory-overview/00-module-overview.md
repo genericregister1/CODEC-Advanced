@@ -132,14 +132,14 @@ M04 provides the immediate transition: compromise of one host or account is not 
 
 ## Course and Program Mapping
 
-| Relationship | Mapping |
-|---|---|
-| Primary course objective | [[../../00-course/course-objectives#CO-06 — Active Directory Fundamentals|CO-06 — Active Directory Fundamentals]] |
-| Required POI activity | `P1-M05-01` / `P1-D03-B05` |
-| Environment | Classroom diagrams, discussion, and worked examples |
-| Dedicated laboratory | None |
-| Immediate check | Four M05 oral and immediate-feedback checks |
-| Later reinforcement | LAB-03 during M06–M11; LAB-04 during M12; Phase 2 integrated activity |
+| Relationship             | Mapping                                                                                                            |
+| ------------------------ | ------------------------------------------------------------------------------------------------------------------ |
+| Primary course objective | [[../../00-course/course-objectives#CO-06 — Active Directory Fundamentals\|CO-06 — Active Directory Fundamentals]] |
+| Required POI activity    | `P1-M05-01` / `P1-D03-B05`                                                                                         |
+| Environment              | Classroom diagrams, discussion, and worked examples                                                                |
+| Dedicated laboratory     | None                                                                                                               |
+| Immediate check          | Four M05 oral and immediate-feedback checks                                                                        |
+| Later reinforcement      | LAB-03 during M06–M11; LAB-04 during M12; Phase 2 integrated activity                                              |
 
 ## Downstream Enablement
 

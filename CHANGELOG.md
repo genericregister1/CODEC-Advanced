@@ -7,12 +7,27 @@ version: "0.9.0"
 owner: TCOD
 audience: [cadre]
 export: exclude
-last_reviewed: 2026-08-03
+last_reviewed: 2026-08-04
 tags: [changelog, release, governance]
 ---
 # CODEC Advanced Course Changelog
 
 All notable changes to the controlled course repository are recorded here. Pre-release entries describe the development baseline and do not constitute production approval. Production status is controlled by [[00-course/release-information|Release Information]].
+
+## 0.9.0 — 2026-08-04 — Pre-release
+
+### Added
+
+- Fully developed M05 Active Directory Overview as a theory-only `0.9.0` in-review foundation module with four objective–condition–standard learning objectives and a protected 45-minute classroom allocation.
+- Added beginner-focused M05 student notes, minute-level instructor delivery guidance, four oral readiness checks, explicit no-lab integration, technical references, ten core Reveal.js slides, two optional appendix slides, and five original Active Directory diagrams.
+- Added a coherent `lospollos.local` mental model covering centralized identity, local/domain accounts, domain controllers and member systems, forest/domain/OU/object relationships, authentication/authorization, group-based access, introductory ACL/ACE terminology, DNS, supporting services, policy, delegation, and trust awareness.
+
+### Changed
+
+- Classified trust direction/transitivity, `Ntds.dit`, `SYSVOL`, replication detail, domain trees, and expanded delegation as optional or reference material so the required beginner core remains deliverable in 45 minutes.
+- Deferred schema detail, directory-storage internals, DACL/SACL mechanics, named high-impact AD rights, administration, enumeration, credential attacks, attack-path tooling, and domain-compromise workflows to later modules.
+- Updated the M05 catalog and CO-06 traceability entries to `0.9.0` in-review and confirmed that M05 has no dedicated lab, live demonstration, command sequence, submitted evidence, or scenario dependency.
+- Clarified glossary definitions for forest, domain, domain controller, local/domain accounts, authentication, authorization, ACL, ACE, Group Policy, trust, Kerberos, and NTLM.
 
 ## 0.9.0 — 2026-08-03 — Pre-release
 

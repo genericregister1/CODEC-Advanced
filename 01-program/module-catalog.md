@@ -7,7 +7,7 @@ version: "0.9.0"
 owner: TCOD
 audience: [cadre, student]
 export: include
-last_reviewed: 2026-08-03
+last_reviewed: 2026-08-04
 tags: [modules, catalog, planning, maturity]
 phase: course-wide
 ---
@@ -21,7 +21,7 @@ This catalog records the approved program architecture, reference-day placement,
 Reference durations exclude prior-day recap, cross-module transitions, immediate-feedback checks, daily closeout, flexible breaks, remediation, and cohort-specific adaptations.
 
 > [!warning] Module-development status
-> The program mapping is approved for the 0.9.0 review baseline. M00, M02, and M04 have 0.9.0 in-review implementations; most remaining module content is still at the 0.1.0 draft scaffold stage. Final objectives and detailed content remain controlled by each module workstream.
+> The program mapping is approved for the 0.9.0 review baseline. M00, M02, M03, M04, and M05 have 0.9.0 in-review implementations; most remaining module content is still at the 0.1.0 draft scaffold stage. Final objectives and detailed content remain controlled by each module workstream.
 
 ## Module Catalog
 
@@ -32,7 +32,7 @@ Reference durations exclude prior-day recap, cross-module transitions, immediate
 | M02 | [[02-modules/M02-file-transfers/00-module-overview|File Transfers]] | Day 2 | Phase 1 | CO-03 | 2.5 h | Yes | LAB-01 | in-review | `0.9.0` |
 | M03 | [[02-modules/M03-scanning-and-enumeration/00-module-overview|Scanning & Enumeration]] | Day 2 | Phase 1 | CO-04 | 3.5 h | Yes | LAB-02 | in-review | `0.9.0` |
 | M04 | [[02-modules/M04-exploitation-basics/00-module-overview|Exploitation Basics]] | Day 3 | Phase 1 | CO-05 | 3 h | Yes | LAB-02 | in-review | `0.9.0` |
-| M05 | [[02-modules/M05-active-directory-overview/00-module-overview|Active Directory Overview]] | Day 3 | Phase 1 | CO-06 | 45 min | Yes | No dedicated lab | draft | `0.1.0` |
+| M05 | [[02-modules/M05-active-directory-overview/00-module-overview|Active Directory Overview]] | Day 3 | Phase 1 | CO-06 | 45 min | Yes | Classroom; no dedicated lab | in-review | `0.9.0` |
 | M06 | [[02-modules/M06-ad-initial-attack-vectors/00-module-overview|AD Initial Attack Vectors]] | Day 3 | Phase 1 | CO-07 | 3.5 h | Yes | LAB-03 | draft | `0.1.0` |
 | M07 | [[02-modules/M07-ad-post-compromise-enumeration/00-module-overview|AD Post-Compromise Enumeration]] | Day 4 | Phase 1 | CO-08 | 3 h | Yes | LAB-03 | draft | `0.1.0` |
 | M08 | [[02-modules/M08-ad-post-compromise-attacks/00-module-overview|AD Post-Compromise Attacks]] | Day 4 | Phase 1 | CO-09 | 4.5 h | Yes | LAB-03 | draft | `0.1.0` |
@@ -55,7 +55,7 @@ The M00–M11 reference allocations total **37.25 net module hours** across Days
 | [[03-labs/LAB-04-proving-grounds/02-quick-reference|LAB-04 — Proving Grounds]] | M12 | Dedicated individual full mission profile and reset state |
 | M13/M14 technical environment | `TBD` | Dedicated or shared vulnerable web application capability required before `1.0.0` |
 
-M05 has no dedicated lab relationship. Its concepts are reinforced when students later operate in LAB-03.
+M05 has no dedicated lab relationship. Its classroom diagrams and oral checks establish the CO-06 foundation; the concepts are reinforced when students later operate in LAB-03, LAB-04, and Phase 2.
 
 ## Timing Control
 

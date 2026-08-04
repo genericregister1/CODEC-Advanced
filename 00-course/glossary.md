@@ -7,7 +7,7 @@ version: "0.9.0"
 owner: TCOD
 audience: [cadre, student]
 export: include
-last_reviewed: 2026-07-30
+last_reviewed: 2026-08-04
 tags: [glossary, terminology, definitions]
 phase: course-wide
 ---
@@ -115,15 +115,24 @@ phase: course-wide
 
 | Term or abbreviation | Course definition | Reference authority |
 |---|---|---|
-| Active Directory (AD) | Microsoft directory service used to manage identities, authentication, authorization, computers, and resources in a Windows domain environment. | Microsoft Learn |
-| Active Directory Domain Services (AD DS) | The Windows Server role that stores directory data and provides domain authentication and related services. | Microsoft Learn |
-| Forest | The highest logical Active Directory boundary containing one or more domains that share schema, configuration, and trust relationships. | Microsoft Learn |
-| Domain | An Active Directory administrative and security boundary containing directory objects and services under a common namespace. | Microsoft Learn |
-| Organizational unit (OU) | A directory container used to organize objects and apply delegation or Group Policy. | Microsoft Learn |
-| Domain controller (DC) | A server running AD DS that stores directory data and provides domain services. | Microsoft Learn |
+| Active Directory (AD) | Microsoft directory service used to centrally manage identities, computers, groups, policy, authentication relationships, and directory information in a Windows domain environment. | Microsoft Learn |
+| Active Directory Domain Services (AD DS) | The Windows Server role that stores directory data and provides domain authentication and related directory services. | Microsoft Learn |
+| Forest | The top-level Active Directory structure containing one or more domains that share schema and configuration; treated by this course as the primary AD administrative and security boundary. | Microsoft Learn |
+| Domain | An administrative, policy, naming, and replication partition within an Active Directory forest that contains directory objects and is served by domain controllers. | Microsoft Learn |
+| Organizational unit (OU) | A directory container inside one domain used mainly to organize objects, scope Group Policy, and delegate administration. | Microsoft Learn |
+| Domain controller (DC) | A Windows Server running AD DS that stores directory information, authenticates domain identities, and provides domain services. | Microsoft Learn |
+| Domain account | An identity centrally managed in an Active Directory domain and commonly represented as `DOMAIN\user` or `user@domain`. | Microsoft Learn; internal course clarification |
+| Local account | An identity managed by one computer and commonly represented as `COMPUTER\user`. | Microsoft Learn; internal course clarification |
+| Security principal | A user, computer, group, or other identity that can be authenticated or assigned permissions. | Microsoft Learn |
+| Authentication | The process of validating or proving an identity; in the M05 mental model, answering “Who are you?” | Microsoft Learn; internal course clarification |
+| Authorization | The decision about what an authenticated identity is permitted to access or do. | Microsoft Learn; internal course clarification |
+| Access control list (ACL) | A list of access control entries associated with a securable object or resource. | Microsoft Learn |
+| Access control entry (ACE) | One entry in an ACL that applies an allowed, denied, or audited access rule to an identity or group. | Microsoft Learn |
+| Group Policy | Centralized Windows configuration applied through Group Policy Objects, commonly scoped through domains and organizational units. | Microsoft Learn |
+| Trust | An Active Directory relationship that may allow one domain or forest to accept authentication for identities from another; it does not grant resource access by itself. | Microsoft Learn; internal course clarification |
 | Lightweight Directory Access Protocol (LDAP) | Protocol used to query and manage directory information. | IETF and Microsoft documentation |
-| Kerberos | Ticket-based authentication protocol used by Active Directory domains. | IETF and Microsoft documentation |
-| NTLM | Microsoft challenge-response authentication protocol and associated password-derived material. | Microsoft documentation |
+| Kerberos | Ticket-based authentication protocol used as the normal Active Directory domain authentication model where supported. | IETF and Microsoft documentation |
+| NTLM | Legacy or fallback Microsoft challenge-response authentication family encountered in some Windows scenarios. | Microsoft documentation |
 | LLMNR | Link-Local Multicast Name Resolution, which may expose authentication attempts when name resolution fails. | Microsoft documentation |
 | SMB relay | Forwarding captured SMB authentication to another approved service or host to demonstrate impact where protections permit it. | Internal course definition; Microsoft protocol context |
 | BloodHound | Graph-based analysis approach and tool ecosystem used to identify Active Directory relationships and attack paths. | BloodHound project documentation |

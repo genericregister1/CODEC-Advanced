@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1500" height="720" viewBox="0 0 1500 720">
+<rect width="100%" height="100%" fill="#ffffff"/>
+<text x="750.0" y="52" text-anchor="middle" font-family="Arial, sans-serif" font-size="32" font-weight="700" fill="#111827">Authentication, Authorization, and an ACL</text>
+<rect x="45" y="205" width="250" height="250" rx="16" fill="#eaf2ff" stroke="#374151" stroke-width="3"/>
+<text x="170.0" y="247" text-anchor="middle" font-family="Arial, sans-serif" font-size="23" font-weight="700" fill="#111827">Alice</text>
+<text x="67" y="285" font-family="Arial, sans-serif" font-size="17" fill="#1f2937">LOSPOLLOS\alice</text>
+<text x="67" y="316" font-family="Arial, sans-serif" font-size="17" fill="#1f2937">Authenticated identity</text>
+<text x="67" y="347" font-family="Arial, sans-serif" font-size="17" fill="#1f2937">Member: Finance-Readers</text>
+<rect x="380" y="205" width="300" height="250" rx="16" fill="#f3f4f6" stroke="#374151" stroke-width="3"/>
+<text x="530.0" y="247" text-anchor="middle" font-family="Arial, sans-serif" font-size="23" font-weight="700" fill="#111827">Identity and groups</text>
+<text x="402" y="285" font-family="Arial, sans-serif" font-size="17" fill="#1f2937">User identity</text>
+<text x="402" y="316" font-family="Arial, sans-serif" font-size="17" fill="#1f2937">Group memberships</text>
+<text x="402" y="347" font-family="Arial, sans-serif" font-size="17" fill="#1f2937">Relevant access context</text>
+<rect x="785" y="165" width="360" height="330" rx="16" fill="#fff7ed" stroke="#374151" stroke-width="3"/>
+<text x="965.0" y="207" text-anchor="middle" font-family="Arial, sans-serif" font-size="23" font-weight="700" fill="#111827">Resource ACL</text>
+<text x="807" y="245" font-family="Arial, sans-serif" font-size="17" fill="#1f2937">ACE: Finance-Readers - Read</text>
+<text x="807" y="276" font-family="Arial, sans-serif" font-size="17" fill="#1f2937">ACE: Finance-Editors - Modify</text>
+<text x="807" y="307" font-family="Arial, sans-serif" font-size="17" fill="#1f2937">Other rules may also apply</text>
+<rect x="1235" y="205" width="220" height="250" rx="16" fill="#e8f5e9" stroke="#374151" stroke-width="3"/>
+<text x="1345.0" y="247" text-anchor="middle" font-family="Arial, sans-serif" font-size="23" font-weight="700" fill="#111827">Finance Share</text>
+<text x="1257" y="285" font-family="Arial, sans-serif" font-size="17" fill="#1f2937">Destination evaluates</text>
+<text x="1257" y="316" font-family="Arial, sans-serif" font-size="17" fill="#1f2937">the request</text>
+<text x="1257" y="347" font-family="Arial, sans-serif" font-size="17" fill="#1f2937">Result: allow or deny</text>
+<line x1="295" y1="330" x2="367" y2="330" stroke="#374151" stroke-width="4"/>
+<polygon points="380,330 366,322 366,338" fill="#374151"/>
+<line x1="680" y1="330" x2="772" y2="330" stroke="#374151" stroke-width="4"/>
+<polygon points="785,330 771,322 771,338" fill="#374151"/>
+<line x1="1145" y1="330" x2="1222" y2="330" stroke="#374151" stroke-width="4"/>
+<polygon points="1235,330 1221,322 1221,338" fill="#374151"/>
+<text x="337" y="170" text-anchor="middle" font-family="Arial, sans-serif" font-size="17" font-weight="700" fill="#1f2937">Authenticate</text>
+<text x="732" y="145" text-anchor="middle" font-family="Arial, sans-serif" font-size="17" font-weight="700" fill="#1f2937">Supply identity and groups</text>
+<text x="1190" y="170" text-anchor="middle" font-family="Arial, sans-serif" font-size="17" font-weight="700" fill="#1f2937">Evaluate permissions</text>
+<text x="750" y="585" text-anchor="middle" font-family="Arial, sans-serif" font-size="23" font-weight="700" fill="#1d4ed8">Valid credentials identify Alice; the destination ACL determines permitted access</text>
+<text x="750" y="635" text-anchor="middle" font-family="Arial, sans-serif" font-size="19" fill="#1f2937">ACL = list of access-control entries   |   ACE = one access rule for an identity or group</text>
+</svg>

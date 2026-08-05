@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="420" viewBox="0 0 960 420" role="img" aria-labelledby="title desc">
+<title>Host versus domain enumeration</title>
+<desc>Host enumeration answers local Windows context; domain enumeration answers Active Directory context.</desc>
+<rect width="960" height="420" fill="#ffffff"/>
+<g font-family="Arial, sans-serif" fill="#111111">
+  <text x="480" y="45" text-anchor="middle" font-size="28" font-weight="700">Two Question Sets</text>
+  <rect x="70" y="90" width="360" height="260" rx="20" fill="#f4f4f4" stroke="#111111" stroke-width="2"/>
+  <text x="250" y="130" text-anchor="middle" font-size="24" font-weight="700">Host Enumeration</text>
+  <text x="110" y="175" font-size="18">• Who am I on this host?</text>
+  <text x="110" y="205" font-size="18">• What groups and privileges exist?</text>
+  <text x="110" y="235" font-size="18">• What network context exists?</text>
+  <text x="110" y="265" font-size="18">• What services, shares, tasks exist?</text>
+  <text x="110" y="295" font-size="18">• What is evidence, not action?</text>
+  <rect x="530" y="90" width="360" height="260" rx="20" fill="#f4f4f4" stroke="#111111" stroke-width="2"/>
+  <text x="710" y="130" text-anchor="middle" font-size="24" font-weight="700">Domain Enumeration</text>
+  <text x="570" y="175" font-size="18">• What domain and DC are visible?</text>
+  <text x="570" y="205" font-size="18">• What users, groups, computers exist?</text>
+  <text x="570" y="235" font-size="18">• What shares and policies are visible?</text>
+  <text x="570" y="265" font-size="18">• What relationships exist?</text>
+  <text x="570" y="295" font-size="18">• What question moves to M08?</text>
+</g>
+</svg>

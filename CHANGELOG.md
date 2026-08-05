@@ -18,6 +18,11 @@ All notable changes to the controlled course repository are recorded here. Pre-r
 
 ### Added
 
+- Fully developed M07 AD Post-Compromise Enumeration as a `0.9.0` in-review module with ten objective–condition–standard learning objectives, a 60-minute concept block, and a 120-minute LAB-03 practical.
+- Added M07 student notes, instructor delivery guidance, LAB-03 integration, instructor checks, technical references, Reveal.js presentation content, sanitized diagrams, student-safe evidence and M08 handoff templates, ldapdomaindump and BloodHound output maps, and cadre-only fallback notes.
+- Established bloodhound-ce-python as the required student BloodHound CE collector, NXC BloodHound collection as instructor demonstration, and SharpHound CE as instructor demonstration with optional student expansion.
+- Recorded deferred LAB-03 alignment work for network wording, collector compatibility, and future separation of M07 enumeration from M08/M10 attack material.
+
 - Fully developed M05 Active Directory Overview as a theory-only `0.9.0` in-review foundation module with four objective–condition–standard learning objectives and a protected 45-minute classroom allocation.
 - Added beginner-focused M05 student notes, minute-level instructor delivery guidance, four oral readiness checks, explicit no-lab integration, technical references, ten core Reveal.js slides, two optional appendix slides, and five original Active Directory diagrams.
 - Added a coherent `lospollos.local` mental model covering centralized identity, local/domain accounts, domain controllers and member systems, forest/domain/OU/object relationships, authentication/authorization, group-based access, introductory ACL/ACE terminology, DNS, supporting services, policy, delegation, and trust awareness.

@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="420" viewBox="0 0 960 420" role="img" aria-labelledby="title desc">
+<title>BloodHound collector selection</title>
+<desc>Decision model for bloodhound-ce-python, NXC BloodHound collection, and SharpHound CE.</desc>
+<rect width="960" height="420" fill="#ffffff"/>
+<g font-family="Arial, sans-serif" fill="#111111">
+  <text x="480" y="45" text-anchor="middle" font-size="28" font-weight="700">BloodHound Collector Selection</text>
+  <rect x="350" y="80" width="260" height="70" rx="16" fill="#f4f4f4" stroke="#111111" stroke-width="2"/>
+  <text x="480" y="122" text-anchor="middle" font-size="20" font-weight="700">Where can collection run?</text>
+  <path d="M390 150 C320 190 250 215 200 250" stroke="#111111" stroke-width="3" fill="none" marker-end="url(#arrow)"/>
+  <path d="M480 150 V245" stroke="#111111" stroke-width="3" fill="none" marker-end="url(#arrow)"/>
+  <path d="M570 150 C640 190 710 215 760 250" stroke="#111111" stroke-width="3" fill="none" marker-end="url(#arrow)"/>
+  <rect x="55" y="250" width="290" height="110" rx="16" fill="#f4f4f4" stroke="#111111" stroke-width="2"/>
+  <text x="200" y="285" text-anchor="middle" font-size="21" font-weight="700">Kali/Linux core</text>
+  <text x="200" y="315" text-anchor="middle" font-size="18">bloodhound-ce-python</text>
+  <text x="200" y="340" text-anchor="middle" font-size="16">students use this</text>
+  <rect x="375" y="250" width="210" height="110" rx="16" fill="#f4f4f4" stroke="#111111" stroke-width="2"/>
+  <text x="480" y="285" text-anchor="middle" font-size="21" font-weight="700">Already using NXC</text>
+  <text x="480" y="315" text-anchor="middle" font-size="18">NXC collector</text>
+  <text x="480" y="340" text-anchor="middle" font-size="16">instructor demo</text>
+  <rect x="615" y="250" width="290" height="110" rx="16" fill="#f4f4f4" stroke="#111111" stroke-width="2"/>
+  <text x="760" y="285" text-anchor="middle" font-size="21" font-weight="700">Windows-side need</text>
+  <text x="760" y="315" text-anchor="middle" font-size="18">SharpHound CE</text>
+  <text x="760" y="340" text-anchor="middle" font-size="16">demo / optional expansion</text>
+</g>
+<defs><marker id="arrow" markerWidth="10" markerHeight="10" refX="8" refY="3" orient="auto" markerUnits="strokeWidth"><path d="M0,0 L0,6 L9,3 z" fill="#111111"/></marker></defs>
+</svg>

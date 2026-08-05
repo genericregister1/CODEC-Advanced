@@ -8,7 +8,7 @@ owner: course-owner
 audience:
 - student
 export: include
-last_reviewed: '2026-07-31'
+last_reviewed: '2026-08-05'
 tags: []
 lab: LAB-03
 modules:
@@ -324,6 +324,10 @@ Record CA name, enabled templates, Web Enrollment exposure, and any template iss
 
 ## 10. BloodHound Collection
 
+> [!warning] Module boundary
+> For M07, students use the BloodHound CE-compatible collector path and stop at import confirmation plus one bounded relationship. Ticket requesting, cracking, path execution, and privilege use belong to later modules when explicitly authorized.
+
+
 NetExec:
 
 ```bash
@@ -336,10 +340,10 @@ nxc ldap 10.10.10.10 \
   --dns-server 10.10.10.10
 ```
 
-BloodHound Python:
+BloodHound CE Python:
 
 ```bash
-bloodhound-python \
+bloodhound-ce-python \
   -u '<USER>' \
   -p '<PASSWORD>' \
   -d lospollos.local \

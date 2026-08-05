@@ -21,7 +21,7 @@ This catalog records the approved program architecture, reference-day placement,
 Reference durations exclude prior-day recap, cross-module transitions, immediate-feedback checks, daily closeout, flexible breaks, remediation, and cohort-specific adaptations.
 
 > [!warning] Module-development status
-> The program mapping is approved for the 0.9.0 review baseline. M00, M02, M03, M04, M05, M06, and M07 have 0.9.0 in-review implementations; most remaining module content is still at the 0.1.0 draft scaffold stage. Final objectives and detailed content remain controlled by each module workstream.
+> The program mapping is approved for the 0.9.0 review baseline. M00, M02, M03, M04, M05, M06, M07, and M08 have 0.9.0 in-review implementations; most remaining module content is still at the 0.1.0 draft scaffold stage. Final objectives and detailed content remain controlled by each module workstream.
 
 ## Module Catalog
 
@@ -35,7 +35,7 @@ Reference durations exclude prior-day recap, cross-module transitions, immediate
 | M05 | [[02-modules/M05-active-directory-overview/00-module-overview|Active Directory Overview]] | Day 3 | Phase 1 | CO-06 | 45 min | Yes | Classroom; no dedicated lab | in-review | `0.9.0` |
 | M06 | [[02-modules/M06-ad-initial-attack-vectors/00-module-overview|AD Initial Attack Vectors]] | Day 3 | Phase 1 | CO-07 | 3.5 h | Yes | LAB-03 | in-review | `0.9.0` |
 | M07 | [[02-modules/M07-ad-post-compromise-enumeration/00-module-overview|AD Post-Compromise Enumeration]] | Day 4 | Phase 1 | CO-08 | 3 h | Yes | LAB-03 | in-review | `0.9.0` |
-| M08 | [[02-modules/M08-ad-post-compromise-attacks/00-module-overview|AD Post-Compromise Attacks]] | Day 4 | Phase 1 | CO-09 | 4.5 h | Yes | LAB-03 | draft | `0.1.0` |
+| M08 | [[02-modules/M08-ad-post-compromise-attacks/00-module-overview|AD Post-Compromise Attacks]] | Day 4 | Phase 1 | CO-09 | 4.5 h | Yes | LAB-03 | in-review | `0.9.0` |
 | M09 | [[02-modules/M09-ad-domain-compromise/00-module-overview|AD Domain Compromise]] | Day 5 | Phase 1 | CO-10 | 3 h | Yes | LAB-03 | draft | `0.1.0` |
 | M10 | [[02-modules/M10-additional-ad-attacks/00-module-overview|Additional AD Attacks]] | Day 5 | Phase 1 | CO-11 | 2 h | Yes | LAB-03 | draft | `0.1.0` |
 | M11 | [[02-modules/M11-post-exploitation/00-module-overview|Post Exploitation]] | Day 5 | Phase 1 | CO-12 | 2 h | Yes | LAB-03 | draft | `0.1.0` |

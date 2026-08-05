@@ -18,6 +18,12 @@ All notable changes to the controlled course repository are recorded here. Pre-r
 
 ### Added
 
+- Fully developed M08 AD Post-Compromise Attacks as a `0.9.0` in-review module with eleven objective–condition–standard learning objectives and the authoritative 270-minute allocation.
+- Added M08 student notes, instructor delivery guidance, LAB-03 integration, instructor checks, technical references, evidence worksheet, Reveal.js presentation content, and sanitized diagram assets.
+- Preserved and typo-normalized M08 placeholders while covering pass-the-password, pass-the-hash, Windows credential storage and process context, hash dumping/cracking, Kerberoasting, token impersonation, LNK attacks, GPP `cPassword` awareness, controlled Mimikatz workflow, evidence handling, reset, and M09 handoff.
+- Revised the M08 token-impersonation proof so `ehrmantraut` is created or validated as a Backup Operators member for M09 handoff rather than as a Domain Admins proof account.
+- Added M08-specific LAB-03 quick-reference section for evidence folders, pass attack syntax patterns, Kerberoasting recording expectations, and student-safe post-compromise evidence handling.
+
 - Fully developed M07 AD Post-Compromise Enumeration as a `0.9.0` in-review module with ten objective–condition–standard learning objectives, a 60-minute concept block, and a 120-minute LAB-03 practical.
 - Added M07 student notes, instructor delivery guidance, LAB-03 integration, instructor checks, technical references, Reveal.js presentation content, sanitized diagrams, student-safe evidence and M08 handoff templates, ldapdomaindump and BloodHound output maps, and cadre-only fallback notes.
 - Established bloodhound-ce-python as the required student BloodHound CE collector, NXC BloodHound collection as instructor demonstration, and SharpHound CE as instructor demonstration with optional student expansion.
@@ -31,6 +37,9 @@ All notable changes to the controlled course repository are recorded here. Pre-r
 - Added a compact eleven-slide Reveal.js package, cadre speaker notes, placeholder register, individual-practical observation checks, fallback-output requirements, and a module-owned LAB-03 interface without rebuilding LAB-03.
 
 ### Changed
+
+- Updated the M08 catalog and CO-09 traceability entries to `0.9.0` in-review, mapped M08-LO-01 through M08-LO-11, and recorded M08 technical rehearsal and LAB-03 alignment dependencies in the improvement backlog.
+- Classified pass-the-password, pass-the-hash, hash dumping/cracking, Kerberoasting, token impersonation, LNK attacks, and controlled Mimikatz workflow as required student-follow content; retained GPP `cPassword` as reference-only awareness and excluded bypass/evasion/obfuscation.
 
 - Classified trust direction/transitivity, `Ntds.dit`, `SYSVOL`, replication detail, domain trees, and expanded delegation as optional or reference material so the required beginner core remains deliverable in 45 minutes.
 - Deferred schema detail, directory-storage internals, DACL/SACL mechanics, named high-impact AD rights, administration, enumeration, credential attacks, attack-path tooling, and domain-compromise workflows to later modules.

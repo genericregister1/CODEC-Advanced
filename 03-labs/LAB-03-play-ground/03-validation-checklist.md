@@ -284,7 +284,58 @@ Suggested sequence:
 - [ ] Snapshot restore preserves domain trust.
 - [ ] DC is not reverted independently in a way that damages AD consistency.
 
-## 14. Acceptance
+
+## 14. M09 Domain Compromise Preflight
+
+> [!danger] Cadre-only M09 controls
+> This section validates the LAB-03 state required for M09 domain-compromise instruction. It does not authorize persistence, pivoting, AD CS compromise, recovery, evasion, or activity outside the assigned lab.
+
+### M08 handoff state
+
+On `hermanos-dc`, verify `ehrmantraut` effective membership:
+
+```powershell
+Get-ADUser ehrmantraut -Properties Enabled,MemberOf
+Get-ADGroupMember "Backup Operators"
+Get-ADGroupMember "Remote Management Users"
+```
+
+- [ ] `ehrmantraut` exists.
+- [ ] `ehrmantraut` is enabled or intentionally available for the M09 block.
+- [ ] `ehrmantraut` is effective on `hermanos-dc` as Backup Operators.
+- [ ] `ehrmantraut` is effective on `hermanos-dc` as Remote Management Users.
+- [ ] The state matches the M08 handoff record.
+- [ ] Cadre-only fallback is available if the handoff is missing.
+
+### Service and timing readiness
+
+- [ ] AD DS, DNS, Kerberos/KDC, SMB, and WinRM behavior required by M09 are healthy.
+- [ ] Student Kali hosts resolve `lospollos.local` and `hermanos-dc.lospollos.local`.
+- [ ] Kerberos time synchronization is within acceptable tolerance.
+- [ ] No stale tickets, dumped hashes, `NTDS.dit`, SYSTEM hives, or ticket cache files exist in student workspaces unless intentionally supplied.
+- [ ] Required Impacket and Kerberos client utilities are staged.
+- [ ] Instructor has populated delivery-time placeholders in a controlled non-exported location.
+
+### M09 workflow readiness
+
+- [ ] DCSync student execution path is verified against LAB-03.
+- [ ] Mimikatz DCSync demonstration path is ready or explicitly skipped.
+- [ ] Prepared diskshadow template is available to students.
+- [ ] Backup-mediated `NTDS.dit` exposure path is verified.
+- [ ] Offline extraction path is verified with matched supporting material.
+- [ ] Golden-ticket Linux path is verified.
+- [ ] Silver-ticket demonstration context uses CIFS/SMB on `hermanos-dc` and retains `<PLACEHOLDER - SPN>` in source files.
+- [ ] Default controlled validation is SMB/CIFS against `hermanos-dc`.
+- [ ] Raw hashes, keys, tickets, and credential dumps are not required in student reports.
+
+### Fallback readiness
+
+- [ ] `02-modules/M09-ad-domain-compromise/assets/demonstrations/m09-fallback-output-map.md` is reviewed by cadre.
+- [ ] Sanitized output categories are available if live execution drifts.
+- [ ] Fallback use will be recorded by the instructor.
+- [ ] Lab repair owner is identified for any fallback-triggering issue.
+
+## 15. Acceptance
 
 - [ ] Isolation passes.
 - [ ] AD DS, DNS, Kerberos, and AD CS pass.

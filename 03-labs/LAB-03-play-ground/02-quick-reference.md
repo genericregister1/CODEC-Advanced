@@ -465,7 +465,99 @@ M08 evidence table:
 | LNK file attack |  |  |  |  |  |  |
 | Mimikatz |  |  |  |  |  |  |
 
-## 14. Common Mistakes
+
+## 14. M09 Domain Compromise Reference
+
+> [!danger] M09 boundary
+> Use these patterns only when the instructor explicitly authorizes the M09 activity. Do not expand placeholders into public-target examples or run outside LAB-03. Do not paste raw hashes, keys, tickets, or complete credential dumps into general notes.
+
+Create M09 artifact folders:
+
+```bash
+mkdir -p ~/labs/play-ground/m09/{dcsync,ntds,backup-operators,tickets,validation,notes,screenshots}
+```
+
+Required M08 handoff state:
+
+```text
+`ehrmantraut` effective on `hermanos-dc` as Backup Operators and Remote Management Users
+```
+
+DCSync placeholder workflow:
+
+```text
+<PLACEHOLDER - impacket secretsdump with justdc and save to files>
+```
+
+Output listing placeholder:
+
+```text
+<PLACEHOLDER - list files created from previous command>
+```
+
+Backup Operators check:
+
+```text
+<PLACEHOLDER - CODE TO CHECK BACKUP OPERATORS OUTBOUND CONTROL>
+```
+
+Backup-mediated `NTDS.dit` workflow placeholders:
+
+```text
+<PLACEHOLDER - SCRIPT FOR DISKSHADOW>
+<PLACEHOLDER - CODE FOR ROBOCOPY>
+<PLACEHOLDER - CODE FOR ROBOCOPY CONTINUED>
+<PLACEHOLDER - DOWNLOAD FILES>
+```
+
+Offline extraction placeholder:
+
+```text
+<PLACEHOLDER - impacket-secretsdump LOCAL>
+```
+
+Golden ticket placeholder workflow:
+
+```text
+<PLACEHOLDER - impacket lookupsid find domain sid>
+<PLACEHOLDER - AES FOR KRBTGT>
+<PLACEHOLDER - impacket-ticketer code>
+<PLACEHOLDER - EXPORT CCACHE FILE>
+<PLACEHOLDER - KLIST>
+<PLACEHOLDER - impacket-psexec with ticket>
+```
+
+Time synchronization note:
+
+```bash
+sudo ntpdate -u hermanos-dc.lospollos.local
+```
+
+Silver ticket context:
+
+```text
+Service context: CIFS/SMB on hermanos-dc
+SPN placeholder: <PLACEHOLDER - SPN>
+```
+
+Default controlled validation:
+
+```text
+Kerberos-authenticated SMB/CIFS validation against hermanos-dc using the approved identity/ticket context.
+```
+
+M09 evidence table:
+
+| Technique | Source context | Target/artifact | Output reference | Interpretation | Stop boundary |
+|---|---|---|---|---|---|
+| DCSync |  |  |  |  |  |
+| Backup-mediated `NTDS.dit` | `ehrmantraut` | `hermanos-dc` |  |  |  |
+| Offline extraction |  |  |  |  |  |
+| Golden ticket |  |  |  |  |  |
+| Silver ticket demo/optional |  | `<PLACEHOLDER - SPN>` |  |  |  |
+| Controlled validation |  | `hermanos-dc` SMB/CIFS |  |  | Stop after proof |
+
+## 15. Common Mistakes
 
 - Using NetBIOS where FQDN is required, or vice versa.
 - Querying AD before DNS works.
@@ -477,7 +569,7 @@ M08 evidence table:
 - Reporting relationships without evidence.
 - Modifying the environment before documenting it.
 
-## 15. Completion
+## 16. Completion
 
 - [ ] Domain and DNS identified.
 - [ ] All hosts scanned.
@@ -491,3 +583,5 @@ M08 evidence table:
 - [ ] BloodHound analyzed.
 - [ ] Evidence organized.
 - [ ] No unintended change left behind.
+
+- [ ] M09 evidence and M10 handoff completed where authorized.

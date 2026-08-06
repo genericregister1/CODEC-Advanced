@@ -1,9 +1,10 @@
+
 id: PRES-M09
 module: M09
 title: AD Domain Compromise
-version: "0.1.0"
-status: draft
-owner: module-owner
+version: "0.9.0"
+status: in-review
+owner: TCOD
 audience:
   - student
 source: slides.md

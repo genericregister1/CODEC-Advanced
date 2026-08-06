@@ -137,8 +137,15 @@ phase: course-wide
 | SMB relay | Forwarding captured SMB authentication to another approved service or host to demonstrate impact where protections permit it. | Internal course definition; Microsoft protocol context |
 | BloodHound | Graph-based analysis approach and tool ecosystem used to identify Active Directory relationships and attack paths. | BloodHound project documentation |
 | Kerberoasting | Requesting service tickets for service accounts and attempting authorized offline recovery of their passwords. | MITRE ATT&CK and Microsoft protocol context |
+
+| Backup Operators | Built-in Windows group whose backup-related rights may permit access to protected files where effective; in M09, the risk is backup-mediated exposure of domain-controller material, not equivalence to Domain Admin. | Microsoft Learn; internal course clarification |
+| DCSync | Technique that abuses Active Directory replication-capable rights to request domain credential material from a domain controller. | MITRE ATT&CK and Microsoft DRSR context |
+| KRBTGT | Active Directory account whose key material protects Kerberos ticket-granting tickets; compromise of this material can support golden-ticket forgery. | Microsoft documentation; Kerberos protocol context |
+| `NTDS.dit` | Active Directory database file on a domain controller; exposure of the database plus required supporting material can expose domain credential material. | Microsoft documentation |
 | Group Policy Preferences `cPassword` | Legacy encrypted password material that may be recoverable from Group Policy Preferences data. | Microsoft documentation |
 | Golden Ticket | A forged Kerberos ticket-granting ticket created using high-value domain cryptographic material. | MITRE ATT&CK and Microsoft protocol context |
+| Silver Ticket | A forged Kerberos service ticket created using key material for the account that owns the target service principal name. | MITRE ATT&CK and Microsoft protocol context |
+| Tier 0 | Course shorthand for Active Directory control-plane assets and rights, including DCs, KRBTGT, replication rights, privileged groups, and backup or service-account paths that can affect domain-wide identity control. | Internal course definition; Microsoft AD security model context |
 | Zerologon | A vulnerability affecting the Netlogon secure channel that may enable domain compromise on designated vulnerable systems. | Microsoft and vendor advisory context |
 | PrintNightmare | A family of Windows Print Spooler vulnerabilities that may enable privilege escalation or remote code execution on designated vulnerable systems. | Microsoft advisory context |
 

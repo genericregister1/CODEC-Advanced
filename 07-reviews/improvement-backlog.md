@@ -32,3 +32,12 @@ tags: []
 | IMP-015 | M08 development | Rehearse every M08 placeholder against the final bare-metal Kali and LAB-03 delivery build; validate pass-the-password, pass-the-hash, Impacket/NXC credential material paths, hash cracking, Kerberoasting, token impersonation, LNK workflow, Mimikatz placeholder output, fallback files, and 270-minute pacing before pilot | backend operators, rangemaster, and chief-instructor | high | open | pre-pilot |
 | IMP-016 | M08/LAB-03 alignment | During the dedicated LAB-03 redevelopment workstream, document M08-specific fallback artifacts, proof-user reset, token-session preparation, LNK share/cleanup state, intentionally weakened Mimikatz baseline, and exact snapshot restoration steps without changing M08 instructional ownership | lab-owner | high | open | 1.0.0 |
 | IMP-017 | M08 first delivery | Validate student comprehension of password-versus-hash-versus-token decisioning, sensitive-output handling, no-evasion boundary, and M09 handoff quality after first full delivery | chief-instructor | medium | open | post-pilot |
+
+## M09 Domain Compromise Follow-Up
+
+| Item | Priority | Owner | Notes |
+|---|---|---|---|
+| CO-10 persistence wording drift | High | TCOD | CO-10 still references persistence and restoration language from the older intent. M09 now implements controlled domain-compromise validation; persistence is moved to later boundary handling. |
+| LAB-03 M09 technical rehearsal | High | Cadre | Rehearse DCSync, backup-mediated `NTDS.dit`, offline extraction, golden-ticket validation, and silver-ticket demonstration using populated non-exported values. |
+| Day 5 M09/M10/M11 boundary validation | Medium | Chief instructor | Confirm that M09 stops at domain-compromise proof, M10 receives additional AD attacks, and M11 owns pivoting/session/cleanup/restoration depth. |
+| M09 student-export inspection | Medium | TCOD | Inspect generated student package to confirm no cadre-only fallback content, raw secrets, or placeholder expansions are exported. |

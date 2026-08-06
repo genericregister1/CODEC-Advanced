@@ -18,6 +18,10 @@ All notable changes to the controlled course repository are recorded here. Pre-r
 
 ### Added
 
+- Fully developed M09 AD Domain Compromise as a `0.9.0` in-review module with eleven objective–condition–standard learning objectives and the authoritative 180-minute allocation.
+- Added M09 student notes, instructor delivery guidance, LAB-03 integration, instructor checks, technical references, evidence worksheet, fallback-output map, diskshadow placeholder template, and compact Reveal.js presentation content.
+- Preserved sanitized placeholders while covering DCSync, `NTDS.dit`, Backup Operators through the M08 `ehrmantraut` handoff, domain hash exposure, golden ticket, silver ticket comparison, controlled validation, evidence handling, and M10 transition.
+
 - Fully developed M08 AD Post-Compromise Attacks as a `0.9.0` in-review module with eleven objective–condition–standard learning objectives and the authoritative 270-minute allocation.
 - Added M08 student notes, instructor delivery guidance, LAB-03 integration, instructor checks, technical references, evidence worksheet, Reveal.js presentation content, and sanitized diagram assets.
 - Preserved and typo-normalized M08 placeholders while covering pass-the-password, pass-the-hash, Windows credential storage and process context, hash dumping/cracking, Kerberoasting, token impersonation, LNK attacks, GPP `cPassword` awareness, controlled Mimikatz workflow, evidence handling, reset, and M09 handoff.
@@ -37,6 +41,9 @@ All notable changes to the controlled course repository are recorded here. Pre-r
 - Added a compact eleven-slide Reveal.js package, cadre speaker notes, placeholder register, individual-practical observation checks, fallback-output requirements, and a module-owned LAB-03 interface without rebuilding LAB-03.
 
 ### Changed
+
+- Updated the M09 catalog and CO-10 traceability entries to `0.9.0` in-review, mapped M09-LO-01 through M09-LO-11, added concise M09 glossary terms, and recorded CO-10 persistence wording drift in the improvement backlog.
+- Added minimal M09-specific LAB-03 quick-reference and validation-checklist support without rebuilding LAB-03.
 
 - Updated the M08 catalog and CO-09 traceability entries to `0.9.0` in-review, mapped M08-LO-01 through M08-LO-11, and recorded M08 technical rehearsal and LAB-03 alignment dependencies in the improvement backlog.
 - Classified pass-the-password, pass-the-hash, hash dumping/cracking, Kerberoasting, token impersonation, LNK attacks, and controlled Mimikatz workflow as required student-follow content; retained GPP `cPassword` as reference-only awareness and excluded bypass/evasion/obfuscation.

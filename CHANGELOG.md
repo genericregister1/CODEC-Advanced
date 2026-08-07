@@ -7,7 +7,7 @@ version: "0.9.0"
 owner: TCOD
 audience: [cadre]
 export: exclude
-last_reviewed: 2026-08-04
+last_reviewed: 2026-08-07
 tags: [changelog, release, governance]
 ---
 # CODEC Advanced Course Changelog
@@ -15,6 +15,19 @@ tags: [changelog, release, governance]
 All notable changes to the controlled course repository are recorded here. Pre-release entries describe the development baseline and do not constitute production approval. Production status is controlled by [[00-course/release-information|Release Information]].
 
 ## 0.9.0 — 2026-08-04 — Pre-release
+
+### Added
+
+- Fully developed M10 Additional AD Attacks as a `0.9.0` in-review module with seven objective–condition–standard learning objectives and the authoritative 120-minute allocation.
+- Added M10 student notes, instructor delivery guidance, LAB-03 integration, instructor checks, technical references, evidence templates, fallback-output map, optional patch-state triage card, and a compact Reveal.js presentation package.
+- Preserved the supplied sanitized placeholders while covering AD CS ESC1 as a controlled identity-trust case study, `m10.certuser`, `CODEC-M10-Cert-Enrollers`, `CODEC-M10-UserAuth`, approved `g.fring` validation, optional `j.pinkman` comparison, sensitive certificate-material handling, patch-state awareness, and the M11 handoff.
+- Added explicit LAB-03 validation checks for the M10 requester, enrollment group, and certificate template.
+
+### Changed
+
+- Revised CO-11 to match the current M10 design: AD CS ESC1 controlled validation plus briefing-level patch-state and hardening awareness rather than mandatory PrintNightmare/Zerologon execution.
+- Updated the M10 catalog, traceability, POI wording, module-sequence control note, and glossary terms for AD CS, ESC1, certificate authentication material, and patch-state exposure.
+- Classified the patch-state triage card as optional enrichment because M10 is not a defender-course module, while retaining patch-state awareness as required core.
 
 ### Added
 

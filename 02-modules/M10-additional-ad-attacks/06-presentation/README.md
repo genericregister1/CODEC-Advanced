@@ -2,18 +2,19 @@
 id: PRES-M10-README
 title: M10 Presentation
 type: presentation-readme
-status: draft
-version: "0.1.0"
-owner: course-owner
+status: in-review
+version: "0.9.0"
+owner: TCOD
 audience: [cadre]
 export: exclude
-last_reviewed: 2026-07-29
-tags: []
+last_reviewed: 2026-08-07
+tags: [presentation, revealjs, active-directory, ad-cs, esc1]
 module: M10
 ---
-# Presentation
 
-`slides.md` is the authoritative student-safe reveal.js source. `speaker-notes.md` is cadre-only.
+# M10 Presentation
+
+`slides.md` is the authoritative student-safe Reveal.js source. `speaker-notes.md` is cadre-only.
 
 ## Preview Locally
 
@@ -31,3 +32,7 @@ python build_presentations.py --module M10 --profile app-import
 ```
 
 The ZIP is written under `dist/presentations/app-import`.
+
+## Boundary
+
+The presentation intentionally uses concept language and preserved placeholders. Do not add resolved ESC1 commands, public exploit syntax, raw certificate material, or Part 2 PoC content to slides.

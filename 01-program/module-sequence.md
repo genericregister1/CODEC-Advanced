@@ -131,7 +131,7 @@ The following content questions are intentionally deferred to the relevant modul
 1. determine whether the Samba 2.2 / `trans2open` / Kioptrix exploit execution belongs in M03 or M04 after M03 performs vulnerability research;
 2. introduce SMB enumeration in M03 and define the distinct domain-context revisit required in M07;
 3. classify PlumHound and PingCastle as mandatory, enrichment, demonstration-only, or excluded in M07;
-4. define an approved current-vulnerability selection model for M10 instead of a static “recent CVE” list;
+4. preserve the approved current-vulnerability selection model in M10 and avoid treating any static “recent CVE” list as authoritative;
 5. constrain M11 “maintaining access” to authorized session continuity, reversible activity, cleanup, and restoration rather than unrestricted persistence; and
 6. constrain M02 “evading detection” to controlled transfer-method awareness and authorized lab behavior rather than production-control evasion.
 

@@ -141,15 +141,15 @@ Generative AI, autonomous offensive agents, AI-driven exploitation, unreviewed a
 
 **Expected proficiency:** Referenced performance under explicit instructor and lab controls.
 
-## CO-11 — Vulnerability-Based Active Directory and Windows Attacks
+## CO-11 — Additional Active Directory and Windows Attack Paths
 
-**Objective:** Examine, execute, and validate selected vulnerability-based attacks affecting Active Directory and supporting Windows services.
+**Objective:** Analyze, validate, and document selected additional Active Directory and Windows attack paths involving certificate-based identity trust and vulnerability-driven patch-state exposure.
 
-**Condition:** Given an approved Active Directory lab environment containing designated vulnerable systems, defined target scope, supporting vulnerability information and references, assigned access, and approved assessment tools.
+**Condition:** Given an approved Active Directory lab environment with designated AD CS training objects, defined target scope, supporting vulnerability and hardening references, assigned access, approved assessment tools, and instructor-directed placeholders.
 
-**Standard:** Explain the conditions, affected components, and potential impact associated with selected vulnerabilities; perform controlled demonstrations of applicable attacks, including examples such as PrintNightmare and Zerologon; validate the resulting compromise, privilege, or domain-security impact; and distinguish vulnerability-based exploitation from attacks that primarily rely on credential exposure, configuration weaknesses, or Active Directory relationship abuse. Remain within authorized scope, explain material decisions and limitations, and capture sufficient evidence of the activity and results.
+**Standard:** Explain the conditions, affected components, and potential impact associated with AD CS ESC1-style certificate-template misconfiguration and selected AD-relevant vulnerability examples. Perform the controlled AD CS ESC1 validation workflow only against the approved lab identity and demonstrate the smallest approved identity-impact proof without requesting arbitrary certificates, modifying CA/template state, performing relay, establishing persistence, pivoting, or expanding into broad post-exploitation. Interpret patch-state and hardening examples by identifying affected component, exposure, prerequisite, impact, patch or mitigation state, safe evidence, and course boundary without executing public proof-of-concept exploit code. Distinguish certificate issuance and vulnerability-driven exposure from credential exposure, configuration abuse, relationship abuse, and Kerberos ticket forgery. Remain within authorized scope, explain material decisions and limitations, protect reusable authentication material, and capture sufficient evidence of the activity and results.
 
-**Expected proficiency:** Guided and referenced performance depending on risk and lab stability.
+**Expected proficiency:** Guided and referenced performance depending on risk, lab stability, and delivery-time vulnerability status.
 
 ## CO-12 — Pivoting, Cleanup, and Restoration
 

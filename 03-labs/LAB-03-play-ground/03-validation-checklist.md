@@ -106,6 +106,37 @@ certutil -getreg CA\CommonName
 - [ ] Intended long validity period remains configured.
 - [ ] CA is not exposed outside the isolated lab.
 
+### M10 AD CS ESC1 Course-Control Objects
+
+> [!warning]
+> These objects are intentionally present for M10 but must not be introduced to students before the M10 block.
+
+```powershell
+Get-ADUser m10.certuser -Properties Enabled,MemberOf,Description
+Get-ADGroup "CODEC-M10-Cert-Enrollers"
+Get-ADGroupMember "CODEC-M10-Cert-Enrollers"
+certutil -template CODEC-M10-UserAuth
+certutil -catemplates
+```
+
+- [ ] `m10.certuser` exists.
+- [ ] `m10.certuser` is enabled.
+- [ ] `m10.certuser` is not a privileged scenario account.
+- [ ] `CODEC-M10-Cert-Enrollers` exists.
+- [ ] `m10.certuser` is a member of `CODEC-M10-Cert-Enrollers`.
+- [ ] `CODEC-M10-UserAuth` exists.
+- [ ] `CODEC-M10-UserAuth` is published to the lab CA.
+- [ ] `CODEC-M10-UserAuth` is authentication-capable for the controlled M10 workflow.
+- [ ] `CODEC-M10-UserAuth` allows requester-supplied identity information for the controlled M10 workflow.
+- [ ] `CODEC-M10-Cert-Enrollers` has the intended enrollment path for `CODEC-M10-UserAuth`.
+- [ ] Manager approval is not required for the intended M10 lab workflow.
+- [ ] Authorized signatures are not required for the intended M10 lab workflow.
+- [ ] Broad unintended enrollment rights are not present beyond the controlled M10 design.
+- [ ] The M10 template has not been modified by students or previous modules.
+- [ ] The approved M10 primary validation identity remains `g.fring`.
+- [ ] The optional instructor-directed comparison identity remains `j.pinkman`.
+- [ ] No issued certificate material from a previous cohort remains available to students.
+
 ## 5. Users, Groups, and Intended Weaknesses
 
 ```powershell

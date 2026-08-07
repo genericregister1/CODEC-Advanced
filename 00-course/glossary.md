@@ -7,7 +7,7 @@ version: "0.9.0"
 owner: TCOD
 audience: [cadre, student]
 export: include
-last_reviewed: 2026-08-04
+last_reviewed: 2026-08-07
 tags: [glossary, terminology, definitions]
 phase: course-wide
 ---
@@ -137,6 +137,10 @@ phase: course-wide
 | SMB relay | Forwarding captured SMB authentication to another approved service or host to demonstrate impact where protections permit it. | Internal course definition; Microsoft protocol context |
 | BloodHound | Graph-based analysis approach and tool ecosystem used to identify Active Directory relationships and attack paths. | BloodHound project documentation |
 | Kerberoasting | Requesting service tickets for service accounts and attempting authorized offline recovery of their passwords. | MITRE ATT&CK and Microsoft protocol context |
+| Active Directory Certificate Services (AD CS) | Microsoft certificate-services role used in this course as part of the Active Directory identity-control model when issued certificates can support authentication. | Microsoft Learn; internal course clarification |
+| Certificate authentication material | A certificate, private key, PFX file, ticket, token, or related artifact that can support authentication and must be handled as sensitive course material. | Internal course definition |
+| ESC1 | Course shorthand for a controlled AD CS certificate-template escalation pattern where the template is authentication-capable, permits requester-supplied identity information, and is enrollable by the wrong requester. | AD CS research taxonomy; internal course clarification |
+| Patch-state exposure | A vulnerability-driven condition whose applicability depends on affected component, version, role, service exposure, prerequisite access, update state, mitigation, or hardening state. | Internal course definition |
 
 | Backup Operators | Built-in Windows group whose backup-related rights may permit access to protected files where effective; in M09, the risk is backup-mediated exposure of domain-controller material, not equivalence to Domain Admin. | Microsoft Learn; internal course clarification |
 | DCSync | Technique that abuses Active Directory replication-capable rights to request domain credential material from a domain controller. | MITRE ATT&CK and Microsoft DRSR context |

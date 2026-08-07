@@ -79,7 +79,7 @@ No VM, network, account, DNS service, DC, snapshot, reset, target, source-system
 
 There is no student evidence artifact.
 
-M05 readiness is observed through [[04-instructor-checks|four oral or immediate-feedback checks]]. Record only material remediation or delivery issues through the normal course observation and improvement processes.
+M05 readiness is observed through [[02-modules/M05-active-directory-overview/04-instructor-checks|four oral or immediate-feedback checks]]. Record only material remediation or delivery issues through the normal course observation and improvement processes.
 
 ## Fallback Activity
 

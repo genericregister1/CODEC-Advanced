@@ -90,6 +90,6 @@ Record planning duration only. The POI owns actual scheduling.
 
 ## Student Navigation
 
-- [[02-student-notes|Student notes]]
+- [[02-modules/M12-ad-full-mission-profile/02-student-notes|Student notes]]
 - Use the presentation package supplied for the cohort.
 - Follow the lab quick reference assigned by the instructor.

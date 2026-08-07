@@ -305,4 +305,4 @@ All major techniques remain included. If schedule pressure occurs, compress defe
 
 A student is complete when required workflows are completed or supported fallback is recorded, evidence path is organized, sensitive material is handled according to course policy, the student can explain each result at method-family level, reset or cleanup status is known, and the M09 handoff note is complete.
 
-Use [[04-instructor-checks|M08 Instructor Checks]] for immediate-feedback questions and practical observation.
+Use [[02-modules/M08-ad-post-compromise-attacks/04-instructor-checks|M08 Instructor Checks]] for immediate-feedback questions and practical observation.

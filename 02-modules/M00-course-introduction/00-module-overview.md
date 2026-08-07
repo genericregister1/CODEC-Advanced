@@ -166,7 +166,7 @@ Before M00 can become `validated`:
 
 ## Student Navigation
 
-- [[02-student-notes|M00 Student Notes]]
+- [[02-modules/M00-course-introduction/02-student-notes|M00 Student Notes]]
 - [[assets/exercise-files/m00-workstation-readiness-record|Workstation Readiness Record]]
 - [[assets/exercise-files/m00-evidence-practice-record|Evidence Practice Record]]
 - [[../../00-course/course-policies|Course Policies]]

@@ -44,9 +44,9 @@ Record planning duration only. The POI owns actual scheduling.
 
 ## Module Navigation
 
-- [[01-instructor-guide|Instructor guide]]
-- [[02-student-notes|Student notes]]
-- [[03-lab-integration|Lab integration]]
-- [[04-instructor-checks|Instructor checks]]
-- [[05-references|References]]
-- [[06-presentation/README|Presentation]]
+- [[02-modules/M02-file-transfers/01-instructor-guide|Instructor guide]]
+- [[02-modules/M02-file-transfers/02-student-notes|Student notes]]
+- [[02-modules/M02-file-transfers/03-lab-integration|Lab integration]]
+- [[02-modules/M02-file-transfers/04-instructor-checks|Instructor checks]]
+- [[02-modules/M02-file-transfers/05-references|References]]
+- [[02-modules/M02-file-transfers/06-presentation/README|Presentation]]

@@ -1120,7 +1120,7 @@ Confirm M01, M02, and M03 minimum readiness.
 
 # Instructor Questions and Expected Answers
 
-Use [[04-instructor-checks|M00 Instructor Checks]] for the complete register. Prioritize:
+Use [[02-modules/M00-course-introduction/04-instructor-checks|M00 Instructor Checks]] for the complete register. Prioritize:
 
 - M00-KC-04–08 before technical activity;
 - M00-KC-15–20 during Linux;

@@ -45,7 +45,7 @@ The separate 15-minute AD-foundation check after M05 is controlled by the POI. D
 
 Before delivery:
 
-1. Review [[00-module-overview#Module Learning Objectives|the four learning objectives]].
+1. Review [[02-modules/M05-active-directory-overview/00-module-overview#Module Learning Objectives|the four learning objectives]].
 2. Review the student notes and all presentation speaker notes.
 3. Rehearse the ten-slide core flow within 42 minutes, preserving three minutes for readiness checks.
 4. Confirm that the five local SVG diagrams render in Obsidian and the Reveal.js build.
@@ -333,7 +333,7 @@ Ask one student to narrate the sequence without protocol detail.
 
 ### 42–45 minutes — Recap and readiness
 
-Use [[04-instructor-checks|M05-KC-01 through M05-KC-04]].
+Use [[02-modules/M05-active-directory-overview/04-instructor-checks|M05-KC-01 through M05-KC-04]].
 
 Do not ask for exact definitions. Accept technically accurate plain-language explanations. Prompt students who understand the relationship but cannot recall an acronym. Record or address any misconception that would block M06.
 

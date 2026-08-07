@@ -183,7 +183,7 @@ These observations provide formative readiness information and do not create a s
 
 ## Student Navigation
 
-- [[02-student-notes|M03 student notes]]
+- [[02-modules/M03-scanning-and-enumeration/02-student-notes|M03 student notes]]
 - [[../../03-labs/LAB-02-scanning-enumeration-exploitation/02-quick-reference|LAB-02 quick reference]]
 - Use the instructor-provided presentation package and exercise files.
 - Preserve the final M03 evidence package for M04.

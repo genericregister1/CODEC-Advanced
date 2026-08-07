@@ -50,7 +50,7 @@ module: M01
 
 ## Questions to Ask
 
-Use [[04-instructor-checks]].
+Use [[02-modules/M01-information-gathering/04-instructor-checks]].
 
 ## Safety and Authorization
 

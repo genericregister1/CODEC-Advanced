@@ -50,7 +50,7 @@ module: M12
 
 ## Questions to Ask
 
-Use [[04-instructor-checks]].
+Use [[02-modules/M12-ad-full-mission-profile/04-instructor-checks]].
 
 ## Safety and Authorization
 

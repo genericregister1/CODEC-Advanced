@@ -162,7 +162,7 @@ An unresolved readiness gap blocks unsupervised file-transfer activity in later 
 
 ## Student Navigation
 
-- [[02-student-notes|Student notes]]
+- [[02-modules/M02-file-transfers/02-student-notes|Student notes]]
 - [[../../03-labs/LAB-01-file-transfers/02-quick-reference|LAB-01 quick reference]]
 - [[../../04-assessments/reporting/lightweight-evidence-report|Lightweight evidence report]]
 - Use the M02 presentation package supplied for the cohort.

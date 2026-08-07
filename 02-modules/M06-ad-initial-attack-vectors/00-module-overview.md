@@ -198,7 +198,7 @@ A student is ready for M07 when the instructor observes that the student can:
 
 ## Student Navigation
 
-- [[02-student-notes|Student notes]]
+- [[02-modules/M06-ad-initial-attack-vectors/02-student-notes|Student notes]]
 - Use the presentation package supplied for the cohort.
 - Follow instructor direction for all LAB-03 activity.
 - Use the repository-approved lightweight evidence model and local per-student evidence directory.

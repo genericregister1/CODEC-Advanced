@@ -171,7 +171,7 @@ A student is ready to proceed when they can, in their own words:
 
 ## Student Navigation
 
-- [[02-student-notes|M05 student notes]]
+- [[02-modules/M05-active-directory-overview/02-student-notes|M05 student notes]]
 - Use the M05 presentation package supplied for the cohort.
 - No M05 lab, command sequence, or submitted evidence is required.
 - Later modules will provide the operational Active Directory workflows.

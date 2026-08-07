@@ -109,10 +109,10 @@ Complete this preparation before students enter the practical block.
 
 ### Repository and delivery package
 
-- [ ] Review [[00-module-overview|M03 Overview]].
-- [ ] Review [[02-student-notes|M03 Student Notes]].
-- [ ] Review [[03-lab-integration|M03 Lab Integration]].
-- [ ] Review [[04-instructor-checks|M03 Instructor Checks]].
+- [ ] Review [[02-modules/M03-scanning-and-enumeration/00-module-overview|M03 Overview]].
+- [ ] Review [[02-modules/M03-scanning-and-enumeration/02-student-notes|M03 Student Notes]].
+- [ ] Review [[02-modules/M03-scanning-and-enumeration/03-lab-integration|M03 Lab Integration]].
+- [ ] Review [[02-modules/M03-scanning-and-enumeration/04-instructor-checks|M03 Instructor Checks]].
 - [ ] Build or preview the Reveal.js presentation.
 - [ ] Confirm that student exports exclude cadre-only expected outputs and troubleshooting answers.
 
@@ -741,7 +741,7 @@ Reject a handoff that merely lists product names or candidate titles without raw
 
 ### 18. Readiness and close — 131–135 minutes
 
-Use [[04-instructor-checks|M03 Instructor Checks]].
+Use [[02-modules/M03-scanning-and-enumeration/04-instructor-checks|M03 Instructor Checks]].
 
 Record one state per objective:
 

@@ -21,7 +21,7 @@ module: M10
 
 Before delivery, the instructor must:
 
-- read [[00-module-overview|M10 Module Overview]], [[02-student-notes|M10 Student Notes]], [[03-lab-integration|M10 Lab Integration]], [[04-instructor-checks|M10 Instructor Checks]], and [[05-references|M10 References]];
+- read [[02-modules/M10-additional-ad-attacks/00-module-overview|M10 Module Overview]], [[02-modules/M10-additional-ad-attacks/02-student-notes|M10 Student Notes]], [[02-modules/M10-additional-ad-attacks/03-lab-integration|M10 Lab Integration]], [[02-modules/M10-additional-ad-attacks/04-instructor-checks|M10 Instructor Checks]], and [[02-modules/M10-additional-ad-attacks/05-references|M10 References]];
 - validate LAB-03 using [[../../03-labs/LAB-03-play-ground/03-validation-checklist|LAB-03 Validation Checklist]];
 - confirm that AD CS is installed, running, isolated, and unchanged from the approved lab baseline;
 - confirm that the M10 course-control objects exist and are not accidentally introduced before M10;
@@ -251,7 +251,7 @@ Evidence:
 What observation supports the conclusion without running an uncontrolled exploit?
 ```
 
-Current examples may include the cases in [[05-references|M10 References]], but validate dates, vendor status, affected versions, and mitigations before delivery.
+Current examples may include the cases in [[02-modules/M10-additional-ad-attacks/05-references|M10 References]], but validate dates, vendor status, affected versions, and mitigations before delivery.
 
 Optional activity:
 
@@ -328,7 +328,7 @@ Confirm students can state that M11 owns pivoting, tunneling, persistence bounda
 
 ## Questions to Ask
 
-Use [[04-instructor-checks|M10 Instructor Checks]]. Priority questions:
+Use [[02-modules/M10-additional-ad-attacks/04-instructor-checks|M10 Instructor Checks]]. Priority questions:
 
 1. What makes a certificate identity material in this module?
 2. What three properties make ESC1 meaningful here?
@@ -355,7 +355,7 @@ Restate the boundary immediately before the practical:
 
 ## Lab Launch and Debrief
 
-Use [[03-lab-integration|M10 Lab Integration]] for environment requirements. The authoritative lab reference is [[../../03-labs/LAB-03-play-ground/02-quick-reference|LAB-03 Quick Reference]] for students and [[../../03-labs/LAB-03-play-ground/03-validation-checklist|LAB-03 Validation Checklist]] for cadre.
+Use [[02-modules/M10-additional-ad-attacks/03-lab-integration|M10 Lab Integration]] for environment requirements. The authoritative lab reference is [[../../03-labs/LAB-03-play-ground/02-quick-reference|LAB-03 Quick Reference]] for students and [[../../03-labs/LAB-03-play-ground/03-validation-checklist|LAB-03 Validation Checklist]] for cadre.
 
 Debrief prompts:
 

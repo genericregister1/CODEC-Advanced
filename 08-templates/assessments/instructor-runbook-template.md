@@ -37,7 +37,7 @@
 
 ## Questions to Ask
 
-Use [[04-instructor-checks]].
+Use [[02-modules/M02-file-transfers/04-instructor-checks]].
 
 ## Safety and Authorization
 

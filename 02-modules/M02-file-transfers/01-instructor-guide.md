@@ -41,7 +41,7 @@ M02 is a fundamentals module, not a transfer-technique catalogue. The required o
 
 ### Repository and presentation
 
-- [ ] Review [[00-module-overview|M02 overview]], [[02-student-notes|student notes]], [[03-lab-integration|lab integration]], and [[04-instructor-checks|instructor checks]].
+- [ ] Review [[02-modules/M02-file-transfers/00-module-overview|M02 overview]], [[02-modules/M02-file-transfers/02-student-notes|student notes]], [[02-modules/M02-file-transfers/03-lab-integration|lab integration]], and [[02-modules/M02-file-transfers/04-instructor-checks|instructor checks]].
 - [ ] Validate the presentation with `python 09-tools/presentations/validate_presentations.py`.
 - [ ] Build or preview the student and cadre presentation profiles.
 - [ ] Confirm the student export contains M02 student-safe files and LAB-01 quick reference but excludes this guide, instructor checks, speaker notes, and troubleshooting scenarios.
@@ -501,7 +501,7 @@ Stop immediately when:
 
 ## Optional Expansion Governance
 
-Optional workflows are documented in [[02-student-notes#Optional Expansion Workflows|student notes]]. Select only after core readiness.
+Optional workflows are documented in [[02-modules/M02-file-transfers/02-student-notes#Optional Expansion Workflows|student notes]]. Select only after core readiness.
 
 | Expansion | Additional time | Required backend | Use when | Do not use when |
 |---|---:|---|---|---|

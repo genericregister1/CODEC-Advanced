@@ -70,6 +70,6 @@ Record planning duration only. The POI owns actual scheduling.
 
 ## Student Navigation
 
-- [[02-student-notes|Student notes]]
+- [[02-modules/M13-web-application-enumeration/02-student-notes|Student notes]]
 - Use the presentation package supplied for the cohort.
 - Follow the lab quick reference assigned by the instructor.

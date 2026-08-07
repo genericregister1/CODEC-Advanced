@@ -50,7 +50,7 @@ module: M13
 
 ## Questions to Ask
 
-Use [[04-instructor-checks]].
+Use [[02-modules/M13-web-application-enumeration/04-instructor-checks]].
 
 ## Safety and Authorization
 

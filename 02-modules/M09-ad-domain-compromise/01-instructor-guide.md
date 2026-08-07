@@ -417,7 +417,7 @@ M10 transition framing:
 
 - M09 proved domain-compromise impact.
 - M10 introduces additional AD attack paths that are not part of the main domain-compromise chain.
-- M11 owns pivoting, session continuity, cleanup, restoration, and post-exploitation operating depth.
+- M11 owns controlled pivoting, persistence awareness, cleanup, restoration, and final-state control.
 
 ## Method Classification
 

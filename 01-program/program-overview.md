@@ -7,7 +7,7 @@ version: "0.9.0"
 owner: TCOD
 audience: [cadre, student]
 export: include
-last_reviewed: 2026-07-31
+last_reviewed: 2026-08-07
 tags: [program, delivery, student-navigation]
 phase: course-wide
 ---
@@ -42,7 +42,7 @@ The reference progression is:
 2. **Day 2 — M01, M02, M03:** information gathering, file transfers, then scanning and enumeration.
 3. **Day 3 — M04, M05, M06:** exploitation basics, Active Directory overview, then AD initial attack vectors.
 4. **Day 4 — M07, M08:** AD post-compromise enumeration followed by AD post-compromise attacks.
-5. **Day 5 — M09, M10, M11:** AD domain compromise, additional AD attacks, and post exploitation.
+5. **Day 5 — M09, M10, M11:** AD domain compromise, additional AD attacks, controlled pivoting, persistence awareness, cleanup, and LAB-03 final state.
 6. **Day 6:** planned stand-down, available only for chief-instructor-approved recovery activation.
 7. **Day 7 — M12:** individual final practical, followed by a short Phase 2 scenario introduction.
 

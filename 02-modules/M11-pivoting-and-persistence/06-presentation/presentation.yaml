@@ -1,9 +1,9 @@
 id: PRES-M11
 module: M11
-title: Post Exploitation
-version: "0.1.0"
-status: draft
-owner: module-owner
+title: Pivoting and Persistence
+version: "0.9.0"
+status: in-review
+owner: TCOD
 audience:
   - student
 source: slides.md

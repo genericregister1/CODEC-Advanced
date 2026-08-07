@@ -8,8 +8,8 @@ owner: course-owner
 audience:
 - cadre
 export: exclude
-last_reviewed: '2026-07-31'
-tags: []
+last_reviewed: '2026-08-07'
+tags: [active-directory, lab-03, pivoting, persistence-awareness]
 lab: LAB-03
 modules:
 - M06
@@ -23,7 +23,7 @@ modules:
 
 > **Purpose:** Isolated Active Directory lab for authorized security testing and training. Introduction to AD penetration testing.
 >
-> **Network isolation:** Run all three VMs on a VirtualBox **Internal Network** with no Internet access. Do not reuse these credentials outside the lab.
+> **Network isolation:** Run the LAB-03 AD systems on the approved isolated VirtualBox network with no Internet access. M11 adds a separate internal-only pivot segment between `hermanos-dc` and the Debian validation target. Do not reuse these credentials outside the lab.
 
 ---
 
@@ -57,6 +57,30 @@ modules:
 | `hermanos-dc` | Windows Server 2022 | Domain Controller, DNS, AD CS, file server | `10.10.10.10/24` | `10.10.10.10` | None |
 | `heisenberg` | Windows 10 Enterprise LTSC | Domain workstation | `10.10.10.20/24` | `10.10.10.10` | None |
 | `capncook` | Windows 10 Enterprise LTSC | Domain workstation | `10.10.10.30/24` | `10.10.10.10` | None |
+| `m11-pivot-target` | Debian | M11 internal-only pivot validation target | `172.16.0.1/24` | N/A | None |
+
+### M11 Internal-Only Pivot Segment
+
+M11 requires an additional internal-only segment used only for controlled pivoting instruction:
+
+| Item | Value |
+|---|---|
+| Segment purpose | M11 pivoting and reachability validation only |
+| `hermanos-dc` M11-side address | `172.16.0.13/24` |
+| Debian M11 target address | `172.16.0.1/24` |
+| Approved validation URL | `http://172.16.0.1/health.txt` |
+| Expected validation response | `CODEC-M11-PIVOT-TARGET:OK` |
+| Required target package | `codec-m11-pivot-web-full-setup-v1.1.zip` or later |
+
+Expected M11 starting condition:
+
+```text
+Kali can reach hermanos-dc.
+hermanos-dc can reach the Debian target.
+Kali cannot directly reach the Debian target.
+```
+
+The Debian web target must be the fixed threaded version. The v1.1 package uses HTTP/1.0 / connection-close behavior and avoids port 80 conflicts such as Apache.
 
 
 ---
@@ -715,6 +739,85 @@ Function Discovery Resource Publication
 
 ---
 
+# Part X-A — M11 Internal-Only Pivot Target
+
+## 23A. Configure the `hermanos-dc` M11 Interface
+
+Add a second isolated adapter to `hermanos-dc` for the M11 internal-only segment. This segment must not provide Internet or external routing.
+
+Configure the M11-side IPv4 address on `hermanos-dc`:
+
+```text
+IPv4 address: 172.16.0.13
+Subnet mask:  255.255.255.0
+Default gateway: blank
+DNS: blank or unchanged LAB-03 DNS as required by Windows interface behavior
+```
+
+Do not route `10.10.10.0/24` through this interface. The LAB-03 control network remains the path between Kali and `hermanos-dc`.
+
+## 23B. Deploy the Debian M11 Pivot Target
+
+Deploy the Debian M11 target on the same internal-only segment as the `hermanos-dc` M11 interface. Configure:
+
+```text
+Hostname: m11-pivot-target
+IPv4 address: 172.16.0.1
+Subnet mask:  255.255.255.0
+Default gateway: blank
+```
+
+Install the approved web target package:
+
+```text
+codec-m11-pivot-web-full-setup-v1.1.zip or later
+```
+
+The target must return:
+
+```text
+CODEC-M11-PIVOT-TARGET:OK
+```
+
+from:
+
+```text
+http://172.16.0.1/health.txt
+```
+
+Do not use the older single-threaded web package. The fixed package uses threaded HTTP handling, HTTP/1.0 / connection-close behavior, and avoids port 80 conflicts such as Apache.
+
+## 23C. Validate M11 Starting State
+
+From `hermanos-dc`:
+
+```powershell
+Test-NetConnection 172.16.0.1 -Port 80
+curl.exe -v http://172.16.0.1/health.txt
+```
+
+Expected result:
+
+```text
+CODEC-M11-PIVOT-TARGET:OK
+```
+
+From Kali before any pivot is established:
+
+```bash
+curl -m 5 -v http://172.16.0.1/health.txt
+```
+
+Expected result:
+
+```text
+Kali does not return the health page before the pivot.
+```
+
+If Kali can directly reach `172.16.0.1`, the M11 topology is incorrect and must be fixed before delivery.
+
+---
+
 # Part X — Final State
 
 ## 24. User-to-Machine Access Matrix
@@ -859,7 +962,8 @@ Create VirtualBox snapshots at these milestones:
 4. Domain users, groups, share, and SPN configured.
 5. Workstations joined to the domain.
 6. Vulnerable policies and credentials fully configured.
-7. Final validated lab state.
+7. M11 internal-only pivot target deployed and validated.
+8. Final validated lab state.
 
 Suggested final snapshot name:
 

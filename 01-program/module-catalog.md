@@ -21,7 +21,7 @@ This catalog records the approved program architecture, reference-day placement,
 Reference durations exclude prior-day recap, cross-module transitions, immediate-feedback checks, daily closeout, flexible breaks, remediation, and cohort-specific adaptations.
 
 > [!warning] Module-development status
-> The program mapping is approved for the 0.9.0 review baseline. M00, M02, M03, M04, M05, M06, M07, M08, and M09 have 0.9.0 in-review implementations; most remaining module content is still at the 0.1.0 draft scaffold stage. Final objectives and detailed content remain controlled by each module workstream.
+> The program mapping is approved for the 0.9.0 review baseline. M00, M02, M03, M04, M05, M06, M07, M08, M09, M10, and M11 have 0.9.0 in-review implementations; M01 and most remaining Phase 1/Phase 2 module content are still at the 0.1.0 draft scaffold stage. Final objectives and detailed content remain controlled by each module workstream.
 
 ## Module Catalog
 
@@ -38,7 +38,7 @@ Reference durations exclude prior-day recap, cross-module transitions, immediate
 | M08 | [[02-modules/M08-ad-post-compromise-attacks/00-module-overview\|AD Post-Compromise Attacks]]                                 | Day 4               | Phase 1                     | CO-09      |             4.5 h | Yes      | LAB-03                                                                                  | in-review     | `0.9.0`        |
 | M09 | [[02-modules/M09-ad-domain-compromise/00-module-overview\|AD Domain Compromise]]                                             | Day 5               | Phase 1                     | CO-10      |               3 h | Yes      | LAB-03                                                                                  | in-review     | `0.9.0`        |
 | M10 | [[02-modules/M10-additional-ad-attacks/00-module-overview\|Additional AD Attacks]]                                           | Day 5               | Phase 1                     | CO-11      |               2 h | Yes      | LAB-03                                                                                  | in-review     | `0.9.0`        |
-| M11 | [[02-modules/M11-post-exploitation/00-module-overview\|Post Exploitation]]                                                   | Day 5               | Phase 1                     | CO-12      |               2 h | Yes      | LAB-03                                                                                  | draft         | `0.1.0`        |
+| M11 | [[02-modules/M11-pivoting-and-persistence/00-module-overview\|Pivoting and Persistence]]                                           | Day 5               | Phase 1                     | CO-12      |               2 h | Yes      | LAB-03                                                                                  | in-review     | `0.9.0`        |
 | M12 | [[02-modules/M12-ad-full-mission-profile/00-module-overview\|AD Full Mission Profile]]                                       | Day 7               | Phase 1 final practical     | CO-13      |       8 h maximum | Yes      | LAB-04                                                                                  | draft         | `0.1.0`        |
 | M13 | [[02-modules/M13-web-application-enumeration/00-module-overview\|Web Application Enumeration]]                               | Day 9               | Phase 2 instructional pause | CO-14      |               4 h | Yes      | `TBD` web lab/application environment                                                   | draft         | `0.1.0`        |
 | M14 | [[02-modules/M14-find-and-exploit-common-web-vulnerabilities/00-module-overview\|Find & Exploit Common Web Vulnerabilities]] | Day 9               | Phase 2 instructional pause | CO-15      |               4 h | Yes      | `TBD` web lab/application environment                                                   | draft         | `0.1.0`        |
@@ -51,7 +51,7 @@ The M00–M11 reference allocations total **37.25 net module hours** across Days
 |---|---|---|
 | [[03-labs/LAB-01-file-transfers/02-quick-reference|LAB-01 — File Transfers]] | M02 | Controlled file-transfer practice |
 | [[03-labs/LAB-02-scanning-enumeration-exploitation/02-quick-reference|LAB-02 — Scanning, Enumeration & Exploitation]] | M03, M04 | Network discovery, enumeration, vulnerability validation, and introductory exploitation |
-| [[03-labs/LAB-03-play-ground/02-quick-reference|LAB-03 — Play Ground]] | M06, M07, M08, M09, M10, M11 | Active Directory initial access through post-exploitation, including the required M10 core |
+| [[03-labs/LAB-03-play-ground/02-quick-reference|LAB-03 — Play Ground]] | M06, M07, M08, M09, M10, M11 | Active Directory initial access through controlled pivoting, persistence awareness, cleanup, and LAB-03 final state |
 | [[03-labs/LAB-04-proving-grounds/02-quick-reference|LAB-04 — Proving Grounds]] | M12 | Dedicated individual full mission profile and reset state |
 | M13/M14 technical environment | `TBD` | Dedicated or shared vulnerable web application capability required before `1.0.0` |
 
@@ -62,13 +62,18 @@ M05 has no dedicated lab relationship. Its classroom diagrams and oral checks es
 - Day 2 follows the protected order M01 → M02 → M03.
 - Day 3 follows M04 → M05 → M06; M05 is limited to a concise 45-minute AD foundation block.
 - Day 4 follows M07 → M08 and includes a controlled spillover path into the opening of Day 5 when required.
-- Day 5 follows M09 → M10 → M11. M10 enrichment is reduced before any mandatory core content.
+- Day 5 follows M09 → M10 → M11. M10 enrichment is reduced before any mandatory core content; M11 preserves Ligolo-ng as the required practical and compresses proxychains, portproxy, and persistence into instructor quick demonstrations when required.
 - M12 is fixed at eight hours maximum in the reference schedule.
 - Day 9 protects four hours for M13 and four hours for M14.
 
 ## M10 Baseline Control
 
 M10 is required and owns the primary implementation of CO-11. Its two-hour reference allocation contains the mandatory minimum core: AD CS ESC1 controlled validation, evidence and stop-condition enforcement, patch-state awareness, and the M11 handoff. Additional vulnerability examples, the `j.pinkman` comparison, or patch-state triage cards may be added as enrichment; enrichment is the first M10 content reduced when schedule pressure requires adaptation. The core may not be omitted from a normal delivery.
+
+
+## M11 Baseline Control
+
+M11 is required and owns the primary implementation of CO-12. Its two-hour reference allocation contains the mandatory minimum core: controlled post-access reachability, LAB-03 M11 topology validation, Ligolo-ng single-hop route-based pivoting, evidence capture, teardown, and final-state control. Proxychains through Chisel reverse SOCKS and Windows portproxy are instructor quick demonstrations for comparison. Persistence is theory plus an optional instructor-led awareness demonstration only; students do not author or modify persistence artifacts.
 
 ## M13/M14 Release Dependency
 

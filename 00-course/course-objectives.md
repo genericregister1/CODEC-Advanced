@@ -153,13 +153,13 @@ Generative AI, autonomous offensive agents, AI-driven exploitation, unreviewed a
 
 ## CO-12 — Pivoting, Cleanup, and Restoration
 
-**Objective:** Apply introductory post-exploitation pivoting techniques and explain the principles of persistence, operational cleanup, and restoration.
+**Objective:** Apply introductory controlled pivoting techniques and explain the principles of persistence awareness, operational cleanup, and restoration.
 
-**Condition:** Given an approved segmented lab environment, an established authorized foothold, defined target scope, supporting references, and approved tunneling, proxying, and remote-access tools.
+**Condition:** Given an approved segmented lab environment, an established authorized foothold or instructor-directed access context, defined target scope, supporting references, and approved routing, proxying, forwarding, and remote-access tools.
 
-**Standard:** Identify when pivoting is required to reach systems or services not directly accessible from the assessment host; configure and validate a basic proxy or network tunnel using an appropriate approved method; route authorized assessment traffic through the established pivot; and verify connectivity to designated internal resources. Explain the purpose, risks, and operational considerations associated with persistence, artifact removal, session termination, tool removal, configuration restoration, and preservation of required evidence. Remain within authorized scope, explain material decisions, and document actions performed and the final state of the environment.
+**Standard:** Identify when pivoting is required to reach systems or services not directly accessible from the assessment host; configure and validate a basic approved route-based pivot, proxy path, or single-service forward as directed; route or proxy only authorized assessment traffic through the established path; and verify connectivity to designated internal resources using the smallest approved validation. Explain the purpose, risks, and operational considerations associated with persistence, artifact removal, session termination, tool removal, configuration restoration, and preservation of required evidence. Remain within authorized scope, explain material decisions, and document actions performed and the final state of the environment.
 
-**Expected proficiency:** Referenced performance for pivoting; explanation and directed execution for cleanup and restoration.
+**Expected proficiency:** Guided performance for introductory pivoting; explanation and directed execution for cleanup, restoration, and persistence-awareness boundaries.
 
 ## CO-13 — Individual Active Directory Full Mission Profile
 

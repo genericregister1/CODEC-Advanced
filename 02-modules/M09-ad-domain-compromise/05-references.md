@@ -58,7 +58,7 @@ These references support technical review and instructor preparation. They do no
 - [[../../03-labs/LAB-03-play-ground/02-quick-reference|LAB-03 Quick Reference]]
 - [[../M08-ad-post-compromise-attacks/00-module-overview|M08 — AD Post-Compromise Attacks]]
 - [[../M10-additional-ad-attacks/00-module-overview|M10 — Additional AD Attacks]]
-- [[../M11-post-exploitation/00-module-overview|M11 — Post Exploitation]]
+- [[02-modules/M11-pivoting-and-persistence/00-module-overview|M11 — Pivoting and Persistence]]
 
 ## Review Notes
 

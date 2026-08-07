@@ -156,7 +156,7 @@ The normal M07-to-M08 handoff must contain an approved low-privileged domain cre
 
 ## Downstream Enablement
 
-M08 directly supports M09 domain-compromise validation, M10 additional AD attack decision-making, M11 post-exploitation boundary control and cleanup, M12 independent full-mission planning, and Phase 2 credential-use and attack-path reasoning.
+M08 directly supports M09 domain-compromise validation, M10 additional AD attack decision-making, M11 pivoting and persistence boundary control and cleanup, M12 independent full-mission planning, and Phase 2 credential-use and attack-path reasoning.
 
 ## Completion Criteria
 
@@ -164,7 +164,7 @@ A student completes M08 when the instructor confirms that the student can identi
 
 ## Student Navigation
 
-1. Read [[02-student-notes|M08 Student Notes]].
+1. Read [[02-modules/M08-ad-post-compromise-attacks/02-student-notes|M08 Student Notes]].
 2. Use [[../../03-labs/LAB-03-play-ground/02-quick-reference|LAB-03 Quick Reference]] only as directed by the instructor.
 3. Store evidence under `~/labs/play-ground/m08/`.
 4. Use the Reveal.js presentation package for review and recap.

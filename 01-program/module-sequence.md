@@ -28,7 +28,7 @@ flowchart LR
   M07 --> M08[M08 AD Post-Compromise Attacks]
   M08 --> M09[M09 AD Domain Compromise]
   M09 --> M10[M10 Additional AD Attacks]
-  M10 --> M11[M11 Post Exploitation]
+  M10 --> M11[M11 Pivoting and Persistence]
   M11 --> M12[M12 AD Full Mission Profile]
   M12 --> INTRO[Day 7 scenario introduction]
   INTRO --> P2S[Day 8 Phase 2 start]
@@ -52,7 +52,7 @@ M13 and M14 occur during the Phase 2 delivery window. They are not post-scenario
 | 2 | M01 → M02 → M03 | Information gathering, file transfers, then scanning and enumeration |
 | 3 | M04 → M05 → M06 | Exploitation basics, concise AD overview, then AD initial attack vectors |
 | 4 | M07 → M08 | Post-compromise enumeration followed by post-compromise attacks |
-| 5 | M09 → M10 → M11 | Domain compromise, additional AD attacks, and post exploitation |
+| 5 | M09 → M10 → M11 | Domain compromise, additional AD attacks, controlled pivoting, persistence awareness, and LAB-03 final state |
 | 6 | Planned stand-down | Rest/recovery; controlled activation only for approved recovery needs |
 | 7 | M12 → scenario introduction | Individual final practical followed by a 45–60-minute scenario introduction |
 | 8 | Phase 2 start | Detailed planning and initial scenario activity |
@@ -75,7 +75,7 @@ M13 and M14 occur during the Phase 2 delivery window. They are not post-scenario
 | M08 | M07 | Post-compromise attacks depend on enumeration, relationships, privileges, and evidence |
 | M09 | M07–M08 | Domain-compromise paths depend on post-compromise findings and controlled attack execution |
 | M10 | M05–M09 | Vulnerability-based AD and Windows attacks require prior architecture, exploitation, and impact context |
-| M11 | M06–M10 | Session continuity, pivoting, cleanup, and restoration follow established foothold and post-compromise activity |
+| M11 | M06–M10 | Controlled reachability, Ligolo-ng pivoting, proxy/forwarding comparison, persistence awareness, cleanup, and restoration follow established foothold and post-compromise activity |
 | M12 | Required M00–M11 core | Individual integration requires the complete Phase 1 operating model |
 | Scenario introduction | M12 complete | Students receive context and syndicate assignments only after the individual practical |
 | Phase 2 start | M12 complete and go/no-go approved | Scenario activity requires individual baseline capability and validated range readiness |
@@ -132,7 +132,7 @@ The following content questions are intentionally deferred to the relevant modul
 2. introduce SMB enumeration in M03 and define the distinct domain-context revisit required in M07;
 3. classify PlumHound and PingCastle as mandatory, enrichment, demonstration-only, or excluded in M07;
 4. preserve the approved current-vulnerability selection model in M10 and avoid treating any static “recent CVE” list as authoritative;
-5. constrain M11 “maintaining access” to authorized session continuity, reversible activity, cleanup, and restoration rather than unrestricted persistence; and
+5. constrain M11 persistence to instructor-directed awareness, reversible activity, cleanup, and restoration rather than unrestricted maintaining access; and
 6. constrain M02 “evading detection” to controlled transfer-method awareness and authorized lab behavior rather than production-control evasion.
 
 ## Activity and Day Independence

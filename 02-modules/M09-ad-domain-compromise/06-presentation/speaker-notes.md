@@ -112,4 +112,4 @@ Optional expansion only if required core is complete and the cohort is on schedu
 
 State the approved default proof: Kerberos-authenticated SMB/CIFS validation against `hermanos-dc`. Make students write the sufficiency statement before moving to M10.
 
-Closing line: “M09 proves and explains domain compromise. M10 continues with additional AD attack paths; M11 owns pivoting and post-exploitation operating depth.”
+Closing line: “M09 proves and explains domain compromise. M10 continues with additional AD attack paths; M11 owns controlled pivoting, persistence awareness, cleanup, and final-state control.”

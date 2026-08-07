@@ -80,7 +80,7 @@ Use this slide to compare M06 through M11. The goal is method classification and
 
 ## handoff-m11
 
-Make the transition explicit. M11 owns pivoting, tunneling, cleanup, restoration, and post-exploitation operating decisions.
+Make the transition explicit. M11 owns controlled pivoting, tunneling, persistence awareness, cleanup, restoration, and final-state decisions.
 
 ## summary
 

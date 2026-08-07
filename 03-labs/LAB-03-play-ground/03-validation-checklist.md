@@ -8,8 +8,8 @@ owner: course-owner
 audience:
 - cadre
 export: exclude
-last_reviewed: '2026-07-31'
-tags: []
+last_reviewed: '2026-08-07'
+tags: [active-directory, lab-03, validation, pivoting]
 lab: LAB-03
 modules:
 - M06
@@ -57,12 +57,16 @@ modules:
 | `hermanos-dc` | DC, DNS, AD CS, file server | `10.10.10.10/24` | `10.10.10.10` |
 | `heisenberg` | Domain workstation | `10.10.10.20/24` | `10.10.10.10` |
 | `capncook` | Domain workstation | `10.10.10.30/24` | `10.10.10.10` |
+| `m11-pivot-target` | M11 internal-only Debian target | `172.16.0.1/24` | N/A |
 
 - [ ] Hostnames match.
 - [ ] Static addresses match.
 - [ ] No duplicate address exists.
 - [ ] Domain is `lospollos.local`.
 - [ ] NetBIOS name is `LOSPOLLOS`.
+- [ ] `hermanos-dc` has the M11 internal-only interface `172.16.0.13/24`.
+- [ ] `m11-pivot-target` is attached only to the M11 internal-only segment.
+- [ ] Kali cannot directly reach `172.16.0.1` before an approved pivot is established.
 
 ## 3. Domain Controller Health
 
@@ -366,7 +370,112 @@ Get-ADGroupMember "Remote Management Users"
 - [ ] Fallback use will be recorded by the instructor.
 - [ ] Lab repair owner is identified for any fallback-triggering issue.
 
-## 15. Acceptance
+
+## 15. M11 Pivoting and Persistence Preflight
+
+> [!danger] Cadre-only M11 controls
+> This section validates the LAB-03 state required for M11 pivoting and persistence-awareness instruction. It does not authorize broad scanning, credential dumping, AD CS reuse, relay, stealth, evasion, unrestricted lateral movement, or unrestricted persistence.
+
+### Internal-only target state
+
+On `hermanos-dc`:
+
+```powershell
+ipconfig
+Test-NetConnection 172.16.0.1 -Port 80
+curl.exe -v http://172.16.0.1/health.txt
+```
+
+- [ ] `hermanos-dc` has LAB-03 address `10.10.10.10/24`.
+- [ ] `hermanos-dc` has M11 internal-only address `172.16.0.13/24`.
+- [ ] `hermanos-dc` can reach `172.16.0.1:80`.
+- [ ] The Debian target returns `CODEC-M11-PIVOT-TARGET:OK` from `http://172.16.0.1/health.txt`.
+- [ ] Debian target uses `codec-m11-pivot-web-full-setup-v1.1.zip` or later.
+- [ ] The web target uses threaded HTTP behavior and avoids Apache or other port 80 conflicts.
+
+From Kali before pivoting:
+
+```bash
+ping -c 2 10.10.10.10
+curl -m 5 -v http://172.16.0.1/health.txt
+```
+
+- [ ] Kali reaches `10.10.10.10`.
+- [ ] Kali does not directly receive the M11 health page from `172.16.0.1` before pivoting.
+
+### Ligolo-ng readiness
+
+On Kali:
+
+```bash
+command -v ligolo-proxy
+find /usr -iname '*ligolo*agent*windows*amd64*.exe' 2>/dev/null | head -n 3
+command -v evil-winrm
+command -v curl
+```
+
+- [ ] Ligolo proxy is installed.
+- [ ] Approved Windows Ligolo agent is present.
+- [ ] Evil-WinRM is installed.
+- [ ] Curl is installed.
+- [ ] Instructor has rehearsed current certificate-fingerprint workflow.
+- [ ] Instructor has confirmed `tunnel_list` shows `INTERFACE = ligolo` and `STATUS = Online` during rehearsal.
+- [ ] Instructor has confirmed `ip route get 172.16.0.1` shows `dev ligolo` during rehearsal.
+- [ ] Instructor has confirmed `curl http://172.16.0.1/health.txt` returns `CODEC-M11-PIVOT-TARGET:OK` through Ligolo.
+- [ ] Instructor has confirmed routes for `10.10.10.0/24` are not added in the assessed path.
+
+### Proxychains / Chisel quick-demo readiness
+
+On Kali:
+
+```bash
+command -v proxychains4
+command -v chisel
+ls -lh /usr/share/chisel-common-binaries/chisel_1.11.5_windows_amd64.exe 2>/dev/null || true
+```
+
+- [ ] Proxychains4 is installed.
+- [ ] Chisel is installed.
+- [ ] Approved Windows Chisel binary is present or instructor has an approved alternate path.
+- [ ] Chisel reverse SOCKS demo has been rehearsed or captured output is ready.
+- [ ] `proxychains4 curl` returns the M11 health page during rehearsal.
+- [ ] Instructor will not use Nmap-through-proxychains as assessed proof.
+
+### Portproxy quick-demo readiness
+
+On `hermanos-dc`:
+
+```powershell
+Get-Service iphlpsvc
+netsh interface portproxy show all
+```
+
+- [ ] IP Helper service supports portproxy behavior.
+- [ ] No stale `CODEC-M11-Portproxy-8081` rule exists before class unless intentionally staged.
+- [ ] No stale firewall rule named `CODEC-M11-Portproxy-8081` exists before class unless intentionally staged.
+- [ ] Portproxy demo has been rehearsed or captured output is ready.
+- [ ] Cleanup removes the portproxy rule and firewall rule.
+
+### Persistence-awareness demonstration readiness
+
+- [ ] Instructor selected theory-only, live demo, captured-output demo, or optional student follow-along.
+- [ ] If live demo is used, approved artifact is controlled outside repository source.
+- [ ] If student follow-along is used, approved artifact is hosted through shared Gitea and time permits.
+- [ ] Repository source preserves persistence placeholders only.
+- [ ] Students will not write or modify persistence scripts.
+- [ ] Students will not create arbitrary users, privileged group changes, scheduled tasks, or registry entries themselves.
+- [ ] Cleanup procedure or LAB-03 retirement decision is documented.
+
+### M11 final-state readiness
+
+- [ ] Ligolo route/interface cleanup commands are ready.
+- [ ] Chisel process and artifact cleanup commands are ready.
+- [ ] Portproxy and firewall cleanup commands are ready.
+- [ ] Persistence cleanup or LAB-03 retirement path is ready.
+- [ ] M11 fallback output map is reviewed by cadre.
+- [ ] Cohort log will record any fallback use or lab drift.
+
+## 16. Acceptance
 
 - [ ] Isolation passes.
 - [ ] AD DS, DNS, Kerberos, and AD CS pass.

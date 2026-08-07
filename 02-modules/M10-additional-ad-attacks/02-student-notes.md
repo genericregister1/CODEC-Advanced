@@ -835,7 +835,7 @@ M10 Part 2 does not authorize you to:
 - modify Windows recovery, encryption, or endpoint security state;
 - run local privilege-escalation tests;
 - perform relay, coercion, or broad vulnerability scanning;
-- continue into M11-style pivoting or post-exploitation.
+- continue into M11-style pivoting, persistence-awareness, or post-access operations.
 
 > [!danger]
 > Patch-state awareness is not permission to reproduce public exploits. In this course, Part 2 is briefing, triage, and reporting only.

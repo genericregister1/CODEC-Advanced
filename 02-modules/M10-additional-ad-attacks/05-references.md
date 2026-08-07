@@ -57,7 +57,7 @@ Use references in this order:
 | [[../../03-labs/LAB-03-play-ground/01-lab-guide\|LAB-03 Lab Guide]] | Authoritative LAB-03 topology and AD CS build context | 2026-08-07 |
 | [[../../03-labs/LAB-03-play-ground/03-validation-checklist\|LAB-03 Validation Checklist]] | M10 object and template readiness checks | 2026-08-07 |
 | [[../M09-ad-domain-compromise/00-module-overview\|M09 — AD Domain Compromise]] | Domain-compromise, credential-material, and ticket-forgery handoff | 2026-08-07 |
-| [[../M11-post-exploitation/00-module-overview\|M11 — Post Exploitation]] | Pivoting, persistence boundary, cleanup, and restoration handoff | 2026-08-07 |
+| [[02-modules/M11-pivoting-and-persistence/00-module-overview\|M11 — Pivoting and Persistence]] | Controlled pivoting, persistence-awareness boundary, cleanup, and restoration handoff | 2026-08-07 |
 
 ## AD CS and ESC1 Technical Sources
 

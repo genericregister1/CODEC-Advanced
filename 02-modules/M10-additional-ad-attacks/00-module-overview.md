@@ -38,7 +38,7 @@ The module has two deliberately bounded parts:
 1. a controlled AD CS ESC1 case study that demonstrates certificate-based identity trust failure; and
 2. a briefing-level patch-state block that teaches students how to reason about recent Active Directory and Windows vulnerability examples without executing exploit walkthroughs.
 
-M10 is not a broad Active Directory exploitation catalog. The required outcome is a defensible explanation of what the approved ESC1 proof demonstrates, why certificate issuance differs from password/hash/ticket abuse, how patch-state reasoning changes applicability, and where the module stops before M11 post-exploitation and pivoting.
+M10 is not a broad Active Directory exploitation catalog. The required outcome is a defensible explanation of what the approved ESC1 proof demonstrates, why certificate issuance differs from password/hash/ticket abuse, how patch-state reasoning changes applicability, and where the module stops before M11 pivoting and persistence-awareness work.
 
 ## Operational Relevance
 
@@ -168,7 +168,7 @@ The following content supports the objectives but is not a separately required p
 
 M10 directly supports:
 
-- M11 post-exploitation by expanding the attack-path model while preserving the boundary before pivoting, tunneling, persistence, and cleanup;
+- M11 pivoting and persistence by expanding the attack-path model while preserving the boundary before controlled reachability, tunneling, persistence awareness, and cleanup;
 - M12 final practical method selection, evidence discipline, and non-applicability reasoning;
 - Phase 2 scenario planning where AD CS, patch state, or vulnerability-driven paths are approved by the scenario controller; and
 - business-readable reporting language that distinguishes credential misuse, certificate issuance, and patch-state exposure.
@@ -186,11 +186,11 @@ M10 is complete when the student can:
 - stop after the approved validation action;
 - explain why Part 2 does not execute public CVE exploit workflows;
 - extract patch-state reasoning fields from a vulnerability example; and
-- explain that M11 owns pivoting, persistence, tunneling, and broad post-exploitation.
+- explain that M11 owns controlled pivoting, persistence awareness, tunneling, cleanup, and final-state control.
 
 ## Student Navigation
 
-- [[02-student-notes|Student notes]]
+- [[02-modules/M10-additional-ad-attacks/02-student-notes|Student notes]]
 - [[../../03-labs/LAB-03-play-ground/02-quick-reference|LAB-03 quick reference]] as directed by the instructor
-- Presentation package under [[06-presentation/README|M10 Presentation]]
+- Presentation package under [[02-modules/M10-additional-ad-attacks/06-presentation/README|M10 Presentation]]
 - Evidence templates under [[assets/exercise-files/README|M10 exercise files]]

@@ -18,6 +18,12 @@ All notable changes to the controlled course repository are recorded here. Pre-r
 
 ### Added
 
+
+- Fully developed M11 Pivoting and Persistence as a `0.9.0` in-review module with six objective–condition–standard learning objectives and the authoritative 120-minute allocation.
+- Added M11 student notes, instructor delivery guidance, LAB-03 integration, instructor checks, references, evidence template, fallback-output map, persistence placeholder flow, creator.ps1 placeholder wrapper, and Reveal.js presentation content.
+- Established Ligolo-ng single-hop route-based pivoting as the required student-follow practical, with proxychains/Chisel SOCKS and Windows portproxy as instructor quick demonstrations.
+- Preserved persistence as theory plus optional instructor-led awareness demonstration only; all persistence script content remains placeholder-governed and excluded from student authoring.
+- Added LAB-03 M11 internal-only Debian target references, validation endpoint `http://172.16.0.1/health.txt`, expected `CODEC-M11-PIVOT-TARGET:OK` response, and v1.1 threaded web package requirement.
 - Fully developed M10 Additional AD Attacks as a `0.9.0` in-review module with seven objective–condition–standard learning objectives and the authoritative 120-minute allocation.
 - Added M10 student notes, instructor delivery guidance, LAB-03 integration, instructor checks, technical references, evidence templates, fallback-output map, optional patch-state triage card, and a compact Reveal.js presentation package.
 - Preserved the supplied sanitized placeholders while covering AD CS ESC1 as a controlled identity-trust case study, `m10.certuser`, `CODEC-M10-Cert-Enrollers`, `CODEC-M10-UserAuth`, approved `g.fring` validation, optional `j.pinkman` comparison, sensitive certificate-material handling, patch-state awareness, and the M11 handoff.
@@ -25,6 +31,9 @@ All notable changes to the controlled course repository are recorded here. Pre-r
 
 ### Changed
 
+
+- Updated M11 naming across program, sequence, catalog, traceability, M08/M09/M10 handoff references, glossary, and LAB-03 files from the scaffolded Post Exploitation label to Pivoting and Persistence.
+- Revised CO-12 wording to emphasize controlled pivoting, persistence awareness, cleanup, restoration, smallest approved validation, and final-state documentation.
 - Revised CO-11 to match the current M10 design: AD CS ESC1 controlled validation plus briefing-level patch-state and hardening awareness rather than mandatory PrintNightmare/Zerologon execution.
 - Updated the M10 catalog, traceability, POI wording, module-sequence control note, and glossary terms for AD CS, ESC1, certificate authentication material, and patch-state exposure.
 - Classified the patch-state triage card as optional enrichment because M10 is not a defender-course module, while retaining patch-state awareness as required core.

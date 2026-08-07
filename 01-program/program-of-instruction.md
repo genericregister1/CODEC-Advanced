@@ -178,9 +178,9 @@ Reference block durations are relative and do not assign fixed clock times. The 
 
 **Net scheduled activity:** 8.75 hours before flexible breaks. Up to 0.5 hour may transfer to the opening of Day 5 through the controlled spillover rule.
 
-### Day 05 — M09 AD Domain Compromise, M10 Additional AD Attacks, M11 Post Exploitation
+### Day 05 — M09 AD Domain Compromise, M10 Additional AD Attacks, M11 Pivoting and Persistence
 
-**Daily intent:** Complete the Phase 1 AD progression through domain compromise, protected additional-attack content, session continuity/pivoting, cleanup, and restoration.
+**Daily intent:** Complete the Phase 1 AD progression through domain compromise, protected additional-attack content, controlled pivoting, persistence awareness, cleanup, restoration, and LAB-03 final-state control.
 
 | Execution block | Stable activity | Nominal duration | Module / activity | Method and outcome | Environment | Lead preparation / flex notes |
 |---|---|---:|---|---|---|---|
@@ -190,8 +190,8 @@ Reference block durations are relative and do not assign fixed clock times. The 
 | `P1-D05-B04` | `P1-M09-LAB` | 2.0 h | M09 demonstration and practice | Execute approved domain-compromise workflows and validate highest authorized impact | LAB-03 | Credential-material controls enforced |
 | `P1-D05-B05` | `P1-M10-01` | 0.75 h | M10 required core | Explain AD CS ESC1 identity-trust failure, patch-state reasoning, validation boundaries, impact, and distinction from credential/configuration/ticket abuse | Classroom / LAB-03 | Current vulnerability examples require delivery-time validation |
 | `P1-D05-B06` | `P1-M10-LAB` | 1.25 h | M10 controlled ESC1 validation and checks | Demonstrate or practice the approved ESC1 identity-issuance proof; optional comparison or triage enrichment only when time allows | LAB-03 | Reduce optional comparison and patch-state triage first under pressure |
-| `P1-D05-B07` | `P1-M11-01` | 0.75 h | M11 post-exploitation model | Explain authorized session continuity, pivoting, evidence preservation, cleanup, restoration, and final-state control | Classroom / LAB-03 | Persistence boundary resolved in M11 workstream |
-| `P1-D05-B08` | `P1-M11-LAB` | 1.25 h | M11 demonstration and practice | Validate approved pivot/continuity workflow, cleanup reasoning, and final state | LAB-03 | No unrestricted persistence |
+| `P1-D05-B07` | `P1-M11-01` | 0.75 h | M11 pivoting and persistence model | Explain access versus reachability, authorized pivot boundaries, method selection, evidence preservation, persistence awareness, cleanup, restoration, and final-state control | Classroom / LAB-03 | Ligolo-ng is the required practical path; persistence remains instructor-directed |
+| `P1-D05-B08` | `P1-M11-LAB` | 1.25 h | M11 Ligolo-ng practical and quick demonstrations | Students follow the approved Ligolo-ng single-hop pivot; instructor demonstrates proxychains, portproxy, and persistence-awareness only as time permits; capture evidence and final state | LAB-03 | No broad scanning, AD CS reuse, credential dumping, or unrestricted persistence |
 | `P1-D05-B98` | `P1-INT-01` | 0.5 h | Phase 1 immediate checks and M12 readiness review | Confirm required core coverage, evidence gaps, remediation needs, and LAB-04 prerequisites | Classroom / LAB-03 | Chief instructor records readiness issues |
 | `P1-D05-B99` | `P1-DAILY-CLOSE` | 0.25 h | Daily closeout | Confirm Day 6 status and Day 7 M12 preparation | Classroom |  |
 

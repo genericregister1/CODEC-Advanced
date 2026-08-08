@@ -7,7 +7,7 @@ version: "0.9.0"
 owner: TCOD
 audience: [cadre]
 export: generated
-last_reviewed: 2026-08-03
+last_reviewed: 2026-08-08
 tags: [poi, schedule, cohort-control, delivery]
 course_version: "0.9.0"
 poi_mode: reference
@@ -213,7 +213,7 @@ Day 6 may be activated only for material recovery, safety-driven rescheduling, p
 
 | Execution block | Stable activity | Nominal duration | Module / activity | Method and outcome | Environment | Lead preparation / flex notes |
 |---|---|---:|---|---|---|---|
-| `P1-D07-B01` | `P1-M12-FP` | 8.0 h maximum | M12 — AD Full Mission Profile | Individual plan, discovery, access, enumeration, attack-path execution, adaptation, evidence, highest authorized compromise, cleanup, and final state | LAB-04 | Allocation includes directed practical check-ins and breaks; no solution disclosure |
+| `P1-D07-B01` | `P1-M12-FP` | 8.0 h maximum | M12 — Final Practical: Phase 1 | Individual Active Directory full mission profile: plan, discovery, access, enumeration, attack-path execution, adaptation, evidence, highest authorized compromise, cleanup, and final state | LAB-04 | Allocation includes briefing, directed practical check-ins, report preparation, breaks, and debrief; no solution disclosure |
 | `P1-D07-B02` | `P2-START` | 0.75–1.0 h | Phase 2 scenario introduction | Provide scenario context, syndicate assignments, initial roles, high-level rules, next-day reporting time, and immediate preparation tasks | Classroom | Detailed planning and task organization begin Day 8 |
 | `P1-D07-B99` | `P1-DAILY-CLOSE` | 0.25 h | Daily closeout | Confirm M12 evidence receipt, syndicate assignments, and Day 8 reporting time | Classroom |  |
 

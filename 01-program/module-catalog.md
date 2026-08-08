@@ -7,7 +7,7 @@ version: "0.9.0"
 owner: TCOD
 audience: [cadre, student]
 export: include
-last_reviewed: 2026-08-04
+last_reviewed: 2026-08-08
 tags: [modules, catalog, planning, maturity]
 phase: course-wide
 ---
@@ -21,7 +21,7 @@ This catalog records the approved program architecture, reference-day placement,
 Reference durations exclude prior-day recap, cross-module transitions, immediate-feedback checks, daily closeout, flexible breaks, remediation, and cohort-specific adaptations.
 
 > [!warning] Module-development status
-> The program mapping is approved for the 0.9.0 review baseline. M00, M02, M03, M04, M05, M06, M07, M08, M09, M10, and M11 have 0.9.0 in-review implementations; M01 and most remaining Phase 1/Phase 2 module content are still at the 0.1.0 draft scaffold stage. Final objectives and detailed content remain controlled by each module workstream.
+> The program mapping is approved for the 0.9.0 review baseline. M00, M02, M03, M04, M05, M06, M07, M08, M09, M10, M11, and M12 have 0.9.0 in-review implementations; M01 and most remaining Phase 2 module content are still at the 0.1.0 draft scaffold stage. Final objectives and detailed content remain controlled by each module workstream.
 
 ## Module Catalog
 
@@ -39,11 +39,11 @@ Reference durations exclude prior-day recap, cross-module transitions, immediate
 | M09 | [[02-modules/M09-ad-domain-compromise/00-module-overview\|AD Domain Compromise]]                                             | Day 5               | Phase 1                     | CO-10      |               3 h | Yes      | LAB-03                                                                                  | in-review     | `0.9.0`        |
 | M10 | [[02-modules/M10-additional-ad-attacks/00-module-overview\|Additional AD Attacks]]                                           | Day 5               | Phase 1                     | CO-11      |               2 h | Yes      | LAB-03                                                                                  | in-review     | `0.9.0`        |
 | M11 | [[02-modules/M11-pivoting-and-persistence/00-module-overview\|Pivoting and Persistence]]                                           | Day 5               | Phase 1                     | CO-12      |               2 h | Yes      | LAB-03                                                                                  | in-review     | `0.9.0`        |
-| M12 | [[02-modules/M12-ad-full-mission-profile/00-module-overview\|AD Full Mission Profile]]                                       | Day 7               | Phase 1 final practical     | CO-13      |       8 h maximum | Yes      | LAB-04                                                                                  | draft         | `0.1.0`        |
+| M12 | [[02-modules/M12-final-practical-phase-1/00-module-overview\|Final Practical: Phase 1]]                                     | Day 7               | Phase 1 final practical     | CO-13      |       8 h maximum | Yes      | LAB-04                                                                                  | in-review     | `0.9.0`        |
 | M13 | [[02-modules/M13-web-application-enumeration/00-module-overview\|Web Application Enumeration]]                               | Day 9               | Phase 2 instructional pause | CO-14      |               4 h | Yes      | `TBD` web lab/application environment                                                   | draft         | `0.1.0`        |
 | M14 | [[02-modules/M14-find-and-exploit-common-web-vulnerabilities/00-module-overview\|Find & Exploit Common Web Vulnerabilities]] | Day 9               | Phase 2 instructional pause | CO-15      |               4 h | Yes      | `TBD` web lab/application environment                                                   | draft         | `0.1.0`        |
 
-The M00–M11 reference allocations total **37.25 net module hours** across Days 1–5.
+The M00–M11 reference allocations total **37.25 net module hours** across Days 1–5. M12 adds an eight-hour-maximum final-practical block on Day 7.
 
 ## Laboratory Relationship Baseline
 

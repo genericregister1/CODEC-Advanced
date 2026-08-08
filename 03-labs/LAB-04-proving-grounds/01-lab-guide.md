@@ -28,17 +28,17 @@ modules:
 
 ### Network
 
-| Item                    | Value                               |
-| ----------------------- | ----------------------------------- |
-| Hypervisor              | Oracle VirtualBox on Kali Linux     |
-| VirtualBox network type | Host-only Adapter                   |
-| Host-only interface     | `vboxnet4`                          |
-| Network                 | `10.77.10.0/24`                     |
-| Netmask                 | `255.255.255.0`                     |
-| Default gateway         | None                                |
-| DNS server              | `10.77.10.10`                       |
-| DHCP                    | Disabled                            |
-| Attacker machine        | Kali Linux on same isolated network |
+| Item                    | Value                           |
+| ----------------------- | ------------------------------- |
+| Hypervisor              | Oracle VirtualBox on Kali Linux |
+| VirtualBox network type | Host-only Adapter               |
+| Host-only interface     | `vboxnet4`                      |
+| Network                 | `10.77.10.0/24`                 |
+| Netmask                 | `255.255.255.0`                 |
+| Default gateway         | None                            |
+| DNS server              | `10.77.10.10`                   |
+| DHCP                    | Disabled                        |
+| Attacker machine        | Kali 2026.2 host machine        |
 
 ### Domain
 
@@ -52,12 +52,12 @@ modules:
 
 ### Virtual Machines
 
-| Hostname | Operating system | Role | IPv4 address | DNS | Gateway |
-|---|---|---|---:|---:|---|
-| `COM-DC01` | Windows Server 2025 | Domain Controller, DNS, file server, case archive | `10.77.10.10/24` | `10.77.10.10` | None / isolated |
-| `COM-TEMP01` | Windows 11 Enterprise | Domain-joined administrative workstation | `10.77.10.20/24` | `10.77.10.10` | None / isolated |
-| `COM-FIELD01` | Windows 11 Enterprise | Domain-joined field workstation / initial foothold | `10.77.10.30/24` | `10.77.10.10` | None / isolated |
-| `Kali` | Kali Linux | Attacker / student box | Same subnet | `10.77.10.10` or local resolver plus `/etc/hosts` | None / isolated |
+| Hostname      | Operating system      | Role                                               |     IPv4 address |                                               DNS | Gateway         |
+| ------------- | --------------------- | -------------------------------------------------- | ---------------: | ------------------------------------------------: | --------------- |
+| `COM-DC01`    | Windows Server 2025   | Domain Controller, DNS, file server, case archive  | `10.77.10.10/24` |                                     `10.77.10.10` | None / isolated |
+| `COM-TEMP01`  | Windows 11 Enterprise | Domain-joined administrative workstation           | `10.77.10.20/24` |                                     `10.77.10.10` | None / isolated |
+| `COM-FIELD01` | Windows 11 Enterprise | Domain-joined field workstation / initial foothold | `10.77.10.30/24` |                                     `10.77.10.10` | None / isolated |
+
 
 ### Intended Attack Chain
 

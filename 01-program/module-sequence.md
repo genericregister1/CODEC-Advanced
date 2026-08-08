@@ -7,7 +7,7 @@ version: "0.9.0"
 owner: TCOD
 audience: [cadre, student]
 export: include
-last_reviewed: 2026-08-03
+last_reviewed: 2026-08-08
 tags: [modules, sequence, prerequisites, phase-2]
 phase: course-wide
 ---
@@ -29,7 +29,7 @@ flowchart LR
   M08 --> M09[M09 AD Domain Compromise]
   M09 --> M10[M10 Additional AD Attacks]
   M10 --> M11[M11 Pivoting and Persistence]
-  M11 --> M12[M12 AD Full Mission Profile]
+  M11 --> M12[M12 Final Practical: Phase 1]
   M12 --> INTRO[Day 7 scenario introduction]
   INTRO --> P2S[Day 8 Phase 2 start]
   P2S --> P2O1[Initial planning and scenario activity]

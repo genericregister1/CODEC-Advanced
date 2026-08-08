@@ -2,13 +2,13 @@
 id: DOC-050
 title: Assessments and Instructor Checks
 type: assessment-home
-status: draft
-version: 0.1.0
-owner: course-owner
+status: in-review
+version: "0.9.0"
+owner: TCOD
 audience:
 - cadre
 export: exclude
-last_reviewed: 2026-07-29
+last_reviewed: 2026-08-08
 tags: []
 ---
 # Assessments and Instructor Checks

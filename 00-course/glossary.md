@@ -7,7 +7,7 @@ version: "0.9.0"
 owner: TCOD
 audience: [cadre, student]
 export: include
-last_reviewed: 2026-08-07
+last_reviewed: 2026-08-08
 tags: [glossary, terminology, definitions]
 phase: course-wide
 ---
@@ -48,7 +48,7 @@ phase: course-wide
 | Module | A stable unit of curriculum development independent of a specific delivery day. | Internal course definition |
 | Phase 1 | Instructor-led foundation, demonstration, guided practice, independent lab activity, and the M12 individual final practical. | Internal course definition |
 | Phase 2 | The multi-day integrated team scenario conducted on the shared range. | Internal course definition |
-| Final practical | M12, the individual one-day Active Directory full mission profile conducted in LAB-04. | Internal course definition |
+| Final practical | M12 — Final Practical: Phase 1, the individual one-day Active Directory full mission profile conducted in LAB-04. | Internal course definition |
 | Integrated scenario exercise | The seven-to-nine-day Phase 2 team exercise integrated with supporting exercise elements. | Internal course definition |
 | Syndicate | A student team assigned to plan and execute Phase 2 activity. | Internal course definition |
 | Team Lead | Student role responsible for priorities, coordination, decisions, and team control. | Internal course definition |

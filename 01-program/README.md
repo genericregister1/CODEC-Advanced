@@ -7,7 +7,7 @@ version: "0.9.0"
 owner: TCOD
 audience: [cadre]
 export: exclude
-last_reviewed: 2026-07-31
+last_reviewed: 2026-08-08
 tags: [program, scheduling, traceability, governance]
 phase: course-wide
 ---
@@ -85,7 +85,7 @@ This directory is the authoritative program-architecture and scheduling layer fo
 - Provide and validate the authoritative technical environment for M13 and M14.
 - Approve at least one Phase 2 scenario that incorporates an authorized web application, supports the Day 9 pause, and defines the detailed Days 8–16 operating cycle.
 - Revisit Phase 2 duration variants after the scenario architecture is approved.
-- Validate M12, Phase 2, lab reset paths, reporting artifacts, presentation packages, and the student export against the approved program baseline.
+- Validate Phase 2, lab reset paths, reporting artifacts, presentation packages, and the student export against the approved program baseline; M12 is now at `0.9.0` in-review and still requires delivery-time validation before `1.0.0`.
 - Activate a cohort POI on a delivery branch and record the delivery go/no-go decision.
 
 ## Dynamic Status View

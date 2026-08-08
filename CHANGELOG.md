@@ -7,12 +7,27 @@ version: "0.9.0"
 owner: TCOD
 audience: [cadre]
 export: exclude
-last_reviewed: 2026-08-07
+last_reviewed: 2026-08-08
 tags: [changelog, release, governance]
 ---
 # CODEC Advanced Course Changelog
 
 All notable changes to the controlled course repository are recorded here. Pre-release entries describe the development baseline and do not constitute production approval. Production status is controlled by [[00-course/release-information|Release Information]].
+
+## 0.9.0 — 2026-08-08 — Pre-release
+
+### Added
+
+- Fully developed M12 Final Practical: Phase 1 as a `0.9.0` in-review assignment-style practical with eight objective–condition–standard learning objectives and an eight-hour-maximum allocation.
+- Added M12 student notes, instructor guide, LAB-04 integration, instructor checks, references, compact briefing/debrief Reveal.js presentation package, and module asset authority notes.
+- Established authoritative Phase 1 final practical assessment artifacts under `04-assessments/phase-1-final-practical/`, including the student brief, minimal report template, instructor control, hint ladder, milestone matrix, non-numerical rubric, and completion checklist.
+
+### Changed
+
+- Renamed the displayed M12 title to **M12 — Final Practical: Phase 1** while retaining “Active Directory full mission profile” as the module description.
+- Updated M12 catalog, sequence, POI, traceability, course overview, assessment strategy, glossary, LAB-04 quick reference, and validation checklist alignment.
+- Reworked the LAB-04 student quick reference into a sanitized M12-safe reference that preserves scope, troubleshooting, evidence, and stop-condition support without disclosing target IP addresses, credentials, hostnames, or the attack chain.
+- Aligned LAB-04 validation wording to the approved host-only adapter model while preserving isolated Windows target conditions and Kali’s separate normal Internet path.
 
 ## 0.9.0 — 2026-08-04 — Pre-release
 

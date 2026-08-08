@@ -7,7 +7,7 @@ version: "0.9.0"
 owner: TCOD
 audience: [cadre, student]
 export: include
-last_reviewed: 2026-07-30
+last_reviewed: 2026-08-08
 tags: [assessment, evidence, completion]
 phase: course-wide
 outcomes: [Complete, Incomplete]
@@ -83,13 +83,13 @@ During M12 and Phase 2:
 - the cadre considers the type, timing, and impact of assistance during the final decision; and
 - assistance records remain instructional observations rather than numerical penalties.
 
-## M12 — Individual Final Practical
+## M12 — Final Practical: Phase 1
 
 M12 is a one-day individual Active Directory full mission profile conducted in LAB-04.
 
 ### Operating Conditions
 
-- Normal duration is one full instructional day, approximately 8–10 hours.
+- Normal duration is one full instructional day with an eight-hour maximum allocation.
 - Students work individually.
 - Course notes, quick references, personal notes, approved tool documentation, and Internet research are allowed.
 - Generative AI, autonomous offensive agents, AI-driven exploitation, and code-generation tools are prohibited.

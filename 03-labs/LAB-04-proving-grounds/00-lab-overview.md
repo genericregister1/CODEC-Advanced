@@ -4,11 +4,11 @@ title: LAB-04 — Proving Grounds
 type: lab-overview
 status: in-review
 version: "0.9.0"
-owner: course-owner
+owner: TCOD
 audience:
 - cadre
 export: exclude
-last_reviewed: '2026-07-31'
+last_reviewed: 2026-08-08
 tags: []
 lab: LAB-04
 modules:

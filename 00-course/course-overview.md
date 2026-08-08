@@ -7,7 +7,7 @@ version: "0.9.0"
 owner: TCOD
 audience: [cadre, student]
 export: include
-last_reviewed: 2026-07-31
+last_reviewed: 2026-08-08
 tags: [course-definition, overview]
 course_code: COD-ADV-SVK-01
 course_title_short: CODEC Adv.
@@ -69,7 +69,7 @@ Cadre maintain approved schedule variants and instantiate the selected pattern i
 
 Phase 1 combines concept instruction, demonstrations, guided practice, independent practice, immediate-feedback checks, and isolated laboratories. Students progress from course policy and operating discipline through information gathering, file transfers, scanning, exploitation, Active Directory fundamentals, initial access, post-compromise activity, domain compromise, and post-exploitation.
 
-Phase 1 concludes with [[02-modules/M12-ad-full-mission-profile/00-module-overview|M12 — AD Full Mission Profile]], an individual final practical conducted in LAB-04 over one full instructional day.
+Phase 1 concludes with [[02-modules/M12-final-practical-phase-1/00-module-overview|M12 — Final Practical: Phase 1]], an individual Active Directory full mission profile conducted in LAB-04 over one full instructional day.
 
 ### Phase 2 — Integrated Scenario Exercise
 

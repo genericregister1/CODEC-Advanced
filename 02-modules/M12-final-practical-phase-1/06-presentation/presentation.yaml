@@ -1,9 +1,9 @@
 id: PRES-M12
 module: M12
-title: AD Full Mission Profile
-version: "0.1.0"
-status: draft
-owner: module-owner
+title: "Final Practical: Phase 1"
+version: "0.9.0"
+status: in-review
+owner: TCOD
 audience:
   - student
 source: slides.md

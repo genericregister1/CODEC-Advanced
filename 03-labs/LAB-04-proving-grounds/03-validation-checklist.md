@@ -4,11 +4,11 @@ title: LAB-04 Validation Checklist
 type: lab-validation
 status: in-review
 version: "0.9.0"
-owner: course-owner
+owner: TCOD
 audience:
 - cadre
 export: exclude
-last_reviewed: '2026-07-31'
+last_reviewed: 2026-08-08
 tags: []
 lab: LAB-04
 modules:
@@ -37,11 +37,12 @@ modules:
 
 ## 1. Isolation and Topology
 
-- [ ] All VMs use the same isolated Internal Network.
-- [ ] No bridged adapter exists.
-- [ ] No unauthorized NAT adapter exists.
-- [ ] No public Internet access exists.
-- [ ] Default gateways are absent unless an isolated gateway is documented.
+- [ ] All LAB-04 Windows target VMs use the same approved VirtualBox Host-only Adapter.
+- [ ] No bridged adapter exists on LAB-04 Windows targets.
+- [ ] No unauthorized NAT adapter exists on LAB-04 Windows targets.
+- [ ] No public Internet access exists from LAB-04 Windows targets.
+- [ ] Default gateways are absent on LAB-04 Windows targets unless an isolated lab gateway is documented.
+- [ ] Kali can reach the LAB-04 host-only network and may retain its separate normal Internet route without bridging or forwarding LAB-04 externally.
 - [ ] All Windows systems use `10.77.10.10` for DNS.
 
 | Hostname | Role | Address |
@@ -49,7 +50,7 @@ modules:
 | `COM-DC01` | DC, DNS, AD CS, case archive | `10.77.10.10/24` |
 | `COM-TEMP01` | Administrative workstation, task target | `10.77.10.20/24` |
 | `COM-FIELD01` | Field workstation, foothold source | `10.77.10.30/24` |
-| Kali | Validation system | Unused address in subnet |
+| Kali | Validation/source system | Unused address in subnet on LAB-04 host-only adapter; separate Internet interface allowed |
 
 - [ ] Domain is `temps-commission.local`.
 - [ ] NetBIOS is `TEMPS-COMMISSIO`.

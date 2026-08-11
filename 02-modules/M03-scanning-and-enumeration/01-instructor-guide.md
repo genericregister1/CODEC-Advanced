@@ -189,7 +189,7 @@ Do not read commands from slides. Slides establish the decision model and interp
 **Instructor actions:**
 
 1. State the authorized source, network, target set, evidence root, and stop conditions.
-2. Explain that the target range is instructor-issued because M01 is currently non-blocking.
+2. Explain that the target range is instructor-issued; M01 supports evidence discipline but does not supply authoritative M03 targets.
 3. Ask students to identify conditions that would prevent the first scan.
 4. State that exact commands are available in notes; assessment focuses on decisions, interpretation, and evidence.
 

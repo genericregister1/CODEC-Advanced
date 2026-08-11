@@ -20,7 +20,7 @@ module: M02
 |---|---|---|
 | [[../../00-course/course-objectives#CO-03 — File Transfers\|CO-03 — File Transfers]] | Required capability, integrity, safeguards, troubleshooting, evidence, and cleanup | Course objective |
 | [[../../01-program/program-of-instruction#Day 02 — M01 Information Gathering, M02 File Transfers, M03 Scanning and Enumeration\|Day 2 POI]] | `P1-M02-01` 45-minute concept block and `P1-M02-LAB` 105-minute practical block | Scheduling |
-| [[../../01-program/module-sequence\|Module sequence]] | M00 prerequisite, M01 non-blocking implementation boundary, M03 downstream dependency | Program sequence |
+| [[../../01-program/module-sequence\|Module sequence]] | M00 prerequisite, M01 research/evidence discipline, M02 non-blocking context boundary, M03 downstream dependency | Program sequence |
 | [[../../03-labs/LAB-01-file-transfers/01-lab-guide\|LAB-01 guide]] | Topology, accounts, services, snapshots, reset, and backend validation | Laboratory |
 | [[../../04-assessments/reporting/lightweight-evidence-report\|Lightweight evidence report]] | Course-wide evidence structure | Assessment/reporting |
 | `File Transfer.md` supplied to the M02 workstream | Intended method progression, Windows/Linux examples, operational framing, and candidate methods | Primary content notes; adapted to approved scope |

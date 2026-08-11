@@ -13,3 +13,9 @@ tags: []
 # Shared Quick Reference
 
 Use for course-wide references that are reused across modules and are not lab-specific. Lab-specific references remain in `03-labs`.
+
+## Available References
+
+| Reference | Purpose |
+|---|---|
+| [[06-resources/shared-quick-reference/google-search-operators-safe-reference|Google Search Operators Quick Reference]] | Course-wide sanitized search-operator and Google dorking reference supporting M01 and later reporting/research activities |

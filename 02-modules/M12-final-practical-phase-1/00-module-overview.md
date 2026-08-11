@@ -64,6 +64,7 @@ Students must independently:
 M12 may draw from the Phase 1 developed foundation:
 
 - M00 course orientation, source-system discipline, Linux/networking revisit, workflow, notes, evidence, and reporting;
+- M01 information-source discipline, public-source boundaries, source reliability, and concise evidence notation;
 - M02 approved file transfers and artifact handling;
 - M03 scanning, discovery, enumeration, and result interpretation;
 - M04 exploitation decision-making, validation, and troubleshooting;
@@ -75,7 +76,7 @@ M12 may draw from the Phase 1 developed foundation:
 - M10 additional Active Directory attacks, including AD CS reasoning where the lab actually supports it; and
 - M11 pivoting, persistence awareness, cleanup, and final-state control.
 
-M01 is not treated as a blocking developed module requirement for M12. CO-02 information-source and evidence reasoning are still assessed where naturally demonstrated.
+M01 reinforces the CO-02 information-source and evidence reasoning expected in M12. M12 remains governed by its own brief, assigned targets, and ROE; M01 does not authorize students to introduce external public targets or unapproved research subjects into the final practical.
 
 ### Explicit exclusions
 

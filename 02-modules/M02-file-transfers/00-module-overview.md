@@ -108,7 +108,7 @@ M00 is the only required module prerequisite. Students need:
 - the course evidence model; and
 - a prepared bare-metal Kali workstation with the assigned Ubuntu and Windows VMs.
 
-M01 is intentionally non-blocking. When M02 would normally consume information from M01, the instructor supplies the minimum approved context: source system, destination system, addresses, file identity, transfer objective, permitted direction, and any required credentials.
+M01 research and evidence discipline supports M02, but M02 does not depend on a student-generated M01 target record. The instructor supplies the minimum approved context: source system, destination system, addresses, file identity, transfer objective, permitted direction, and any required credentials.
 
 ## Module Learning Objectives
 

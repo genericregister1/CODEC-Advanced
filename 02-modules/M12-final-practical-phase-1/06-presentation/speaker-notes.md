@@ -54,7 +54,7 @@ Use the workflow as a loop rather than a linear checklist. Remind students that 
 
 **Timing:** 4 minutes.
 
-Explain that M00 and M02–M11 are the allowed foundation. M01 is not a blocking developed module requirement, but CO-02 evidence and information reasoning still matter. State that some allowed methods will be dead ends.
+Explain that M00–M11 are the allowed foundation, including M01 information-source discipline and CO-02 evidence reasoning. State that M12 remains governed by its own brief and ROE, and that some allowed methods will be dead ends.
 
 ## proof-model
 

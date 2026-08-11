@@ -117,7 +117,7 @@ Students require:
 - M00 authorization, stop-work, workstation, Linux, networking, evidence, and troubleshooting discipline; and
 - M02 source-system terminology, path handling, exact-value preservation, output storage, integrity awareness, and cleanup discipline.
 
-M01 is intentionally non-blocking while its content remains unfinished. The instructor supplies the minimum input: approved source, target range, assigned targets, scanning objective, permitted techniques, evidence location, and stop conditions. A future approved M01 handoff may replace that instructor-issued brief without changing the M03 design.
+M01 research and evidence discipline supports M03, but M03 does not depend on a student-generated M01 target record. The instructor supplies the minimum input: approved source, target range, assigned targets, scanning objective, permitted techniques, evidence location, and stop conditions. Any M01-derived research note is contextual only unless explicitly accepted by the instructor.
 
 ## Module Learning Objectives
 

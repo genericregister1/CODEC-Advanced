@@ -66,7 +66,7 @@ M13 and M14 occur during the Phase 2 delivery window. They are not post-scenario
 |---|---|---|
 | M00 | None | Establish authorization, scope, safety, Linux/networking baseline, Cyber Kill Chain framing, evidence, access, and course operating discipline before technical activity |
 | M01 | M00 operating discipline | Information collection and communication support all later work |
-| M02 | M00 operating discipline and workstation readiness; M01 is non-blocking | Safe file handling and transfer capability supports later tools and evidence; instructors supply the approved source, destination, addresses, file identity, direction, and credentials when M01 is incomplete |
+| M02 | M00 operating discipline and workstation readiness; M01 research discipline is non-blocking for exact transfer values | Safe file handling and transfer capability supports later tools and evidence; instructors supply the approved source, destination, addresses, file identity, direction, and credentials for M02 |
 | M03 | M00–M02 | Discovery and enumeration must precede vulnerability selection and exploitation |
 | M04 | M03 | Students require identified hosts, services, and candidate vulnerabilities |
 | M05 | M00–M04 foundation | Establish concise Active Directory concepts before domain attack workflows |
@@ -99,7 +99,7 @@ The chief instructor may reorder or split blocks only when all prerequisites rem
 ### Fixed or Protected
 
 - M00 owns the entire Day 1 onboarding and technical-baseline block.
-- Day 2 follows M01 → M02 → M03. M01 remains the protected preceding activity, but M02 does not depend on completed M01 content; instructors provide the minimum approved transfer context when required.
+- Day 2 follows M01 → M02 → M03. M01 remains the protected preceding activity for research and evidence discipline, but M02 and M03 do not depend on student-generated M01 target context; instructors provide the minimum approved transfer and scanning context when required.
 - M04 follows M03; M05 and M06 then follow on Day 3.
 - M07 precedes M08 on Day 4.
 - M09 precedes M10 and M11 on Day 5.

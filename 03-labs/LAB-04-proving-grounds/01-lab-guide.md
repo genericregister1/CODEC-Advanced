@@ -4,11 +4,11 @@ title: LAB-04 Lab Guide
 type: lab-guide
 status: in-review
 version: "0.9.0"
-owner: course-owner
+owner: TCOD
 audience:
 - cadre
 export: exclude
-last_reviewed: '2026-07-31'
+last_reviewed: 2026-08-12
 tags: []
 lab: LAB-04
 modules:
@@ -1323,7 +1323,7 @@ This creates the initial foothold user profile.
 Log in as an admin, for example:
 
 ```
-TEMPS-COMMISSION\Administrator
+TEMPS-COMMISSIO\Administrator
 ```
 
 or another local admin on `COM-FIELD01`.
@@ -1427,7 +1427,7 @@ Change User or Group
 Enter:
 
 ```
-TEMPS-COMMISSION\dot
+TEMPS-COMMISSIO\dot
 ```
 
 Click **Check Names**, then **OK**.

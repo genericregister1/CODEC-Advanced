@@ -176,7 +176,5 @@ A student is ready to leave M09 when they can:
 ## Student Navigation
 
 - [[02-modules/M09-ad-domain-compromise/02-student-notes|Student notes]]
-- [[02-modules/M09-ad-domain-compromise/03-lab-integration|LAB-03 integration]]
-- [[02-modules/M09-ad-domain-compromise/04-instructor-checks|Instructor checks]]
-- [[02-modules/M09-ad-domain-compromise/05-references|References]]
-- [[02-modules/M09-ad-domain-compromise/06-presentation/slides|Reveal.js slides]]
+- [[03-labs/LAB-03-play-ground/02-quick-reference|LAB-03 quick reference]]
+- M09 presentation package supplied by the instructor

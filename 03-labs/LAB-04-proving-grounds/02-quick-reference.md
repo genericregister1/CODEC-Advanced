@@ -7,7 +7,7 @@ version: "0.9.0"
 owner: TCOD
 audience: [student]
 export: include
-last_reviewed: 2026-08-08
+last_reviewed: 2026-08-12
 tags: [lab-04, quick-reference, final-practical, sanitized]
 lab: LAB-04
 modules: [M12]

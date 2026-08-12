@@ -4,11 +4,11 @@ title: LAB-03 Lab Guide
 type: lab-guide
 status: in-review
 version: "0.9.0"
-owner: course-owner
+owner: TCOD
 audience:
 - cadre
 export: exclude
-last_reviewed: '2026-08-07'
+last_reviewed: 2026-08-12
 tags: [active-directory, lab-03, pivoting, persistence-awareness]
 lab: LAB-03
 modules:
@@ -52,12 +52,13 @@ modules:
 
 ### Virtual Machines
 
-| Hostname | Operating system | Role | IPv4 address | DNS | Gateway |
-|---|---|---|---:|---:|---|
-| `hermanos-dc` | Windows Server 2022 | Domain Controller, DNS, AD CS, file server | `10.10.10.10/24` | `10.10.10.10` | None |
-| `heisenberg` | Windows 10 Enterprise LTSC | Domain workstation | `10.10.10.20/24` | `10.10.10.10` | None |
-| `capncook` | Windows 10 Enterprise LTSC | Domain workstation | `10.10.10.30/24` | `10.10.10.10` | None |
-| `m11-pivot-target` | Debian | M11 internal-only pivot validation target | `172.16.0.1/24` | N/A | None |
+| Hostname           | Operating system           | Role                                       |                      IPv4 address |           DNS | Gateway |
+| ------------------ | -------------------------- | ------------------------------------------ | --------------------------------: | ------------: | ------- |
+| `hermanos-dc`      | Windows Server 2022        | Domain Controller, DNS, AD CS, file server | `10.10.10.10/24` `172.16.0.13/24` | `10.10.10.10` | None    |
+| `heisenberg`       | Windows 10 Enterprise LTSC | Domain workstation                         |                  `10.10.10.20/24` | `10.10.10.10` | None    |
+| `capncook`         | Windows 10 Enterprise LTSC | Domain workstation                         |                  `10.10.10.30/24` | `10.10.10.10` | None    |
+| `los-printer`      | Debian 12                  | Domain printer server emulation            |                  `10.10.10.50/24` | `10.10.10.10` | None    |
+| `m11-pivot-target` | Debian 12                  | M11 internal-only pivot validation target  |                   `172.16.0.1/24` |           N/A | None    |
 
 ### M11 Internal-Only Pivot Segment
 
@@ -950,6 +951,52 @@ LOSPOLLOS\j.pinkman
 LOSPOLLOS\w.white
 ```
 
+
+---
+
+## M10 AD CS Manual Setup Baseline
+
+> [!warning] Cadre-only setup
+> This section defines the LAB-03 AD CS state required for M10. It is a lab-build and validation reference, not student exercise guidance. Keep object names aligned with M10 module materials.
+
+### Template Creation
+
+On the Certification Authority, open:
+
+```text
+certtmpl.msc
+```
+
+Duplicate the built-in **User** template and configure the duplicate as follows:
+
+| Area | Required setting | Purpose |
+|---|---|---|
+| General | Template name: `CODEC-M10-UserAuth` | Course-controlled M10 template identity |
+| Subject Name | `Supply in the request` | Supports the controlled M10 ESC1 lab condition |
+| Extensions | Include `Client Authentication` | Allows authentication-capable certificates |
+| Request Handling | Disable `Require key archival` | Prevents issuance failures in the lab build |
+| Security | Add `CODEC-M10-Cert-Enrollers`; grant `Enroll` | Restricts enrollment to the course-controlled group |
+
+### Publish Template
+
+Publish the template from an elevated PowerShell session on `hermanos-dc`:
+
+```powershell
+certutil -setcatemplates +CODEC-M10-UserAuth
+Restart-Service certsvc
+```
+
+### Required Objects
+
+| Object | Required state |
+|---|---|
+| `CODEC-M10-Cert-Enrollers` | Domain group exists |
+| `m10.certuser` | Domain user exists and is a member of `CODEC-M10-Cert-Enrollers` |
+| `CODEC-M10-UserAuth` | Published certificate template with the required M10 properties |
+| Lab CA | Enterprise Root CA available only inside LAB-03 |
+
+Do not broaden enrollment rights beyond the intended M10 course group. Do not expose the template configuration as a generic production recommendation.
+
 ---
 
 # Part XII — Snapshot Recommendations
@@ -962,11 +1009,86 @@ Create VirtualBox snapshots at these milestones:
 4. Domain users, groups, share, and SPN configured.
 5. Workstations joined to the domain.
 6. Vulnerable policies and credentials fully configured.
-7. M11 internal-only pivot target deployed and validated.
-8. Final validated lab state.
+7. Printer emulator deployed and validated.
+8. M11 internal-only pivot target deployed and validated.
+9. Final validated lab state.
 
 Suggested final snapshot name:
 
 ```text
 lospollos-ad-lab-ready
 ```
+
+
+---
+
+## LAB-03 Printer Passback Extension
+
+> [!warning] Cadre-only setup
+> This section prepares the LAB-03 environment for the M06 printer passback exercise. Student execution flow remains in the module. This guide owns only lab readiness, setup, and validation support.
+
+### Baseline identity
+
+| Item | Value |
+|---|---|
+| Appliance hostname | `los-printer` |
+| DNS name | `los-printer.lospollos.local` |
+| Primary address | `10.10.10.50/24` |
+| Domain | `lospollos.local` |
+| NetBIOS | `LOSPOLLOS` |
+| DC/DNS | `hermanos-dc`, `10.10.10.10` |
+| Service account | `svc_printer` |
+| Service-account password | Stored in cadre credential inventory only |
+| Exercise LDAP transport | LDAP over TCP/389 |
+
+The attached scripts under [[scripts/printer-emulator/README|LAB-03 printer emulator scripts]] are normalized for the LOSPOLLOS domain. LDAP/389 is the exercise mode for the controlled passback scenario; LDAPS/636 may be discussed as a defensive or compatibility note, but it is not the passback exercise baseline.
+
+### Debian printer VM manual build baseline
+
+Install Debian 12 from the netinst ISO using a minimal package set.
+
+During software selection, enable only:
+
+```text
+SSH server
+standard system utilities
+```
+
+Disable desktop environments, print server, web server, and other optional roles during OS installation. The provided installer adds the required print, Samba, LDAP, and Flask packages.
+
+Use this initial local identity:
+
+| Item | Value |
+|---|---|
+| Hostname | `los-printer` |
+| Domain during install | Leave blank |
+| Local user | `printeradmin` |
+| Local password | `printeradmin` |
+
+Configure the host-only interface with `10.10.10.50/24`, no gateway, and the LAB-03 DNS path to `10.10.10.10` where required. Remove the temporary NAT adapter after package installation and validation.
+
+### Domain-controller preparation
+
+Run the PowerShell setup helper from [[scripts/printer-emulator/dc-setup/setup_printer_emulator_dc.ps1|setup_printer_emulator_dc.ps1]] on `hermanos-dc` in an elevated PowerShell session. The helper creates or validates the narrowly scoped printer service account, OU, pre-staged computer account, DNS record, and object-specific delegation.
+
+Do not add `svc_printer` to privileged groups. Do not reuse this credential outside LAB-03.
+
+---
+
+## LAB-03 M11 Pivot Target Extension
+
+> [!warning] Cadre-only setup
+> This section prepares the LAB-03 environment for M11 pivot validation. Module M11 owns the instructional flow.
+
+### Baseline identity
+
+| Item | Value |
+|---|---|
+| Target type | Debian Linux VM with desktop environment |
+| Internal network | `lab03` |
+| Target address | `172.16.0.1/24` |
+| DC internal address | `172.16.0.13/24` on `hermanos-dc` |
+| Health endpoint | `http://172.16.0.1/health.txt` |
+| Expected response | `CODEC-M11-PIVOT-TARGET:OK` |
+
+After initial Debian setup, remove the temporary NAT interface. Add only the internal `lab03` interface and assign `172.16.0.1/24`. The future setup helper is reserved as [[scripts/m11-pivot/codec-m11-pivot-web-full-setup-v1.1.sh|codec-m11-pivot-web-full-setup-v1.1.sh]].

@@ -192,5 +192,5 @@ M10 is complete when the student can:
 
 - [[02-modules/M10-additional-ad-attacks/02-student-notes|Student notes]]
 - [[../../03-labs/LAB-03-play-ground/02-quick-reference|LAB-03 quick reference]] as directed by the instructor
-- Presentation package under [[02-modules/M10-additional-ad-attacks/06-presentation/README|M10 Presentation]]
+- M10 presentation package supplied by the instructor
 - Evidence templates under [[assets/exercise-files/README|M10 exercise files]]

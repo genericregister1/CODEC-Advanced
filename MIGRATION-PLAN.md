@@ -21,7 +21,7 @@ tags: []
 | Scanning, Enumeration & Exploitation lab set | `03-labs/LAB-02-scanning-enumeration-exploitation/` | Move, rename, add metadata, update links | Validate M03, M04, M13, M14 mapping |
 | Play Ground lab set | `03-labs/LAB-03-play-ground/` | Move, rename, add metadata, update links | Validate M05–M07 mapping |
 | Proving Grounds lab set | `03-labs/LAB-04-proving-grounds/` | Move, rename, add metadata, update links | Validate M08–M12 mapping |
-| Shared cheatsheets | `03-labs/shared/common-cheatsheets/` | Rename to lowercase kebab-case, add controlled metadata, update index links | Review export suitability |
+| Shared cheatsheets | `06-resources/shared-quick-reference/common-cheatsheets/` | Rename to lowercase kebab-case, add controlled metadata, update index links | Review export suitability |
 | Original prompts and clarification records | Outside active vault or migration staging | Do not treat as course authority | Retain only if project provenance is required |
 
 ## M04 Content Decisions

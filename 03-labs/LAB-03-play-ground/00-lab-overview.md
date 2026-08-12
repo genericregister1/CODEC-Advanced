@@ -4,11 +4,11 @@ title: LAB-03 — Play Ground
 type: lab-overview
 status: in-review
 version: "0.9.0"
-owner: course-owner
+owner: TCOD
 audience:
 - cadre
 export: exclude
-last_reviewed: '2026-08-07'
+last_reviewed: 2026-08-12
 tags: [active-directory, lab-03, pivoting, persistence-awareness]
 lab: LAB-03
 modules:
@@ -24,6 +24,19 @@ modules:
 ## Purpose
 
 Authoritative laboratory capability supporting: M06, M07, M08, M09, M10, M11. M11 adds a controlled internal-only pivot target used only for approved reachability validation and LAB-03 final-state handling.
+
+
+
+## Baseline Extensions
+
+LAB-03 includes two Debian-based extension systems in the `0.9.0` baseline:
+
+| System | Purpose | Network |
+|---|---|---|
+| `los-printer` | M06 printer passback practice environment | `10.10.10.50/24` on the LAB-03 primary network |
+| M11 pivot target | Internal-only web health target for pivot validation | `172.16.0.1/24` on internal network `lab03` |
+
+`hermanos-dc` also uses an internal `lab03` interface at `172.16.0.13/24` for the M11 pivot path. The printer emulator and pivot target are part of the LAB-03 appliance baseline, not ad hoc module workarounds.
 
 ## Documents
 

@@ -44,7 +44,7 @@ External sources do not override course policy, scope, timing, terminology, or d
 | [[../../01-program/course-traceability-matrix|Course Traceability Matrix]] | 0.9.0 | CO-01 implementation and M00 traceability |
 | [[../../04-assessments/evidence-requirements|Evidence Requirements]] | 0.9.0 draft/in-review dependency | Course evidence baseline |
 | [[../../04-assessments/reporting/lightweight-evidence-report|Lightweight Evidence Report]] | 0.9.0 draft/in-review dependency | Student evidence structure |
-| [[../../03-labs/shared/common-cheatsheets/19-evidence-handling-reporting-and-reset|Evidence Handling, Reporting and Reset]] | 0.9.0 draft/in-review dependency | Shared naming, capture, integrity, and reset guidance |
+| [[../../06-resources/shared-quick-reference/common-cheatsheets/19-evidence-handling-reporting-and-reset|Evidence Handling, Reporting and Reset]] | 0.9.0 draft/in-review dependency | Shared naming, capture, integrity, and reset guidance |
 | [[../M04-exploitation-basics/00-module-overview|M04 — Exploitation Basics]] | 0.9.0 | Structural and instructional benchmark |
 | Supplied `Cyber Kill Chain.md` | 2026-08-03 review | Primary Cyber Kill Chain content source |
 

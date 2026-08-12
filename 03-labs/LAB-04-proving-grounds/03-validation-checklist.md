@@ -8,7 +8,7 @@ owner: TCOD
 audience:
 - cadre
 export: exclude
-last_reviewed: 2026-08-08
+last_reviewed: 2026-08-12
 tags: []
 lab: LAB-04
 modules:

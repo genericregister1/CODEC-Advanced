@@ -139,13 +139,13 @@ Students require the M00 and M02–M11 core capability foundation. Instructors c
 | Reinforced course objectives | [[00-course/course-objectives#CO-01|CO-01]] authorization/safety; [[00-course/course-objectives#CO-02|CO-02]] evidence and research discipline; [[00-course/course-objectives#CO-04|CO-04]] discovery/enumeration; [[00-course/course-objectives#CO-05|CO-05]] controlled exploitation; [[00-course/course-objectives#CO-06|CO-06]] AD fundamentals; [[00-course/course-objectives#CO-07|CO-07]] initial AD attack vectors; [[00-course/course-objectives#CO-08|CO-08]] post-compromise enumeration; [[00-course/course-objectives#CO-09|CO-09]] post-compromise attacks; [[00-course/course-objectives#CO-10|CO-10]] domain compromise; [[00-course/course-objectives#CO-11|CO-11]] additional AD attack reasoning; [[00-course/course-objectives#CO-12|CO-12]] cleanup/final state |
 | Required POI activity | `P1-M12-FP` |
 | Direct laboratory | [[03-labs/LAB-04-proving-grounds/02-quick-reference|LAB-04 — Proving Grounds]] |
-| Assessment home | [[04-assessments/phase-1-final-practical/README|Phase 1 Final Practical]] |
+| Student assessment artifacts | [[04-assessments/phase-1-final-practical/student-brief|Phase 1 final practical student brief]]; [[04-assessments/phase-1-final-practical/student-report-template|Student report template]] |
 
 ## Assessment Model
 
 M12 uses a mandatory scope/safety pass-fail gate and a non-numerical performance rubric. The course outcome remains `Complete` or `Incomplete`; the rubric provides performance indicators and evidence for cadre judgment rather than a numerical grade.
 
-Authoritative assessment artifacts are maintained under [[04-assessments/phase-1-final-practical/README|Phase 1 Final Practical]].
+Student-facing assessment artifacts are maintained as [[04-assessments/phase-1-final-practical/student-brief|Phase 1 final practical student brief]] and [[04-assessments/phase-1-final-practical/student-report-template|Student report template]]. Cadre-only assessment controls are supplied by the instructor.
 
 ## Completion Criteria
 

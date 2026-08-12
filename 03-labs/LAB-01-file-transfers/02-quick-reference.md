@@ -7,7 +7,7 @@ version: "0.9.0"
 owner: TCOD
 audience: [student]
 export: include
-last_reviewed: 2026-08-03
+last_reviewed: 2026-08-12
 tags: [file-transfer, http, scp, smb, integrity]
 lab: LAB-01
 modules: [M02]
@@ -22,10 +22,10 @@ modules: [M02]
 
 | System | Hostname | Address | LAB-01 credential |
 |---|---|---:|---|
-| Kali | deployment hostname | `10.10.8.30/24` | existing Kali account |
+| Kali | deployment hostname | `10.10.8.1/24` | existing Kali account |
 | Ubuntu 20.04 | `ubu-ws` | `10.10.8.10/24` | `ubuntu` / `ubuntu` |
 | Windows 10 Pro | `WINDOWS-TRANSFER` | `10.10.8.20/24` | `windows` / `windows` |
-| Temporary Kali SMB/FTP service | N/A | `10.10.8.30` | `ubuntu` / `ubuntu` |
+| Temporary Kali SMB/FTP service | N/A | `10.10.8.1` | `ubuntu` / `ubuntu` |
 
 ```text
 Network: 10.10.8.0/24
@@ -34,7 +34,7 @@ DNS:     none
 Internet: none
 ```
 
-Do not assume a fixed host-only adapter name. Verify the interface that carries `10.10.8.30/24`.
+Do not assume a fixed host-only adapter name. Verify the interface that carries `10.10.8.1/24`.
 
 ## First Contact
 
@@ -54,7 +54,7 @@ Ubuntu:
 ```bash
 hostname
 ip -brief address
-ip route get 10.10.8.30
+ip route get 10.10.8.1
 ```
 
 Windows:
@@ -62,7 +62,7 @@ Windows:
 ```powershell
 hostname
 Get-NetIPConfiguration
-Test-Connection 10.10.8.30 -Count 2
+Test-Connection 10.10.8.1 -Count 2
 ```
 
 > [!danger] Stop
@@ -90,14 +90,14 @@ Files include:
 
 ```bash
 python3 -m http.server 8000 \
-  --bind 10.10.8.30 \
+  --bind 10.10.8.1 \
   --directory "$HOME/CODEC-M02/http"
 ```
 
 Expected:
 
 ```text
-Serving HTTP on 10.10.8.30 port 8000 (http://10.10.8.30:8000/) ...
+Serving HTTP on 10.10.8.1 port 8000 (http://10.10.8.1:8000/) ...
 ```
 
 Keep the terminal visible. Stop with `Ctrl+C` after the HTTP workflows.
@@ -109,7 +109,7 @@ Ubuntu:
 ```bash
 mkdir -p ~/CODEC-M02
 curl --fail --show-error --location \
-  http://10.10.8.30:8000/m02-transfer-note.txt \
+  http://10.10.8.1:8000/m02-transfer-note.txt \
   --output ~/CODEC-M02/m02-transfer-note.txt
 
 ls -l ~/CODEC-M02/m02-transfer-note.txt
@@ -126,7 +126,7 @@ Expected SHA-256:
 Comparable `wget` syntax:
 
 ```bash
-wget http://10.10.8.30:8000/m02-transfer-note.txt \
+wget http://10.10.8.1:8000/m02-transfer-note.txt \
   -O ~/CODEC-M02/m02-transfer-note-wget.txt
 ```
 
@@ -139,7 +139,7 @@ $M02 = 'C:\Users\Public\Documents\CODEC-M02'
 New-Item -ItemType Directory -Path $M02 -Force | Out-Null
 
 Invoke-WebRequest -UseBasicParsing `
-  -Uri 'http://10.10.8.30:8000/m02-transfer-sample.bin' `
+  -Uri 'http://10.10.8.1:8000/m02-transfer-sample.bin' `
   -OutFile "$M02\m02-transfer-sample.bin"
 
 Get-Item "$M02\m02-transfer-sample.bin" |
@@ -160,7 +160,7 @@ When the external curl executable is intended:
 ```powershell
 curl.exe --fail --show-error `
   --output "$M02\m02-transfer-note-curl.txt" `
-  http://10.10.8.30:8000/m02-transfer-note.txt
+  http://10.10.8.1:8000/m02-transfer-note.txt
 ```
 
 ## Required Demonstration — `certutil`
@@ -168,7 +168,7 @@ curl.exe --fail --show-error `
 Instructor demonstration only:
 
 ```cmd
-certutil.exe -urlcache -split -f http://10.10.8.30:8000/m02-transfer-note.txt C:\Users\Public\Documents\CODEC-M02\m02-transfer-note-certutil.txt
+certutil.exe -urlcache -split -f http://10.10.8.1:8000/m02-transfer-note.txt C:\Users\Public\Documents\CODEC-M02\m02-transfer-note-certutil.txt
 ```
 
 Verify with `Get-FileHash`. Do not change user agents, disable security controls, execute the file, or attempt alternate binaries when blocked.
@@ -217,7 +217,7 @@ sudo impacket-smbserver \
 Windows:
 
 ```cmd
-net use Z: \\10.10.8.30\share /user:ubuntu ubuntu
+net use Z: \\10.10.8.1\share /user:ubuntu ubuntu
 copy Z:\m02-transfer-bundle.zip C:\Users\Public\Documents\CODEC-M02\m02-transfer-bundle.zip
 ```
 

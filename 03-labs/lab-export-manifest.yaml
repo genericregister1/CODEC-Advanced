@@ -1,5 +1,7 @@
-version: "1.0.0"
+schema_version: "1.0.0"
+content_version: "0.9.0"
 default: deny
+scope: lab-specific-assets
 labs:
   LAB-01:
     include:
@@ -17,6 +19,8 @@ labs:
     include:
       - LAB-04-proving-grounds/02-quick-reference.md
       - LAB-04-proving-grounds/assets/cover.png
+  LAB-05:
+    include:
+      - LAB-05-web-app/02-quick-reference.md
 shared:
-  include:
-    - shared/common-cheatsheets/**/*.md
+  include: []

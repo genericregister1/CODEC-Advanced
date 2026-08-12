@@ -1,0 +1,31 @@
+---
+id: LAB-01-SCRIPTS
+title: LAB-01 — File Transfers Scripts
+type: lab-scripts-readme
+status: in-review
+version: "0.9.0"
+owner: TCOD
+audience: [cadre]
+export: exclude
+last_reviewed: 2026-08-12
+tags: [labs, scripts, automation, lab-01]
+lab: LAB-01
+modules: [M02]
+---
+
+# LAB-01 — File Transfers Scripts
+
+This directory is reserved for lab-specific automation used to build, validate, reset, or prepare clean virtual machines for LAB-01.
+
+Allowed content includes:
+
+- appliance setup helpers;
+- validation helpers;
+- reset helpers;
+- controlled configuration scripts; and
+- lab-specific deployment support.
+
+Student-facing quick references and general cheat sheets do not belong here. Course-wide student references are maintained under [[../../../06-resources/shared-quick-reference/README|Shared Quick Reference]], and cross-lab automation belongs under [[../../shared/README|LAB Shared Support]].
+
+> [!warning] Cadre-only automation
+> Review every script before execution, run it only inside the approved lab environment, and record material changes in the lab guide or validation checklist.

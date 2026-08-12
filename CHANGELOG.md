@@ -7,7 +7,7 @@ version: "0.9.0"
 owner: TCOD
 audience: [cadre]
 export: exclude
-last_reviewed: 2026-08-11
+last_reviewed: 2026-08-12
 tags: [changelog, release, governance]
 ---
 # CODEC Advanced Course Changelog
@@ -15,7 +15,36 @@ tags: [changelog, release, governance]
 All notable changes to the controlled course repository are recorded here. Pre-release entries describe the development baseline and do not constitute production approval. Production status is controlled by [[00-course/release-information|Release Information]].
 
 > [!note] Chronology basis
-> This changelog is organized by the commit dates available in the included Git history. The 2026-08-11 entry records the current M01 working-tree update package and should be committed together with the M01 module changes.
+> This changelog is organized by the commit dates available in the included Git history. Pre-release entries record the working-tree package or commit baseline used for each course-development workstream.
+
+## 0.9.0 — 2026-08-12 — Pre-release
+
+Commit basis: current `03-labs` reconciliation workstream after `f2c63b8`, amended with LAB-03 VM-inventory corrections.
+
+### Added
+
+- Added the `LAB-05-web-app` scaffold as a `0.1.0` draft placeholder for the future M13/M14 web-application workstream.
+- Added lab-specific `scripts/` directories and README files for LAB-01 through LAB-04 to reserve clear locations for lab deployment, setup automation, validation support, and reset helpers.
+- Added LAB-03 printer-emulator support material for the `los-printer` VM, including LOSPOLLOS-normalized deployment notes, Linux setup material, and domain-controller setup support.
+- Added the LAB-03 M11 pivot-support script placeholder and README for the future Debian pivot-target setup automation.
+- Added `03-labs/shared/README.md` and `03-labs/shared/scripts/README.md` to clarify that shared lab content is reserved for cross-lab automation and operational support, not student cheat sheets.
+
+### Changed
+
+- Promoted and reconciled the `03-labs` baseline toward `0.9.0` in-review for LAB-01 through LAB-04 while keeping LAB-05 as a draft-only scaffold.
+- Reworked `03-labs/README.md`, `lab-index.md`, and lab export metadata to align with the current module sequence, lab ownership model, student/cadre separation, and export boundaries.
+- Moved common cheat sheets from `03-labs/shared/common-cheatsheets/` into `06-resources/shared-quick-reference/common-cheatsheets/` and updated resource navigation and export handling accordingly.
+- Updated LAB-01 through LAB-04 documentation for current lab identity data, fixed Kali `.1` source addressing, placeholder download/checksum handling, and consistent `TCOD` owner metadata.
+- Updated LAB-03 to include the permanent `los-printer` VM and M11 pivot topology, including both LAB-03 primary and internal `lab03` IPv4 addresses for `hermanos-dc`.
+- Updated LAB-04 naming consistency around `COM-DC01`, `temps-commission.local`, and `TEMPS-COMMISSIO` while preserving the spoiler-free student start model.
+
+### Fixed
+
+- Corrected stale LAB-03 lab-index appliance names and integrity-table entries that incorrectly referenced LAB-04 COM systems.
+- Removed the lab-local cheat-sheet scope conflict by relocating reusable student references into the course-wide resources area.
+- Repaired approved module-facing student export links without exposing cadre-only guides, validation checklists, instructor checks, or solution material.
+- Restored student package export reliability for the markdown-only profile after the lab/resource/module-link reconciliation.
+- Corrected LAB-03 topology tables so `los-printer` is represented in the VM inventory and `hermanos-dc` shows both required IPv4 addresses.
 
 ## 0.9.0 — 2026-08-11 — Pre-release
 

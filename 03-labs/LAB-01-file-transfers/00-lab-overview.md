@@ -7,7 +7,7 @@ version: "0.9.0"
 owner: TCOD
 audience: [cadre]
 export: exclude
-last_reviewed: 2026-08-03
+last_reviewed: 2026-08-12
 tags: [file-transfer, lab-01, m02]
 lab: LAB-01
 modules: [M02]
@@ -38,7 +38,7 @@ The lab retains additional transfer services for optional expansion and future r
 
 ```text
 Network: 10.10.8.0/24
-Kali:   10.10.8.30
+Kali:   10.10.8.1
 Ubuntu: 10.10.8.10
 Windows:10.10.8.20
 Gateway: none

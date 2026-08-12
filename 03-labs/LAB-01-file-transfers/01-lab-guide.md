@@ -7,7 +7,7 @@ version: "0.9.0"
 owner: TCOD
 audience: [cadre]
 export: exclude
-last_reviewed: 2026-08-03
+last_reviewed: 2026-08-12
 tags: [file-transfer, lab-01, m02, backend, validation]
 lab: LAB-01
 modules: [M02]
@@ -62,7 +62,7 @@ The host-only interface name is deployment-specific. Do not hard-code `vboxnet0`
 
 | System | Hostname | Operating system | Address | Required role |
 |---|---|---|---:|---|
-| Kali host | deployment hostname | Kali Linux | `10.10.8.30/24` | Source system; temporary HTTP and SMB service host; evidence workspace |
+| Kali host | deployment hostname | Kali Linux | `10.10.8.1/24` | Source system; temporary HTTP and SMB service host; evidence workspace |
 | Ubuntu VM | `ubu-ws` | Ubuntu 20.04 | `10.10.8.10/24` | Linux HTTP client and SSH/SCP endpoint |
 | Windows VM | `WINDOWS-TRANSFER` | Windows 10 Pro | `10.10.8.20/24` | Windows HTTP and SMB client; optional OpenSSH endpoint |
 
@@ -78,7 +78,7 @@ Do not preserve passwords in evidence or student screenshots.
 
 ## 2. Deployment Variable
 
-Set the interface variable to the interface that carries `10.10.8.30/24`:
+Set the interface variable to the interface that carries `10.10.8.1/24`:
 
 ```bash
 export LAB_IFACE="$(ip -o -4 addr show | awk '$4 ~ /^10\.10\.8\.30\// {print $2; exit}')"
@@ -90,7 +90,7 @@ ip route get 10.10.8.10
 Expected conditions:
 
 - `LAB_IFACE` is not empty;
-- the interface has `10.10.8.30/24`;
+- the interface has `10.10.8.1/24`;
 - the route to `10.10.8.10` and `10.10.8.20` uses that interface; and
 - the lab path has no gateway or external DNS.
 
@@ -267,16 +267,16 @@ Start on Kali:
 
 ```bash
 python3 -m http.server 8000 \
-  --bind 10.10.8.30 \
+  --bind 10.10.8.1 \
   --directory "$HOME/CODEC-M02/http"
 ```
 
 Validate in another Kali terminal:
 
 ```bash
-ss -lntp | grep '10.10.8.30:8000'
+ss -lntp | grep '10.10.8.1:8000'
 curl --fail --show-error \
-  http://10.10.8.30:8000/m02-transfer-note.txt \
+  http://10.10.8.1:8000/m02-transfer-note.txt \
   --output /tmp/m02-http-smoke.txt
 sha256sum /tmp/m02-http-smoke.txt
 rm -f /tmp/m02-http-smoke.txt
@@ -284,7 +284,7 @@ rm -f /tmp/m02-http-smoke.txt
 
 The service must:
 
-- bind only to `10.10.8.30`;
+- bind only to `10.10.8.1`;
 - serve only the controlled directory;
 - log Ubuntu and Windows requests; and
 - stop with `Ctrl+C` after HTTP activity.
@@ -298,7 +298,7 @@ On Ubuntu:
 ```bash
 mkdir -p ~/CODEC-M02
 curl --fail --show-error --location \
-  http://10.10.8.30:8000/m02-transfer-note.txt \
+  http://10.10.8.1:8000/m02-transfer-note.txt \
   --output ~/CODEC-M02/m02-transfer-note.txt
 
 ls -l ~/CODEC-M02/m02-transfer-note.txt
@@ -315,7 +315,7 @@ Expected SHA-256:
 Comparison command:
 
 ```bash
-wget http://10.10.8.30:8000/m02-transfer-note.txt \
+wget http://10.10.8.1:8000/m02-transfer-note.txt \
   -O ~/CODEC-M02/m02-transfer-note-wget.txt
 ```
 
@@ -330,7 +330,7 @@ $M02 = 'C:\Users\Public\Documents\CODEC-M02'
 New-Item -ItemType Directory -Path $M02 -Force | Out-Null
 
 Invoke-WebRequest -UseBasicParsing `
-  -Uri 'http://10.10.8.30:8000/m02-transfer-sample.bin' `
+  -Uri 'http://10.10.8.1:8000/m02-transfer-sample.bin' `
   -OutFile "$M02\m02-transfer-sample.bin"
 
 Get-Item "$M02\m02-transfer-sample.bin" |
@@ -351,7 +351,7 @@ Validate external curl syntax separately:
 ```powershell
 curl.exe --fail --show-error `
   --output "$M02\m02-transfer-note-curl.txt" `
-  http://10.10.8.30:8000/m02-transfer-note.txt
+  http://10.10.8.1:8000/m02-transfer-note.txt
 ```
 
 The `curl.exe` spelling avoids Windows PowerShell 5.1 alias ambiguity.
@@ -361,7 +361,7 @@ The `curl.exe` spelling avoids Windows PowerShell 5.1 alias ambiguity.
 Instructor system only, using the benign local file:
 
 ```cmd
-certutil.exe -urlcache -split -f http://10.10.8.30:8000/m02-transfer-note.txt C:\Users\Public\Documents\CODEC-M02\m02-transfer-note-certutil.txt
+certutil.exe -urlcache -split -f http://10.10.8.1:8000/m02-transfer-note.txt C:\Users\Public\Documents\CODEC-M02\m02-transfer-note-certutil.txt
 ```
 
 Verify:
@@ -432,7 +432,7 @@ sudo impacket-smbserver \
 Windows connect:
 
 ```cmd
-net use Z: \\10.10.8.30\share /user:ubuntu ubuntu
+net use Z: \\10.10.8.1\share /user:ubuntu ubuntu
 ```
 
 Download:
@@ -578,7 +578,7 @@ Raven adds an upload receiver to the HTTP model.
 Kali:
 
 ```bash
-raven 10.10.8.30 8080 \
+raven 10.10.8.1 8080 \
   --allowed-ip 10.10.8.20 \
   --upload-dir "$HOME/CODEC-M02/uploads" \
   --organize-uploads
@@ -589,7 +589,7 @@ Windows:
 ```powershell
 curl.exe --fail --show-error `
   -F "file=@C:\Users\Public\Documents\CODEC-M02\m02-transfer-note.txt" `
-  http://10.10.8.30:8080/
+  http://10.10.8.1:8080/
 ```
 
 Kali validation:
@@ -612,7 +612,7 @@ mkdir -p "$HOME/CODEC-M02/certs"
 openssl req -x509 -newkey rsa:2048 -nodes -sha256 -days 7 \
   -keyout "$HOME/CODEC-M02/certs/raven.key" \
   -out "$HOME/CODEC-M02/certs/raven.crt" \
-  -subj '/CN=10.10.8.30'
+  -subj '/CN=10.10.8.1'
 cat "$HOME/CODEC-M02/certs/raven.key" \
     "$HOME/CODEC-M02/certs/raven.crt" \
   > "$HOME/CODEC-M02/certs/raven.pem"
@@ -635,7 +635,7 @@ foreground = yes
 pid =
 
 [raven-https]
-accept = 10.10.8.30:8443
+accept = 10.10.8.1:8443
 connect = 127.0.0.1:8080
 cert = $HOME/CODEC-M02/certs/raven.pem
 EOF_STUNNEL
@@ -648,7 +648,7 @@ Controlled upload:
 ```powershell
 curl.exe --fail --show-error -k `
   -F "file=@C:\Users\Public\Documents\CODEC-M02\m02-transfer-note.txt" `
-  https://10.10.8.30:8443/
+  https://10.10.8.1:8443/
 ```
 
 `-k` is permitted only for this known, isolated self-signed exercise. It is not a normal trust model. Stop both processes and remove temporary certificate/configuration material when directed.
@@ -661,7 +661,7 @@ Kali:
 
 ```bash
 python3 -m pyftpdlib \
-  --interface 10.10.8.30 \
+  --interface 10.10.8.1 \
   --port 2121 \
   --directory "$HOME/CODEC-M02/ftp" \
   --username ubuntu \
@@ -674,7 +674,7 @@ Linux download:
 ```bash
 curl --fail --show-error \
   --user ubuntu:ubuntu \
-  ftp://10.10.8.30:2121/m02-transfer-note.txt \
+  ftp://10.10.8.1:2121/m02-transfer-note.txt \
   --output ~/CODEC-M02/m02-transfer-note-ftp.txt
 sha256sum ~/CODEC-M02/m02-transfer-note-ftp.txt
 ```
@@ -685,7 +685,7 @@ Windows download:
 curl.exe --fail --show-error `
   --user ubuntu:ubuntu `
   --output "$M02\m02-transfer-note-ftp.txt" `
-  ftp://10.10.8.30:2121/m02-transfer-note.txt
+  ftp://10.10.8.1:2121/m02-transfer-note.txt
 ```
 
 Do not use anonymous writable FTP. Stop the server and remove optional files after validation.

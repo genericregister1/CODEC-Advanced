@@ -4,11 +4,11 @@ title: LAB-03 Validation Checklist
 type: lab-validation
 status: in-review
 version: "0.9.0"
-owner: course-owner
+owner: TCOD
 audience:
 - cadre
 export: exclude
-last_reviewed: '2026-08-07'
+last_reviewed: 2026-08-12
 tags: [active-directory, lab-03, validation, pivoting]
 lab: LAB-03
 modules:
@@ -52,18 +52,22 @@ modules:
 
 ## 2. Topology
 
-| Hostname | Role | Address | DNS |
-|---|---|---:|---:|
-| `hermanos-dc` | DC, DNS, AD CS, file server | `10.10.10.10/24` | `10.10.10.10` |
-| `heisenberg` | Domain workstation | `10.10.10.20/24` | `10.10.10.10` |
-| `capncook` | Domain workstation | `10.10.10.30/24` | `10.10.10.10` |
-| `m11-pivot-target` | M11 internal-only Debian target | `172.16.0.1/24` | N/A |
+| Hostname           | Role                                        |                           Address |           DNS |
+| ------------------ | ------------------------------------------- | --------------------------------: | ------------: |
+| `hermanos-dc`      | DC, DNS, AD CS, file server                 | `10.10.10.10/24` `172.16.0.13/24` | `10.10.10.10` |
+| `heisenberg`       | Domain workstation                          |                  `10.10.10.20/24` | `10.10.10.10` |
+| `capncook`         | Domain workstation                          |                  `10.10.10.30/24` | `10.10.10.10` |
+| `los-printer`      | Debian 12 printer emulator for M06 passback |                  `10.10.10.50/24` | `10.10.10.10` |
+| `m11-pivot-target` | M11 internal-only Debian 12 target          |                   `172.16.0.1/24` |           N/A |
 
 - [ ] Hostnames match.
 - [ ] Static addresses match.
 - [ ] No duplicate address exists.
 - [ ] Domain is `lospollos.local`.
 - [ ] NetBIOS name is `LOSPOLLOS`.
+- [ ] `los-printer` is present at `10.10.10.50/24` on the LAB-03 primary network.
+- [ ] `los-printer.lospollos.local` resolves to `10.10.10.50`.
+- [ ] `svc_printer` exists and is scoped to the printer-emulator use case.
 - [ ] `hermanos-dc` has the M11 internal-only interface `172.16.0.13/24`.
 - [ ] `m11-pivot-target` is attached only to the M11 internal-only segment.
 - [ ] Kali cannot directly reach `172.16.0.1` before an approved pivot is established.
@@ -96,6 +100,19 @@ nslookup lospollos.local
 - [ ] DC responds at `10.10.10.10`.
 - [ ] Domain and DC names resolve.
 - [ ] Queries are answered by `10.10.10.10`.
+
+
+## 3A. Printer Passback Extension
+
+- [ ] Debian printer emulator VM `los-printer` starts from baseline snapshot.
+- [ ] `los-printer` uses `10.10.10.50/24` with no default gateway on the lab path.
+- [ ] Temporary NAT is removed or disabled after setup.
+- [ ] Flask management interface is available to cadre only inside LAB-03.
+- [ ] CUPS/IPP service is available for the controlled printer workflow.
+- [ ] Samba/Winbind state matches the intended domain-member behavior.
+- [ ] LDAP over TCP/389 is the controlled printer passback exercise transport.
+- [ ] LDAPS/636 is documented only as a defensive or compatibility note.
+- [ ] `svc_printer` is not a member of Domain Admins, Administrators, Account Operators, or Protected Users.
 
 ## 4. AD CS
 

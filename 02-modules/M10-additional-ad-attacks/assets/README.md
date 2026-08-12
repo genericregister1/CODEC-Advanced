@@ -20,7 +20,7 @@ M10 assets support controlled evidence capture, fallback interpretation, and opt
 
 | Directory | Audience | Purpose |
 |---|---|---|
-| [[demonstrations/README\|demonstrations]] | Cadre | Instructor fallback outputs and demonstration-control material |
+| demonstrations | Cadre | Instructor fallback outputs and demonstration-control material |
 | [[exercise-files/README\|exercise-files]] | Cadre and student where exported | Student-safe evidence and optional triage templates |
 
 Do not store raw private keys, PFX contents, certificate blobs, tickets, tokens, hashes, or reusable authentication material in this directory.

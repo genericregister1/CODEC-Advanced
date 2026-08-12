@@ -2,20 +2,36 @@
 id: DOC-070
 title: Shared Resources
 type: resource-home
-status: draft
-version: 0.1.0
-owner: course-owner
-audience:
-- cadre
+status: in-review
+version: "0.9.0"
+owner: TCOD
+audience: [cadre]
 export: exclude
-last_reviewed: 2026-07-29
-tags: []
+last_reviewed: 2026-08-12
+tags: [resources, references, operations]
 ---
 
 # Shared Resources
+
+`06-resources` contains course-wide material that supports more than one module, lab, or delivery role.
+
+## Contents
 
 - [[instructor-operations/README|Instructor operations]]
 - [[student-handbook/README|Student handbook]]
 - [[worksheets/README|Worksheets]]
 - [[shared-quick-reference/README|Shared quick reference]]
 - [[shared-media/README|Shared media]]
+
+## Resource Boundaries
+
+| Resource type | Location | Export posture |
+|---|---|---|
+| Student handbook | `student-handbook/` | Student-facing where frontmatter allows |
+| Shared quick references | `shared-quick-reference/` | Student-facing where frontmatter allows |
+| Common cheat sheets | `shared-quick-reference/common-cheatsheets/` | Student-facing where frontmatter allows |
+| Instructor operations | `instructor-operations/` | Cadre-only |
+| Shared media | `shared-media/` | Depends on consuming document and manifest |
+| Worksheets | `worksheets/` | Depends on worksheet frontmatter |
+
+General student references do not belong under `03-labs/shared`. Lab-specific quick references remain in each lab folder.

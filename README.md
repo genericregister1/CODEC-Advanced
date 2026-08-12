@@ -7,7 +7,7 @@ version: "0.9.0"
 owner: TCOD
 audience: [cadre]
 export: exclude
-last_reviewed: 2026-07-31
+last_reviewed: 2026-08-12
 tags: [repository, course-home, governance]
 course_code: COD-ADV-SVK-01
 course_title: CODEC Advanced
@@ -30,11 +30,11 @@ TCOD owns the permanent course baseline. Students receive only a generated, allo
 | Target production release | `1.0.0` |
 | Course definition | `00-course` developed to 0.9.0 review baseline |
 | Program architecture and reference POI | `01-program` developed to 0.9.0 review baseline |
-| Modules | Mostly 0.1.0 draft scaffolds; developed and validated module work remains outstanding |
-| Laboratories | Existing LAB-01 through LAB-04 content retained; module relationships normalized; further technical validation required |
-| M13/M14 environment | `TBD`; must be approved before 1.0.0 |
-| Assessments, scenarios, resources, and operations | Primarily scaffold or partial baseline; future directory workstreams |
-| Repository validation | Metadata and structural validation passes; Markdown-only student export and reveal.js app-import package generation pass as of 2026-07-31; technical/content validation and final human inspection remain separate |
+| Modules | M00–M12 developed to `0.9.0 in-review`; M13/M14 remain `0.1.0 draft` pending the web-lab workstream |
+| Laboratories | LAB-01 through LAB-04 rationalized toward `0.9.0 in-review`; LAB-05 exists only as a `0.1.0 draft` scaffold |
+| M13/M14 environment | `TBD`; LAB-05-web-app is a non-authoritative scaffold only and must be approved before module dependency or delivery |
+| Assessments, scenarios, resources, and operations | Mixed maturity; active release blockers are tracked by workstream and validation output |
+| Repository validation | Structural and presentation validation are required before release. Student export must pass and then receive manual inspection for cadre content, secrets, stale links, and lab-path leakage. |
 
 The repository is being developed directory by directory. A directory-level 0.9.0 baseline means its architecture and content are complete enough for structured review; it does not imply that downstream modules, labs, scenarios, exports, or the whole course are production-ready.
 

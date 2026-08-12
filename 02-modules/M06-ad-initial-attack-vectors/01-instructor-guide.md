@@ -45,17 +45,17 @@ Do not publish populated command packs in this module source. The placeholders i
 
 ## Required Environment State
 
-| Area | Required state | Instructor validation |
-|---|---|---|
-| Scope | LAB-03 only, host-only lab network, no Internet | Confirm with backend operator and opening safety gate |
-| Source system | Bare-metal Kali | Student visual confirmation and network check |
-| Starting identity | No initial domain credential | Explain corporate exception as context only |
-| LLMNR | Enabled | Confirm before capture block |
-| SMB relay | Designated workstation target eligible; signing state known | Use approved target list and evidence |
-| Shell access | Credential/hash material and target rights match the active lab pack | Validate before execution |
-| IPv6 | mitm6 workflow supported; run window controlled | Time-box and monitor closely |
-| Printer passback | Debian/Samba/Winbind printer simulation at `10.10.10.50:8080` | Confirm web interface and LDAP-bind behavior |
-| Reset | Baseline snapshot available | Backend operator control, normally end of day or controlled break |
+| Area              | Required state                                                       | Instructor validation                                             |
+| ----------------- | -------------------------------------------------------------------- | ----------------------------------------------------------------- |
+| Scope             | LAB-03 only, host-only lab network, no Internet                      | Confirm with backend operator and opening safety gate             |
+| Source system     | Bare-metal Kali                                                      | Student visual confirmation and network check                     |
+| Starting identity | No initial domain credential                                         | Explain corporate exception as context only                       |
+| LLMNR             | Enabled                                                              | Confirm before capture block                                      |
+| SMB relay         | Designated workstation target eligible; signing state known          | Use approved target list and evidence                             |
+| Shell access      | Credential/hash material and target rights match the active lab pack | Validate before execution                                         |
+| IPv6              | mitm6 workflow supported; run window controlled                      | Time-box and monitor closely                                      |
+| Printer passback  | Debian/Samba/Winbind printer simulation at `10.10.10.50:8080`        | Confirm web interface and LDAP-bind behavior                      |
+| Reset             | Baseline snapshot available                                          | Backend operator control, normally end of day or controlled break |
 
 ## Safety and Authorization Script
 

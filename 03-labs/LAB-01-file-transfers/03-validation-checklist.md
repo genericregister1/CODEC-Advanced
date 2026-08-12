@@ -7,7 +7,7 @@ version: "0.9.0"
 owner: TCOD
 audience: [cadre]
 export: exclude
-last_reviewed: 2026-08-03
+last_reviewed: 2026-08-12
 tags: [file-transfer, validation, lab-01, m02]
 lab: LAB-01
 modules: [M02]
@@ -38,7 +38,7 @@ modules: [M02]
 - [ ] Ubuntu and Windows appliances are present.
 - [ ] Both VMs use the same host-only network.
 - [ ] Network is `10.10.8.0/24`.
-- [ ] Kali has `10.10.8.30/24` on the deployment-selected host-only interface.
+- [ ] Kali has `10.10.8.1/24` on the deployment-selected host-only interface.
 - [ ] Ubuntu has `10.10.8.10/24`.
 - [ ] Windows has `10.10.8.20/24`.
 - [ ] No bridged adapter is attached.
@@ -117,11 +117,11 @@ Kali:
 
 ```bash
 python3 -m http.server 8000 \
-  --bind 10.10.8.30 \
+  --bind 10.10.8.1 \
   --directory "$HOME/CODEC-M02/http"
 ```
 
-- [ ] Listener binds only to `10.10.8.30:8000`.
+- [ ] Listener binds only to `10.10.8.1:8000`.
 - [ ] Only the controlled directory is served.
 - [ ] Ubuntu `curl` downloads the note file.
 - [ ] Ubuntu `wget` comparison command works.
@@ -157,7 +157,7 @@ python3 -m http.server 8000 \
 - [ ] Documented `impacket-smbserver` syntax works on the delivered package.
 - [ ] SMB2 support is negotiated.
 - [ ] Disposable credentials are required; guest access is not used.
-- [ ] Windows maps or accesses `\\10.10.8.30\share`.
+- [ ] Windows maps or accesses `\\10.10.8.1\share`.
 - [ ] Windows downloads the controlled archive.
 - [ ] Windows uploads a benign student-ID file.
 - [ ] Source and destination hashes match in both directions.
@@ -207,7 +207,7 @@ Complete only for methods that may be delivered.
 
 ### Raven HTTP upload
 
-- [ ] Raven binds to `10.10.8.30`.
+- [ ] Raven binds to `10.10.8.1`.
 - [ ] `--allowed-ip`, `--upload-dir`, and `--organize-uploads` work.
 - [ ] Installed multipart field is recorded; the current course workflow expects `files`.
 - [ ] Windows `curl.exe -F` upload succeeds.
@@ -216,14 +216,14 @@ Complete only for methods that may be delivered.
 ### Raven plus Stunnel
 
 - [ ] Raven binds to `127.0.0.1:8080` only.
-- [ ] Stunnel binds to `10.10.8.30:8443`.
+- [ ] Stunnel binds to `10.10.8.1:8443`.
 - [ ] Known self-signed certificate behavior is documented.
 - [ ] `-k` is constrained to the optional lab exercise.
 - [ ] Both processes and temporary certificate/configuration files clean up.
 
 ### FTP
 
-- [ ] pyftpdlib binds to `10.10.8.30:2121`.
+- [ ] pyftpdlib binds to `10.10.8.1:2121`.
 - [ ] Disposable authenticated account works.
 - [ ] Anonymous write is disabled.
 - [ ] Selected Linux or Windows workflow succeeds.

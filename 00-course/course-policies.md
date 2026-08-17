@@ -2,13 +2,19 @@
 id: DOC-017
 title: Course Policies
 type: course-policies
-status: in-review
-version: "0.9.0"
+status: validated
+version: 1.0.0
 owner: TCOD
-audience: [cadre, student]
+audience:
+  - cadre
+  - student
 export: include
-last_reviewed: 2026-07-30
-tags: [policy, acceptable-use, rules-of-engagement, conduct]
+last_reviewed: 2026-08-17
+tags:
+  - policy
+  - acceptable-use
+  - rules-of-engagement
+  - conduct
 phase: course-wide
 mandatory_review: true
 ---

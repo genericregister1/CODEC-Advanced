@@ -7,7 +7,7 @@ version: "0.9.0"
 owner: TCOD
 audience: [cadre]
 export: exclude
-last_reviewed: 2026-08-12
+last_reviewed: 2026-08-17
 tags: [labs, export, allowlist, distribution-control]
 ---
 
@@ -25,10 +25,10 @@ Student-facing Markdown files are controlled by their own frontmatter and the re
 | LAB-02 | Student quick reference and approved cover image |
 | LAB-03 | Student quick reference and approved cover image |
 | LAB-04 | Student quick reference and approved cover image |
-| LAB-05 | Draft student-safe quick reference scaffold only; no approved target details |
+| LAB-05 | Student quick reference only; setup, source, seed data, validation, and solution paths excluded |
 | Shared resources | Managed under [[../06-resources/shared-quick-reference/README|Shared Quick Reference]], outside the lab manifest |
 
-Lab setup guides, credentials, validation checklists, reset procedures, troubleshooting, scripts, infrastructure details, and cadre-only content remain excluded unless both the file metadata and export tooling expressly allow them.
+Lab setup guides, credentials, validation checklists, reset procedures, troubleshooting, scripts, application source, database seed data, infrastructure details, and cadre-only content remain excluded unless both the file metadata and export tooling expressly allow them.
 
 ## Version Semantics
 

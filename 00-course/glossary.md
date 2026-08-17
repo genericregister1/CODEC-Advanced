@@ -2,13 +2,18 @@
 id: DOC-018
 title: Course Glossary
 type: glossary
-status: in-review
-version: "0.9.0"
+status: validated
+version: 1.0.0
 owner: TCOD
-audience: [cadre, student]
+audience:
+  - cadre
+  - student
 export: include
-last_reviewed: 2026-08-08
-tags: [glossary, terminology, definitions]
+last_reviewed: 2026-08-17
+tags:
+  - glossary
+  - terminology
+  - definitions
 phase: course-wide
 ---
 
@@ -119,45 +124,44 @@ phase: course-wide
 
 ## Active Directory Terms
 
-| Term or abbreviation | Course definition | Reference authority |
-|---|---|---|
-| Active Directory (AD) | Microsoft directory service used to centrally manage identities, computers, groups, policy, authentication relationships, and directory information in a Windows domain environment. | Microsoft Learn |
-| Active Directory Domain Services (AD DS) | The Windows Server role that stores directory data and provides domain authentication and related directory services. | Microsoft Learn |
-| Forest | The top-level Active Directory structure containing one or more domains that share schema and configuration; treated by this course as the primary AD administrative and security boundary. | Microsoft Learn |
-| Domain | An administrative, policy, naming, and replication partition within an Active Directory forest that contains directory objects and is served by domain controllers. | Microsoft Learn |
-| Organizational unit (OU) | A directory container inside one domain used mainly to organize objects, scope Group Policy, and delegate administration. | Microsoft Learn |
-| Domain controller (DC) | A Windows Server running AD DS that stores directory information, authenticates domain identities, and provides domain services. | Microsoft Learn |
-| Domain account | An identity centrally managed in an Active Directory domain and commonly represented as `DOMAIN\user` or `user@domain`. | Microsoft Learn; internal course clarification |
-| Local account | An identity managed by one computer and commonly represented as `COMPUTER\user`. | Microsoft Learn; internal course clarification |
-| Security principal | A user, computer, group, or other identity that can be authenticated or assigned permissions. | Microsoft Learn |
-| Authentication | The process of validating or proving an identity; in the M05 mental model, answering “Who are you?” | Microsoft Learn; internal course clarification |
-| Authorization | The decision about what an authenticated identity is permitted to access or do. | Microsoft Learn; internal course clarification |
-| Access control list (ACL) | A list of access control entries associated with a securable object or resource. | Microsoft Learn |
-| Access control entry (ACE) | One entry in an ACL that applies an allowed, denied, or audited access rule to an identity or group. | Microsoft Learn |
-| Group Policy | Centralized Windows configuration applied through Group Policy Objects, commonly scoped through domains and organizational units. | Microsoft Learn |
-| Trust | An Active Directory relationship that may allow one domain or forest to accept authentication for identities from another; it does not grant resource access by itself. | Microsoft Learn; internal course clarification |
-| Lightweight Directory Access Protocol (LDAP) | Protocol used to query and manage directory information. | IETF and Microsoft documentation |
-| Kerberos | Ticket-based authentication protocol used as the normal Active Directory domain authentication model where supported. | IETF and Microsoft documentation |
-| NTLM | Legacy or fallback Microsoft challenge-response authentication family encountered in some Windows scenarios. | Microsoft documentation |
-| LLMNR | Link-Local Multicast Name Resolution, which may expose authentication attempts when name resolution fails. | Microsoft documentation |
-| SMB relay | Forwarding captured SMB authentication to another approved service or host to demonstrate impact where protections permit it. | Internal course definition; Microsoft protocol context |
-| BloodHound | Graph-based analysis approach and tool ecosystem used to identify Active Directory relationships and attack paths. | BloodHound project documentation |
-| Kerberoasting | Requesting service tickets for service accounts and attempting authorized offline recovery of their passwords. | MITRE ATT&CK and Microsoft protocol context |
-| Active Directory Certificate Services (AD CS) | Microsoft certificate-services role used in this course as part of the Active Directory identity-control model when issued certificates can support authentication. | Microsoft Learn; internal course clarification |
-| Certificate authentication material | A certificate, private key, PFX file, ticket, token, or related artifact that can support authentication and must be handled as sensitive course material. | Internal course definition |
-| ESC1 | Course shorthand for a controlled AD CS certificate-template escalation pattern where the template is authentication-capable, permits requester-supplied identity information, and is enrollable by the wrong requester. | AD CS research taxonomy; internal course clarification |
-| Patch-state exposure | A vulnerability-driven condition whose applicability depends on affected component, version, role, service exposure, prerequisite access, update state, mitigation, or hardening state. | Internal course definition |
-
-| Backup Operators | Built-in Windows group whose backup-related rights may permit access to protected files where effective; in M09, the risk is backup-mediated exposure of domain-controller material, not equivalence to Domain Admin. | Microsoft Learn; internal course clarification |
-| DCSync | Technique that abuses Active Directory replication-capable rights to request domain credential material from a domain controller. | MITRE ATT&CK and Microsoft DRSR context |
-| KRBTGT | Active Directory account whose key material protects Kerberos ticket-granting tickets; compromise of this material can support golden-ticket forgery. | Microsoft documentation; Kerberos protocol context |
-| `NTDS.dit` | Active Directory database file on a domain controller; exposure of the database plus required supporting material can expose domain credential material. | Microsoft documentation |
-| Group Policy Preferences `cPassword` | Legacy encrypted password material that may be recoverable from Group Policy Preferences data. | Microsoft documentation |
-| Golden Ticket | A forged Kerberos ticket-granting ticket created using high-value domain cryptographic material. | MITRE ATT&CK and Microsoft protocol context |
-| Silver Ticket | A forged Kerberos service ticket created using key material for the account that owns the target service principal name. | MITRE ATT&CK and Microsoft protocol context |
-| Tier 0 | Course shorthand for Active Directory control-plane assets and rights, including DCs, KRBTGT, replication rights, privileged groups, and backup or service-account paths that can affect domain-wide identity control. | Internal course definition; Microsoft AD security model context |
-| Zerologon | A vulnerability affecting the Netlogon secure channel that may enable domain compromise on designated vulnerable systems. | Microsoft and vendor advisory context |
-| PrintNightmare | A family of Windows Print Spooler vulnerabilities that may enable privilege escalation or remote code execution on designated vulnerable systems. | Microsoft advisory context |
+| Term or abbreviation                          | Course definition                                                                                                                                                                                                        | Reference authority                                             |
+| --------------------------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ | --------------------------------------------------------------- |
+| Active Directory (AD)                         | Microsoft directory service used to centrally manage identities, computers, groups, policy, authentication relationships, and directory information in a Windows domain environment.                                     | Microsoft Learn                                                 |
+| Active Directory Domain Services (AD DS)      | The Windows Server role that stores directory data and provides domain authentication and related directory services.                                                                                                    | Microsoft Learn                                                 |
+| Forest                                        | The top-level Active Directory structure containing one or more domains that share schema and configuration; treated by this course as the primary AD administrative and security boundary.                              | Microsoft Learn                                                 |
+| Domain                                        | An administrative, policy, naming, and replication partition within an Active Directory forest that contains directory objects and is served by domain controllers.                                                      | Microsoft Learn                                                 |
+| Organizational unit (OU)                      | A directory container inside one domain used mainly to organize objects, scope Group Policy, and delegate administration.                                                                                                | Microsoft Learn                                                 |
+| Domain controller (DC)                        | A Windows Server running AD DS that stores directory information, authenticates domain identities, and provides domain services.                                                                                         | Microsoft Learn                                                 |
+| Domain account                                | An identity centrally managed in an Active Directory domain and commonly represented as `DOMAIN\user` or `user@domain`.                                                                                                  | Microsoft Learn; internal course clarification                  |
+| Local account                                 | An identity managed by one computer and commonly represented as `COMPUTER\user`.                                                                                                                                         | Microsoft Learn; internal course clarification                  |
+| Security principal                            | A user, computer, group, or other identity that can be authenticated or assigned permissions.                                                                                                                            | Microsoft Learn                                                 |
+| Authentication                                | The process of validating or proving an identity; in the M05 mental model, answering “Who are you?”                                                                                                                      | Microsoft Learn; internal course clarification                  |
+| Authorization                                 | The decision about what an authenticated identity is permitted to access or do.                                                                                                                                          | Microsoft Learn; internal course clarification                  |
+| Access control list (ACL)                     | A list of access control entries associated with a securable object or resource.                                                                                                                                         | Microsoft Learn                                                 |
+| Access control entry (ACE)                    | One entry in an ACL that applies an allowed, denied, or audited access rule to an identity or group.                                                                                                                     | Microsoft Learn                                                 |
+| Group Policy                                  | Centralized Windows configuration applied through Group Policy Objects, commonly scoped through domains and organizational units.                                                                                        | Microsoft Learn                                                 |
+| Trust                                         | An Active Directory relationship that may allow one domain or forest to accept authentication for identities from another; it does not grant resource access by itself.                                                  | Microsoft Learn; internal course clarification                  |
+| Lightweight Directory Access Protocol (LDAP)  | Protocol used to query and manage directory information.                                                                                                                                                                 | IETF and Microsoft documentation                                |
+| Kerberos                                      | Ticket-based authentication protocol used as the normal Active Directory domain authentication model where supported.                                                                                                    | IETF and Microsoft documentation                                |
+| NTLM                                          | Legacy or fallback Microsoft challenge-response authentication family encountered in some Windows scenarios.                                                                                                             | Microsoft documentation                                         |
+| LLMNR                                         | Link-Local Multicast Name Resolution, which may expose authentication attempts when name resolution fails.                                                                                                               | Microsoft documentation                                         |
+| SMB relay                                     | Forwarding captured SMB authentication to another approved service or host to demonstrate impact where protections permit it.                                                                                            | Internal course definition; Microsoft protocol context          |
+| BloodHound                                    | Graph-based analysis approach and tool ecosystem used to identify Active Directory relationships and attack paths.                                                                                                       | BloodHound project documentation                                |
+| Kerberoasting                                 | Requesting service tickets for service accounts and attempting authorized offline recovery of their passwords.                                                                                                           | MITRE ATT&CK and Microsoft protocol context                     |
+| Active Directory Certificate Services (AD CS) | Microsoft certificate-services role used in this course as part of the Active Directory identity-control model when issued certificates can support authentication.                                                      | Microsoft Learn; internal course clarification                  |
+| Certificate authentication material           | A certificate, private key, PFX file, ticket, token, or related artifact that can support authentication and must be handled as sensitive course material.                                                               | Internal course definition                                      |
+| ESC1                                          | Course shorthand for a controlled AD CS certificate-template escalation pattern where the template is authentication-capable, permits requester-supplied identity information, and is enrollable by the wrong requester. | AD CS research taxonomy; internal course clarification          |
+| Patch-state exposure                          | A vulnerability-driven condition whose applicability depends on affected component, version, role, service exposure, prerequisite access, update state, mitigation, or hardening state.                                  | Internal course definition                                      |
+| Backup Operators                              | Built-in Windows group whose backup-related rights may permit access to protected files where effective; in M09, the risk is backup-mediated exposure of domain-controller material, not equivalence to Domain Admin.    | Microsoft Learn; internal course clarification                  |
+| DCSync                                        | Technique that abuses Active Directory replication-capable rights to request domain credential material from a domain controller.                                                                                        | MITRE ATT&CK and Microsoft DRSR context                         |
+| KRBTGT                                        | Active Directory account whose key material protects Kerberos ticket-granting tickets; compromise of this material can support golden-ticket forgery.                                                                    | Microsoft documentation; Kerberos protocol context              |
+| `NTDS.dit`                                    | Active Directory database file on a domain controller; exposure of the database plus required supporting material can expose domain credential material.                                                                 | Microsoft documentation                                         |
+| Group Policy Preferences `cPassword`          | Legacy encrypted password material that may be recoverable from Group Policy Preferences data.                                                                                                                           | Microsoft documentation                                         |
+| Golden Ticket                                 | A forged Kerberos ticket-granting ticket created using high-value domain cryptographic material.                                                                                                                         | MITRE ATT&CK and Microsoft protocol context                     |
+| Silver Ticket                                 | A forged Kerberos service ticket created using key material for the account that owns the target service principal name.                                                                                                 | MITRE ATT&CK and Microsoft protocol context                     |
+| Tier 0                                        | Course shorthand for Active Directory control-plane assets and rights, including DCs, KRBTGT, replication rights, privileged groups, and backup or service-account paths that can affect domain-wide identity control.   | Internal course definition; Microsoft AD security model context |
+| Zerologon                                     | A vulnerability affecting the Netlogon secure channel that may enable domain compromise on designated vulnerable systems.                                                                                                | Microsoft and vendor advisory context                           |
+| PrintNightmare                                | A family of Windows Print Spooler vulnerabilities that may enable privilege escalation or remote code execution on designated vulnerable systems.                                                                        | Microsoft advisory context                                      |
 
 ## Web Terms
 

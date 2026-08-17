@@ -30,9 +30,9 @@ TCOD owns the permanent course baseline. Students receive only a generated, allo
 | Target production release | `1.0.0` |
 | Course definition | `00-course` developed to 0.9.0 review baseline |
 | Program architecture and reference POI | `01-program` developed to 0.9.0 review baseline |
-| Modules | M00–M12 developed to `0.9.0 in-review`; M13/M14 remain `0.1.0 draft` pending the web-lab workstream |
-| Laboratories | LAB-01 through LAB-04 rationalized toward `0.9.0 in-review`; LAB-05 exists only as a `0.1.0 draft` scaffold |
-| M13/M14 environment | `TBD`; LAB-05-web-app is a non-authoritative scaffold only and must be approved before module dependency or delivery |
+| Modules | M00–M12 and M14 developed to `0.9.0 in-review`; M13 remains `0.1.0 draft` pending its web-enumeration workstream |
+| Laboratories | LAB-01 through LAB-05 rationalized toward `0.9.0 in-review`; LAB-05 now provides Docker-hosted FailSafe for M14 |
+| M13/M14 environment | LAB-05 approved for M14; M13 remains scaffolded and will be aligned during its future module workstream |
 | Assessments, scenarios, resources, and operations | Mixed maturity; active release blockers are tracked by workstream and validation output |
 | Repository validation | Structural and presentation validation are required before release. Student export must pass and then receive manual inspection for cadre content, secrets, stale links, and lab-path leakage. |
 
@@ -73,7 +73,7 @@ The repository is being developed directory by directory. A directory-level 0.9.
 | `03-labs` | Authoritative lab capability, setup, isolation, validation, reset, and troubleshooting |
 | `04-assessments` | Evidence requirements, reusable observations, and practical support artifacts |
 | `05-scenarios` | Phase 2 scenario packages, cadre control, injects, student briefs, and observations |
-| `06-resources` | Instructor operations, student handbook, worksheets, and shared references |
+| `06-resources` | Instructor operations, student handbook, worksheets, shared references, and optional course extensions |
 | `07-reviews` | AARs, defects, decisions, and improvement backlog |
 | `08-templates` | Maintained authoring templates |
 | `09-tools` | Validation, export, presentation, and scaffolding tooling |
@@ -110,7 +110,7 @@ A passing structural validator does not replace technical validation of commands
 Before `1.0.0`, the repository must complete and approve:
 
 - module learning objectives and instructional content for M00–M14;
-- authoritative M13/M14 technical environment and lab package;
+- M13 final module content and any M13-specific LAB-05 adjustments;
 - M12 and Phase 2 assessment/control artifacts;
 - at least one approved Phase 2 scenario incorporating the web capability;
 - technical validation of student-facing commands, tools, labs, presentations, and alternatives;

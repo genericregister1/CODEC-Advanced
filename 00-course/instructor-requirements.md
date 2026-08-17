@@ -2,13 +2,17 @@
 id: DOC-015
 title: Instructor Requirements
 type: instructor-requirements
-status: in-review
-version: "0.9.0"
+status: validated
+version: 1.0.0
 owner: TCOD
-audience: [cadre]
+audience:
+  - cadre
 export: exclude
-last_reviewed: 2026-07-30
-tags: [cadre, instructor-readiness, governance]
+last_reviewed: 2026-08-17
+tags:
+  - cadre
+  - instructor-readiness
+  - governance
 phase: course-wide
 ---
 

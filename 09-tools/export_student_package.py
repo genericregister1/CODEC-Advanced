@@ -243,6 +243,28 @@ def copy_lab_manifest_assets(root: Path, output: Path) -> list[Path]:
     return copied
 
 
+def copy_course_extension_assets(root: Path, output: Path) -> list[Path]:
+    copied: list[Path] = []
+    extension_root = root / "06-resources" / "course-extensions"
+
+    if not extension_root.exists():
+        return copied
+
+    for source in extension_root.glob(
+        "*/assets/approved-student-assets/**/*"
+    ):
+        if not source.is_file() or source.suffix.lower() == ".md":
+            continue
+
+        relative = source.relative_to(root)
+        destination = output / "markdown" / relative
+        destination.parent.mkdir(parents=True, exist_ok=True)
+        shutil.copy2(source, destination)
+        copied.append(relative)
+
+    return copied
+
+
 def write_student_home(
     output: Path,
     profile: str,
@@ -283,6 +305,20 @@ Export profile: `{profile}`
 - [[00-course/course-policies|Course policies]]
 - [[06-resources/student-handbook/README|Student handbook]]
 - [[04-assessments/reporting/lightweight-evidence-report|Lightweight evidence report]]
+
+## Optional Course Extensions
+
+- [[06-resources/course-extensions/EXT-001-croc/01-student-quickstart|EXT-001 — croc Student Quickstart]]
+- [[06-resources/course-extensions/EXT-002-wormhole/01-student-quickstart|EXT-002 — Magic Wormhole Student Quickstart]]
+- [[06-resources/course-extensions/EXT-003-dns-exfil/01-student-quickstart|EXT-003 — DNS Exfiltration Student Quickstart]]
+- [[06-resources/course-extensions/EXT-004-building-custom-wordlists/01-student-quickstart|EXT-004 — Building Custom Wordlists Student Quickstart]]
+- [[06-resources/course-extensions/EXT-005-password-spraying/01-student-quickstart|EXT-005 — Password Spraying Student Quickstart]]
+- [[06-resources/course-extensions/EXT-006-windows-tooling/01-student-quickstart|EXT-006 — Windows Tooling Student Quickstart]]
+- [[06-resources/course-extensions/EXT-007-inveigh/01-student-quickstart|EXT-007 — Inveigh Student Quickstart]]
+- [[06-resources/course-extensions/EXT-008-local-enum-and-share-discovery/01-student-quickstart|EXT-008 — Local Enumeration and Share Discovery Student Quickstart]]
+- [[06-resources/course-extensions/EXT-009-ad-graph-and-powershell/01-student-quickstart|EXT-009 — AD Graph and PowerShell Student Quickstart]]
+- [[06-resources/course-extensions/EXT-010-ghostpack-toolset/01-student-quickstart|EXT-010 — GhostPack Toolset Student Quickstart]]
+- [[06-resources/course-extensions/EXT-011-living-off-the-land-windows-native/01-student-quickstart|EXT-011 — Living-off-the-Land Windows Native Student Quickstart]]
 
 Use only the targets, credentials, and activities assigned by the instructor.
 """
@@ -371,6 +407,7 @@ def main() -> int:
 
     copied = copy_included_markdown(root, output, included)
     copied.extend(copy_lab_manifest_assets(root, output))
+    copied.extend(copy_course_extension_assets(root, output))
 
     repository_metadata = frontmatter(root / "README.md")
     copied.append(

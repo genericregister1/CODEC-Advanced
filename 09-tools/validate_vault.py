@@ -36,6 +36,15 @@ REQUIRED_MODULE_FILES = [
     "06-presentation/speaker-notes.md",
 ]
 
+REQUIRED_EXTENSION_FILES = [
+    "00-extension-overview.md",
+    "01-student-quickstart.md",
+    "02-cadre-guide.md",
+    "03-validation-checklist.md",
+    "assets/README.md",
+    "scripts/README.md",
+]
+
 REQUIRED_FIELDS = {
     "id",
     "title",
@@ -120,6 +129,15 @@ def main() -> int:
                     f"{module.relative_to(root)} missing {relative_path}"
                 )
 
+    extension_root = root / "06-resources" / "course-extensions"
+    if extension_root.exists():
+        for extension in sorted(extension_root.glob("EXT-[0-9][0-9][0-9]-*")):
+            for relative_path in REQUIRED_EXTENSION_FILES:
+                if not (extension / relative_path).exists():
+                    errors.append(
+                        f"{extension.relative_to(root)} missing {relative_path}"
+                    )
+
     markdown_files = [
         path
         for path in root.rglob("*.md")
@@ -185,6 +203,29 @@ def main() -> int:
                     errors.append(
                         f"{path.relative_to(root)}: "
                         f"validated content missing {field}"
+                    )
+
+        relative = path.relative_to(root)
+        if (
+            len(relative.parts) >= 3
+            and relative.parts[0] == "06-resources"
+            and relative.parts[1] == "course-extensions"
+        ):
+            extension_part = relative.parts[2]
+            if re.fullmatch(r"EXT-[0-9]{3}-.+", extension_part):
+                student_allowed = (
+                    relative.name == "01-student-quickstart.md"
+                    or "approved-student-assets" in relative.parts
+                )
+                if student_allowed:
+                    if data.get("export") != "include" or "student" not in audience:
+                        errors.append(
+                            f"{relative}: student extension content must export "
+                            "with audience including student"
+                        )
+                elif data.get("export") != "exclude":
+                    errors.append(
+                        f"{relative}: non-student extension content must be export: exclude"
                     )
 
     module_ids: dict[str, Path] = {}

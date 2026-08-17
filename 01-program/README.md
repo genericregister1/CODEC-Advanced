@@ -7,7 +7,7 @@ version: "0.9.0"
 owner: TCOD
 audience: [cadre]
 export: exclude
-last_reviewed: 2026-08-08
+last_reviewed: 2026-08-17
 tags: [program, scheduling, traceability, governance]
 phase: course-wide
 ---
@@ -20,7 +20,7 @@ This directory is the authoritative program-architecture and scheduling layer fo
 > The files in this directory define the reusable program baseline. The active cohort [[01-program/program-of-instruction|Program of Instruction]] is created on a delivery branch and becomes the authority for calendar dates, instructors, execution blocks, approved adaptations, and revision history for that cohort.
 
 > [!warning] Post-population review requirement
-> After the remaining repository areas are developed, `01-program` must be reviewed again to replace all TBD values, resolve provisional mappings, complete module-objective traceability, confirm M13/M14 technical-environment ownership, and align the POI, catalog, sequence, and schedule variants with the finalized modules, labs, assessments, and scenarios.
+> After the remaining repository areas are developed, `01-program` must be reviewed again to replace all TBD values, resolve provisional mappings, complete module-objective traceability, confirm remaining M13 technical-environment ownership, and align the POI, catalog, sequence, and schedule variants with the finalized modules, labs, assessments, and scenarios.
 
 ## Baseline Status
 
@@ -40,7 +40,7 @@ This directory is the authoritative program-architecture and scheduling layer fo
 | Active schedule authority | Cohort POI on the delivery branch |
 | Module-objective traceability | Program-level mapping complete; detailed module learning objectives pending module development |
 | Detailed scenario execution | Provisional; owned by the future approved scenario package |
-| M13/M14 environment | `TBD`; release blocker before `1.0.0` |
+| M13/M14 environment | LAB-05 approved for M14; M13 remains scaffolded and pending module workstream |
 
 ## Program Documents
 
@@ -82,7 +82,7 @@ This directory is the authoritative program-architecture and scheduling layer fo
 
 - Develop and approve module learning objectives for M00–M14, then replace program-level traceability placeholders with final `MXX-LO-XX` identifiers.
 - Resolve the content-placement questions tracked in [[01-program/module-sequence|Module Sequence]] during the relevant module workstreams.
-- Provide and validate the authoritative technical environment for M13 and M14.
+- Complete M13 development against LAB-05 or record an approved M13-specific adjustment; LAB-05 is now the M14 technical environment for review.
 - Approve at least one Phase 2 scenario that incorporates an authorized web application, supports the Day 9 pause, and defines the detailed Days 8–16 operating cycle.
 - Revisit Phase 2 duration variants after the scenario architecture is approved.
 - Validate Phase 2, lab reset paths, reporting artifacts, presentation packages, and the student export against the approved program baseline; M12 is now at `0.9.0` in-review and still requires delivery-time validation before `1.0.0`.

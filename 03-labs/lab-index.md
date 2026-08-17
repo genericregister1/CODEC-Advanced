@@ -33,7 +33,7 @@ tags: [labs, index, deployment, validation]
 | LAB-02 — Scanning, Enumeration & Exploitation | [[03-labs/LAB-02-scanning-enumeration-exploitation/00-lab-overview|Overview]] | [[03-labs/LAB-02-scanning-enumeration-exploitation/01-lab-guide|Guide]] | [[03-labs/LAB-02-scanning-enumeration-exploitation/02-quick-reference|Quick reference]] | [[03-labs/LAB-02-scanning-enumeration-exploitation/03-validation-checklist|Validation checklist]] | [[03-labs/LAB-02-scanning-enumeration-exploitation/scripts/README|Scripts]] |
 | LAB-03 — Play Ground | [[03-labs/LAB-03-play-ground/00-lab-overview|Overview]] | [[03-labs/LAB-03-play-ground/01-lab-guide|Guide]] | [[03-labs/LAB-03-play-ground/02-quick-reference|Quick reference]] | [[03-labs/LAB-03-play-ground/03-validation-checklist|Validation checklist]] | [[03-labs/LAB-03-play-ground/scripts/README|Scripts]] |
 | LAB-04 — Proving Grounds | [[03-labs/LAB-04-proving-grounds/00-lab-overview|Overview]] | [[03-labs/LAB-04-proving-grounds/01-lab-guide|Guide]] | [[03-labs/LAB-04-proving-grounds/02-quick-reference|Quick reference]] | [[03-labs/LAB-04-proving-grounds/03-validation-checklist|Validation checklist]] | [[03-labs/LAB-04-proving-grounds/scripts/README|Scripts]] |
-| LAB-05 — Web Application | [[03-labs/LAB-05-web-app/00-lab-overview|Overview]] | [[03-labs/LAB-05-web-app/01-lab-guide|Guide]] | [[03-labs/LAB-05-web-app/02-quick-reference|Quick reference]] | [[03-labs/LAB-05-web-app/03-validation-checklist|Validation checklist]] | TBD |
+| LAB-05 — Web Application | [[03-labs/LAB-05-web-app/00-lab-overview|Overview]] | [[03-labs/LAB-05-web-app/01-lab-guide|Guide]] | [[03-labs/LAB-05-web-app/02-quick-reference|Quick reference]] | [[03-labs/LAB-05-web-app/03-validation-checklist|Validation checklist]] | [[03-labs/LAB-05-web-app/scripts/README|Scripts]] |
 
 ## Module-to-Lab Mapping
 
@@ -52,8 +52,8 @@ tags: [labs, index, deployment, validation]
 | M10 — Additional AD Attacks | LAB-03 | In review |
 | M11 — Pivoting and Persistence | LAB-03 | In review |
 | M12 — Final Practical: Phase 1 | LAB-04 | In review |
-| M13 — Web Application Enumeration | Future LAB-05 | Module remains draft/TBD |
-| M14 — Common Web Vulnerabilities | Future LAB-05 | Module remains draft/TBD |
+| M13 — Web Application Enumeration | Future LAB-05 | Module remains draft; same lab environment expected after M13 workstream |
+| M14 — Common Web Vulnerabilities | LAB-05 | In review |
 
 ## Appliance Download Register
 
@@ -66,7 +66,7 @@ tags: [labs, index, deployment, validation]
 | LAB-02 | [SEE-Kioptrix.ova](<DOWNLOAD LINK>)<br>[SEE-linuxservices.ova](<DOWNLOAD LINK>)<br>[SEE-win10_workstation.ova](<DOWNLOAD LINK>) | [LAB-02 supporting files](<DOWNLOAD LINK>) | [[03-labs/LAB-02-scanning-enumeration-exploitation/01-lab-guide|Guide]] |
 | LAB-03 | [LOS-hermanos-dc.ova](<DOWNLOAD LINK>)<br>[LOS-heisenberg.ova](<DOWNLOAD LINK>)<br>[LOS-capncook.ova](<DOWNLOAD LINK>)<br>[LOS-printer.ova](<DOWNLOAD LINK>)<br>[LOS-m11-pivot.ova](<DOWNLOAD LINK>) | LAB-specific scripts in [[03-labs/LAB-03-play-ground/scripts/README|LAB-03 scripts]] | [[03-labs/LAB-03-play-ground/01-lab-guide|Guide]] |
 | LAB-04 | [COM-DC01.ova](<DOWNLOAD LINK>)<br>[COM-TEMP01.ova](<DOWNLOAD LINK>)<br>[COM-FIELD01.ova](<DOWNLOAD LINK>) | None | [[03-labs/LAB-04-proving-grounds/01-lab-guide|Guide]] |
-| LAB-05 | Not approved | Not approved | Draft scaffold only |
+| LAB-05 | [LAB05-FailSafe.ova](<DOWNLOAD LINK>) | FailSafe source in [[03-labs/LAB-05-web-app/scripts/failsafe/README|LAB-05 scripts]] | [[03-labs/LAB-05-web-app/01-lab-guide|Guide]] |
 
 ## Integrity Information
 
@@ -102,6 +102,13 @@ tags: [labs, index, deployment, validation]
 | COM-DC01.ova | `1.0.0` | `<SHA256 CHECKSUM>` |
 | COM-TEMP01.ova | `1.0.0` | `<SHA256 CHECKSUM>` |
 | COM-FIELD01.ova | `1.0.0` | `<SHA256 CHECKSUM>` |
+
+### LAB-05 — Web Application
+
+| VM / package | Version | SHA-256 |
+|---|---:|---|
+| LAB05-FailSafe.ova | `1.0.0` | `<SHA256 CHECKSUM>` |
+| FailSafe source package | `0.9.0` | `<SHA256 CHECKSUM>` |
 
 ## Lab Environment Summary
 
@@ -159,7 +166,16 @@ tags: [labs, index, deployment, validation]
 
 ### LAB-05 — Web Application
 
-LAB-05 is a non-authoritative `0.1.0` scaffold for a future VirtualBox Linux VM running Docker-hosted web application content. M13 and M14 remain draft/TBD and do not yet depend on this lab.
+| Item | Value |
+|---|---|
+| Network | `10.10.9.0/24` |
+| Kali source | `10.10.9.1/24` |
+| Debian FailSafe VM | `10.10.9.10/24`, Debian 12 |
+| Application | Docker-hosted FailSafe deliberately vulnerable password-manager app |
+| Student URL | `http://10.10.9.10:8080/` |
+| API path | `http://10.10.9.10:8080/api` through frontend reverse proxy |
+| Gateway/DNS/Internet | None on lab path in final state |
+| Required modules | M14; future M13 alignment pending |
 
 ## Manual Lab Deployment
 

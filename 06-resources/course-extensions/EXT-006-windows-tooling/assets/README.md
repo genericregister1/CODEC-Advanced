@@ -1,0 +1,43 @@
+---
+id: EXT-006-ASSETS
+title: EXT-006 Windows Tooling Operating Model Assets
+type: course-extension-assets-index
+status: in-review
+version: "0.9.0"
+owner: TCOD
+audience: [cadre]
+export: exclude
+last_reviewed: 2026-08-17
+tags: [course-extension, windows, tooling, evidence-handling, active-directory, assets]
+extension: EXT-006-windows-tooling
+---
+
+# EXT-006 — Windows Tooling Operating Model Assets
+
+Use this directory for extension-specific static assets such as screenshots, approved example files, diagrams, sanitized reference outputs, and reviewer-approved supporting material.
+
+## Student-Approved Assets
+
+Only assets placed under this path may be exported to students:
+
+```text
+assets/approved-student-assets/
+```
+
+Student-approved assets must be benign, sanitized, useful without cadre-only setup, and aligned with the extension's student execution boundary.
+
+## Non-Student Assets
+
+Cadre-only assets may be stored elsewhere under `assets/` only when they are required for instructor preparation, validation, or review. Mark their purpose clearly and do not rely on export tooling to make unsanitized material safe.
+
+## Prohibited Asset Content
+
+Do not store:
+
+- real credentials, tokens, private keys, hashes, or authentication material;
+- real organization data, customer data, or personal data;
+- sensitive screenshots that expose secrets or identities;
+- unapproved binaries or uncontrolled archives;
+- uncontrolled packet captures or telemetry exports;
+- public-system targeting values; or
+- environment details that should remain cadre-only.

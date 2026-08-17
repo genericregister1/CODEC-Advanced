@@ -2,13 +2,18 @@
 id: DOC-012
 title: Course Objectives
 type: course-objectives
-status: in-review
-version: "0.9.0"
+status: validated
+version: 1.0.0
 owner: TCOD
-audience: [cadre, student]
+audience:
+  - cadre
+  - student
 export: include
-last_reviewed: 2026-07-30
-tags: [course-definition, objectives, traceability]
+last_reviewed: 2026-08-17
+tags:
+  - course-definition
+  - objectives
+  - traceability
 phase: course-wide
 objective_count: 16
 ---

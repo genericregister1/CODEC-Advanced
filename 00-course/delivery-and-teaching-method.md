@@ -2,13 +2,18 @@
 id: DOC-013
 title: Delivery and Teaching Method
 type: delivery-method
-status: in-review
-version: "0.9.0"
+status: validated
+version: 1.0.0
 owner: TCOD
-audience: [cadre, student]
+audience:
+  - cadre
+  - student
 export: include
-last_reviewed: 2026-07-31
-tags: [delivery, teaching-method, practical-training]
+last_reviewed: 2026-08-17
+tags:
+  - delivery
+  - teaching-method
+  - practical-training
 phase: course-wide
 ---
 

@@ -7,7 +7,7 @@ version: "0.9.0"
 owner: TCOD
 audience: [cadre, student]
 export: include
-last_reviewed: 2026-08-07
+last_reviewed: 2026-08-17
 tags: [program, delivery, student-navigation]
 phase: course-wide
 ---
@@ -85,7 +85,7 @@ M13 and M14 are mandatory in every normal delivery. In the reference schedule, D
 5. Day 9 closes with a controlled scenario-resume brief.
 6. Scenario operations continue on Days 10–16 using the new capability.
 
-The authoritative M13/M14 technical environment is currently `TBD` and must be approved before release `1.0.0`.
+LAB-05 is now the approved M14 technical environment for pre-release review. M13 remains scaffolded and will be aligned to LAB-05 or adjusted through its future workstream before release `1.0.0`.
 
 ### Phase 2 and Course Closeout
 

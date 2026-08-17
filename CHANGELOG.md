@@ -17,6 +17,77 @@ All notable changes to the controlled course repository are recorded here. Pre-r
 > [!note] Chronology basis
 > This changelog is organized by the commit dates available in the included Git history. Pre-release entries record the working-tree package or commit baseline used for each course-development workstream.
 
+
+## 0.9.0 — 2026-08-17 — Pre-release
+
+Commit basis: M14/LAB-05 web application workstream from the uploaded repository package and BH web source package.
+
+### Added
+
+- Added LAB-05 FailSafe as the approved M14 web-application lab environment using a dedicated Debian 12 VM on `10.10.9.0/24`.
+- Added the English-only FailSafe Docker Compose application source under `03-labs/LAB-05-web-app/scripts/failsafe/` as cadre-only material.
+- Added M14 SQL injection, XSS with local Kali capture, optional authentication weakness checks, IDOR, evidence, remediation, and concept-only command injection/file upload/XXE coverage.
+- Added a fuller M14 reveal.js presentation package aligned to the four-hour delivery allocation.
+
+### Changed
+
+- Promoted M14 from `0.1.0 draft` to `0.9.0 in-review` and mapped it to LAB-05.
+- Promoted LAB-05 from scaffold to `0.9.0 in-review` for M14 while keeping M13 scaffolded for a later workstream.
+- Updated program, traceability, lab index, lab home, root README, and lab export guidance to reflect LAB-05 approval for M14.
+- Replaced public XSS capture dependency with a local Kali listener workflow while retaining public callback services as conceptual examples only.
+- Modified the FailSafe Docker Compose baseline so MySQL is internal-only and the normal student API path uses the frontend `/api` reverse proxy.
+- Consolidated the authoritative M14 step-by-step exploit walkthroughs into the cadre-only M14 instructor guide instead of relying on `scripts/failsafe/labs/` instructional markdown.
+
+### Fixed
+
+- Removed/omitted Slovak and non-English duplicate source files from the integrated LAB-05 package.
+- Removed upstream-style standalone `scripts/failsafe/labs/` instructional guides from the changed-files package to keep LAB-05 consistent with other course labs.
+- Expanded the M14 instructor guide with lab-specific SQLi, hash cracking, local XSS capture, optional authentication, and IDOR step-by-step procedures and expected instructor cues.
+- Preserved spoiler-free student material by excluding seed credentials, seed share codes, precomputed hashes, app source, setup, validation, and solution material from student exports.
+
+## 0.9.0 — 2026-08-17 — Pre-release
+
+Commit basis: course extensions expansion workstream from the uploaded repository package and EXT-tool-pack source package.
+
+### Added
+
+- Added `EXT-004-building-custom-wordlists` through `EXT-011-living-off-the-land-windows-native` as in-review course extensions with overview, standalone student quickstart, cadre guide, validation checklist, asset rules, and script rules.
+- Added sensitive-extension delivery boundaries for `EXT-005-password-spraying`, `EXT-007-inveigh`, and `EXT-010-ghostpack-toolset`.
+- Added explicit standalone self-study metadata to the new extension quickstarts, including delivery requirement, student self-study posture, presentation requirement, sensitivity, execution boundary, and cadre-controlled components.
+
+### Changed
+
+- Updated course-extension README and extension index to recognize optional extensions as detailed student self-study materials even when not delivered live.
+- Normalized extension IDs, headings, titles, and cross-extension links to the filename-derived canonical repository identifiers.
+- Updated the student export home page so optional course extensions EXT-001 through EXT-011 are visible to students.
+
+### Fixed
+
+- Preserved GhostPack reviewer-boundary callouts and `<NOT SAFE FOR WORK>` placeholders in both student and cadre context to prevent accidental unsafe expansion during manual review.
+- Kept the no-presentation requirement for course extensions unchanged.
+
+## 0.9.0 — 2026-08-14 — Pre-release
+
+Commit basis: course extensions workstream from the uploaded repository package.
+
+### Added
+
+- Created the `06-resources/course-extensions/` lane for optional course add-ons that are not modules, labs, assessment dependencies, or guaranteed delivery content.
+- Added `EXT-001-croc` as an in-review course extension with overview, student quickstart, cadre guide, validation checklist, asset rules, and script rules.
+- Added `EXT-002-wormhole` as an in-review course extension with overview, student quickstart, cadre guide, validation checklist, asset rules, and script rules.
+- Added `EXT-003-dns-exfil` as an in-review course extension with overview, student quickstart, cadre guide, validation checklist, asset rules, and script rules.
+- Added explicit student/cadre separation for course extensions, with student export limited to quickstarts and approved student assets.
+
+### Changed
+
+- Updated `06-resources/README.md` and the root repository README to recognize optional course extensions under shared resources without adding module or lab dependencies.
+- Updated student export tooling to include extension student quickstarts through frontmatter and support future files under `assets/approved-student-assets/`.
+- Updated vault validation tooling to verify required course-extension files and enforce extension export boundaries.
+
+### Fixed
+
+- Preserved the no-presentation requirement for course extensions while keeping presentation validation unchanged.
+
 ## 0.9.0 — 2026-08-12 — Pre-release
 
 Commit basis: current `03-labs` reconciliation workstream after `f2c63b8`, amended with LAB-03 VM-inventory corrections.

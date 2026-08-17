@@ -22,6 +22,7 @@ tags: [resources, references, operations]
 - [[worksheets/README|Worksheets]]
 - [[shared-quick-reference/README|Shared quick reference]]
 - [[shared-media/README|Shared media]]
+- [[course-extensions/README|Course extensions]]
 
 ## Resource Boundaries
 
@@ -33,5 +34,11 @@ tags: [resources, references, operations]
 | Instructor operations | `instructor-operations/` | Cadre-only |
 | Shared media | `shared-media/` | Depends on consuming document and manifest |
 | Worksheets | `worksheets/` | Depends on worksheet frontmatter |
+| Course extensions | `course-extensions/` | Student quickstarts only; cadre files excluded |
 
 General student references do not belong under `03-labs/shared`. Lab-specific quick references remain in each lab folder.
+
+
+## Course Extensions
+
+`course-extensions/` contains optional add-on material that cadre may introduce when time, student readiness, environment state, and authorization allow it. Extensions are not modules, labs, assessment dependencies, or guaranteed delivery items. Student export is limited to extension quickstarts and explicitly approved student assets. Extension quickstarts are standalone self-study guides because extensions may not be delivered live, but students should still leave the course with complete approved reference material.

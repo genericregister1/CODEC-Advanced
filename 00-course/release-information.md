@@ -3,14 +3,18 @@ id: DOC-019
 title: Release Information
 type: release-information
 status: in-review
-version: "0.9.0"
+version: 0.9.0
 owner: TCOD
-audience: [cadre]
+audience:
+  - cadre
 export: exclude
 last_reviewed: 2026-07-30
-tags: [release, governance, traceability]
+tags:
+  - release
+  - governance
+  - traceability
 phase: course-wide
-target_release: "1.0.0"
+target_release: 1.0.0
 target_approval_date: 2026-08-31
 ---
 

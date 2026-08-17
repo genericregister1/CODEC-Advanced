@@ -2,13 +2,19 @@
 id: DOC-014
 title: Student Requirements
 type: student-requirements
-status: in-review
-version: "0.9.0"
+status: validated
+version: 1.0.0
 owner: TCOD
-audience: [cadre, student]
+audience:
+  - cadre
+  - student
 export: include
 last_reviewed: 2026-07-30
-tags: [students, prerequisites, attendance, equipment]
+tags:
+  - students
+  - prerequisites
+  - attendance
+  - equipment
 phase: course-wide
 ---
 

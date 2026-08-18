@@ -23,7 +23,7 @@ The lab repository supports the current Phase 1 baseline:
 | [[LAB-02-scanning-enumeration-exploitation/00-lab-overview|LAB-02 — Scanning, Enumeration & Exploitation]] | in-review | `0.9.0` | M03, M04 | Discovery, enumeration, and controlled introductory exploitation |
 | [[LAB-03-play-ground/00-lab-overview|LAB-03 — Play Ground]] | in-review | `0.9.0` | M06–M11 | Active Directory practice environment |
 | [[LAB-04-proving-grounds/00-lab-overview|LAB-04 — Proving Grounds]] | in-review | `0.9.0` | M12 | Phase 1 final practical environment |
-| [[LAB-05-web-app/00-lab-overview|LAB-05 — Web Application]] | in-review | `0.9.0` | M14; future M13 | Debian 12 Docker-hosted FailSafe web application |
+| [[LAB-05-web-app/00-lab-overview|LAB-05 — Web Application]] | in-review | `0.9.0` | M13; M14 | Debian 12 Docker-hosted FailSafe web application |
 
 ## Navigation
 

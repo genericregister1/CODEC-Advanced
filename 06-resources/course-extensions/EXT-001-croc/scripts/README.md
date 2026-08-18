@@ -3,7 +3,7 @@ id: EXT-001-SCRIPTS
 title: EXT-001 croc Scripts
 type: course-extension-scripts-index
 status: validated
-version: 1.0.0
+version: "1.0.0"
 owner: TCOD
 audience:
   - cadre
@@ -14,6 +14,11 @@ tags:
   - croc
   - scripts
 extension: EXT-001-croc
+reviewers:
+  - technical-reviewer
+  - instructional-reviewer
+approved_by: TCOD
+release_date: 2026-08-17
 ---
 
 # EXT-001 — croc Scripts

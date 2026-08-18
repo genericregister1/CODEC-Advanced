@@ -1,0 +1,119 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>CODEC Advanced M11 Pivot Target</title>
+  <style>
+    :root {
+      color-scheme: dark;
+      --bg: #0f172a;
+      --panel: #111827;
+      --text: #e5e7eb;
+      --muted: #94a3b8;
+      --accent: #38bdf8;
+      --ok: #22c55e;
+      --warn: #f59e0b;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      min-height: 100vh;
+      display: grid;
+      place-items: center;
+      background:
+        radial-gradient(circle at top left, rgba(56,189,248,.22), transparent 30rem),
+        radial-gradient(circle at bottom right, rgba(34,197,94,.18), transparent 28rem),
+        var(--bg);
+      color: var(--text);
+      font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+      line-height: 1.5;
+    }
+    main {
+      width: min(920px, calc(100vw - 2rem));
+      border: 1px solid rgba(148,163,184,.35);
+      border-radius: 24px;
+      background: rgba(17,24,39,.88);
+      box-shadow: 0 24px 80px rgba(0,0,0,.45);
+      padding: clamp(1.5rem, 4vw, 3rem);
+    }
+    .eyebrow {
+      color: var(--accent);
+      text-transform: uppercase;
+      letter-spacing: .18em;
+      font-size: .78rem;
+      font-weight: 700;
+      margin-bottom: .75rem;
+    }
+    h1 {
+      margin: 0;
+      font-size: clamp(2rem, 6vw, 4.6rem);
+      line-height: .95;
+      letter-spacing: -.06em;
+    }
+    .lead {
+      margin-top: 1.25rem;
+      color: var(--muted);
+      font-size: clamp(1rem, 2vw, 1.25rem);
+      max-width: 60ch;
+    }
+    .badge-row {
+      display: flex;
+      flex-wrap: wrap;
+      gap: .75rem;
+      margin: 2rem 0 1.5rem;
+    }
+    .badge {
+      border: 1px solid rgba(148,163,184,.4);
+      border-radius: 999px;
+      padding: .55rem .85rem;
+      background: rgba(15,23,42,.65);
+      color: var(--text);
+      font-size: .95rem;
+    }
+    .badge strong { color: var(--ok); }
+    .panel {
+      margin-top: 1.5rem;
+      padding: 1rem 1.1rem;
+      border-left: 4px solid var(--warn);
+      border-radius: 14px;
+      background: rgba(15,23,42,.72);
+      color: var(--muted);
+    }
+    code {
+      color: var(--accent);
+      background: rgba(56,189,248,.09);
+      border-radius: .35rem;
+      padding: .1rem .35rem;
+    }
+    footer {
+      margin-top: 2rem;
+      color: var(--muted);
+      font-size: .9rem;
+    }
+  </style>
+</head>
+<body>
+  <main>
+    <div class="eyebrow">CODEC Advanced · LAB-03 · M11</div>
+    <h1>Welcome to <code>172.16.0.1/24</code>.</h1>
+    <p class="lead">
+      You have pivoted. The tunnel has entered the chat, the route table has delivered stakeholder value,
+      and hermanos-dc is now officially the middle manager of network reachability.
+    </p>
+    <div class="badge-row" aria-label="validation status">
+      <div class="badge"><strong>Pivot KPI:</strong> achieved</div>
+      <div class="badge"><strong>Direct access:</strong> not the point</div>
+      <div class="badge"><strong>Scope:</strong> LAB-03 only</div>
+      <div class="badge"><strong>Next action:</strong> evidence and stop</div>
+    </div>
+    <div class="panel">
+      This page is intentionally served by the M11 internal-only Debian target. If you can view it from the approved
+      source system only after establishing the approved pivot path, your controlled pivot validation succeeded.
+    </div>
+    <footer>
+      Keep it bounded: validate the approved target, record evidence, tear down the tunnel, and do not turn one web page into a scenic tour.
+    </footer>
+  </main>
+</body>
+</html>

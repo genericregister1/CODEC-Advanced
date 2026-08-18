@@ -2,8 +2,8 @@
 id: EXT-010-OVERVIEW
 title: EXT-010 GhostPack Toolset Extension Overview
 type: course-extension-overview
-status: in-review
-version: "0.9.0"
+status: validated
+version: "1.0.0"
 owner: TCOD
 audience: [cadre]
 export: exclude
@@ -24,6 +24,11 @@ cadre_controlled_components:
 phase_suitability: 
   - phase-2
   - post-course-reading
+reviewers:
+  - technical-reviewer
+  - instructional-reviewer
+approved_by: TCOD
+release_date: 2026-08-17
 ---
 
 # EXT-010 — GhostPack Toolset Extension Overview

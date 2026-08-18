@@ -3,7 +3,7 @@ id: EXT-INDEX
 title: Course Extension Index
 type: course-extension-index
 status: validated
-version: 1.0.0
+version: "1.0.0"
 owner: TCOD
 audience:
   - cadre
@@ -13,6 +13,11 @@ tags:
   - resources
   - course-extensions
   - index
+reviewers:
+  - technical-reviewer
+  - instructional-reviewer
+approved_by: TCOD
+release_date: 2026-08-17
 ---
 
 # Course Extension Index
@@ -30,7 +35,7 @@ This index tracks optional course extensions. Extensions are controlled resource
 | EXT-007-inveigh                            | [[06-resources/course-extensions/EXT-007-inveigh/00-extension-overview\|Inveigh C# / InveighZero]]                                              | Authorized name-resolution and authentication-surface validation with Inveigh              | Phase 2, post-course reading          | sensitive   | `01-student-quickstart.md` only | in-review |
 | EXT-008-local-enum-and-share-discovery     | [[06-resources/course-extensions/EXT-008-local-enum-and-share-discovery/00-extension-overview\|Local Enumeration and Share Discovery]]          | Local Windows enumeration and share exposure validation                                    | Phase 2, post-course reading          | standard    | `01-student-quickstart.md` only | in-review |
 | EXT-009-ad-graph-and-powershell            | [[06-resources/course-extensions/EXT-009-ad-graph-and-powershell/00-extension-overview\|AD Graph and PowerShell Enumeration]]                   | AD relationship collection and PowerShell validation                                       | Phase 2, post-course reading          | standard    | `01-student-quickstart.md` only | in-review |
-| EXT-010-ghostpack-toolset                  | [[06-resources/course-extensions/EXT-010-ghostpack-toolset/00-extension-overview\|GhostPack Toolset]]                                           | GhostPack toolset awareness and controlled Windows assessment validation                   | Phase 2, post-course reading          | sensitive   | `01-student-quickstart.md` only | in-review |
+| EXT-010-ghostpack-toolset                  | [[06-resources/course-extensions/EXT-010-ghostpack-toolset/00-extension-overview\|GhostPack Toolset]]                                           | GhostPack toolset awareness and controlled Windows assessment validation                   | Phase 2, post-course reading          | sensitive   | `01-student-quickstart.md` only | validated |
 | EXT-011-living-off-the-land-windows-native | [[06-resources/course-extensions/EXT-011-living-off-the-land-windows-native/00-extension-overview\|Living-off-the-Land Windows Native Tooling]] | Native Windows assessment and validation workflow                                          | Phase 1, Phase 2, post-course reading | standard    | `01-student-quickstart.md` only | in-review |
 
 ## Relationship to Core Course Content

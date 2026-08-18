@@ -3,7 +3,7 @@ id: EXT-001-ASSETS
 title: EXT-001 croc Assets
 type: course-extension-assets-index
 status: validated
-version: 1.0.0
+version: "1.0.0"
 owner: TCOD
 audience:
   - cadre
@@ -14,6 +14,11 @@ tags:
   - croc
   - assets
 extension: EXT-001-croc
+reviewers:
+  - technical-reviewer
+  - instructional-reviewer
+approved_by: TCOD
+release_date: 2026-08-17
 ---
 
 # EXT-001 — croc Assets

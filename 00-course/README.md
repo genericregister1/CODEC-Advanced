@@ -3,7 +3,7 @@ id: DOC-010
 title: CODEC Advanced Course Home
 type: course-home
 status: validated
-version: 1.0.0
+version: "1.0.0"
 owner: TCOD
 audience:
   - cadre
@@ -14,6 +14,11 @@ tags:
   - course-home
 target_release: 1.0.0
 target_approval_date: 2026-08-31
+reviewers:
+  - technical-reviewer
+  - instructional-reviewer
+approved_by: TCOD
+release_date: 2026-08-17
 ---
 
 # CODEC Advanced Course Home

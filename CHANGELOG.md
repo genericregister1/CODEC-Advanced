@@ -18,6 +18,29 @@ All notable changes to the controlled course repository are recorded here. Pre-r
 > This changelog is organized by the commit dates available in the included Git history. Pre-release entries record the working-tree package or commit baseline used for each course-development workstream.
 
 
+## 0.9.0 — 2026-08-18 — Pre-release
+
+Commit basis: M13 web-enumeration workstream from the uploaded English enumeration source package, the missing alive-domain source file, and the latest LAB-05/M14 repository baseline.
+
+### Added
+
+- Added full M13 Web Application Enumeration module content at `0.9.0 in-review` for the four-hour Day 9 instructional-pause block.
+- Added M13 instructor-led delivery for LAB-05 route/health validation, HTTP service liveness, domain/subdomain concepts, legal-scope public demo controls, technology identification, Burp mapping, endpoint discovery, optional screenshotting, and the M14 handoff packet.
+- Added a full M13 reveal.js presentation package aligned to the four-hour delivery allocation.
+
+### Changed
+
+- Mapped M13 to LAB-05 as the approved web-enumeration environment and direct prerequisite handoff for M14.
+- Updated LAB-05 documentation to support both M13 enumeration and M14 vulnerability validation while keeping backend and MySQL internal-only in the student-facing model.
+- Updated program documentation, traceability, module catalog, module sequence, POI, lab index, root README, and export guidance from “M13 scaffold pending” to “M13 0.9.0 in-review.”
+- Updated M14 linkage text so M14 consumes the M13 handoff packet as the normal path.
+
+### Security and export controls
+
+- Kept student-facing M13 materials spoiler-safe: no seed credentials, seed share codes, complete expected endpoint answer key, or vulnerability findings.
+- Restricted public-domain/subdomain practice to cadre-selected legal-scope demonstrations only.
+- Kept broad recon automation frameworks reference-only for M13 LAB-05 delivery.
+
 ## 0.9.0 — 2026-08-17 — Pre-release
 
 Commit basis: M14/LAB-05 web application workstream from the uploaded repository package and BH web source package.

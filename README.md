@@ -30,9 +30,9 @@ TCOD owns the permanent course baseline. Students receive only a generated, allo
 | Target production release | `1.0.0` |
 | Course definition | `00-course` developed to 0.9.0 review baseline |
 | Program architecture and reference POI | `01-program` developed to 0.9.0 review baseline |
-| Modules | M00–M12 and M14 developed to `0.9.0 in-review`; M13 remains `0.1.0 draft` pending its web-enumeration workstream |
-| Laboratories | LAB-01 through LAB-05 rationalized toward `0.9.0 in-review`; LAB-05 now provides Docker-hosted FailSafe for M14 |
-| M13/M14 environment | LAB-05 approved for M14; M13 remains scaffolded and will be aligned during its future module workstream |
+| Modules | M00–M14 developed to `0.9.0 in-review` |
+| Laboratories | LAB-01 through LAB-05 rationalized toward `0.9.0 in-review`; LAB-05 now provides Docker-hosted FailSafe for M13 and M14 |
+| M13/M14 environment | LAB-05 approved for M13 enumeration and M14 vulnerability validation |
 | Assessments, scenarios, resources, and operations | Mixed maturity; active release blockers are tracked by workstream and validation output |
 | Repository validation | Structural and presentation validation are required before release. Student export must pass and then receive manual inspection for cadre content, secrets, stale links, and lab-path leakage. |
 
@@ -110,7 +110,6 @@ A passing structural validator does not replace technical validation of commands
 Before `1.0.0`, the repository must complete and approve:
 
 - module learning objectives and instructional content for M00–M14;
-- M13 final module content and any M13-specific LAB-05 adjustments;
 - M12 and Phase 2 assessment/control artifacts;
 - at least one approved Phase 2 scenario incorporating the web capability;
 - technical validation of student-facing commands, tools, labs, presentations, and alternatives;

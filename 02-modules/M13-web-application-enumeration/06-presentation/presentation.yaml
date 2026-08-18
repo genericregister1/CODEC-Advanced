@@ -1,9 +1,9 @@
 id: PRES-M13
 module: M13
 title: Web Application Enumeration
-version: "0.1.0"
-status: draft
-owner: module-owner
+version: "0.9.0"
+status: in-review
+owner: TCOD
 audience:
   - student
 source: slides.md

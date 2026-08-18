@@ -3,7 +3,7 @@ id: DOC-017
 title: Course Policies
 type: course-policies
 status: validated
-version: 1.0.0
+version: "1.0.0"
 owner: TCOD
 audience:
   - cadre
@@ -17,6 +17,11 @@ tags:
   - conduct
 phase: course-wide
 mandatory_review: true
+reviewers:
+  - technical-reviewer
+  - instructional-reviewer
+approved_by: TCOD
+release_date: 2026-08-17
 ---
 
 # Course Policies

@@ -2,8 +2,8 @@
 id: LAB-03-OVERVIEW
 title: LAB-03 — Play Ground
 type: lab-overview
-status: in-review
-version: "0.9.0"
+status: validated
+version: "1.0.0"
 owner: TCOD
 audience:
 - cadre
@@ -18,6 +18,11 @@ modules:
 - M09
 - M10
 - M11
+reviewers:
+  - technical-reviewer
+  - instructional-reviewer
+approved_by: TCOD
+release_date: 2026-08-17
 ---
 # LAB-03 — Play Ground
 

@@ -10,8 +10,7 @@ export: include
 last_reviewed: 2026-08-17
 tags: [lab-05, web-application, failsafe, quick-reference]
 lab: LAB-05
-modules: [M14]
-future_modules: [M13]
+modules: [M13, M14]
 ---
 
 # LAB-05 — Student Quick Reference
@@ -35,11 +34,11 @@ Interface name:     deployment-variable
 ## 1. Source and Health Check
 
 ```bash
-export M14_ROOT="$HOME/CODEC-M14"
+export LAB05_ROOT="$HOME/CODEC-LAB05"
 export APP="http://10.10.9.10:8080"
 export API="$APP/api"
-mkdir -p "$M14_ROOT"/{notes,requests,outputs,capture}
-cd "$M14_ROOT"
+mkdir -p "$LAB05_ROOT"/{notes,requests,outputs,capture,screenshots}
+cd "$LAB05_ROOT"
 ```
 
 ```bash
@@ -57,7 +56,27 @@ Stop if your route to `10.10.9.10` does not use the approved host-only path.
 - Create lab accounts only for this exercise.
 - Do not enter real passwords, real personal data, or production secrets.
 - Do not request seed credentials or answer keys.
-- Record evidence in your M14 workspace.
+- Record evidence in the workspace directed by the instructor for M13 or M14.
+
+
+## M13 Enumeration Quick Checks
+
+Use these checks during M13 before any vulnerability testing:
+
+```bash
+ip route get 10.10.9.10 | tee outputs/route-to-lab05.txt
+curl -i "$API/health" | tee outputs/healthcheck.txt
+nmap -n -Pn -sT --reason -p 80,443,8080,4000,3306 10.10.9.10 | tee outputs/lab05-service-check.txt
+whatweb -a 3 "$APP" | tee outputs/whatweb-app.txt
+```
+
+Burp target scope for M13:
+
+```text
+http://10.10.9.10:8080
+```
+
+M13 output is a handoff packet for M14. Include route, health, service, technology, Burp flow, endpoint, input, session, and unresolved-assumption notes. Do not include seed credentials, answer keys, or vulnerability claims that have not been validated in M14.
 
 ## 3. SQL Injection Quick Commands
 
@@ -113,7 +132,7 @@ john --show --format=raw-md5 outputs/hashes.txt | tee outputs/john-show.txt
 Start the local listener on Kali:
 
 ```bash
-cd "$M14_ROOT/capture"
+cd "$LAB05_ROOT/capture"
 python3 - <<'PY'
 from http.server import BaseHTTPRequestHandler, HTTPServer
 from urllib.parse import urlparse, parse_qs, unquote

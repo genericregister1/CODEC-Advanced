@@ -10,8 +10,7 @@ export: exclude
 last_reviewed: 2026-08-17
 tags: [lab-05, web-application, failsafe, docker, debian-12, guide, cadre-only]
 lab: LAB-05
-modules: [M14]
-future_modules: [M13]
+modules: [M13, M14]
 ---
 
 # LAB-05 — Cadre Lab Guide
@@ -21,7 +20,7 @@ future_modules: [M13]
 
 ## Purpose
 
-Build and operate the LAB-05 web application environment for M14. LAB-05 is a Debian 12 VM running the English-only FailSafe training application through Docker Compose on the isolated `10.10.9.0/24` host-only network.
+Build and operate the LAB-05 web application environment for M13 and M14. LAB-05 is a Debian 12 VM running the English-only FailSafe training application through Docker Compose on the isolated `10.10.9.0/24` host-only network.
 
 
 ## Course Content Placement
@@ -32,7 +31,7 @@ LAB-05 follows the same governance pattern as the other CODEC labs:
 - module files define the teaching sequence and learner-facing content;
 - application source under `scripts/` is deployment material, not the primary course lesson surface.
 
-For M14, the authoritative step-by-step exploit walkthroughs are maintained in [[../../02-modules/M14-find-and-exploit-common-web-vulnerabilities/01-instructor-guide|M14 Instructor Guide]]. The FailSafe source package is retained under `scripts/failsafe/` for Docker deployment, seed data, and source review. Do not place student or instructor lesson flow under `scripts/failsafe/labs/`.
+For M13, the authoritative step-by-step enumeration workflow is maintained in [[../../02-modules/M13-web-application-enumeration/01-instructor-guide|M13 Instructor Guide]]. For M14, the authoritative step-by-step exploit walkthroughs are maintained in [[../../02-modules/M14-find-and-exploit-common-web-vulnerabilities/01-instructor-guide|M14 Instructor Guide]]. The FailSafe source package is retained under `scripts/failsafe/` for Docker deployment, seed data, and source review. Do not place student or instructor lesson flow under `scripts/failsafe/labs/`.
 
 ## Approved Design Decisions
 
@@ -66,7 +65,7 @@ Prepare:
    ```
 
 5. Docker and Docker Compose Plugin packages available during VM build.
-6. Course validation checklist and M14 instructor guide.
+6. Course validation checklist plus M13 and M14 instructor guides.
 
 ## VirtualBox Network Configuration
 
@@ -216,6 +215,18 @@ The FailSafe source package contains seed users, intentionally weak password has
 
 Do not place this information in student-facing module notes, quick references, slides, or export manifests. Students should discover required values through the approved practical workflow.
 
+## M13-Specific Validation Targets
+
+| Area | Required behavior |
+|---|---|
+| Route and health | Kali can reach `http://10.10.9.10:8080/api/health` through the host-only network |
+| HTTP service exposure | TCP/8080 is externally reachable; backend and MySQL are not required externally |
+| Technology identification | Headers, DevTools, and `whatweb` provide useful application clues |
+| Burp mapping | Register, login, vault, share, redeem, and logout flows are visible through the frontend path |
+| Endpoint discovery | Bounded `ffuf` against `/` and `/api` produces interpretable status-code evidence |
+| Handoff packet | Students can produce M14-ready route, flow, endpoint, input, and session observations without exploitation |
+| Public domain concept | Any live public demo is cadre-selected, legal-scope, low-rate, and non-exploitative |
+
 ## M14-Specific Validation Targets
 
 | Area | Required behavior |
@@ -242,12 +253,13 @@ Do not place this information in student-facing module notes, quick references, 
 
 ## Acceptance Criteria
 
-Accept LAB-05 for M14 when:
+Accept LAB-05 for M13/M14 when:
 
 - final topology has no gateway, DNS, NAT, or bridged route on the target VM;
 - FailSafe is reachable from Kali at `http://10.10.9.10:8080/`;
 - `/api/health` succeeds through the frontend proxy;
 - MySQL is not reachable directly from Kali;
+- M13 enumeration, Burp mapping, endpoint discovery, and handoff workflow behave as expected;
 - SQLi, XSS local capture, optional authentication checks, and IDOR behave as expected;
 - application reset restores the seeded baseline;
 - student exports contain no spoilers; and

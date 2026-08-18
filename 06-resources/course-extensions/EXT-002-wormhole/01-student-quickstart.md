@@ -3,7 +3,7 @@ id: EXT-002-STUDENT
 title: EXT-002 Magic Wormhole Student Standalone Guide
 type: course-extension-student-quickstart
 status: validated
-version: 1.0.0
+version: "1.0.0"
 owner: TCOD
 audience:
   - student
@@ -25,6 +25,11 @@ cadre_controlled_components:
   - mailbox-server-operation
   - transit-relay-operation
   - tor-mode-approval
+reviewers:
+  - technical-reviewer
+  - instructional-reviewer
+approved_by: TCOD
+release_date: 2026-08-17
 ---
 # EXT-002 — Magic Wormhole Student Standalone Guide
 

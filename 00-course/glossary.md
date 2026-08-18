@@ -3,7 +3,7 @@ id: DOC-018
 title: Course Glossary
 type: glossary
 status: validated
-version: 1.0.0
+version: "1.0.0"
 owner: TCOD
 audience:
   - cadre
@@ -15,6 +15,11 @@ tags:
   - terminology
   - definitions
 phase: course-wide
+reviewers:
+  - technical-reviewer
+  - instructional-reviewer
+approved_by: TCOD
+release_date: 2026-08-17
 ---
 
 # Course Glossary

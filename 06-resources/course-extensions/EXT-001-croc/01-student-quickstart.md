@@ -3,7 +3,7 @@ id: EXT-001-STUDENT
 title: EXT-001 croc Student Standalone Guide
 type: course-extension-student-quickstart
 status: validated
-version: 1.0.0
+version: "1.0.0"
 owner: TCOD
 audience:
   - student
@@ -24,6 +24,11 @@ student_execution_boundary: approved-course-scope
 cadre_controlled_components:
   - relay-infrastructure
   - public-service-selection
+reviewers:
+  - technical-reviewer
+  - instructional-reviewer
+approved_by: TCOD
+release_date: 2026-08-17
 ---
 # EXT-001 — croc Student Standalone Guide
 

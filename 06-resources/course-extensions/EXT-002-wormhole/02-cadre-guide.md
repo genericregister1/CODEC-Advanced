@@ -3,7 +3,7 @@ id: EXT-002-CADRE
 title: EXT-002 Magic Wormhole Cadre Guide
 type: course-extension-cadre-guide
 status: validated
-version: 1.0.0
+version: "1.0.0"
 owner: TCOD
 audience:
   - cadre
@@ -15,6 +15,11 @@ tags:
   - cadre-only
   - secure-transfer
 extension: EXT-002-wormhole
+reviewers:
+  - technical-reviewer
+  - instructional-reviewer
+approved_by: TCOD
+release_date: 2026-08-17
 ---
 
 # EXT-002 — Magic Wormhole Cadre Guide

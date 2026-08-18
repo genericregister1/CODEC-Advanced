@@ -120,7 +120,7 @@ Every approved Phase 2 scenario must:
 - support the formal Day 9 pause without forcing the modules to depend on one fixed inject;
 - preserve the web capability for post-instruction scenario application;
 - support final activity, reporting, handback, and Phase 2 AAR by the end of Day 16; and
-- coordinate with LAB-05 for M14 and the final M13 environment decision once approved.
+- coordinate with LAB-05 for both M13 enumeration and M14 vulnerability validation.
 
 The current `S01-scenario-name` directory is a scaffold and is not referenced as an approved scenario. Program documents use the generic activity name **Phase 2 Integrated Scenario** until a scenario receives approval.
 

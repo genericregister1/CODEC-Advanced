@@ -18,22 +18,22 @@ tags: [labs, index, deployment, validation]
 
 ## Repository Navigation
 
-| Area | Location | Purpose |
-|---|---|---|
-| Lab home | [[03-labs/README|Laboratories]] | Lab governance and delivery boundary |
-| Course-wide common cheat sheets | [[06-resources/shared-quick-reference/common-cheatsheets/00-common-cheatsheets-index|Common Cheat Sheets Index]] | Student-safe reusable references across modules and labs |
-| Lab export manifest | [[03-labs/lab-export-manifest|Laboratory Student Export Manifest]] | Lab-specific student package allowlist |
-| Shared lab support | [[03-labs/shared/README|LAB Shared Support]] | Cross-lab deployment and automation support |
+| Area                            | Location                                                                                                          | Purpose                                                  |
+| ------------------------------- | ----------------------------------------------------------------------------------------------------------------- | -------------------------------------------------------- |
+| Lab home                        | [[03-labs/README\|Laboratories]]                                                                                  | Lab governance and delivery boundary                     |
+| Course-wide common cheat sheets | [[06-resources/shared-quick-reference/common-cheatsheets/00-common-cheatsheets-index\|Common Cheat Sheets Index]] | Student-safe reusable references across modules and labs |
+| Lab export manifest             | [[03-labs/lab-export-manifest\|Laboratory Student Export Manifest]]                                               | Lab-specific student package allowlist                   |
+| Shared lab support              | [[03-labs/shared/README\|LAB Shared Support]]                                                                     | Cross-lab deployment and automation support              |
 
 ## Lab Documentation
 
-| Lab | Overview | Cadre guide | Student quick reference | Cadre validation | Scripts |
-|---|---|---|---|---|---|
-| LAB-01 — File Transfers | [[03-labs/LAB-01-file-transfers/00-lab-overview|Overview]] | [[03-labs/LAB-01-file-transfers/01-lab-guide|Guide]] | [[03-labs/LAB-01-file-transfers/02-quick-reference|Quick reference]] | [[03-labs/LAB-01-file-transfers/03-validation-checklist|Validation checklist]] | [[03-labs/LAB-01-file-transfers/scripts/README|Scripts]] |
-| LAB-02 — Scanning, Enumeration & Exploitation | [[03-labs/LAB-02-scanning-enumeration-exploitation/00-lab-overview|Overview]] | [[03-labs/LAB-02-scanning-enumeration-exploitation/01-lab-guide|Guide]] | [[03-labs/LAB-02-scanning-enumeration-exploitation/02-quick-reference|Quick reference]] | [[03-labs/LAB-02-scanning-enumeration-exploitation/03-validation-checklist|Validation checklist]] | [[03-labs/LAB-02-scanning-enumeration-exploitation/scripts/README|Scripts]] |
-| LAB-03 — Play Ground | [[03-labs/LAB-03-play-ground/00-lab-overview|Overview]] | [[03-labs/LAB-03-play-ground/01-lab-guide|Guide]] | [[03-labs/LAB-03-play-ground/02-quick-reference|Quick reference]] | [[03-labs/LAB-03-play-ground/03-validation-checklist|Validation checklist]] | [[03-labs/LAB-03-play-ground/scripts/README|Scripts]] |
-| LAB-04 — Proving Grounds | [[03-labs/LAB-04-proving-grounds/00-lab-overview|Overview]] | [[03-labs/LAB-04-proving-grounds/01-lab-guide|Guide]] | [[03-labs/LAB-04-proving-grounds/02-quick-reference|Quick reference]] | [[03-labs/LAB-04-proving-grounds/03-validation-checklist|Validation checklist]] | [[03-labs/LAB-04-proving-grounds/scripts/README|Scripts]] |
-| LAB-05 — Web Application | [[03-labs/LAB-05-web-app/00-lab-overview|Overview]] | [[03-labs/LAB-05-web-app/01-lab-guide|Guide]] | [[03-labs/LAB-05-web-app/02-quick-reference|Quick reference]] | [[03-labs/LAB-05-web-app/03-validation-checklist|Validation checklist]] | [[03-labs/LAB-05-web-app/scripts/README|Scripts]] |
+| Lab                                           | Overview                                                                       | Cadre guide                                                              | Student quick reference                                                                  | Cadre validation                                                                                   | Scripts                                                                      |
+| --------------------------------------------- | ------------------------------------------------------------------------------ | ------------------------------------------------------------------------ | ---------------------------------------------------------------------------------------- | -------------------------------------------------------------------------------------------------- | ---------------------------------------------------------------------------- |
+| LAB-01 — File Transfers                       | [[03-labs/LAB-01-file-transfers/00-lab-overview\|Overview]]                    | [[03-labs/LAB-01-file-transfers/01-lab-guide\|Guide]]                    | [[03-labs/LAB-01-file-transfers/02-quick-reference\|Quick reference]]                    | [[03-labs/LAB-01-file-transfers/03-validation-checklist\|Validation checklist]]                    | [[03-labs/LAB-01-file-transfers/scripts/README\|Scripts]]                    |
+| LAB-02 — Scanning, Enumeration & Exploitation | [[03-labs/LAB-02-scanning-enumeration-exploitation/00-lab-overview\|Overview]] | [[03-labs/LAB-02-scanning-enumeration-exploitation/01-lab-guide\|Guide]] | [[03-labs/LAB-02-scanning-enumeration-exploitation/02-quick-reference\|Quick reference]] | [[03-labs/LAB-02-scanning-enumeration-exploitation/03-validation-checklist\|Validation checklist]] | [[03-labs/LAB-02-scanning-enumeration-exploitation/scripts/README\|Scripts]] |
+| LAB-03 — Play Ground                          | [[03-labs/LAB-03-play-ground/00-lab-overview\|Overview]]                       | [[03-labs/LAB-03-play-ground/01-lab-guide\|Guide]]                       | [[03-labs/LAB-03-play-ground/02-quick-reference\|Quick reference]]                       | [[03-labs/LAB-03-play-ground/03-validation-checklist\|Validation checklist]]                       | [[03-labs/LAB-03-play-ground/scripts/README\|Scripts]]                       |
+| LAB-04 — Proving Grounds                      | [[03-labs/LAB-04-proving-grounds/00-lab-overview\|Overview]]                   | [[03-labs/LAB-04-proving-grounds/01-lab-guide\|Guide]]                   | [[03-labs/LAB-04-proving-grounds/02-quick-reference\|Quick reference]]                   | [[03-labs/LAB-04-proving-grounds/03-validation-checklist\|Validation checklist]]                   | [[03-labs/LAB-04-proving-grounds/scripts/README\|Scripts]]                   |
+| LAB-05 — Web Application                      | [[03-labs/LAB-05-web-app/00-lab-overview\|Overview]]                           | [[03-labs/LAB-05-web-app/01-lab-guide\|Guide]]                           | [[03-labs/LAB-05-web-app/02-quick-reference\|Quick reference]]                           | [[03-labs/LAB-05-web-app/03-validation-checklist\|Validation checklist]]                           | [[03-labs/LAB-05-web-app/scripts/README\|Scripts]]                           |
 
 ## Module-to-Lab Mapping
 
@@ -52,7 +52,7 @@ tags: [labs, index, deployment, validation]
 | M10 — Additional AD Attacks | LAB-03 | In review |
 | M11 — Pivoting and Persistence | LAB-03 | In review |
 | M12 — Final Practical: Phase 1 | LAB-04 | In review |
-| M13 — Web Application Enumeration | Future LAB-05 | Module remains draft; same lab environment expected after M13 workstream |
+| M13 — Web Application Enumeration | LAB-05 | In review |
 | M14 — Common Web Vulnerabilities | LAB-05 | In review |
 
 ## Appliance Download Register
@@ -60,13 +60,13 @@ tags: [labs, index, deployment, validation]
 > [!warning] Placeholder links and checksums
 > Appliance filenames are the current authoritative names. Download links and SHA-256 values are placeholders until final release verification.
 
-| Lab | Prepared appliances | Supporting package | Cadre guide |
-|---|---|---|---|
-| LAB-01 | [FT-ubuntu20_04_workstation.ova](<DOWNLOAD LINK>)<br>[FT-win10_file_transfer.ova](<DOWNLOAD LINK>) | None | [[03-labs/LAB-01-file-transfers/01-lab-guide|Guide]] |
-| LAB-02 | [SEE-Kioptrix.ova](<DOWNLOAD LINK>)<br>[SEE-linuxservices.ova](<DOWNLOAD LINK>)<br>[SEE-win10_workstation.ova](<DOWNLOAD LINK>) | [LAB-02 supporting files](<DOWNLOAD LINK>) | [[03-labs/LAB-02-scanning-enumeration-exploitation/01-lab-guide|Guide]] |
-| LAB-03 | [LOS-hermanos-dc.ova](<DOWNLOAD LINK>)<br>[LOS-heisenberg.ova](<DOWNLOAD LINK>)<br>[LOS-capncook.ova](<DOWNLOAD LINK>)<br>[LOS-printer.ova](<DOWNLOAD LINK>)<br>[LOS-m11-pivot.ova](<DOWNLOAD LINK>) | LAB-specific scripts in [[03-labs/LAB-03-play-ground/scripts/README|LAB-03 scripts]] | [[03-labs/LAB-03-play-ground/01-lab-guide|Guide]] |
-| LAB-04 | [COM-DC01.ova](<DOWNLOAD LINK>)<br>[COM-TEMP01.ova](<DOWNLOAD LINK>)<br>[COM-FIELD01.ova](<DOWNLOAD LINK>) | None | [[03-labs/LAB-04-proving-grounds/01-lab-guide|Guide]] |
-| LAB-05 | [LAB05-FailSafe.ova](<DOWNLOAD LINK>) | FailSafe source in [[03-labs/LAB-05-web-app/scripts/failsafe/README|LAB-05 scripts]] | [[03-labs/LAB-05-web-app/01-lab-guide|Guide]] |
+| Lab    | Prepared appliances                                                                                                                                                                                  | Supporting package                                                                    | Cadre guide                                                              |
+| ------ | ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ------------------------------------------------------------------------------------- | ------------------------------------------------------------------------ |
+| LAB-01 | [FT-ubuntu20_04_workstation.ova](<DOWNLOAD LINK>)<br>[FT-win10_file_transfer.ova](<DOWNLOAD LINK>)                                                                                                   | None                                                                                  | [[03-labs/LAB-01-file-transfers/01-lab-guide\|Guide]]                    |
+| LAB-02 | [SEE-Kioptrix.ova](<DOWNLOAD LINK>)<br>[SEE-linuxservices.ova](<DOWNLOAD LINK>)<br>[SEE-win10_workstation.ova](<DOWNLOAD LINK>)                                                                      | [LAB-02 supporting files](<DOWNLOAD LINK>)                                            | [[03-labs/LAB-02-scanning-enumeration-exploitation/01-lab-guide\|Guide]] |
+| LAB-03 | [LOS-hermanos-dc.ova](<DOWNLOAD LINK>)<br>[LOS-heisenberg.ova](<DOWNLOAD LINK>)<br>[LOS-capncook.ova](<DOWNLOAD LINK>)<br>[LOS-printer.ova](<DOWNLOAD LINK>)<br>[LOS-m11-pivot.ova](<DOWNLOAD LINK>) | LAB-specific scripts in [[03-labs/LAB-03-play-ground/scripts/README\|LAB-03 scripts]] | [[03-labs/LAB-03-play-ground/01-lab-guide\|Guide]]                       |
+| LAB-04 | [COM-DC01.ova](<DOWNLOAD LINK>)<br>[COM-TEMP01.ova](<DOWNLOAD LINK>)<br>[COM-FIELD01.ova](<DOWNLOAD LINK>)                                                                                           | None                                                                                  | [[03-labs/LAB-04-proving-grounds/01-lab-guide\|Guide]]                   |
+| LAB-05 | [LAB05-FailSafe.ova](<DOWNLOAD LINK>)                                                                                                                                                                | FailSafe source in [[03-labs/LAB-05-web-app/scripts/failsafe/README\|LAB-05 scripts]] | [[03-labs/LAB-05-web-app/01-lab-guide\|Guide]]                           |
 
 ## Integrity Information
 
@@ -175,7 +175,7 @@ tags: [labs, index, deployment, validation]
 | Student URL | `http://10.10.9.10:8080/` |
 | API path | `http://10.10.9.10:8080/api` through frontend reverse proxy |
 | Gateway/DNS/Internet | None on lab path in final state |
-| Required modules | M14; future M13 alignment pending |
+| Required modules | M13, M14 |
 
 ## Manual Lab Deployment
 

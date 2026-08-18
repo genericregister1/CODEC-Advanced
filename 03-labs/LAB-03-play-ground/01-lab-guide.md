@@ -2,8 +2,8 @@
 id: LAB-03-GUIDE
 title: LAB-03 Lab Guide
 type: lab-guide
-status: in-review
-version: "0.9.0"
+status: validated
+version: "1.0.0"
 owner: TCOD
 audience:
 - cadre
@@ -18,6 +18,11 @@ modules:
 - M09
 - M10
 - M11
+reviewers:
+  - technical-reviewer
+  - instructional-reviewer
+approved_by: TCOD
+release_date: 2026-08-17
 ---
 # Los Pollos Hermanos - Introduction to AD penetration testing lab
 
@@ -167,7 +172,7 @@ hermanos-dc
 
 ---
 
-## 5. Install Active Directory Domain Services and DNS
+## 5. Install Active Directory Domain Services, DNS and NET framework 3.5
 
 1. Open **Server Manager**.
 2. Select **Add Roles and Features**.
@@ -176,11 +181,12 @@ hermanos-dc
 5. Install:
    - **Active Directory Domain Services**
    - **DNS Server**
-6. Complete the installation.
-7. In Server Manager, click the notification flag.
-8. Select **Promote this server to a domain controller**.
-9. Choose **Add a new forest**.
-10. Set the root domain name:
+   - **NET framework 3.5**
+1. Complete the installation.
+2. In Server Manager, click the notification flag.
+3. Select **Promote this server to a domain controller**.
+4. Choose **Add a new forest**.
+5. Set the root domain name:
 
 ```text
 lospollos.local

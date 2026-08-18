@@ -2,8 +2,8 @@
 id: DOC-023
 title: CODEC Advanced Course Traceability Matrix
 type: traceability-matrix
-status: in-review
-version: "0.9.0"
+status: validated
+version: "1.0.0"
 owner: TCOD
 audience: [cadre]
 export: exclude
@@ -11,6 +11,11 @@ last_reviewed: 2026-08-17
 tags: [traceability, objectives, evidence, release-control]
 phase: course-wide
 objective_count: 16
+reviewers:
+  - technical-reviewer
+  - instructional-reviewer
+approved_by: TCOD
+release_date: 2026-08-17
 ---
 
 # CODEC Advanced Course Traceability Matrix
@@ -20,7 +25,7 @@ objective_count: 16
 This matrix maps the sixteen approved [[00-course/course-objectives|course objectives]] to primary modules or program activities, reinforcing activity, stable POI identifiers, technical environments, observation points, evidence, and deliverables.
 
 > [!warning] Module learning-objective dependency
-> Detailed module objectives become authoritative at the module workstream level. M00, M01, M02, M03, M04, M05, M06, M07, M08, and M09 now contain defined 0.9.0 objective sets; remaining scaffold modules remain pending. The course-objective mapping below remains authoritative, and unresolved modules must not invent final identifiers outside their approved workstream.
+> Detailed module objectives become authoritative at the module workstream level. M00 through M14 now contain defined 0.9.0 objective sets. The course-objective mapping below remains authoritative pending final technical rehearsal, export validation, and TCOD release approval.
 
 ## Objective Traceability
 
@@ -39,7 +44,7 @@ This matrix maps the sixteen approved [[00-course/course-objectives|course objec
 | CO-11 | [[02-modules/M10-additional-ad-attacks/00-module-overview\|M10 — Additional AD Attacks]] | M11 handoff, M12 method selection, and Phase 2 AD CS or patch-state reasoning only when authorized and technically supported | `P1-M10-01`; `P1-M10-LAB`; optional reinforcement in `P2-OPS` | [[03-labs/LAB-03-play-ground/00-lab-overview\|LAB-03]]; approved Phase 2 targets where applicable | [[02-modules/M10-additional-ad-attacks/04-instructor-checks\|M10 checks]]; M10-LO-01 through M10-LO-07; M09 handoff, AD CS identity-trust model, ESC1 properties, `m10.certuser`, `CODEC-M10-UserAuth`, approved `g.fring` validation, sensitive certificate-material handling, patch-state briefing, optional triage, and M11 boundary | M10 ESC1 evidence record, template interpretation, identity-context proof, sensitive-artifact reference, stop note, briefing discussion, optional patch-state triage card, M12 and Phase 2 reports where authorized | M10 objectives defined at 0.9.0; Part 2 examples remain delivery-time validated and briefing-level only |
 | CO-12 | [[02-modules/M11-pivoting-and-persistence/00-module-overview\|M11 — Pivoting and Persistence]]                                           | M12 and Phase 2 pivoting, persistence awareness, cleanup, restoration, and final-state control | `P1-M11-01`; `P1-M11-LAB`; `P1-M12-FP`; `P2-OPS`; `P2-CLOSE` | [[03-labs/LAB-03-play-ground/00-lab-overview\|LAB-03]], [[03-labs/LAB-04-proving-grounds/00-lab-overview \| LAB-04]], Phase 2 range | [[02-modules/M11-pivoting-and-persistence/04-instructor-checks\|M11 checks]]; M11-LO-01 through M11-LO-06; access/reachability decision model, Ligolo-ng route-based validation, proxychains/port-forward comparison, persistence-awareness boundary, cleanup, evidence preservation, and final state | M11 pivot evidence record; route/proxy/forward validation; persistence-awareness observation where authorized; M12 final state; Phase 2 closeout record | M11 objectives defined at 0.9.0; live tooling and LAB-03 M11 package rehearsal pending |
 | CO-13 | [[02-modules/M12-final-practical-phase-1/00-module-overview\|M12 — Final Practical: Phase 1]] | Phase 1 integration and readiness review | `P1-M12-FP` | [[03-labs/LAB-04-proving-grounds/00-lab-overview\|LAB-04]] dedicated reset/snapshot state | [[02-modules/M12-final-practical-phase-1/04-instructor-checks\|M12 checks]]; M12-LO-01 through M12-LO-08; scope acknowledgement, no-credential discovery, initial foothold development, AD and host enumeration, attack-path reasoning, highest authorized proof, concise report, cleanup, and final-state control | Minimal final-practical report, evidence record, attack-path narrative, highest proof or supported limitation, assistance record where applicable, and cleanup/final-state note | M12 objectives defined at 0.9.0; LAB-04 technical validation and student export inspection remain required before 1.0.0 |
-| CO-14 | [[02-modules/M13-web-application-enumeration/00-module-overview\|M13 — Web Application Enumeration]]                               | Post-pause Phase 2 application                                                               | `P2-M13-01`; reinforced in `P2-OPS` and `P2-REPORT`           | LAB-05 expected; M13 remains scaffolded until its module workstream approves final enumeration flow                                                                                              | [[02-modules/M13-web-application-enumeration/04-instructor-checks \| M13 checks]]; HTTP/S discovery, domains/subdomains, technology identification, proxy use, content and attack-surface records                             | Web enumeration notes/evidence; incorporated into Phase 2 reporting                                                                            | Pending M13 development; LAB-05 environment approved for M14    |
+| CO-14 | [[02-modules/M13-web-application-enumeration/00-module-overview\|M13 — Web Application Enumeration]]                               | Post-pause Phase 2 application                                                               | `P2-M13-01`; reinforced in `P2-OPS` and `P2-REPORT`           | LAB-05 Docker-hosted FailSafe on Debian 12; optional cadre-selected legal-scope public demo for domain/subdomain concepts only                                                                  | [[02-modules/M13-web-application-enumeration/04-instructor-checks \| M13 checks]]; HTTP service validation, domain/subdomain liveness concepts, technology identification, Burp mapping, endpoint/input inventory, M14 handoff packet | Web enumeration handoff packet; incorporated into M14 and Phase 2 reporting                                                                     | M13 in review; LAB-05 approved for M13 pre-release validation    |
 | CO-15 | [[02-modules/M14-find-and-exploit-common-web-vulnerabilities/00-module-overview\|M14 — Find & Exploit Common Web Vulnerabilities]] | Post-pause Phase 2 web testing and impact validation                                         | `P2-M14-01`; reinforced in `P2-OPS` and `P2-REPORT`           | LAB-05 Docker-hosted FailSafe on Debian 12; scenario-relevant web capability where authorized                                                                                                    | [[02-modules/M14-find-and-exploit-common-web-vulnerabilities/04-instructor-checks \| M14 checks]]; SQLi, XSS local capture, optional authentication checks, IDOR, confirmed-versus-unverified distinction, impact evidence       | Web vulnerability evidence; incorporated into Phase 2 reporting                                                                                | M14 in review; LAB-05 approved for M14 pre-release validation   |
 | CO-16 | **Phase 2 Integrated Scenario**                                                                                                    | M00–M14 capabilities as applicable                                                           | `P2-START`; `P2-OPS`; `P2-REPORT`; `P2-CLOSE`                 | Approved Phase 2 shared range and supporting exercise elements                                                                                                                                    | [[04-assessments/phase-2-mission/team-observation-checklist \| Phase 2 observation checklist]]; individual participation, syndicate planning, adaptation, deconfliction, communication, evidence, coordination, and reporting | Syndicate action log, daily reports, information/effect requests, final report, and final briefing                                             | Scenario-specific objectives pending approved scenario package |
 
@@ -69,4 +74,4 @@ During development of each module, the module owner must:
 5. verify the module and lab metadata agree; and
 6. record review and validation evidence before the module can become `validated`.
 
-No provisional module-objective identifier in a scaffold is authoritative until that work is approved.
+No provisional module-objective identifier is authoritative until its module workstream and release review approve it.

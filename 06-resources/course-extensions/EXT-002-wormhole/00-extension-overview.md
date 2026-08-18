@@ -3,7 +3,7 @@ id: EXT-002-OVERVIEW
 title: EXT-002 Magic Wormhole Extension Overview
 type: course-extension-overview
 status: validated
-version: 1.0.0
+version: "1.0.0"
 owner: TCOD
 audience:
   - cadre
@@ -19,6 +19,11 @@ phase_suitability:
   - phase-1
   - phase-2
   - post-course
+reviewers:
+  - technical-reviewer
+  - instructional-reviewer
+approved_by: TCOD
+release_date: 2026-08-17
 ---
 
 # EXT-002 — Magic Wormhole Extension Overview

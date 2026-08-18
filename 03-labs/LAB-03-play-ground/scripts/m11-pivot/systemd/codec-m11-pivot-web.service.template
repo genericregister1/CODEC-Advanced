@@ -1,0 +1,28 @@
+[Unit]
+Description=CODEC Advanced M11 Pivot Target Web Page
+Documentation=file:/opt/codec-m11-pivot-web/README.md
+After=network-online.target
+Wants=network-online.target
+
+[Service]
+Type=simple
+User=www-data
+Group=www-data
+WorkingDirectory=/opt/codec-m11-pivot-web/app
+Environment=CODEC_M11_BIND_IP=__CODEC_M11_BIND_IP__
+Environment=CODEC_M11_PORT=__CODEC_M11_PORT__
+Environment=CODEC_M11_APP_ROOT=/opt/codec-m11-pivot-web/app
+Environment=PYTHONUNBUFFERED=1
+ExecStart=/usr/bin/python3 /opt/codec-m11-pivot-web/app/server.py
+Restart=on-failure
+RestartSec=2
+AmbientCapabilities=CAP_NET_BIND_SERVICE
+CapabilityBoundingSet=CAP_NET_BIND_SERVICE
+NoNewPrivileges=true
+PrivateTmp=true
+ProtectHome=true
+ProtectSystem=full
+ReadWritePaths=/var/log/codec-m11-pivot-web
+
+[Install]
+WantedBy=multi-user.target

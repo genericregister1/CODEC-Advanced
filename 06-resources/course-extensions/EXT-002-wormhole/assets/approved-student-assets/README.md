@@ -3,7 +3,7 @@ id: EXT-002-STUDENT-ASSETS
 title: EXT-002 Magic Wormhole Approved Student Assets
 type: course-extension-student-assets
 status: validated
-version: 1.0.0
+version: "1.0.0"
 owner: TCOD
 audience:
   - student
@@ -14,6 +14,11 @@ tags:
   - magic-wormhole
   - student-assets
 extension: EXT-002-wormhole
+reviewers:
+  - technical-reviewer
+  - instructional-reviewer
+approved_by: TCOD
+release_date: 2026-08-17
 ---
 
 # EXT-002 — Approved Student Assets

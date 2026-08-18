@@ -11,8 +11,9 @@ last_reviewed: 2026-07-29
 tags: [scaffold, validation]
 reviewers:
   - technical-reviewer
-approved_by: course-approval-authority
-release_date: 2026-07-29
+  - instructional-reviewer
+approved_by: TCOD
+release_date: 2026-08-17
 ---
 
 # Phase 3 Delivery Notes

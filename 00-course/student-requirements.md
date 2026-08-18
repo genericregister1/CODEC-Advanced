@@ -3,7 +3,7 @@ id: DOC-014
 title: Student Requirements
 type: student-requirements
 status: validated
-version: 1.0.0
+version: "1.0.0"
 owner: TCOD
 audience:
   - cadre
@@ -16,6 +16,11 @@ tags:
   - attendance
   - equipment
 phase: course-wide
+reviewers:
+  - technical-reviewer
+  - instructional-reviewer
+approved_by: TCOD
+release_date: 2026-08-17
 ---
 
 # Student Requirements

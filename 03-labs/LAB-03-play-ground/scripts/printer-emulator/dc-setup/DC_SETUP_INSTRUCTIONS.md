@@ -2,8 +2,8 @@
 id: LAB-03-PRINTER-DC-SETUP
 title: LAB-03 Printer Emulator DC Setup
 type: lab-script-instructions
-status: in-review
-version: "0.9.0"
+status: validated
+version: "1.0.0"
 owner: TCOD
 audience: [cadre]
 export: exclude
@@ -11,6 +11,11 @@ last_reviewed: 2026-08-12
 tags: [lab-03, printer, active-directory, setup]
 lab: LAB-03
 modules: [M06]
+reviewers:
+  - technical-reviewer
+  - instructional-reviewer
+approved_by: TCOD
+release_date: 2026-08-17
 ---
 
 # Domain Controller Setup for the LAB-03 Linux Printer Emulator

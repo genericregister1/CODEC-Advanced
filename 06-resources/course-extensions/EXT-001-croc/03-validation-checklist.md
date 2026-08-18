@@ -3,7 +3,7 @@ id: EXT-001-VALIDATION
 title: EXT-001 croc Validation Checklist
 type: course-extension-validation-checklist
 status: validated
-version: 1.0.0
+version: "1.0.0"
 owner: TCOD
 audience:
   - cadre
@@ -15,6 +15,11 @@ tags:
   - validation
   - cadre-only
 extension: EXT-001-croc
+reviewers:
+  - technical-reviewer
+  - instructional-reviewer
+approved_by: TCOD
+release_date: 2026-08-17
 ---
 
 # EXT-001 — croc Validation Checklist

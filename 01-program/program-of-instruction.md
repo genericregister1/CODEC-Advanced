@@ -62,7 +62,7 @@ Complete this table on the delivery branch.
 | Syndicate structure | `TBD` |
 | Selected Phase 2 duration | 7, 8, or 9 days; 9-day reference |
 | Selected scenario | `TBD`; must be approved |
-| M13/M14 technical environment | LAB-05 approved for M14; M13 remains scaffolded and pending module workstream |
+| M13/M14 technical environment | LAB-05 approved for M13 web enumeration and M14 vulnerability validation |
 | Go/no-go record | `TBD` |
 | Student export build identifier | `TBD` |
 
@@ -98,7 +98,7 @@ Reference block durations are relative and do not assign fixed clock times. The 
 | M12 complete | Day 7 before scenario introduction | `TBD` | Chief instructor | Required attendance and evidence submission |
 | Scenario introduction release | Day 7 after M12 | `TBD` | Chief instructor and scenario control | Scenario package and syndicate assignments ready |
 | Phase 2 operations go/no-go | Before Day 8 | `TBD` | Chief instructor, range master, scenario control | Range, staffing, syndicates, communications, and reporting validated |
-| M13/M14 pause readiness | Before Day 9 | `TBD` | Chief instructor, scenario control, module leads | LAB-05 must be available, isolated, reset, and validated for M14; M13 final content remains pending |
+| M13/M14 pause readiness | Before Day 9 | `TBD` | Chief instructor, scenario control, module leads | LAB-05 must be available, isolated, reset, and validated for M13 and M14 |
 | Phase 2 close and AAR | End of Day 16 | `TBD` | Chief instructor and scenario control | Final scenario outputs, handback, and Phase 2 AAR complete |
 | Course closeout and graduation | Day 17 | `TBD` | Hosting organization and chief instructor | Course AAR, cleanup, feedback, and administrative closeout |
 
@@ -238,7 +238,7 @@ Day 6 may be activated only for material recovery, safety-driven rescheduling, p
 |---|---|---:|---|---|---|---|
 | `P2-D09-B01` | `P2-DAILY-RECAP` | 0.25 h | Scenario status recap | Preserve current context, evidence, handover, and web-capability requirement | Classroom / range | No new scenario tasking |
 | `P2-D09-B02` | `P2-WEB-PAUSE` | 0.25 h | Formal pause and transition | Freeze or hand over scenario activity and establish the instructional boundary | Range / classroom | Scenario control records pause state |
-| `P2-D09-B03` | `P2-M13-01` | 4.0 h | M13 — Web Application Enumeration | Explanation, demonstration, guided/referenced practice, evidence, and debrief | LAB-05 expected; M13 scaffold pending | Environment and fallback to be finalized during M13 workstream |
+| `P2-D09-B03` | `P2-M13-01` | 4.0 h | M13 — Web Application Enumeration | Explanation, demonstration, guided/referenced practice, handoff packet, evidence, and debrief | LAB-05 — Docker-hosted FailSafe on Debian 12 | Enumerate HTTP surface, technology, Burp flows, endpoint/input map, and M14 handoff packet |
 | `P2-D09-B04` | `P2-M14-01` | 4.0 h | M14 — Find & Exploit Common Web Vulnerabilities | Explanation, demonstration, guided/referenced testing, safe impact validation, evidence, and debrief | LAB-05 — Docker-hosted FailSafe on Debian 12 | Validate SQLi, XSS local capture, optional authentication checks, IDOR, examples, and stop conditions |
 | `P2-D09-B05` | `P2-WEB-RESUME` | 0.25 h | Scenario resume brief | Restore operational context, confirm ROE, and transfer web findings into syndicate plans | Classroom / range | Operations resume after instruction |
 | `P2-D09-B99` | `P2-DAILY-CLOSE` | 0.25 h | Daily closeout | Confirm evidence, handover, and Day 10 priorities | Classroom / range |  |

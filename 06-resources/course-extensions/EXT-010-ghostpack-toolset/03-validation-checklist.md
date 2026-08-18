@@ -2,8 +2,8 @@
 id: EXT-010-CHECKLIST
 title: EXT-010 GhostPack Toolset Validation Checklist
 type: course-extension-validation-checklist
-status: in-review
-version: "0.9.0"
+status: validated
+version: "1.0.0"
 owner: TCOD
 audience: [cadre]
 export: exclude
@@ -21,6 +21,11 @@ cadre_controlled_components:
   - ticket-manipulation-placeholders
   - certificate-abuse-placeholders
   - dpapi-secret-recovery-placeholders
+reviewers:
+  - technical-reviewer
+  - instructional-reviewer
+approved_by: TCOD
+release_date: 2026-08-17
 ---
 
 # EXT-010 — GhostPack Toolset Validation Checklist

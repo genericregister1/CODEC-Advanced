@@ -25,7 +25,7 @@ Student-facing Markdown files are controlled by their own frontmatter and the re
 | LAB-02 | Student quick reference and approved cover image |
 | LAB-03 | Student quick reference and approved cover image |
 | LAB-04 | Student quick reference and approved cover image |
-| LAB-05 | Student quick reference only; setup, source, seed data, validation, and solution paths excluded |
+| LAB-05 | Student quick reference only; setup, source, seed data, validation, endpoint answer keys, and solution paths excluded |
 | Shared resources | Managed under [[../06-resources/shared-quick-reference/README|Shared Quick Reference]], outside the lab manifest |
 
 Lab setup guides, credentials, validation checklists, reset procedures, troubleshooting, scripts, application source, database seed data, infrastructure details, and cadre-only content remain excluded unless both the file metadata and export tooling expressly allow them.

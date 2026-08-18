@@ -85,7 +85,7 @@ M13 and M14 are mandatory in every normal delivery. In the reference schedule, D
 5. Day 9 closes with a controlled scenario-resume brief.
 6. Scenario operations continue on Days 10–16 using the new capability.
 
-LAB-05 is now the approved M14 technical environment for pre-release review. M13 remains scaffolded and will be aligned to LAB-05 or adjusted through its future workstream before release `1.0.0`.
+LAB-05 is now the approved M13/M14 technical environment for pre-release review. M13 uses LAB-05 for web enumeration and handoff; M14 uses the same environment for controlled vulnerability validation before Phase 2 scenario operations resume.
 
 ### Phase 2 and Course Closeout
 

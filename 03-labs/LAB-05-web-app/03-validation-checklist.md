@@ -10,8 +10,7 @@ export: exclude
 last_reviewed: 2026-08-17
 tags: [lab-05, web-application, failsafe, validation, cadre-only]
 lab: LAB-05
-modules: [M14]
-future_modules: [M13]
+modules: [M13, M14]
 ---
 
 # LAB-05 — Validation Checklist
@@ -90,7 +89,19 @@ nmap -n -Pn -sT --reason -p 8080,4000,3306 10.10.9.10 -oA lab05-port-check
 - [ ] TCP/3306 is not reachable externally.
 - [ ] Port behavior matches the approved exposure model or variance is documented.
 
-## 5. SQL Injection Validation
+
+## 5. M13 Web Enumeration Validation
+
+- [ ] `http://10.10.9.10:8080/` loads from Kali.
+- [ ] `http://10.10.9.10:8080/api/health` returns a valid health response from Kali.
+- [ ] External scan shows TCP/8080 reachable and MySQL not exposed to Kali.
+- [ ] Burp can capture register, login, vault, share, redeem, and logout flows through the frontend path.
+- [ ] `whatweb` and header checks provide interpretable technology evidence.
+- [ ] Bounded `ffuf` against `/` and `/api` runs with the approved SecLists wordlist.
+- [ ] Student quick reference contains no seed credentials, seed share codes, exact answer keys, or full endpoint solution map.
+- [ ] Any public domain/subdomain demonstration target is documented separately by cadre as legal-scope and cohort-specific.
+
+## 6. SQL Injection Validation
 
 From Kali:
 
@@ -106,7 +117,7 @@ curl -s -X POST "$API/login" -H 'Content-Type: application/json' \
 - [ ] Hash cracking with the approved wordlist works.
 - [ ] No destructive SQL, OS shell, file read/write, or DB shell feature is used during validation.
 
-## 6. XSS and Local Capture Validation
+## 7. XSS and Local Capture Validation
 
 - [ ] A local listener on Kali receives HTTP requests on TCP/8000.
 - [ ] Stored event-handler payload executes in a vault item.
@@ -114,14 +125,14 @@ curl -s -X POST "$API/login" -H 'Content-Type: application/json' \
 - [ ] Cross-account proof works through item sharing or instructor-controlled two-account flow.
 - [ ] No public webhook/OAST/callback service is used during validation.
 
-## 7. Authentication Weakness Validation
+## 8. Authentication Weakness Validation
 
 - [ ] Login response difference supports username-enumeration discussion.
 - [ ] Weak unsalted password hashing is confirmed from source/DB behavior.
 - [ ] Session material is accessible to browser-side JavaScript as expected for the XSS lesson.
 - [ ] No broad brute force, password spraying, credential stuffing, or lockout testing is performed.
 
-## 8. IDOR Validation
+## 9. IDOR Validation
 
 - [ ] A normal redemption request can be captured.
 - [ ] Bounded FFUF enumeration finds valid seeded codes in the approved lab range.
@@ -129,14 +140,14 @@ curl -s -X POST "$API/login" -H 'Content-Type: application/json' \
 - [ ] Reset procedure restores clean state after enumeration.
 - [ ] Student quick reference does not disclose seed share codes.
 
-## 9. Concept-Only Topic Boundaries
+## 10. Concept-Only Topic Boundaries
 
 - [ ] Command injection is not implemented and is not tested against FailSafe.
 - [ ] Insecure file upload is not implemented and is not tested against FailSafe.
 - [ ] XXE is not implemented and is not tested against FailSafe.
 - [ ] Instructor explanation covers vulnerable pattern, impact, and defense for each topic.
 
-## 10. Student Export Review
+## 11. Student Export Review
 
 - [ ] `02-quick-reference.md` contains no seed credentials.
 - [ ] `02-quick-reference.md` contains no seed share codes.
@@ -144,17 +155,17 @@ curl -s -X POST "$API/login" -H 'Content-Type: application/json' \
 - [ ] `02-quick-reference.md` contains no direct source-code answer key.
 - [ ] App source under `scripts/failsafe/` is excluded from student export.
 - [ ] Cadre lab guide and validation checklist are excluded from student export.
-- [ ] M14 slides are student-safe.
-- [ ] M14 speaker notes remain cadre-only.
+- [ ] M13 and M14 slides are student-safe.
+- [ ] M13 and M14 speaker notes remain cadre-only.
 
-## 11. Snapshot and Reset
+## 12. Snapshot and Reset
 
 - [ ] `LAB05_FAILSAFE_READY` or cohort-equivalent snapshot restores correctly.
 - [ ] `docker compose down -v && docker compose up -d --build` reseeds the app.
 - [ ] Reset removes student-created accounts, items, tokens, and share state.
 - [ ] Reset duration is acceptable for classroom delivery.
 
-## 12. Acceptance
+## 13. Acceptance
 
 Accept when:
 

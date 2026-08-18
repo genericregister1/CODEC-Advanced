@@ -3,7 +3,7 @@ id: EXT-002-ASSETS
 title: EXT-002 Magic Wormhole Assets
 type: course-extension-assets-index
 status: validated
-version: 1.0.0
+version: "1.0.0"
 owner: TCOD
 audience:
   - cadre
@@ -14,6 +14,11 @@ tags:
   - magic-wormhole
   - assets
 extension: EXT-002-wormhole
+reviewers:
+  - technical-reviewer
+  - instructional-reviewer
+approved_by: TCOD
+release_date: 2026-08-17
 ---
 
 # EXT-002 — Magic Wormhole Assets

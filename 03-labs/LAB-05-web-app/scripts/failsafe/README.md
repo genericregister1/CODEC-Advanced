@@ -1,3 +1,18 @@
+---
+id: LAB-05-SCRIPTS-README
+title: LAB-05 Scripts and Application Source
+type: lab-scripts-index
+status: in-review
+version: "0.9.0"
+owner: TCOD
+audience: [cadre]
+export: exclude
+last_reviewed: 2026-08-17
+tags: [lab-05, scripts, failsafe, docker, cadre-only]
+lab: LAB-05
+modules: [M14]
+---
+
 # FailSafe — LAB-05 Application Source
 
 > [!danger] Cadre-only source package

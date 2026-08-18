@@ -3,7 +3,7 @@ id: DOC-011
 title: Course Overview
 type: course-overview
 status: validated
-version: 1.0.0
+version: "1.0.0"
 owner: TCOD
 audience:
   - cadre
@@ -16,6 +16,11 @@ tags:
 course_code: COD-ADV-SVK-01
 course_title_short: CODEC Adv.
 phase: course-wide
+reviewers:
+  - technical-reviewer
+  - instructional-reviewer
+approved_by: TCOD
+release_date: 2026-08-17
 ---
 
 # Course Overview

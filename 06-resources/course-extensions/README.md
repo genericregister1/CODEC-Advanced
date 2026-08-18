@@ -3,7 +3,7 @@ id: EXT-HOME
 title: Course Extensions
 type: course-extension-home
 status: validated
-version: 1.0.0
+version: "1.0.0"
 owner: TCOD
 audience:
   - cadre
@@ -13,6 +13,11 @@ tags:
   - resources
   - course-extensions
   - optional-content
+reviewers:
+  - technical-reviewer
+  - instructional-reviewer
+approved_by: TCOD
+release_date: 2026-08-17
 ---
 
 # Course Extensions

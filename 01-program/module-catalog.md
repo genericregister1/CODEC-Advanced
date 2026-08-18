@@ -10,6 +10,11 @@ export: include
 last_reviewed: 2026-08-17
 tags: [modules, catalog, planning, maturity]
 phase: course-wide
+reviewers:
+  - technical-reviewer
+  - instructional-reviewer
+approved_by: TCOD
+release_date: 2026-08-17
 ---
 
 # CODEC Advanced Module Catalog
@@ -21,7 +26,7 @@ This catalog records the approved program architecture, reference-day placement,
 Reference durations exclude prior-day recap, cross-module transitions, immediate-feedback checks, daily closeout, flexible breaks, remediation, and cohort-specific adaptations.
 
 > [!warning] Module-development status
-> The program mapping is approved for the 0.9.0 review baseline. M00, M01, M02, M03, M04, M05, M06, M07, M08, M09, M10, M11, M12, and M14 have 0.9.0 in-review implementations. M13 remains at the 0.1.0 draft scaffold stage and will be developed later against LAB-05. Final objectives and detailed content remain controlled by each module workstream.
+> The program mapping is approved for the 0.9.0 review baseline. M00 through M14 now have 0.9.0 in-review implementations. M13 and M14 share LAB-05: M13 owns web enumeration and handoff, while M14 owns vulnerability validation. Final release still requires technical rehearsal, export validation, and scenario integration review.
 
 ## Module Catalog
 
@@ -40,20 +45,20 @@ Reference durations exclude prior-day recap, cross-module transitions, immediate
 | M10 | [[02-modules/M10-additional-ad-attacks/00-module-overview\|Additional AD Attacks]]                                           | Day 5               | Phase 1                     | CO-11      |               2 h | Yes      | LAB-03                                                                                  | in-review     | `0.9.0`        |
 | M11 | [[02-modules/M11-pivoting-and-persistence/00-module-overview\|Pivoting and Persistence]]                                     | Day 5               | Phase 1                     | CO-12      |               2 h | Yes      | LAB-03                                                                                  | in-review     | `0.9.0`        |
 | M12 | [[02-modules/M12-final-practical-phase-1/00-module-overview\|Final Practical: Phase 1]]                                      | Day 7               | Phase 1 final practical     | CO-13      |       8 h maximum | Yes      | LAB-04                                                                                  | in-review     | `0.9.0`        |
-| M13 | [[02-modules/M13-web-application-enumeration/00-module-overview\|Web Application Enumeration]]                               | Day 9               | Phase 2 instructional pause | CO-14      |               4 h | Yes      | LAB-05 expected; module remains scaffolded                                              | draft         | `0.1.0`        |
+| M13 | [[02-modules/M13-web-application-enumeration/00-module-overview\|Web Application Enumeration]]                               | Day 9               | Phase 2 instructional pause | CO-14      |               4 h | Yes      | LAB-05                                                                                  | in-review     | `0.9.0`        |
 | M14 | [[02-modules/M14-find-and-exploit-common-web-vulnerabilities/00-module-overview\|Find & Exploit Common Web Vulnerabilities]] | Day 9               | Phase 2 instructional pause | CO-15      |               4 h | Yes      | LAB-05                                                                                  | in-review     | `0.9.0`        |
 
 The M00–M11 reference allocations total **37.25 net module hours** across Days 1–5. M12 adds an eight-hour-maximum final-practical block on Day 7.
 
 ## Laboratory Relationship Baseline
 
-| Laboratory | Direct module relationship | Program role |
-|---|---|---|
-| [[03-labs/LAB-01-file-transfers/02-quick-reference|LAB-01 — File Transfers]] | M02 | Controlled file-transfer practice |
-| [[03-labs/LAB-02-scanning-enumeration-exploitation/02-quick-reference|LAB-02 — Scanning, Enumeration & Exploitation]] | M03, M04 | Network discovery, enumeration, vulnerability validation, and introductory exploitation |
-| [[03-labs/LAB-03-play-ground/02-quick-reference|LAB-03 — Play Ground]] | M06, M07, M08, M09, M10, M11 | Active Directory initial access through controlled pivoting, persistence awareness, cleanup, and LAB-03 final state |
-| [[03-labs/LAB-04-proving-grounds/02-quick-reference|LAB-04 — Proving Grounds]] | M12 | Dedicated individual full mission profile and reset state |
-| LAB-05 — Web Application | M14; future M13 | Dedicated Debian 12 Docker-hosted FailSafe vulnerable web application |
+| Laboratory                                                                                                             | Direct module relationship   | Program role                                                                                                        |
+| ---------------------------------------------------------------------------------------------------------------------- | ---------------------------- | ------------------------------------------------------------------------------------------------------------------- |
+| [[03-labs/LAB-01-file-transfers/02-quick-reference\|LAB-01 — File Transfers]]                                          | M02                          | Controlled file-transfer practice                                                                                   |
+| [[03-labs/LAB-02-scanning-enumeration-exploitation/02-quick-reference\|LAB-02 — Scanning, Enumeration & Exploitation]] | M03, M04                     | Network discovery, enumeration, vulnerability validation, and introductory exploitation                             |
+| [[03-labs/LAB-03-play-ground/02-quick-reference\|LAB-03 — Play Ground]]                                                | M06, M07, M08, M09, M10, M11 | Active Directory initial access through controlled pivoting, persistence awareness, cleanup, and LAB-03 final state |
+| [[03-labs/LAB-04-proving-grounds/02-quick-reference\|LAB-04 — Proving Grounds]]                                        | M12                          | Dedicated individual full mission profile and reset state                                                           |
+| LAB-05 — Web Application                                                                                               | M13; M14                     | Dedicated Debian 12 Docker-hosted FailSafe web application for enumeration and vulnerability validation             |
 
 M05 has no dedicated lab relationship. Its classroom diagrams and oral checks establish the CO-06 foundation; the concepts are reinforced when students later operate in LAB-03, LAB-04, and Phase 2.
 
@@ -77,13 +82,12 @@ M11 is required and owns the primary implementation of CO-12. Its two-hour refer
 
 ## M13/M14 Release Dependency
 
-LAB-05 is now the approved dedicated web application environment for M14 pre-release review. It uses a Debian 12 VM on `10.10.9.10/24` with Docker-hosted FailSafe and an isolated host-only network. M13 remains a `0.1.0` scaffold and will be aligned to the same LAB-05 environment when its module workstream is developed.
+LAB-05 is now the approved dedicated web application environment for M13 and M14 pre-release review. It uses a Debian 12 VM on `10.10.9.10/24` with Docker-hosted FailSafe and an isolated host-only network. M13 produces the web-enumeration handoff packet; M14 consumes that packet for controlled vulnerability validation.
 
 Remaining release work before `1.0.0`:
 
-- complete the M13 workstream against LAB-05 or record an approved M13-specific adjustment;
-- validate LAB-05 delivery, reset, and student export boundaries;
-- validate the M14 technical flow and presentation package; and
+- validate LAB-05 delivery, reset, and student export boundaries for both M13 and M14;
+- validate the M13 and M14 technical flows and presentation packages; and
 - ensure every future Phase 2 scenario reserves an authorized web application requirement.
 
 ## Maturity Interpretation

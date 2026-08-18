@@ -2,8 +2,8 @@
 id: EXT-010-STUDENT
 title: EXT-010 GhostPack Toolset Student Quickstart
 type: course-extension-student-quickstart
-status: in-review
-version: "0.9.0"
+status: validated
+version: "1.0.0"
 owner: TCOD
 audience: [student]
 export: include
@@ -21,6 +21,11 @@ cadre_controlled_components:
   - ticket-manipulation-placeholders
   - certificate-abuse-placeholders
   - dpapi-secret-recovery-placeholders
+reviewers:
+  - technical-reviewer
+  - instructional-reviewer
+approved_by: TCOD
+release_date: 2026-08-17
 ---
 
 # EXT-010 — GhostPack Toolset

@@ -3,7 +3,7 @@ id: DOC-016
 title: Assessment Strategy
 type: assessment-strategy
 status: validated
-version: 1.0.0
+version: "1.0.0"
 owner: TCOD
 audience:
   - cadre
@@ -18,6 +18,11 @@ phase: course-wide
 outcomes:
   - Complete
   - Incomplete
+reviewers:
+  - technical-reviewer
+  - instructional-reviewer
+approved_by: TCOD
+release_date: 2026-08-17
 ---
 
 # Assessment Strategy

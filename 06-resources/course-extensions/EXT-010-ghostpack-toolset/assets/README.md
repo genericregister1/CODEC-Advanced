@@ -2,14 +2,19 @@
 id: EXT-010-ASSETS
 title: EXT-010 GhostPack Toolset Assets
 type: course-extension-assets-index
-status: in-review
-version: "0.9.0"
+status: validated
+version: "1.0.0"
 owner: TCOD
 audience: [cadre]
 export: exclude
 last_reviewed: 2026-08-17
 tags: [course-extension, ghostpack, windows, active-directory, sensitive, assets]
 extension: EXT-010-ghostpack-toolset
+reviewers:
+  - technical-reviewer
+  - instructional-reviewer
+approved_by: TCOD
+release_date: 2026-08-17
 ---
 
 # EXT-010 — GhostPack Toolset Assets

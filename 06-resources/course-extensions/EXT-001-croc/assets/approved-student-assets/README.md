@@ -3,7 +3,7 @@ id: EXT-001-STUDENT-ASSETS
 title: EXT-001 croc Approved Student Assets
 type: course-extension-student-assets
 status: validated
-version: 1.0.0
+version: "1.0.0"
 owner: TCOD
 audience:
   - student
@@ -14,6 +14,11 @@ tags:
   - croc
   - student-assets
 extension: EXT-001-croc
+reviewers:
+  - technical-reviewer
+  - instructional-reviewer
+approved_by: TCOD
+release_date: 2026-08-17
 ---
 
 # EXT-001 — Approved Student Assets

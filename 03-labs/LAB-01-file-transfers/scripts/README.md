@@ -2,15 +2,20 @@
 id: LAB-01-SCRIPTS
 title: LAB-01 — File Transfers Scripts
 type: lab-scripts-readme
-status: in-review
-version: "0.9.0"
+status: validated
+version: "1.0.0"
 owner: TCOD
 audience: [cadre]
 export: exclude
-last_reviewed: 2026-08-12
+last_reviewed: 2026-08-18
 tags: [labs, scripts, automation, lab-01]
 lab: LAB-01
 modules: [M02]
+reviewers:
+  - technical-reviewer
+  - instructional-reviewer
+approved_by: TCOD
+release_date: 2026-08-18
 ---
 
 # LAB-01 — File Transfers Scripts

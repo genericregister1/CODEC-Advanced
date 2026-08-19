@@ -2,13 +2,18 @@
 id: CHEAT-08
 title: Impacket
 type: shared-quick-reference
-status: draft
-version: "0.1.0"
+status: validated
+version: "1.0.0"
 owner: TCOD
 audience: [student]
 export: include
-last_reviewed: 2026-08-12
+last_reviewed: 2026-08-19
 tags: []
+reviewers:
+  - technical-reviewer
+  - instructional-reviewer
+approved_by: TCOD
+release_date: 2026-08-19
 ---
 
 # Impacket

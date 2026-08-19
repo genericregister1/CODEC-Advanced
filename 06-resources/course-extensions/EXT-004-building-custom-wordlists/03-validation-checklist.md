@@ -2,12 +2,12 @@
 id: EXT-004-CHECKLIST
 title: EXT-004 Building Custom Wordlists Validation Checklist
 type: course-extension-validation-checklist
-status: in-review
-version: "0.9.0"
+status: validated
+version: "1.0.0"
 owner: TCOD
 audience: [cadre]
 export: exclude
-last_reviewed: 2026-08-17
+last_reviewed: 2026-08-18
 tags: [course-extension, wordlists, osint, enumeration, authorized-assessment, validation, cadre]
 extension: EXT-004-building-custom-wordlists
 delivery_required: false
@@ -19,6 +19,11 @@ student_execution_boundary: approved-course-scope
 cadre_controlled_components: 
   - breach-data-processing
   - authentication-attack-workflows
+reviewers:
+  - technical-reviewer
+  - instructional-reviewer
+approved_by: TCOD
+release_date: 2026-08-18
 ---
 
 # EXT-004 — Building Custom Wordlists Validation Checklist

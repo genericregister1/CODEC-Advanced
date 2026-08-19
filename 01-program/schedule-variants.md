@@ -7,7 +7,7 @@ version: "0.9.0"
 owner: TCOD
 audience: [cadre]
 export: exclude
-last_reviewed: 2026-07-31
+last_reviewed: 2026-08-19
 tags: [schedule, contingencies, phase-2, adaptation]
 phase: course-wide
 ---
@@ -46,7 +46,7 @@ Normal elapsed days may be scheduled up to ten hours, with approximately eight t
 | 6 | Stand-down | No scope expansion; controlled recovery activation only |
 | 7 | M12 → scenario introduction | M12 remains eight hours maximum; scenario introduction remains 45–60 minutes |
 | 8 | Phase 2 start | Detailed scenario design remains scenario-controlled |
-| 9 | M13 → M14 → resume brief | Formal instructional pause is protected |
+| 9 | Scenario-access suspension → M13 → M14 → Day 10 handoff | Formal instructional pause is protected; scenario operations resume on Day 10 |
 | 10–16 | Phase 2 operations | Detailed operating cycles remain provisional pending scenario development |
 | 17 | Course closeout | Phase 2 AAR is not moved here; it occurs at the end of Day 16 |
 
@@ -148,11 +148,11 @@ Never substitute public, production, partner, or otherwise unapproved systems. U
 
 ### M13/M14 Environment Outage
 
-The authoritative environment is currently `TBD`; this is a release blocker before `1.0.0`. After the environment is established:
+The authoritative M13/M14 environment is LAB-05. During the reference Day 9 pause, student access to the Phase 2 scenario remains suspended and scenario state remains preserved.
 
-- delay the Day 9 instructional pause until the approved web capability is restored;
-- continue only prerequisite-compatible scenario activity when scenario control confirms the web capability is not being bypassed;
-- use the validated fallback defined in the final M13/M14 lab package; and
+- restore or substitute only an approved LAB-05-equivalent environment before delivering M13/M14 practical activity;
+- do not reopen Phase 2 scenario access merely to fill an M13/M14 outage;
+- use the validated fallback defined in the LAB-05 / M13 / M14 delivery package when available; and
 - do not substitute public web applications.
 
 ### Phase 2 Range Outage

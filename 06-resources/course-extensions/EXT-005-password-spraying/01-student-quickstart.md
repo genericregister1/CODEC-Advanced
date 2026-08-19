@@ -2,8 +2,8 @@
 id: EXT-005-STUDENT
 title: EXT-005 Password Spraying Student Quickstart
 type: course-extension-student-quickstart
-status: in-review
-version: "0.9.0"
+status: validated
+version: "1.0.0"
 owner: TCOD
 audience: [student]
 export: include
@@ -20,6 +20,11 @@ cadre_controlled_components:
   - lockout-risk-management
   - credential-material-handling
   - authentication-testing-execution
+reviewers:
+  - technical-reviewer
+  - instructional-reviewer
+approved_by: TCOD
+release_date: 2026-08-19
 ---
 
 # EXT-005 — Password Spraying
@@ -507,8 +512,11 @@ NetExec is another commonly used option for Linux-based password spraying in aut
 
 #### Using NetExec & Filtering Logon Failures
 ```bash
-nxc smb <target_IP> -u <user_list> -p <password> | grep +
+nxc smb <target_IP> -u <user_list> -p <password> --continue-on-success | grep +
 ```
+
+>[!info] continue-on-success flag
+>By default nxc will exit after a successful login is found. Using the --continue-on-success flag will continue spraying even after a valid password is found. Useful for spraying a single password against a large user list. The --continue-on-success flag is incompatible with command execution.
 
 If password spraying identifies one or more valid credential pairs, NetExec can be used to confirm authentication against a Domain Controller before documenting the result and determining the next approved assessment step.
 

@@ -7,7 +7,7 @@ version: "0.9.0"
 owner: TCOD
 audience: [cadre, student]
 export: include
-last_reviewed: 2026-08-08
+last_reviewed: 2026-08-19
 tags: [modules, sequence, prerequisites, phase-2]
 phase: course-wide
 ---
@@ -36,13 +36,13 @@ flowchart LR
   P2O1 --> PAUSE[Day 9 formal scenario pause]
   PAUSE --> M13[M13 Web Application Enumeration]
   M13 --> M14[M14 Common Web Vulnerabilities]
-  M14 --> RESUME[Scenario resume brief]
-  RESUME --> P2O2[Days 10–16 scenario operations]
+  M14 --> HANDOFF[Day 10 handoff preparation]
+  HANDOFF --> P2O2[Days 10–16 scenario operations]
   P2O2 --> P2AAR[Day 16 Phase 2 AAR]
   P2AAR --> CLOSE[Day 17 course closeout and graduation]
 ```
 
-M13 and M14 occur during the Phase 2 delivery window. They are not post-scenario modules and are not ordinary scenario injects. The reference schedule pauses scenario operations on Day 9, delivers both required modules and their practical work, then resumes scenario operations.
+M13 and M14 occur during the Phase 2 delivery window. They are not post-scenario modules and are not ordinary scenario injects. The reference schedule suspends scenario operations and student scenario-range access for Day 9, delivers both required modules and their practical work in LAB-05, preserves scenario state, and resumes scenario operations on Day 10.
 
 ## Reference Day Placement
 
@@ -56,7 +56,7 @@ M13 and M14 occur during the Phase 2 delivery window. They are not post-scenario
 | 6 | Planned stand-down | Rest/recovery; controlled activation only for approved recovery needs |
 | 7 | M12 → scenario introduction | Individual final practical followed by a 45–60-minute scenario introduction |
 | 8 | Phase 2 start | Detailed planning and initial scenario activity |
-| 9 | M13 → M14 | Formal instructional pause and scenario-resume brief |
+| 9 | Scenario-access suspension → M13 → M14 | Formal instructional pause, preserved scenario state, and Day 10 handoff preparation |
 | 10–16 | Phase 2 operations | Scenario-controlled activity; Phase 2 AAR at the end of Day 16 |
 | 17 | Course closeout | Course AAR, cleanup, feedback, equipment return, and graduation |
 
@@ -81,7 +81,7 @@ M13 and M14 occur during the Phase 2 delivery window. They are not post-scenario
 | Phase 2 start | M12 complete and go/no-go approved | Scenario activity requires individual baseline capability and validated range readiness |
 | M13 | Day 8 scenario context and initial activity | Web enumeration is introduced after students understand the scenario and encounter the web requirement |
 | M14 | M13 | Vulnerability testing requires an enumerated application, technologies, requests, inputs, and attack surface |
-| Phase 2 resume | M13 and M14 practical activity complete | Syndicates apply the new web capability within the approved scenario |
+| Phase 2 resume | M13 and M14 practical activity complete and preserved scenario state confirmed | Syndicates regain authorized scenario access on Day 10 and apply the new web capability within the approved scenario |
 
 ## Approved Adaptation Boundaries
 

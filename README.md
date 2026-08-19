@@ -7,7 +7,7 @@ version: "0.9.0"
 owner: TCOD
 audience: [cadre]
 export: exclude
-last_reviewed: 2026-08-12
+last_reviewed: 2026-08-19
 tags: [repository, course-home, governance]
 course_code: COD-ADV-SVK-01
 course_title: CODEC Advanced
@@ -19,7 +19,7 @@ target_release: "1.0.0"
 
 This Obsidian vault is the controlled master-source repository for **CODEC Advanced** (`CODEC Adv.`), catalogue entry `COD-ADV-SVK-01`. It supports an intensive, in-person cybersecurity course focused on authorized network, Windows, Active Directory, and web application penetration testing.
 
-TCOD owns the permanent course baseline. Students receive only a generated, allowlisted student package; the master repository is cadre-controlled and must not be distributed directly to students.
+TCOD owns the permanent course baseline. Students receive only generated, allowlisted student material: the baseline course package plus separately generated scenario packages or release bundles when Phase 2 requires them. The master repository is cadre-controlled and must not be distributed directly to students.
 
 ## Current Baseline
 
@@ -72,7 +72,7 @@ The repository is being developed directory by directory. A directory-level 0.9.
 | `02-modules` | Instructional content, module objectives, demonstrations, checks, and reveal.js presentation sources |
 | `03-labs` | Authoritative lab capability, setup, isolation, validation, reset, and troubleshooting |
 | `04-assessments` | Evidence requirements, reusable observations, and practical support artifacts |
-| `05-scenarios` | Phase 2 scenario packages, cadre control, injects, student briefs, and observations |
+| `05-scenarios` | Phase 2 scenario definitions, range contracts, cadre control, injects, controlled student-release material, and scenario-specific assessment mappings |
 | `06-resources` | Instructor operations, student handbook, worksheets, shared references, and optional course extensions |
 | `07-reviews` | AARs, defects, decisions, and improvement backlog |
 | `08-templates` | Maintained authoring templates |

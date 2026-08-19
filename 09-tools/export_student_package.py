@@ -86,6 +86,7 @@ def collect_included_markdown(
             continue
 
         if relative.parts[0] in {
+            "05-scenarios",  # Scenario material is generated separately and never enters the generic export.
             "08-templates",
             "09-tools",
             "07-reviews",

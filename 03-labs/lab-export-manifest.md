@@ -2,13 +2,18 @@
 id: DOC-042
 title: Laboratory Student Export Manifest
 type: lab-export-manifest
-status: in-review
-version: "0.9.0"
+status: validated
+version: "1.0.0"
 owner: TCOD
 audience: [cadre]
 export: exclude
-last_reviewed: 2026-08-17
+last_reviewed: 2026-08-18
 tags: [labs, export, allowlist, distribution-control]
+reviewers:
+  - technical-reviewer
+  - instructional-reviewer
+approved_by: TCOD
+release_date: 2026-08-18
 ---
 
 # Laboratory Student Export Manifest
@@ -19,20 +24,20 @@ Student-facing Markdown files are controlled by their own frontmatter and the re
 
 ## Current Allowlist Summary
 
-| Capability | Student-eligible lab content |
-|---|---|
-| LAB-01 | Student quick reference and approved cover image |
-| LAB-02 | Student quick reference and approved cover image |
-| LAB-03 | Student quick reference and approved cover image |
-| LAB-04 | Student quick reference and approved cover image |
-| LAB-05 | Student quick reference only; setup, source, seed data, validation, endpoint answer keys, and solution paths excluded |
-| Shared resources | Managed under [[../06-resources/shared-quick-reference/README|Shared Quick Reference]], outside the lab manifest |
+| Capability       | Student-eligible lab content                                                                                          |
+| ---------------- | --------------------------------------------------------------------------------------------------------------------- |
+| LAB-01           | Student quick reference and approved cover image                                                                      |
+| LAB-02           | Student quick reference and approved cover image                                                                      |
+| LAB-03           | Student quick reference and approved cover image                                                                      |
+| LAB-04           | Student quick reference and approved cover image                                                                      |
+| LAB-05           | Student quick reference only; setup, source, seed data, validation, endpoint answer keys, and solution paths excluded |
+| Shared resources | Managed under [[../06-resources/shared-quick-reference/README\|Shared Quick Reference]], outside the lab manifest     |
 
 Lab setup guides, credentials, validation checklists, reset procedures, troubleshooting, scripts, application source, database seed data, infrastructure details, and cadre-only content remain excluded unless both the file metadata and export tooling expressly allow them.
 
 ## Version Semantics
 
-`schema_version` in the YAML file identifies the manifest format. The lab content baseline remains `0.9.0 in-review` until release validation promotes it.
+`schema_version` in the YAML file identifies the manifest format. 
 
 ## Change Control
 

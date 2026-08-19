@@ -2,14 +2,19 @@
 id: EXT-005-SCRIPTS
 title: EXT-005 Password Spraying Scripts
 type: course-extension-scripts-index
-status: in-review
-version: "0.9.0"
+status: validated
+version: "1.0.0"
 owner: TCOD
 audience: [cadre]
 export: exclude
-last_reviewed: 2026-08-17
+last_reviewed: 2026-08-19
 tags: [course-extension, password-spraying, active-directory, authentication, sensitive, scripts]
 extension: EXT-005-password-spraying
+reviewers:
+  - technical-reviewer
+  - instructional-reviewer
+approved_by: TCOD
+release_date: 2026-08-19
 ---
 
 # EXT-005 — Password Spraying Scripts

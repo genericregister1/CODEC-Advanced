@@ -1,0 +1,11 @@
+settings:
+  output_root: dist/scenario-exports
+  fail_on_cadre_link: true
+  require_generated_export: true
+  allowed_release_modes:
+    - baseline
+    - scenario-start
+    - scheduled
+    - triggered
+    - on-request
+    - syndicate-specific

@@ -2,12 +2,12 @@
 id: EXT-005-CADRE
 title: EXT-005 Password Spraying Cadre Guide
 type: course-extension-cadre-guide
-status: in-review
-version: "0.9.0"
+status: validated
+version: "1.0.0"
 owner: TCOD
 audience: [cadre]
 export: exclude
-last_reviewed: 2026-08-17
+last_reviewed: 2026-08-19
 tags: [course-extension, password-spraying, active-directory, authentication, sensitive, cadre-only]
 extension: EXT-005-password-spraying
 delivery_required: false
@@ -20,6 +20,11 @@ cadre_controlled_components:
   - lockout-risk-management
   - credential-material-handling
   - authentication-testing-execution
+reviewers:
+  - technical-reviewer
+  - instructional-reviewer
+approved_by: TCOD
+release_date: 2026-08-19
 ---
 
 # EXT-005 — Password Spraying Cadre Guide

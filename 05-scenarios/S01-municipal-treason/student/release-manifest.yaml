@@ -1,0 +1,11 @@
+schema_version: "1.0"
+scenario_id: S01
+scenario_version: "0.1.0"
+allowed_release_modes:
+  - baseline
+  - scenario-start
+  - scheduled
+  - triggered
+  - on-request
+  - syndicate-specific
+artifacts: []

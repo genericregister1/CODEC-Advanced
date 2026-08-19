@@ -2,15 +2,20 @@
 id: LAB-01-VALIDATE
 title: LAB-01 Validation Checklist
 type: lab-validation
-status: in-review
-version: "0.9.0"
+status: validated
+version: "1.0.0"
 owner: TCOD
 audience: [cadre]
 export: exclude
-last_reviewed: 2026-08-12
+last_reviewed: 2026-08-18
 tags: [file-transfer, validation, lab-01, m02]
 lab: LAB-01
 modules: [M02]
+reviewers:
+  - technical-reviewer
+  - instructional-reviewer
+approved_by: TCOD
+release_date: 2026-08-18
 ---
 
 # LAB-01 — Validation Checklist

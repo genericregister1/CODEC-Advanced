@@ -9,7 +9,7 @@ audience:
   - cadre
   - student
 export: include
-last_reviewed: 2026-08-17
+last_reviewed: 2026-08-19
 tags:
   - course-definition
   - overview
@@ -161,7 +161,7 @@ There is no numerical grade. Detailed decision rules are defined in [[00-course/
 CODEC Advanced is strictly unclassified controlled training material.
 
 - Approved partners may receive the complete repository or specifically approved packages.
-- Students receive only a generated student package.
+- Students receive only generated, approved student material: the baseline course package and, when applicable, separately generated scenario packages or release bundles controlled by scenario cadre.
 - Course content is not publicly licensed or publicly distributed.
 - Public or external onward redistribution requires TCOD approval.
 - Personal names, internal approval discussions, cadre-only notes, source-control details, credentials, lab appliances, and scenario-control material must not be included in the student export.

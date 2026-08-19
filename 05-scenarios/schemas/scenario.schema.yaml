@@ -1,0 +1,94 @@
+$schema: "https://json-schema.org/draft/2020-12/schema"
+title: CODEC Advanced Scenario Manifest
+type: object
+additionalProperties: true
+required:
+  - schema_version
+  - scenario_id
+  - title
+  - version
+  - status
+  - schedule_profile
+  - syndicates
+  - runtime_model
+  - range_contract
+  - student_release
+properties:
+  schema_version:
+    type: string
+  scenario_id:
+    type: string
+    pattern: "^S[0-9]{2}$"
+  title:
+    type: string
+  slug:
+    type: string
+  version:
+    type: string
+  status:
+    enum: [draft, in-review, validated, deprecated, archived]
+  owner:
+    type: string
+  schedule_profile:
+    type: object
+    required: [name, phase_2_window_days, operational_days]
+    properties:
+      name: {type: string}
+      phase_2_window_days:
+        type: array
+        items: {type: integer}
+      operational_days:
+        type: array
+        items: {type: integer}
+      pause:
+        type: object
+        properties:
+          day: {type: integer}
+          purpose: {type: string}
+          instructional_environment: {type: string}
+          student_scenario_access: {type: string}
+          scenario_progression: {type: string}
+          state_preservation: {type: string}
+          resume_day: {type: integer}
+  syndicates:
+    type: object
+    required: [count, ids, enterprise_model]
+    properties:
+      count: {type: integer, minimum: 1}
+      ids:
+        type: array
+        minItems: 1
+        uniqueItems: true
+        items: {type: string}
+      enterprise_model: {type: string}
+      canonical_domain_template: {type: string}
+      instances: {type: object}
+      inter_instance_reachability: {type: string}
+  shared_services:
+    type: object
+  runtime_model:
+    type: object
+    required: [default_attack_path_scope, default_inject_scope]
+  range_contract:
+    type: object
+    required: [id, version, path]
+    properties:
+      id:
+        type: string
+        pattern: "^S[0-9]{2}-RANGE-[0-9]{3}$"
+      version: {type: string}
+      path: {type: string}
+  student_release:
+    type: object
+    required: [include_in_generic_student_export, manifest, generator, release_modes, delivery_authority]
+    properties:
+      include_in_generic_student_export:
+        const: false
+      manifest: {type: string}
+      generator: {type: string}
+      release_modes:
+        type: array
+        uniqueItems: true
+        items:
+          enum: [baseline, scenario-start, scheduled, triggered, on-request, syndicate-specific]
+      delivery_authority: {type: string}

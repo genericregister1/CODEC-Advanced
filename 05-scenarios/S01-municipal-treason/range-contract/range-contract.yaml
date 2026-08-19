@@ -1,0 +1,102 @@
+schema_version: "1.0"
+contract_id: S01-RANGE-001
+version: "0.1.0"
+status: draft
+scenario_id: S01
+compatible_scenario_versions:
+  - "0.1.0"
+implementation_authority: external-cyber-range-repository
+last_reviewed: 2026-08-19
+
+requirements:
+  - id: S01-RC-TOPO-001
+    category: topology
+    criticality: mandatory
+    statement: >-
+      The range shall provide exactly three parallel S01 enterprise instances derived
+      from one canonical logical enterprise design, one instance for each Syndicate A,
+      B, and C.
+    verification: inspection-and-test
+
+  - id: S01-RC-IDENT-001
+    category: identity
+    criticality: mandatory
+    statement: >-
+      The three S01 enterprise instances shall use the domains pliesovce-a.reb,
+      pliesovce-b.reb, and pliesovce-c.reb respectively. Other scenario identities
+      and configuration shall follow the canonical S01 design unless explicitly
+      declared as an instance-specific difference.
+    verification: inspection
+
+  - id: S01-RC-ISOL-001
+    category: isolation
+    criticality: mandatory
+    statement: >-
+      Enterprise instances A, B, and C shall be logically isolated from each other.
+      A syndicate shall not be able to reach, influence, or operate inside another
+      syndicate's enterprise instance unless an approved S01 mechanic explicitly
+      changes this requirement in a later contract version.
+    verification: connectivity-and-control-test
+
+  - id: S01-RC-SHARED-001
+    category: shared-services
+    criticality: mandatory
+    statement: >-
+      The range may provide scenario-wide simulated-Internet, DNS, and other approved
+      shared supporting services outside the three enterprise instances.
+    verification: inspection
+
+  - id: S01-RC-SHARED-002
+    category: shared-services
+    criticality: mandatory
+    statement: >-
+      Shared range services shall not create cross-syndicate side effects or mutable
+      shared scenario state by default. Any intentional cross-syndicate effect must be
+      explicitly defined by the S01 scenario design and a compatible contract version.
+    verification: behavior-and-isolation-test
+
+  - id: S01-RC-STATE-001
+    category: runtime-state
+    criticality: mandatory
+    statement: >-
+      Scenario runtime progress and enterprise state shall be independently maintainable
+      for Syndicates A, B, and C so that progress by one syndicate does not implicitly
+      advance or alter the state of another syndicate.
+    verification: behavior-test
+
+  - id: S01-RC-ACCESS-001
+    category: access-control
+    criticality: mandatory
+    statement: >-
+      Student access to the S01 cyber range shall be suspended throughout Day 9 while
+      M13 and M14 are delivered in LAB-05. Day 9 shall not permit student S01 operations
+      or scenario-trigger progression.
+    verification: access-control-test
+
+  - id: S01-RC-STATE-002
+    category: state-preservation
+    criticality: mandatory
+    statement: >-
+      The scenario state present at the approved end-of-Day-8 pause point shall be
+      preserved so that Day 10 resumes from an equivalent state with no assumed Day 9
+      scenario progression. The implementation may remain running, suspend, checkpoint,
+      or use another validated preservation method.
+    verification: pause-resume-rehearsal
+
+  - id: S01-RC-RESET-001
+    category: reset-recovery
+    criticality: mandatory
+    statement: >-
+      The range implementation shall provide a controlled recovery capability sufficient
+      to restore required S01 state after a material technical failure without exposing
+      another syndicate's state or changing the scenario beyond an approved intervention.
+    verification: recovery-rehearsal
+
+  - id: S01-RC-VALID-001
+    category: validation
+    criticality: mandatory
+    statement: >-
+      Before Phase 2 go/no-go, the selected external range implementation release shall
+      have a recorded validation result against every mandatory requirement in the bound
+      S01 range-contract version, with any accepted exception explicitly documented.
+    verification: validation-record-review

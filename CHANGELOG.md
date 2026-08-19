@@ -7,7 +7,7 @@ version: "0.9.0"
 owner: TCOD
 audience: [cadre]
 export: exclude
-last_reviewed: 2026-08-12
+last_reviewed: 2026-08-19
 tags: [changelog, release, governance]
 ---
 # CODEC Advanced Course Changelog
@@ -17,6 +17,31 @@ All notable changes to the controlled course repository are recorded here. Pre-r
 > [!note] Chronology basis
 > This changelog is organized by the commit dates available in the included Git history. Pre-release entries record the working-tree package or commit baseline used for each course-development workstream.
 
+
+## 0.9.0 — 2026-08-19 — Pre-release
+
+Commit basis: Phase 2 scenario-framework workstream from the latest repository baseline and approved S01 architecture decisions.
+
+### Added
+
+- Added the Option-3 scenario package architecture with explicit package control, architecture, controlled student-release, cadre, range-contract, and scenario-assessment lanes.
+- Added a detailed range-contract governance model and initial `S01-RANGE-001` contract for the three parallel S01 enterprise instances, shared-service boundary, isolation requirements, Day 9 access suspension/state preservation, and validation binding.
+- Added machine-readable scenario, range-contract, and student-release schemas and the initial S01 control manifests.
+- Added a separate fail-closed scenario student-release generator and scenario export configuration.
+
+### Changed
+
+- Reworked `05-scenarios` from the legacy five-file scaffold to a multi-scenario design authority that remains separate from the external cyber-range deployment repository.
+- Defined S01 v1 for exactly three syndicates using `pliesovce-a.reb`, `pliesovce-b.reb`, and `pliesovce-c.reb`, with identical canonical enterprise design and logically isolated runtime instances.
+- Corrected the reference Day 9 model so student access to the Phase 2 scenario remains suspended for the entire M13/M14 LAB-05 day; Day 10 resumes from the preserved end-of-Day-8 state.
+- Added POI binding fields for scenario version, range contract/version, external range implementation release, range-contract validation record, and scenario student-package build identifier.
+- Hardened the generic student exporter so `05-scenarios` can never enter the baseline course student package through frontmatter alone.
+
+### Security and export controls
+
+- Established `export: generated` as the scenario student-material boundary and an explicit release manifest for baseline, scenario-start, scheduled, triggered, on-request, and syndicate-specific releases.
+- Kept infrastructure administrative secrets, Proxmox/IaC implementation detail, and management-plane configuration outside the course repository.
+- Established no cross-syndicate side effects as the default shared-service contract and syndicate-local runtime scope as the default for attack paths and injects.
 
 ## 0.9.0 — 2026-08-18 — Pre-release
 

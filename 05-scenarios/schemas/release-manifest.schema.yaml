@@ -1,0 +1,52 @@
+$schema: "https://json-schema.org/draft/2020-12/schema"
+title: CODEC Advanced Scenario Student Release Manifest
+type: object
+additionalProperties: false
+required:
+  - schema_version
+  - scenario_id
+  - scenario_version
+  - allowed_release_modes
+  - artifacts
+properties:
+  schema_version: {type: string}
+  scenario_id:
+    type: string
+    pattern: "^S[0-9]{2}$"
+  scenario_version: {type: string}
+  allowed_release_modes:
+    type: array
+    uniqueItems: true
+    items:
+      enum: [baseline, scenario-start, scheduled, triggered, on-request, syndicate-specific]
+  artifacts:
+    type: array
+    items:
+      type: object
+      additionalProperties: false
+      required: [id, enabled, release_mode, scope]
+      properties:
+        id:
+          type: string
+          pattern: "^S[0-9]{2}-REL-[0-9]{3}$"
+        enabled: {type: boolean}
+        release_mode:
+          enum: [baseline, scenario-start, scheduled, triggered, on-request, syndicate-specific]
+        scope:
+          enum: [all, syndicate]
+        syndicates:
+          type: array
+          uniqueItems: true
+          items: {type: string}
+        path: {type: string}
+        path_by_syndicate:
+          type: object
+          additionalProperties: {type: string}
+        assets:
+          type: array
+          items: {type: string}
+        condition: {type: string}
+        notes: {type: string}
+      anyOf:
+        - required: [path]
+        - required: [path_by_syndicate]

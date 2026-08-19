@@ -2,12 +2,12 @@
 id: EXT-004-STUDENT
 title: EXT-004 Building Custom Wordlists Student Quickstart
 type: course-extension-student-quickstart
-status: in-review
-version: "0.9.0"
+status: validated
+version: "1.0.0"
 owner: TCOD
 audience: [student]
 export: include
-last_reviewed: 2026-08-17
+last_reviewed: 2026-08-18
 tags: [course-extension, wordlists, osint, enumeration, authorized-assessment, student]
 extension: EXT-004-building-custom-wordlists
 delivery_required: false
@@ -19,6 +19,11 @@ student_execution_boundary: approved-course-scope
 cadre_controlled_components: 
   - breach-data-processing
   - authentication-attack-workflows
+reviewers:
+  - technical-reviewer
+  - instructional-reviewer
+approved_by: TCOD
+release_date: 2026-08-18
 ---
 
 # EXT-004 — Building Custom Wordlists
@@ -158,12 +163,6 @@ Safe OSINT discussion topics:
 ### Breach data
 
 Breach data is high-risk and may include stolen credentials, personal information, private email addresses, or regulated data. This course extension does not provide procedures for finding, downloading, purchasing, processing, or using breach data.
-
-> [!danger] Reviewer boundary
-> `<NOT SAFE FOR WORK>`
-> Do not add steps for acquiring, searching, downloading, parsing, enriching, or using breach data, leaked credential sets, stealer logs, combo lists, password dumps, or personal data collections. If a course or engagement needs to discuss breach-derived intelligence, keep it conceptual and governed by legal approval, data minimization, and evidence-handling rules.
-
-Course-safe wording:
 
 ```text
 Breach-derived intelligence may be discussed as a legal, ethical, and defensive concept. Do not use real leaked credentials or personal data in student exercises. Use synthetic datasets when teaching patterns.
@@ -314,6 +313,37 @@ Season
 Fixture
 Derby
 EOF
+```
+
+Powershell version:
+```powershell
+@'
+Arsenal
+Aston Villa
+Bournemouth
+Brentford
+Brighton
+Chelsea
+Crystal Palace
+Everton
+Fulham
+Liverpool
+Manchester City
+Manchester United
+Newcastle United
+Nottingham Forest
+Tottenham Hotspur
+West Ham United
+Wolverhampton Wanderers
+Premier League
+Football Club
+Stadium
+Manager
+Captain
+Season
+Fixture
+Derby
+'@ | Set-Content football-seeds.txt
 ```
 
 > [!note] Demo data
@@ -507,7 +537,7 @@ Review the output:
 
 ```bash
 wc -l football-custom.txt
-head football-custom.txt
+tail football-custom.txt
 sha256sum football-custom.txt
 ```
 
@@ -644,10 +674,22 @@ Course-safe use:
 
 CeWL is a custom wordlist generator that spiders a given URL to extract words. It can be useful when website crawling is explicitly authorized, but it should not be run against real targets without permission. The Debian manpage describes CeWL as a Ruby app that spiders a URL to a specified depth and returns words that can be used in wordlists.
 
+CeWL is shipped with Kali Linux distribution, check the installed version `which cewl`; if not installed run:
+
+```
+sudo apt install cewl
+```
+
 Course-safe example target:
 
 ```bash
 cewl https://example.org --depth 1 --min_word_length 5 --write example-cewl.txt
+```
+
+View the result:
+
+```
+cat example-cewl.txt
 ```
 
 > [!warning] Crawling requires authorization
@@ -655,27 +697,297 @@ cewl https://example.org --depth 1 --min_word_length 5 --write example-cewl.txt
 
 ### John the Ripper rules
 
-John the Ripper supports word mangling rules that transform input words into candidate variations. This course extension treats rule syntax as a concept for understanding transformations, not as instructions for running password attacks.
+John the Ripper supports word mangling rules that transform input words into candidate variations. 
 
-Course-safe concept:
+Word mangling (also called **wordlist rules**) in **John the Ripper (JtR)** lets you transform words from a dictionary into many likely password variations automatically. Instead of manually creating entries like `password1`, `Password!`, `P@ssword`, etc., John generates them on the fly.
+
+#### Basic usage
+
+If your `john.conf` (or `john.ini` on Windows) defines rules, enable them with:
+
+```bash
+john --wordlist=rockyou.txt --rules hashes.txt
+```
+
+Or specify a particular rule set:
+
+```bash
+john --wordlist=rockyou.txt --rules=Wordlist hashes.txt
+```
+
+Common built-in rule names include:
+
+- `Wordlist`
+- `Single`
+- `Extra`
+- `Jumbo` (available in Jumbo builds)
+
+To see which rule sections exist:
+
+```bash
+john --list=rules
+```
+
+---
+
+#### Preview what the rules generate
+
+You can inspect the mangled words without cracking anything:
+
+```bash
+john --wordlist=rockyou.txt --rules --stdout
+```
+
+Limit the output:
+
+```bash
+john --wordlist=rockyou.txt --rules --stdout=20
+```
+
+Example output:
 
 ```text
-Seed term: arsenal
-Rule concept: append a benign year marker
-Generated candidate: arsenal2026
+password
+Password
+password1
+password123
+Password1
+PASSWORD
+password!
+...
+```
+
+
+
+---
+
+#### Creating your own rules
+
+Rules are stored in `john.conf`.
+
+Example:
+
+```text
+[List.Rules:MyRules]
+c
+$1
+$!
+```
+
+Then run:
+
+```bash
+john --wordlist=words.txt --rules=MyRules hashes.txt
+```
+
+Here:
+
+- `c` → capitalize first letter
+- `$1` → append `1`
+- `$!` → append `!`
+
+---
+
+### Common rule commands
+
+Some useful transformations include:
+
+|Rule|Effect|Example|
+|---|---|---|
+|`l`|lowercase|`Password` → `password`|
+|`u`|uppercase|`password` → `PASSWORD`|
+|`c`|capitalize|`password` → `Password`|
+|`r`|reverse|`password` → `drowssap`|
+|`$x`|append character|`password` → `password1`|
+|`^x`|prepend character|`password` → `1password`|
+|`d`|duplicate word|`pass` → `passpass`|
+
+Rules can be chained together. For example:
+
+```text
+[List.Rules:Example]
+c$1$!
+```
+Transforms:
+
+```
+password
+```
+
+into
+
+```
+Password1!
 ```
 
 ### hashcat rules
 
-hashcat also supports rule-based transformations over wordlists. The hashcat wiki documents rule-based transformations as a major attack mode. In this course extension, rule-based transformation is discussed only as a way to understand candidate generation and list hygiene.
+hashcat also supports rule-based transformations over wordlists. The hashcat wiki documents rule-based transformations as a major attack mode. 
 
-Course-safe concept:
+Hashcat uses **rule files** (`.rule`) to mangle words from a dictionary, similar to John the Ripper, but the syntax is different. Rule files contain one transformation per line, and Hashcat applies each rule to every word in the wordlist.
 
-```text
-Base wordlist + transformation rule = expanded candidate list
+#### Basic usage
+
+Run a wordlist attack with a rule:
+
+```bash
+hashcat -m <hash-mode> -a 0 hashes.txt rockyou.txt -r rules/best64.rule
 ```
 
-Do not include live hash-cracking commands in this course extension.
+For example, for NTLM hashes:
+
+```bash
+hashcat -m 1000 -a 0 hashes.txt rockyou.txt -r rules/best64.rule
+```
+
+You can apply multiple rule files:
+
+```bash
+hashcat -m 1000 -a 0 hashes.txt rockyou.txt \
+-r rules/best64.rule \
+-r rules/d3ad0ne.rule
+```
+
+---
+
+## Common rule files
+
+Hashcat ships with several well-known rule sets:
+
+|Rule|Description|
+|---|---|
+|`best64.rule`|Small, fast, high-success rule set|
+|`rockyou-30000.rule`|Large rule set tuned for RockYou|
+|`dive.rule`|Aggressive mutations|
+|`T0XlC.rule`|Large collection of realistic transformations|
+|`OneRuleToRuleThemAll.rule`|Very large, community-developed rule set|
+|`Incisive-leetspeak.rule`|Leetspeak substitutions|
+
+---
+
+#### Testing rules
+
+Preview the generated candidates without cracking:
+
+```bash
+hashcat --stdout rockyou.txt -r rules/best64.rule
+```
+
+Show only the first few:
+
+```bash
+hashcat --stdout rockyou.txt -r rules/best64.rule | head
+```
+
+Example:
+
+Input:
+
+```
+password
+```
+
+Output:
+
+```
+password
+Password
+password1
+Password1
+password!
+PASSWORD
+...
+```
+
+---
+
+#### Writing your own rules
+
+Each line is one rule.
+
+Example (`my.rule`):
+
+```
+c
+$1
+$!
+```
+
+Run it:
+
+```bash
+hashcat --stdout words.txt -r my.rule
+```
+For input:
+
+```
+password
+```
+Output:
+
+```
+Password
+password1
+password!
+```
+
+---
+
+## Common rule commands
+
+|Rule|Meaning|Example|
+|---|---|---|
+|`l`|lowercase|`PASSWORD` → `password`|
+|`u`|uppercase|`password` → `PASSWORD`|
+|`c`|capitalize|`password` → `Password`|
+|`C`|lowercase first, uppercase rest|`password` → `pASSWORD`|
+|`r`|reverse|`password` → `drowssap`|
+|`d`|duplicate|`pass` → `passpass`|
+|`f`|reflect|`pass` → `passssap`|
+|`$1`|append `1`|`password1`|
+|`^1`|prepend `1`|`1password`|
+|`T0`|toggle case of first character|`Password` ↔ `password`|
+
+Rules can be chained:
+
+```
+c$1$!
+```
+produces:
+
+```
+Password1!
+```
+
+---
+
+## Finding available rules
+
+On most Linux installations:
+
+```bash
+ls rules/
+```
+
+or
+
+```bash
+find /usr/share/hashcat/rules -name "*.rule"
+```
+
+---
+
+### Hashcat vs. John the Ripper
+
+|Feature|John|Hashcat|
+|---|---|---|
+|Rule syntax|More expressive and complex|Simpler and optimized for GPU use|
+|Built-in rules|`Wordlist`, `Single`, `Extra`, etc.|External `.rule` files|
+|Preview|`john --stdout --rules`|`hashcat --stdout -r`|
+|Performance|Good on CPU|Optimized for GPU acceleration|
+
+For both tools, a good workflow is to start with a small, high-quality rule set like `best64.rule` (Hashcat) or `Wordlist` (John), evaluate the results, and only then move to larger rule sets if needed, as larger rule sets can increase the number of candidates by orders of magnitude and significantly extend cracking time. Use these tools only on password hashes you own or are explicitly authorized to audit.
+
 
 ### Crunch and exhaustive generators
 

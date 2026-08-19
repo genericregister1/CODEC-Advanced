@@ -2,13 +2,18 @@
 id: CHEAT-19
 title: Evidence Handling, Reporting and Reset
 type: shared-quick-reference
-status: in-review
-version: "0.9.0"
+status: validated
+version: "1.0.0"
 owner: TCOD
 audience: [student]
 export: include
-last_reviewed: 2026-08-03
+last_reviewed: 2026-08-19
 tags: [evidence, reporting, reset, traceability]
+reviewers:
+  - technical-reviewer
+  - instructional-reviewer
+approved_by: TCOD
+release_date: 2026-08-19
 ---
 
 # Evidence Handling, Reporting and Reset

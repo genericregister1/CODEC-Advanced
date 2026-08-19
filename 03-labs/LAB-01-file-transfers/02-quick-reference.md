@@ -2,15 +2,20 @@
 id: LAB-01-QUICK
 title: LAB-01 Quick Reference
 type: lab-quick-reference
-status: in-review
-version: "0.9.0"
+status: validated
+version: "1.0.0"
 owner: TCOD
 audience: [student]
 export: include
-last_reviewed: 2026-08-12
+last_reviewed: 2026-08-18
 tags: [file-transfer, http, scp, smb, integrity]
 lab: LAB-01
 modules: [M02]
+reviewers:
+  - technical-reviewer
+  - instructional-reviewer
+approved_by: TCOD
+release_date: 2026-08-18
 ---
 
 # LAB-01 — File Transfer Quick Reference

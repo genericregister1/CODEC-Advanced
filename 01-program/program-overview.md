@@ -7,7 +7,7 @@ version: "0.9.0"
 owner: TCOD
 audience: [cadre, student]
 export: include
-last_reviewed: 2026-08-17
+last_reviewed: 2026-08-19
 tags: [program, delivery, student-navigation]
 phase: course-wide
 ---
@@ -79,13 +79,13 @@ The detailed scenario cycles, injects, operational milestones, reporting cadence
 M13 and M14 are mandatory in every normal delivery. In the reference schedule, Day 9 is a formal instructional pause:
 
 1. Day 8 introduces the scenario, detailed planning, and initial activity.
-2. Scenario operations pause on Day 9.
-3. Instructors deliver **M13 — Web Application Enumeration** and its practical activity.
-4. Instructors deliver **M14 — Find & Exploit Common Web Vulnerabilities** and its practical activity.
-5. Day 9 closes with a controlled scenario-resume brief.
-6. Scenario operations continue on Days 10–16 using the new capability.
+2. Scenario operations and student scenario-range access are suspended on Day 9; the end-of-Day-8 scenario state is preserved.
+3. Instructors deliver **M13 — Web Application Enumeration** and its practical activity in LAB-05.
+4. Instructors deliver **M14 — Find & Exploit Common Web Vulnerabilities** and its practical activity in LAB-05.
+5. Day 9 closes with Day 10 handoff preparation while scenario access remains suspended.
+6. Authorized scenario access is restored on Day 10 and operations continue from the preserved state using the new capability.
 
-LAB-05 is now the approved M13/M14 technical environment for pre-release review. M13 uses LAB-05 for web enumeration and handoff; M14 uses the same environment for controlled vulnerability validation before Phase 2 scenario operations resume.
+LAB-05 is the approved M13/M14 technical environment for pre-release review. M13 uses LAB-05 for web enumeration and handoff; M14 uses the same environment for controlled vulnerability validation. Phase 2 scenario operations remain suspended through Day 9 and resume on Day 10 from the preserved scenario state.
 
 ### Phase 2 and Course Closeout
 

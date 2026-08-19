@@ -2,12 +2,12 @@
 id: EXT-004-OVERVIEW
 title: EXT-004 Building Custom Wordlists Extension Overview
 type: course-extension-overview
-status: in-review
-version: "0.9.0"
+status: validated
+version: "1.0.0"
 owner: TCOD
 audience: [cadre]
 export: exclude
-last_reviewed: 2026-08-17
+last_reviewed: 2026-08-18
 tags: [course-extension, wordlists, osint, enumeration, authorized-assessment, overview, cadre]
 extension: EXT-004-building-custom-wordlists
 delivery_required: false
@@ -23,6 +23,11 @@ phase_suitability:
   - phase-1
   - phase-2
   - post-course-reading
+reviewers:
+  - technical-reviewer
+  - instructional-reviewer
+approved_by: TCOD
+release_date: 2026-08-18
 ---
 
 # EXT-004 — Building Custom Wordlists Extension Overview

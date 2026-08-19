@@ -2,12 +2,12 @@
 id: EXT-005-OVERVIEW
 title: EXT-005 Password Spraying Extension Overview
 type: course-extension-overview
-status: in-review
-version: "0.9.0"
+status: validated
+version: "1.0.0"
 owner: TCOD
 audience: [cadre]
 export: exclude
-last_reviewed: 2026-08-17
+last_reviewed: 2026-08-19
 tags: [course-extension, password-spraying, active-directory, authentication, sensitive, overview, cadre]
 extension: EXT-005-password-spraying
 delivery_required: false
@@ -24,6 +24,11 @@ phase_suitability:
   - phase-1
   - phase-2
   - post-course-reading
+reviewers:
+  - technical-reviewer
+  - instructional-reviewer
+approved_by: TCOD
+release_date: 2026-08-19
 ---
 
 # EXT-005 — Password Spraying Extension Overview

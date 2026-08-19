@@ -2,15 +2,20 @@
 id: RES-GOOGLE-SEARCH-OPERATORS
 title: Google Search Operators Quick Reference
 type: quick-reference
-status: in-review
-version: "0.9.0"
+status: validated
+version: "1.0.0"
 owner: TCOD
 audience: [cadre, student]
 export: include
-last_reviewed: 2026-08-11
+last_reviewed: 2026-08-19
 tags: [search, google-dorking, osint, quick-reference, m01]
 phase: course-wide
 source_module: M01
+reviewers:
+  - technical-reviewer
+  - instructional-reviewer
+approved_by: TCOD
+release_date: 2026-08-19
 ---
 
 # Google Search Operators Quick Reference

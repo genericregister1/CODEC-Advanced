@@ -1,15 +1,37 @@
-schema_version: "1.0"
+schema_version: '1.0'
 scenario_id: S01
-title: TBD
-slug: scenario-name
-version: "0.1.0"
+title: Municipal Treason
+slug: municipal-treason
+version: 0.5.0
 status: draft
 owner: TCOD
-
+last_reviewed: '2026-08-21'
+authority:
+  exercise_design: 05-scenarios/S01-municipal-treason
+  deployment_implementation: external-cyber-range-repository
+  supplied_identities: authoritative-fictional-scenario-data
+  external_research_required: false
 schedule_profile:
   name: reference-9-day
-  phase_2_window_days: [8, 9, 10, 11, 12, 13, 14, 15, 16]
-  operational_days: [8, 10, 11, 12, 13, 14, 15, 16]
+  phase_2_window_days:
+  - 8
+  - 9
+  - 10
+  - 11
+  - 12
+  - 13
+  - 14
+  - 15
+  - 16
+  operational_days:
+  - 8
+  - 10
+  - 11
+  - 12
+  - 13
+  - 14
+  - 15
+  - 16
   pause:
     day: 9
     purpose: M13-M14-instruction
@@ -18,54 +40,167 @@ schedule_profile:
     scenario_progression: frozen
     state_preservation: required
     resume_day: 10
-
 syndicates:
   count: 3
-  ids: [A, B, C]
+  ids:
+  - A
+  - B
+  - C
   enterprise_model: canonical-template-parallel-instances
-  canonical_domain_template: "pliesovce-{syndicate_lower}.reb"
+  canonical_domain_template: pliesovce-{syndicate_lower}.reb
   instances:
     A:
       domain: pliesovce-a.reb
+      netbios: PLIESOVCE-A
     B:
       domain: pliesovce-b.reb
+      netbios: PLIESOVCE-B
     C:
       domain: pliesovce-c.reb
+      netbios: PLIESOVCE-C
   inter_instance_reachability: prohibited
-
+  day15_behavior: municipal-enterprises-remain-isolated-final-objective-becomes-shared
+starting_state:
+  public_target_known: true
+  common_simulated_location_known: true
+  internal_network_map_provided: false
+  domain_credentials_provided: false
+  domain_directly_reachable_from_fake_internet: false
 shared_services:
-  model: scenario-wide
+  model: scenario-wide-with-partitioned-mutable-state
   known_categories:
-    - simulated-internet
-    - dns
-    - supporting-services
+  - remote-access-transport
+  - simulated-internet
+  - fake-internet-dns
+  - supporting-services
+  - scenario-control
   cross_syndicate_side_effects: prohibited-unless-explicitly-designed
-
 runtime_model:
   attack_paths_authored_once: true
   default_attack_path_scope: syndicate
   default_inject_scope: syndicate
   global_effect_requires_explicit_scope: true
-
+  mutable_state_default: syndicate-local
+fixed_pass1_decisions:
+  rpi_roz_ctrl:
+    domain_joined: false
+    role: radio-control-linux-foothold-pivot
+    ad_reachability: controlled-routed-or-proxied-own-syndicate-only
+    l2_bridge: prohibited
+    scoped_llmnr_visibility: prohibited
+  pls_roz_01:
+    domain_joined: true
+    wifi_exposure: radio-application-only
+    wifi_to_ad_forwarding: prohibited
+  wifi_access:
+    credential_source: syndicate-public-vps-cms-artifact
+    handshake_psk_cracking_required: false
+    cross_syndicate_credential_use: prohibited
+  day13_name_resolution_condition:
+    scope: syndicate-local-windows-side
+    premature_or_global_availability: prohibited
+  final_objective:
+    activation: day15-controlled-gate
+    model: one-shared-non-ad-environment-for-combined-team
+    route_or_trust_to_municipal_ad: prohibited
 range_contract:
   id: S01-RANGE-001
-  version: "0.1.0"
+  version: 0.3.0
   path: range-contract/range-contract.yaml
-
 student_release:
   include_in_generic_student_export: false
   manifest: student/release-manifest.yaml
   generator: 09-tools/export_scenario_package.py
   release_modes:
-    - baseline
-    - scenario-start
-    - scheduled
-    - triggered
-    - on-request
-    - syndicate-specific
+  - baseline
+  - scenario-start
+  - scheduled
+  - triggered
+  - on-request
+  - syndicate-specific
   delivery_authority: cadre
-
 diagrams:
   logical_flows: mermaid
   complex_maps_source: drawio
   complex_maps_render: svg
+pass1_deferred:
+- exact-ip-vlan-ssid-and-firewall-implementation
+- exact-final-objective-device-inventory
+fixed_pass2_decisions:
+  insider_model: evidence-led-ambiguity-with-mayor-as-primary-culprit
+  public_web_required_path: sqli-to-admin-only-cms-content
+  public_vps_shell: optional-advanced-confirmation-not-required-no-ad-route
+  wifi_credentials:
+    source: syndicate-vps-cms-artifact
+    ssids:
+      A: PLIES_A
+      B: PLIES_B
+      C: PLIES_C
+    password_template: Passw0rd!-{syndicate_id}
+  domain_default_password_clue: Passw0rd!
+  first_domain_user: dana.cutova
+  radio_operator_user: elena.blazkova
+  radio_to_pi_transition: unsafe-maintenance-panel-predefined-radio-actions-and-pi-access-material
+  windows_side_stage_user: elena.blazkova-local-admin-on-PLS-ROZ-01
+  scoped_name_resolution_user: zuzana.kustarova-on-PLS-MAT-01
+  archive_control_user: lucia.novakova
+  mayor_delegation_chain: stefan.sykora-controls-non-protected-svc_backup_ops-path-not-protected-da-directly
+  domain_validation_marker: protected-domain-compromise-flag-primary-cadre-approved-equivalent-allowed
+  final_objective: shared-non-ad-guerilla-fpv-drone-production-facility-support
+  supported_element_terminology: true
+  intervention_model: adaptive-level-ladder-protecting-co16
+pass2_deferred:
+- exact-student-facing-inject-wording
+- exact-public-cms-implementation-and-reset-mechanism
+- exact-range-network-addressing-and-firewall-syntax
+- final-objective-device-implementation-details
+- polished-student-release-artifacts
+- rehearsal-derived-timing-adjustments
+fixed_pass3_decisions:
+  student_release_structure: baseline-scenario-start-scheduled-triggered-on-request-syndicate-specific-reporting
+  baseline_disclosure: mission-orientation-roe-syndicate-assignment-public-url-location-evidence-expectations
+  baseline_non_disclosure:
+  - wifi-credentials
+  - internal-ad-topology
+  - path-critical-identities
+  - mayor-culpability
+  - final-objective
+  day7_mission_order_depth: moderate-stabilization-context-with-suspected-municipal-insider-activity
+  day8_rf_disclosure: observe-and-document-only-no-cross-syndicate-access-no-handshake-psk-cracking-path
+  day10_student_cueing: apply-web-application-methods-without-naming-sqli-unless-cadre-intervention-needed
+  vps_artifact_set:
+  - wifi-default-password-email
+  - benign-town-cms-notes
+  - suspicious-procurement-logistics-notes
+  - hidden-cms-proof-artifact
+  - unpublished-page-drafts
+  - file-manager-note
+  - radio-maintenance-note
+  - staff-event-noise-documents
+  syndicate_specific_handling: canonical-templates-with-a-b-c-values-where-needed
+  student_templates:
+  - rfi
+  - access-request
+  - effect-request
+  - supported-element-coordination
+  - range-support
+  - evidence-log
+  - artifact-register
+  - access-effects-matrix
+  - daily-sitrep
+  - final-report
+  - final-briefing
+  student_diagrams: blank-worksheets-only-no-cadre-architecture-diagrams
+  placeholder_only:
+  - full-90mb-archive-corpus
+  - exact-final-objective-device-inventory
+  - exporter-generated-concrete-bundles
+  - tactical-supported-element-timing
+artifact_control:
+  directory: artifacts
+  pass4_status: artifact-and-validation-readiness-integrated
+  large_archive_corpus: external-generated
+  vps_cms_credentials_released_by_package: false
+  elena_transition_source_asset: artifacts/source-assets/stupid-colleagues.png
+  student_release_direct_wifi_email_removed: true
+  primary_domain_validation: protected-validation-marker

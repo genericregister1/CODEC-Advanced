@@ -3,11 +3,11 @@ id: DOC-062
 title: Scenario Catalog
 type: scenario-catalog
 status: draft
-version: "0.2.0"
+version: "0.6.0"
 owner: course-owner
 audience: [cadre]
 export: exclude
-last_reviewed: 2026-08-19
+last_reviewed: 2026-08-21
 tags: [phase-2, scenario-catalog]
 ---
 
@@ -15,7 +15,7 @@ tags: [phase-2, scenario-catalog]
 
 | ID  | Scenario                                                               | Supported reference window       | Operational days  | Syndicates | Range contract         | Status | Scenario version |
 | --- | ---------------------------------------------------------------------- | -------------------------------- | ----------------- | ---------: | ---------------------- | ------ | ---------------- |
-| S01 | [[05-scenarios/S01-municipal-treason/README\|S01 — Municipal Treason]] | Days 8–16 (9-day Phase 2 window) | Day 8, Days 10–16 |          3 | `S01-RANGE-001` v0.1.0 | draft  | 0.1.0            |
+| S01 | [[05-scenarios/S01-municipal-treason/README\|S01 — Municipal Treason]] | Days 8–16 (9-day Phase 2 window) | Day 8, Days 10–16 |          3 | `S01-RANGE-001` v0.3.0 | draft  | 0.5.0            |
 
 ## Catalog Rules
 

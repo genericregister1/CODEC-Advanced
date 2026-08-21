@@ -18,6 +18,84 @@ All notable changes to the controlled course repository are recorded here. Pre-r
 > This changelog is organized by the commit dates available in the included Git history. Pre-release entries record the working-tree package or commit baseline used for each course-development workstream.
 
 
+
+## 0.9.0 — 2026-08-21 — Pre-release
+
+Commit basis: S01 Municipal Treason Pass 4 artifact, content-placement, and validation-readiness integration from the post-Pass-3 scenario baseline and approved course-owner artifact decisions.
+
+### Added
+
+- Added the S01 artifact-control directory with artifact index, content placement manifest, VPS/CMS artifact pack, archive corpus manifest, representative archive artifacts, Elena transition image instructions, final-objective artifact controls, and domain validation marker controls.
+- Added `stupid-colleagues.png` as the controlled reference asset for the `dana.cutova` to `elena.blazkova` / `PLS-ROZ-01` transition.
+- Added cadre review checklists for disclosure leakage, student-release QA, pre-delivery validation, scenario rehearsal, and Pass 4 readiness.
+- Added supported-element message examples using course-run-specific placeholders and no real unit names.
+
+### Changed
+
+- Promoted S01 from `0.4.0` to `0.5.0` draft while keeping `S01-RANGE-001` at `0.3.0`.
+- Established Etela as the in-world radio-control system name supplied by the fictional Tele-hlas s.r.o. vendor.
+- Moved Wi-Fi/default-password email control from direct student release to range/CMS artifact placement: students recover the credential inside the assigned CMS/VPS rather than receiving it as a generated package artifact.
+- Updated S01 evidence opportunities and scenario navigation to reflect Pass 4 artifact and validation-readiness controls.
+
+### Security and export controls
+
+- Kept artifact-control files cadre/range-facing and excluded from student export.
+- Preserved the protected validation marker as the primary domain-compromise proof and retained stronger proof only as cadre-adjudicated equivalent/advanced evidence.
+- Added disclosure checks for early Wi-Fi/default-password leakage, mayor culpability, final-objective details, validation marker location, and attack-path/control-file exposure.
+
+
+## 0.9.0 — 2026-08-20 — Pre-release
+
+Commit basis: S01 Municipal Treason Pass 3 student-release integration from the post-Pass-2 scenario baseline and approved course-owner disclosure decisions.
+
+### Added
+
+- Added the first controlled S01 student release set, including baseline, scenario-start, scheduled, triggered, on-request, syndicate-specific, and reporting materials.
+- Added student-facing mission order, ROE reminder, Day-8 start instructions, Day-9 pause notice, Day-10 return tasking, Day-15 final-objective brief, closeout tasking, and reporting/evidence templates.
+- Added triggered VPS/CMS artifact templates for the Wi-Fi/default-password email, hidden CMS proof artifact, unpublished page drafts, file-manager note, radio maintenance note, procurement/logistics lead, and benign staff/event noise material.
+- Added A/B/C syndicate-specific Wi-Fi credential artifacts using `PLIES_A/B/C` and `Passw0rd!-A/B/C`.
+- Added on-request templates for RFI, access request, effect request, supported-element coordination, and range-support issue reporting.
+- Added a student artifact-control manifest documenting generated/placeheld artifact classes and remaining externally generated corpora.
+
+### Changed
+
+- Promoted S01 from `0.3.0` to `0.4.0` draft while keeping `S01-RANGE-001` at `0.3.0`.
+- Populated `student/release-manifest.yaml` with enabled scenario-release artifacts and syndicate-specific release mappings.
+- Established student disclosure boundaries for mission start, Day-8 RF observation, Day-9 pause, Day-10 web return, triggered VPS/CMS artifacts, Day-15 final-objective release, and final reporting.
+
+### Security and export controls
+
+- Kept S01 excluded from the generic student export and used `export: generated` for all student-facing scenario materials.
+- Withheld cadre architecture diagrams, attack paths, inject-control logic, mayor culpability, internal AD topology, final-objective details, and path-critical identities from early student releases.
+- Preserved the required VPS-derived Wi-Fi credential path and avoided releasing Wi-Fi credentials before the triggered VPS/CMS artifact.
+
+
+## 0.9.0 — 2026-08-20 — Pre-release
+
+Commit basis: S01 Municipal Treason Pass 2 attack-path and exercise-control integration from the post-Pass-1 repository baseline and approved course-owner decisions.
+
+### Added
+
+- Added S01 Pass 2 cadre-control, master-state, delivery-model, daily-control, and closeout-control files.
+- Added eight S01 attack-path control files plus an attack-path map covering public/VPS staging, Wi-Fi/radio access, non-domain Pi pivot, AD discovery, scoped Windows-side credential transition, archive evidence, protected domain validation, and Day-15 final objective.
+- Added the S01 inject-control matrix and twelve inject-control files for mission start, pause/resume, web return, radio/Pi progression, archive support, scoped event arming, domain validation, final-objective release, and closeout.
+- Added supported-element/control role cards for chief instructor, range master, liaison, supported element, and intelligence support.
+- Added the S01 intervention playbook and scenario-specific assessment objective/evidence mapping.
+- Added Pass 2 range-contract deltas for VPS/CMS artifact behavior, credential templating, radio maintenance panel, Pi allowed-service/negative-shortcut tests, `zuzana.kustarova` scoped Windows-side event, mayor non-protected delegation chain, protected validation marker, and final-objective timebox.
+
+### Changed
+
+- Promoted S01 and `S01-RANGE-001` manifests from `0.2.0` to `0.3.0` draft while retaining Pass 1 architecture as fixed authority.
+- Normalized S01 terminology to supported element for the SOF/raid element receiving student cyber support.
+- Established SQL injection to admin-only CMS content as the required Day-10 public-web path, with VPS shell access optional and non-required.
+- Fixed Wi-Fi and credential artifacts as `PLIES_A/B/C`, `Passw0rd!-A/B/C`, and the default-domain-password clue `Passw0rd!`.
+- Established the official domain-impact proof model as a protected validation marker or cadre-approved equivalent, avoiding credential-database extraction as the sole required proof.
+
+### Security and export controls
+
+- Kept Pass 2 files cadre-only and excluded from generic student export.
+- Preserved A/B/C municipal AD isolation, no Day-15 AD merge, no direct public-VPS-to-AD route, no Pi LLMNR visibility, and no direct mayor control of protected Domain Admin objects.
+
 ## 0.9.0 — 2026-08-19 — Pre-release
 
 Commit basis: Phase 2 scenario-framework workstream from the latest repository baseline and approved S01 architecture decisions.
@@ -28,11 +106,17 @@ Commit basis: Phase 2 scenario-framework workstream from the latest repository b
 - Added a detailed range-contract governance model and initial `S01-RANGE-001` contract for the three parallel S01 enterprise instances, shared-service boundary, isolation requirements, Day 9 access suspension/state preservation, and validation binding.
 - Added machine-readable scenario, range-contract, and student-release schemas and the initial S01 control manifests.
 - Added a separate fail-closed scenario student-release generator and scenario export configuration.
+- Integrated the authoritative S01 Municipal Treason Pass 1 design basis, including organizational, logical network, AD/identity, services, security-boundary, shared-service, state-continuity, and source-authority documentation.
+- Expanded `S01-RANGE-001` into a requirement-level contract with stable IDs covering public web, RF/Wi-Fi, radio workstation, non-domain Linux pivot, scoped Windows-side name-resolution state, recovery, final-objective convergence, and validation evidence.
+- Added the S01 range-contract validation matrix and six editable cadre architecture diagrams with SVG renders.
 
 ### Changed
 
 - Reworked `05-scenarios` from the legacy five-file scaffold to a multi-scenario design authority that remains separate from the external cyber-range deployment repository.
 - Defined S01 v1 for exactly three syndicates using `pliesovce-a.reb`, `pliesovce-b.reb`, and `pliesovce-c.reb`, with identical canonical enterprise design and logically isolated runtime instances.
+- Fixed the Municipal Treason Pass 1 path boundaries: `RPI-ROZ-CTRL` is non-domain with controlled own-AD pivot reachability, `PLS-ROZ-01` exposes only the radio application from Wi-Fi, and the late name-resolution condition is syndicate-local and Windows-side.
+- Superseded required Wi-Fi handshake/PSK cracking; the Day-10 team VPS/CMS artifact is the authoritative source of the syndicate Wi-Fi credential.
+- Defined Day-15 convergence as combined-team access to a separate non-AD final objective while all three municipal AD instances remain isolated.
 - Corrected the reference Day 9 model so student access to the Phase 2 scenario remains suspended for the entire M13/M14 LAB-05 day; Day 10 resumes from the preserved end-of-Day-8 state.
 - Added POI binding fields for scenario version, range contract/version, external range implementation release, range-contract validation record, and scenario student-package build identifier.
 - Hardened the generic student exporter so `05-scenarios` can never enter the baseline course student package through frontmatter alone.

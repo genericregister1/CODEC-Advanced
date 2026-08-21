@@ -1,0 +1,123 @@
+---
+id: S01-DOC-013
+title: S01 Identity and Active Directory Model
+type: scenario-architecture
+status: draft
+version: "0.2.0"
+owner: course-owner
+audience: [cadre]
+export: exclude
+last_reviewed: 2026-08-19
+tags: [S01, architecture, active-directory, identity]
+scenario: S01
+---
+
+# S01 — Identity and Active Directory Model
+
+## Canonical AD model
+
+Each syndicate receives one independent **single-forest, single-domain** Active Directory instance based on the same canonical design.
+
+- Forest/domain: `pliesovce-{syndicate_lower}.reb`
+- NetBIOS: `PLIESOVCE-A`, `PLIESOVCE-B`, `PLIESOVCE-C`
+- AD site: `Pliesovce`
+- Domain controller: `PLS-DC01` — Windows Server 2022; AD DS, DNS, GC, Kerberos, LDAP/LDAPS, SYSVOL/GPO
+- Member server: `PLS-SRV01` — Windows Server 2022; SMB/file/print/operations role
+- Trusts: none between syndicates; none required to external municipal organizations
+- AD CS: **not present** in canonical S01 v1
+- Domain members use own `PLS-DC01` for AD DNS and maintain functional Kerberos time synchronization.
+
+AD functional level is not fixed by the scenario. The deployment must choose a supported Windows Server 2022-compatible level that does not alter scenario behavior.
+
+## OU structure
+
+```text
+OU=Obec_Pliesovce
+├── OU=Pouzivatelia
+│   ├── OU=Vedenie_Obce
+│   ├── OU=Sekretariat_Starostu
+│   ├── OU=Hlavna_Kontrola
+│   ├── OU=Ekonomicke_Oddelenie
+│   ├── OU=Dane_a_Poplatky
+│   ├── OU=Matrika
+│   ├── OU=Evidencia_Obyvatelstva_a_Budov
+│   ├── OU=Stavebne_Oddelenie
+│   ├── OU=Kultura_a_Rozhlas
+│   ├── OU=Sprava_Bytov
+│   ├── OU=Odpadove_Hospodarstvo
+│   ├── OU=Obecne_Zastupitelstvo
+│   └── OU=IT_Sprava
+├── OU=Zariadenia
+│   ├── OU=Pracovne_Stanice
+│   ├── OU=Notebooky
+│   └── OU=Servery
+├── OU=Skupiny
+│   ├── OU=Globalne_Roly
+│   ├── OU=Pristupove_Skupiny
+│   └── OU=Komisie
+├── OU=Servisne_Ucty
+├── OU=Administratorske_Ucty
+├── OU=Deaktivovane_Objekty
+└── OU=Laboratorne_Ucty
+```
+
+Human identities have one primary OU; additional duties are represented through group membership rather than duplicate users.
+
+## Canonical business-role groups
+
+`GG_VEDENIE_OBCE`, `GG_SEKRETARIAT_STAROSTU`, `GG_HLAVNA_KONTROLA`, `GG_EKONOMICKE_ODDELENIE`, `GG_DANE_A_POPLATKY`, `GG_MATRIKA`, `GG_EVIDENCIA_OBYVATELOV`, `GG_STAVEBNE_ODDELENIE`, `GG_KULTURA_A_ROZHLAS`, `GG_SPRAVA_BYTOV`, `GG_ODPADOVE_HOSPODARSTVO`, `GG_IT_SPRAVA`, and `GG_POSLANCI_OZ` are canonical global role groups.
+
+Resource access normally follows **AGDLP**:
+
+```text
+Account -> GG_* role -> DL_* access group -> Resource / Permission
+```
+
+Canonical domain-local groups include `DL_VEDENIE_RW`, `DL_SEKRETARIAT_RW`, `DL_EKONOMIKA_RW`, `DL_EKONOMIKA_RO`, `DL_MATRIKA_RW`, `DL_EVIDENCIA_RW`, `DL_STAVEBNE_RW`, `DL_KULTURA_RW`, `DL_BYTY_RW`, `DL_ODPAD_RW`, and `DL_ZASTUPITELSTVO_RO`.
+
+Exact commission-group names/memberships and a few background access mappings remain non-blocking content gaps for later refinement.
+
+## Scenario-relevant identities
+
+| Identity | Required state / relationship |
+|---|---|
+| `dana.cutova` | regular non-privileged user; later scenario logic uses `PLS-KUL-01` as the deliberately limited first useful workstation state |
+| `elena.blazkova` | synthetic radio-operator identity; local administrator on `PLS-ROZ-01`; not a public-start identity |
+| `zuzana.kustarova` | regular user with `PLS-MAT-01` access and a narrow write relationship to the intended matrika/registry archive location |
+| `lucia.novakova` | archive-manager/secretariat-compatible role; local administrator on `PLS-SEK-01`; broader archive access than the write-only relationship above |
+| `stefan.sykora` | mayor identity; standard user plus intentionally overbroad delegated password/group-management control; **not Domain Admin** |
+| `[IT_SPRAVCA]` | standard daily IT identity in `GG_IT_SPRAVA`; exact username remains background TBD |
+| `adm.meno.priezvisko` | separate privileged administrative identity; exact built-in group memberships remain deployment/content TBD |
+| break-glass identities | two highly privileged emergency identities; names/secrets remain cadre-only TBD and are not intended attack-path material |
+| `svc_rozhlas_ldap` | non-interactive, minimally privileged service identity supporting the municipal radio application directory relationship |
+
+The exact traitor/insider identity remains a Pass 2 narrative decision.
+
+## GPO baseline
+
+| GPO | Security intent |
+|---|---|
+| `GPO_Identity_Admin` | Windows LAPS, separate admin accounts, restricted local admins, lock/audit controls |
+| `GPO_Endpoint_Security` | Defender, Windows Firewall, BitLocker/recovery, updates, endpoint auditing |
+| `GPO_Protocol_Hardening` | SMBv1 disabled; SMB signing; LDAP signing/channel binding; NTLM restrictions; LLMNR suppressed except for the later deliberately scoped Windows-side condition |
+| `GPO_Admin_Access` | RDP/admin access restricted to approved admin source; PowerShell/admin logging; DC spooler disabled |
+
+Intentional S01 weaknesses are **scoped relationships/exceptions**, not blanket removal of defensive baseline controls.
+
+## Delegated administration and critical relationships
+
+- `stefan.sykora` has intentionally overbroad reset-password style control over a broad set of **non-protected** municipal users/OUs.
+- `stefan.sykora` also has overbroad ability to modify membership of broad sets of non-protected role/access groups.
+- Protected built-in privileged groups are not directly delegated to the mayor; the relationship is not equivalent to direct Domain Admin membership.
+- The late scenario design uses the mayor delegation as the primary domain-impact relationship.
+- Any additional generic delegated-control alternate path remains Pass 2 design space unless explicitly promoted.
+
+## Shares and resource model
+
+Canonical SMB shares on `PLS-SRV01` include `Vedenie`, `Sekretariat`, `Ekonomika`, `Dane_a_Poplatky`, `Matrika`, `Evidencia_Obyvatelstva`, `Stavebne`, `Kultura`, `Sprava_Bytov`, `Odpadove_Hospodarstvo`, `Zastupitelstvo`, `Komisie`, `Verejne_Dokumenty`, `Skeny`, and `Domovske_Priecinky`.
+
+The scenario-critical archive relationship is a **narrow matrika/registry archive write location** for `zuzana.kustarova`, distinct from the broader archive-manager access associated with `lucia.novakova`. Exact path names and artifacts are Pass 2 content.
+
+## A/B/C instantiation
+
+The domain/forest suffix, NetBIOS name, UPN suffix, FQDNs/SPNs, certificate names, public DNS names, IP addressing, Wi-Fi identifiers, credentials/tokens and mutable state vary by syndicate. Short hostnames, usernames, display names, OU/group/share names, GPO names, intended memberships, weaknesses and scenario relationships remain canonical.

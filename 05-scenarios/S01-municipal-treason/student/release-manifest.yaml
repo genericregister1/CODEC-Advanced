@@ -1,11 +1,203 @@
-schema_version: "1.0"
+schema_version: '1.0'
 scenario_id: S01
-scenario_version: "0.1.0"
+scenario_version: 0.5.0
 allowed_release_modes:
-  - baseline
-  - scenario-start
-  - scheduled
-  - triggered
-  - on-request
-  - syndicate-specific
-artifacts: []
+- baseline
+- scenario-start
+- scheduled
+- triggered
+- on-request
+- syndicate-specific
+artifacts:
+- id: S01-REL-001
+  enabled: true
+  release_mode: baseline
+  scope: all
+  path: baseline/README.md
+  notes: Baseline package landing note.
+- id: S01-REL-002
+  enabled: true
+  release_mode: baseline
+  scope: all
+  path: baseline/evidence-and-reporting-expectations.md
+  notes: Evidence/reporting expectations.
+- id: S01-REL-003
+  enabled: true
+  release_mode: baseline
+  scope: all
+  path: reporting/evidence-log-template.md
+  notes: Running evidence log.
+- id: S01-REL-004
+  enabled: true
+  release_mode: baseline
+  scope: all
+  path: reporting/artifact-register-template.md
+  notes: Recovered artifact register.
+- id: S01-REL-005
+  enabled: true
+  release_mode: baseline
+  scope: all
+  path: reporting/access-and-effects-matrix-template.md
+  notes: Access/effects matrix.
+- id: S01-REL-006
+  enabled: true
+  release_mode: baseline
+  scope: all
+  path: reporting/daily-sitrep-template.md
+  notes: Daily SITREP template.
+- id: S01-REL-007
+  enabled: true
+  release_mode: baseline
+  scope: all
+  path: reporting/final-report-outline.md
+  notes: Final report outline.
+- id: S01-REL-008
+  enabled: true
+  release_mode: baseline
+  scope: all
+  path: reporting/final-briefing-outline.md
+  notes: Final briefing outline.
+- id: S01-REL-009
+  enabled: true
+  release_mode: baseline
+  scope: all
+  path: reporting/network-mapping-worksheet.md
+  notes: Blank mapping worksheet.
+- id: S01-REL-010
+  enabled: true
+  release_mode: scenario-start
+  scope: all
+  path: scenario-start/S01-STU-001-mission-order.md
+  notes: Day-7/Day-8 mission order.
+- id: S01-REL-011
+  enabled: true
+  release_mode: scenario-start
+  scope: all
+  path: scenario-start/S01-STU-002-rules-of-engagement.md
+  notes: ROE and stop-work reminder.
+- id: S01-REL-012
+  enabled: true
+  release_mode: scenario-start
+  scope: all
+  path: scenario-start/S01-STU-003-day8-start-instructions.md
+  notes: Day-8 terrain/RF/public work instructions.
+- id: S01-REL-020
+  enabled: true
+  release_mode: scheduled
+  scope: all
+  path: scheduled/S01-STU-010-day9-pause-notice.md
+  condition: Day 9 scheduled pause
+  notes: Pause notice.
+- id: S01-REL-021
+  enabled: true
+  release_mode: scheduled
+  scope: all
+  path: scheduled/S01-STU-011-day10-return-tasking.md
+  condition: Day 10 scenario resume
+  notes: Return-to-web tasking.
+- id: S01-REL-022
+  enabled: true
+  release_mode: scheduled
+  scope: all
+  path: scheduled/S01-STU-012-day15-final-objective-brief.md
+  condition: Day 15 final-objective gate approved
+  notes: Combined-team final objective brief.
+- id: S01-REL-023
+  enabled: true
+  release_mode: scheduled
+  scope: all
+  path: reporting/final-objective-worksheet.md
+  condition: Day 15 final-objective gate approved
+  notes: Final objective worksheet.
+- id: S01-REL-031
+  enabled: true
+  release_mode: triggered
+  scope: all
+  path: triggered/S01-STU-021-hidden-cms-artifact-template.md
+  condition: Restricted VPS/CMS content recovered
+  notes: Hidden CMS proof artifact.
+- id: S01-REL-032
+  enabled: true
+  release_mode: triggered
+  scope: all
+  path: triggered/S01-STU-024-unpublished-page-draft.md
+  condition: Restricted VPS/CMS content recovered
+  notes: Benign/unpublished page drafts.
+- id: S01-REL-033
+  enabled: true
+  release_mode: triggered
+  scope: all
+  path: triggered/S01-STU-025-file-manager-note.md
+  condition: Restricted VPS/CMS content recovered
+  notes: File-manager review note.
+- id: S01-REL-034
+  enabled: true
+  release_mode: triggered
+  scope: all
+  path: triggered/S01-STU-026-radio-maintenance-note.md
+  condition: Restricted VPS/CMS content recovered
+  notes: Radio maintenance note.
+- id: S01-REL-035
+  enabled: true
+  release_mode: triggered
+  scope: all
+  path: triggered/S01-STU-027-procurement-logistics-note.md
+  condition: Restricted VPS/CMS content recovered
+  notes: Suspicious procurement/logistics lead.
+- id: S01-REL-036
+  enabled: true
+  release_mode: triggered
+  scope: all
+  path: triggered/S01-STU-028-staff-events-noise-pack.md
+  condition: Restricted VPS/CMS content recovered
+  notes: Benign staff/event noise pack.
+- id: S01-REL-037
+  enabled: true
+  release_mode: triggered
+  scope: all
+  path: triggered/S01-STU-022-final-objective-access-context.md
+  condition: Final-objective access context released by cadre
+  notes: Final objective access context.
+- id: S01-REL-038
+  enabled: true
+  release_mode: triggered
+  scope: all
+  path: triggered/S01-STU-023-closeout-tasking.md
+  condition: Chief instructor closes technical operations
+  notes: Closeout tasking.
+- id: S01-REL-040
+  enabled: true
+  release_mode: on-request
+  scope: all
+  path: on-request/RFI-request-template.md
+  notes: RFI template.
+- id: S01-REL-041
+  enabled: true
+  release_mode: on-request
+  scope: all
+  path: on-request/access-request-template.md
+  notes: Access request template.
+- id: S01-REL-042
+  enabled: true
+  release_mode: on-request
+  scope: all
+  path: on-request/effect-request-template.md
+  notes: Effect request template.
+- id: S01-REL-043
+  enabled: true
+  release_mode: on-request
+  scope: all
+  path: on-request/supported-element-coordination-template.md
+  notes: Supported-element coordination template.
+- id: S01-REL-044
+  enabled: true
+  release_mode: on-request
+  scope: all
+  path: on-request/range-support-ticket-template.md
+  notes: Range-support issue template.
+- id: S01-REL-050
+  enabled: true
+  release_mode: syndicate-specific
+  scope: all
+  path: syndicate-specific/README.md
+  notes: Syndicate-specific release guidance.

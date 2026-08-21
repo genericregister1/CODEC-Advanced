@@ -3,46 +3,103 @@ id: S01-DOC-001
 title: S01 Scenario Package Control
 type: scenario-package-control
 status: draft
-version: "0.1.0"
+version: "0.5.0"
 owner: course-owner
 audience: [cadre]
 export: exclude
-last_reviewed: 2026-08-19
-tags: [S01, phase-2, scenario-control]
+last_reviewed: 2026-08-21
+tags: [S01, municipal-treason, phase-2, scenario-control]
 scenario: S01
 ---
 
-# S01 Scenario Package Control
+# S01 — Municipal Treason — Scenario Package Control
 
-S01 is the first-run CODEC Advanced Phase 2 scenario. Its final scenario title and detailed enterprise design are pending structured import from the dedicated scenario/AD and cyber-range design workstreams.
+S01 is the first-run CODEC Advanced Phase 2 scenario. This package is authoritative for **what Municipal Treason is supposed to represent and require** once approved through the course review process. The separate cyber-range repository remains authoritative for **how those requirements are deployed**.
 
-## Current Approved Framework Decisions
+> [!important] Scenario package maturity
+> Pass 1 establishes the scenario/range architecture, Pass 2 establishes the cadre exercise-control layer, Pass 3 establishes the first controlled student release package, and Pass 4 establishes artifact/control manifests plus readiness checklists. S01 remains draft until student release review, scenario rehearsal, and range validation are complete.
 
-- Supported schedule: nine-day Days 8–16 Phase 2 reference window.
-- Scenario operating days: Day 8 and Days 10–16.
-- Day 9: M13/M14 in LAB-05; student S01 access suspended; S01 state preserved; no scenario-trigger progression.
-- Syndicates: exactly three for S01 v1.
-- Enterprise model: one canonical logical design instantiated three times on one range.
-- Domains: `pliesovce-a.reb`, `pliesovce-b.reb`, `pliesovce-c.reb`.
-- Enterprise isolation: required between A/B/C instances.
-- Shared services: simulated Internet, DNS, and other explicitly designed common services may be shared.
-- Shared-state default: no cross-syndicate side effects unless deliberately defined by S01.
-- Attack paths/inject logic: authored once; runtime state syndicate-scoped by default.
-- Student distribution: separate generated S01 packages/bundles; never part of the generic course student export.
-- Exercise-design authority: this S01 package once populated and reviewed.
-- Deployment authority: separate cyber-range implementation repository.
+## Scenario identity
 
-## Package Navigation
+- Scenario ID: `S01`
+- Title: **Municipal Treason**
+- Scenario version: `0.5.0` (`draft`, Pass 4 artifact and validation readiness integrated)
+- Range contract: `S01-RANGE-001` v`0.3.0`
+- Delivery profile: reference Phase 2 Days 8–16
+- Operational S01 days: Day 8 and Days 10–16
+- Day 9: S01 access/progression pause while M13/M14 run in LAB-05
+- Syndicates: exactly A, B, C
+
+## Canonical instance model
+
+One logical municipal enterprise is authored once and instantiated three times:
+
+| Syndicate | AD / public namespace | NetBIOS | Mutable enterprise state |
+|---|---|---|---|
+| A | `pliesovce-a.reb` | `PLIESOVCE-A` | A-only |
+| B | `pliesovce-b.reb` | `PLIESOVCE-B` | B-only |
+| C | `pliesovce-c.reb` | `PLIESOVCE-C` | C-only |
+
+A/B/C enterprise instances remain logically isolated. Day-15 convergence gives the combined team access to a **separate non-AD final-objective environment**; it does not merge or route the municipal AD instances together.
+
+## Authoritative Pass 1 navigation
 
 - [[00-scenario-overview|Scenario Overview]]
-- [[05-scenarios/S01-municipal-treason/architecture/README|Architecture]]
-- [[05-scenarios/S01-municipal-treason/student/README|Student Release Control]]
+- [[05-scenarios/S01-municipal-treason/architecture/README|Architecture Control]]
+  - [[05-scenarios/S01-municipal-treason/architecture/00-organizational-model|Organizational Model]]
+  - [[05-scenarios/S01-municipal-treason/architecture/01-logical-network-architecture|Logical Network Architecture]]
+  - [[05-scenarios/S01-municipal-treason/architecture/02-identity-and-ad-model|Identity and AD Model]]
+  - [[05-scenarios/S01-municipal-treason/architecture/03-services-and-applications|Services and Applications]]
+  - [[05-scenarios/S01-municipal-treason/architecture/04-security-and-trust-boundaries|Security and Trust Boundaries]]
+  - [[05-scenarios/S01-municipal-treason/architecture/05-shared-range-services|Shared Range Services]]
+  - [[05-scenarios/S01-municipal-treason/architecture/06-scenario-state-and-continuity|Scenario State and Continuity]]
+  - [[05-scenarios/S01-municipal-treason/architecture/07-pass1-authority-and-open-items|Pass 1 Authority and Open Items]]
+- [[05-scenarios/S01-municipal-treason/range-contract/README|Range Contract Control]]
+  - [[05-scenarios/S01-municipal-treason/range-contract/01-range-requirements|Human-readable Requirements]]
+  - [[05-scenarios/S01-municipal-treason/range-contract/02-validation-matrix|Validation Matrix]]
 - [[05-scenarios/S01-municipal-treason/cadre/README|Cadre Control]]
-- [[05-scenarios/S01-municipal-treason/range-contract/README|Range Contract]]
+- [[05-scenarios/S01-municipal-treason/student/README|Student Release Control]]
 - [[05-scenarios/S01-municipal-treason/assessment/README|Scenario Assessment Mapping]]
 
 Machine-readable control files:
 
 - `scenario.yaml`
-- `student/release-manifest.yaml`
 - `range-contract/range-contract.yaml`
+- `student/release-manifest.yaml`
+
+## Pass 1 fixed owner decisions
+
+- `RPI-ROZ-CTRL` is a **non-domain-joined Linux/Raspberry-Pi radio-control system** with controlled routed/proxy reachability into only its owning syndicate AD environment.
+- `RPI-ROZ-CTRL` must not share the Windows Layer-2/multicast context used for the later scoped LLMNR/NetNTLM condition.
+- `PLS-ROZ-01` is domain joined and exposes the intended radio-control application to the syndicate-local Wi-Fi side without becoming a router, NAT device, L2 bridge, or unintended Windows-management path into AD.
+- Wi-Fi handshake/PSK cracking is **not a required S01 path**. Students obtain their team Wi-Fi credential from an artifact recovered from the assigned public VPS/CMS during the Day-10 web phase.
+- Supplied person and organization names are authoritative fictional S01 scenario identities. No external research is required to validate or replace them.
+
+
+## Pass 4 artifact and validation readiness
+
+Pass 4 adds the scenario artifact-control layer under `artifacts/`, including VPS/CMS artifact specifications, archive-corpus manifest, representative archive artifacts, Elena transition image instructions and source asset, final-objective artifact control, validation-marker control, and content placement expectations. It also adds cadre review checklists for disclosure, student-release QA, pre-delivery validation, rehearsal, and Pass 4 readiness.
+
+The full municipal archive corpus, deployed CMS database/files, exact final-objective device inventory, and rehearsal evidence remain external/generated or cohort-run records until later validation.
+
+## Current maturity boundary
+
+Pass 4 is integrated, but S01 is not yet `0.9.0 in-review`. Remaining work includes full end-to-end rehearsal, final deployed archive/CMS content population, final-objective implementation detail, external range validation evidence, and formal review sign-off.
+
+## Pass 2 exercise-control layer
+
+Pass 2 adds the cadre-only scenario-control layer under `cadre/`, including master scenario state, delivery model, daily control, attack paths, inject controls, supported-element role cards, intervention playbook, and assessment/evidence mapping.
+
+Pass 2 does not reopen the Pass 1 architecture. It fixes the official path through SQLi-derived VPS/CMS artifacts, VPS-derived Wi-Fi credentials, non-domain Pi pivoting, staged Windows-side credential transition, mayor non-protected delegation, protected validation marker, and Day-15/16 final-objective control.
+
+## Student release navigation
+
+- [[05-scenarios/S01-municipal-treason/student/README|Student Release Control]]
+- `student/release-manifest.yaml`
+- `student/baseline/`
+- `student/scenario-start/`
+- `student/scheduled/`
+- `student/triggered/`
+- `student/on-request/`
+- `student/syndicate-specific/`
+- `student/reporting/`

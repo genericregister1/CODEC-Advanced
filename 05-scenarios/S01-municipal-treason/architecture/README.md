@@ -3,33 +3,45 @@ id: S01-DOC-010
 title: S01 Architecture Control
 type: scenario-architecture-index
 status: draft
-version: "0.1.0"
+version: "0.2.0"
 owner: course-owner
 audience: [cadre]
 export: exclude
 last_reviewed: 2026-08-19
-tags: [S01, architecture]
+tags: [S01, architecture, pass-1]
 scenario: S01
 ---
 
 # S01 Architecture Control
 
-This directory owns the **exercise-visible logical architecture** of S01. It will be populated after structured design extracts are received.
+This directory owns the **exercise-visible logical architecture** of Municipal Treason. It is the authoritative Pass 1 design basis from which later attack paths, injects, student disclosures, assessment mappings, and range validation are derived.
 
-Expected subjects include:
+Implementation-only Proxmox, VMID, bridge/VLAN realization, IaC state, management addresses, credentials, and recovery commands remain outside CODEC Advanced unless they become exercise-visible requirements.
 
-- organizational model;
-- logical network architecture;
-- Active Directory / identity model;
-- services and applications;
-- trust and security boundaries;
-- shared-service relationships; and
-- student-versus-cadre architecture views.
+## Architecture documents
 
-Do not place Proxmox node/VM IDs, management-plane topology, IaC state, infrastructure credentials, or deployment automation here unless an implementation characteristic itself becomes exercise-visible scenario state.
+1. [[00-organizational-model|Organizational Model]]
+2. [[01-logical-network-architecture|Logical Network Architecture]]
+3. [[02-identity-and-ad-model|Identity and AD Model]]
+4. [[03-services-and-applications|Services and Applications]]
+5. [[04-security-and-trust-boundaries|Security and Trust Boundaries]]
+6. [[05-shared-range-services|Shared Range Services]]
+7. [[06-scenario-state-and-continuity|Scenario State and Continuity]]
+8. [[07-pass1-authority-and-open-items|Pass 1 Authority and Open Items]]
 
-## Diagram Source
+## Cadre architecture assets
 
-- Mermaid for logical flows and state relationships.
-- `.drawio` + `.svg` for complex network/AD/range maps.
-- Student and cadre views are reviewed and maintained separately when disclosure differs.
+Editable diagrams.net sources and SVG renders are stored under `assets/cadre/`:
+
+- `s01-canonical-enterprise.drawio` / `.svg`
+- `s01-range-isolation-and-shared-services.drawio` / `.svg`
+- `s01-web-wifi-radio-ad-boundary.drawio` / `.svg`
+- `s01-ad-identity-and-delegation.drawio` / `.svg`
+- `s01-day8-day10-pause-state.drawio` / `.svg`
+- `s01-day15-convergence-final-objective.drawio` / `.svg`
+
+These are **logical cadre views**, not deployment-accurate network diagrams. They intentionally omit implementation-only addresses and control-plane details that remain in the external range repository.
+
+## Disclosure rule
+
+Student diagrams are not derived by simply hiding labels on cadre diagrams. Student-safe views will be authored later against the controlled release model and the exact information students are entitled to know at each scenario stage.

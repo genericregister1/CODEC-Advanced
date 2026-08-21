@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="760" viewBox="0 0 1200 760">
+<defs><marker id="arrow" markerWidth="10" markerHeight="7" refX="9" refY="3.5" orient="auto"><polygon points="0 0, 10 3.5, 0 7" fill="#333"/></marker></defs>
+<rect width="100%" height="100%" fill="white"/><text x="40" y="45" font-family="Arial" font-size="26" font-weight="bold">S01 Day-15 Convergence without AD Merge</text>
+<line x1="180.0" y1="185.0" x2="580.0" y2="360.0" stroke="#333" stroke-width="2" marker-end="url(#arrow)" stroke-dasharray="8 6"/>
+<rect x="310.0" y="252.5" width="140" height="20" fill="white" opacity="0.9"/><text x="380.0" y="266.5" text-anchor="middle" font-family="Arial" font-size="12">student entitlement</text>
+<line x1="180.0" y1="365.0" x2="580.0" y2="360.0" stroke="#333" stroke-width="2" marker-end="url(#arrow)" stroke-dasharray="8 6"/>
+<rect x="310.0" y="342.5" width="140" height="20" fill="white" opacity="0.9"/><text x="380.0" y="356.5" text-anchor="middle" font-family="Arial" font-size="12">student entitlement</text>
+<line x1="180.0" y1="545.0" x2="580.0" y2="360.0" stroke="#333" stroke-width="2" marker-end="url(#arrow)" stroke-dasharray="8 6"/>
+<rect x="310.0" y="432.5" width="140" height="20" fill="white" opacity="0.9"/><text x="380.0" y="446.5" text-anchor="middle" font-family="Arial" font-size="12">student entitlement</text>
+<line x1="580.0" y1="360.0" x2="1000.0" y2="355.0" stroke="#333" stroke-width="2" marker-end="url(#arrow)"/>
+<rect x="720.0" y="337.5" width="140" height="20" fill="white" opacity="0.9"/><text x="790.0" y="351.5" text-anchor="middle" font-family="Arial" font-size="12">combined-team access</text>
+<line x1="1000.0" y1="355.0" x2="180.0" y2="185.0" stroke="#333" stroke-width="2" marker-end="url(#arrow)" stroke-dasharray="8 6"/>
+<rect x="520.0" y="250.0" width="140" height="20" fill="white" opacity="0.9"/><text x="590.0" y="264.0" text-anchor="middle" font-family="Arial" font-size="12">NO ROUTE / TRUST</text>
+<line x1="1000.0" y1="355.0" x2="180.0" y2="365.0" stroke="#333" stroke-width="2" marker-end="url(#arrow)" stroke-dasharray="8 6"/>
+<rect x="520.0" y="340.0" width="140" height="20" fill="white" opacity="0.9"/><text x="590.0" y="354.0" text-anchor="middle" font-family="Arial" font-size="12">NO ROUTE / TRUST</text>
+<line x1="1000.0" y1="355.0" x2="180.0" y2="545.0" stroke="#333" stroke-width="2" marker-end="url(#arrow)" stroke-dasharray="8 6"/>
+<rect x="520.0" y="430.0" width="140" height="20" fill="white" opacity="0.9"/><text x="590.0" y="444.0" text-anchor="middle" font-family="Arial" font-size="12">NO ROUTE / TRUST</text>
+<rect x="60" y="140" width="240" height="90" rx="10" fill="#f7f7f7" stroke="#333" stroke-width="1.5"/>
+<text x="180.0" y="176.0" text-anchor="middle" font-family="Arial" font-size="14">A students</text>
+<text x="180.0" y="194.0" text-anchor="middle" font-family="Arial" font-size="14">A municipal AD remains isolated</text>
+<rect x="60" y="320" width="240" height="90" rx="10" fill="#f7f7f7" stroke="#333" stroke-width="1.5"/>
+<text x="180.0" y="356.0" text-anchor="middle" font-family="Arial" font-size="14">B students</text>
+<text x="180.0" y="374.0" text-anchor="middle" font-family="Arial" font-size="14">B municipal AD remains isolated</text>
+<rect x="60" y="500" width="240" height="90" rx="10" fill="#f7f7f7" stroke="#333" stroke-width="1.5"/>
+<text x="180.0" y="536.0" text-anchor="middle" font-family="Arial" font-size="14">C students</text>
+<text x="180.0" y="554.0" text-anchor="middle" font-family="Arial" font-size="14">C municipal AD remains isolated</text>
+<rect x="470" y="310" width="220" height="100" rx="10" fill="#f7f7f7" stroke="#333" stroke-width="1.5"/>
+<text x="580.0" y="351.0" text-anchor="middle" font-family="Arial" font-size="14">Day-15 controlled</text>
+<text x="580.0" y="369.0" text-anchor="middle" font-family="Arial" font-size="14">convergence gate</text>
+<rect x="860" y="280" width="280" height="150" rx="10" fill="#f7f7f7" stroke="#333" stroke-width="1.5"/>
+<text x="1000.0" y="337.0" text-anchor="middle" font-family="Arial" font-size="14">Shared final-objective LAN</text>
+<text x="1000.0" y="355.0" text-anchor="middle" font-family="Arial" font-size="14">NON-AD</text>
+<text x="1000.0" y="373.0" text-anchor="middle" font-family="Arial" font-size="14">cameras / sensors / security systems</text>
+<text x="40" y="735" font-family="Arial" font-size="11">Cadre logical view — implementation-neutral; exact addresses and deployment mechanics remain external-range owned.</text>
+</svg>

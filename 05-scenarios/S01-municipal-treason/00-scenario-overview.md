@@ -3,61 +3,73 @@ id: S01-DOC-002
 title: S01 Scenario Overview
 type: scenario-overview
 status: draft
-version: "0.1.0"
+version: "0.5.0"
 owner: course-owner
 audience: [cadre]
 export: exclude
-last_reviewed: 2026-08-19
-tags: [S01, phase-2, overview]
+last_reviewed: 2026-08-21
+tags: [S01, municipal-treason, phase-2, overview]
 scenario: S01
 ---
 
 # S01 — Municipal Treason
 
-> [!note] Framework state
-> This document records the approved S01 structural baseline only. Narrative, organizational context, detailed architecture, identities, technical objectives, attack paths, and inject content will be populated from the dedicated Scenario/AD and Cyber Range extracts after the framework is accepted.
+## Executive concept
 
-## Purpose
+**Municipal Treason** is a fictional wartime cyber-operations scenario set in Slovakia during an ongoing armed conflict with the hostile state **Occasus**. NATO Article 5 has been activated. The Zvolen region, including Pliešovce, was occupied by hostile forces and subsequently liberated by NATO and the Slovak Armed Forces. The post-liberation security environment remains unstable while Slovak authorities restore rule of law, public confidence, essential services, and effective local governance.
 
-S01 is the first-run CODEC Advanced Phase 2 integrated exercise. It must provide a complex, authorized enterprise assessment environment that supports collaborative planning, evidence-led adaptation, coordination with supporting elements, and the course Phase 2 reporting model.
+State authorities have credible indications that one or more people associated with the fictionalized Pliešovce municipal government and possessing legitimate municipal access may be assisting hostile activity. Students operate as three authorized military cyber-operations syndicates conducting a covert technical assessment of their assigned isolated copy of the municipal enterprise.
 
-## Supported Delivery Profile
+Pass 2/Pass 4 establish an evidence-led insider model: `stefan.sykora` is the main culprit, but students should reach that conclusion through accumulated evidence rather than a single obvious clue. Other officials may appear as ambiguous, supporting, negligent, or compromised figures depending on the discovered record.
 
-- Reference Phase 2 window: Days 8–16.
-- Operational days: Day 8 and Days 10–16.
-- Day 9: scenario pause for M13/M14 in LAB-05.
-- Day 9 student S01 access: suspended.
-- Day 9 scenario state: preserved with no trigger or operational progression.
-- Day 10: resume from preserved end-of-Day-8 state.
+## Mission
 
-## Syndicate and Enterprise Model
+Conduct a covert, authorized cyber assessment of the assigned Pliešovce municipal enterprise to develop the digital and organizational terrain, obtain access without pre-provided domain credentials, identify and validate security weaknesses and identity relationships, determine the extent to which hostile actors could control municipal systems including Active Directory, collect technically and operationally relevant evidence concerning possible hostile assistance, and report findings in support of the wider stabilization and defensive operation while maintaining scope, safety, and evidentiary discipline.
 
-S01 supports exactly three syndicates for v1. One canonical enterprise design is instantiated three times on the same cyber range:
+## Desired end states
 
-| Syndicate | Enterprise namespace | Relationship |
-|---|---|---|
-| A | `pliesovce-a.reb` | Isolated S01 enterprise instance |
-| B | `pliesovce-b.reb` | Isolated S01 enterprise instance |
-| C | `pliesovce-c.reb` | Isolated S01 enterprise instance |
+### Mission end state
 
-Selected simulated-Internet, DNS, and supporting resources are shared outside the enterprise instances. Shared services must not create cross-syndicate effects unless an S01 mechanic explicitly requires them.
+The syndicate has produced a defensible technical picture of the assigned municipal enterprise, identified material weaknesses and security relationships, preserved relevant evidence, distinguished confirmed facts from hypotheses, and provided useful reporting to the wider operation.
 
-## Required Phase 1 / Embedded Capabilities
+### Technical opportunity
 
-To be populated against course objectives and detailed scenario design. S01 must remain aligned with the Phase 2 terminal capability and the reusable Phase 2 observation model.
+A capable syndicate can progress from a non-credentialed fake-Internet starting position through public/digital terrain discovery, a controlled local radio/Wi-Fi access chain, internal service and identity discovery, post-compromise enumeration, deliberately designed identity/delegation relationships, and ultimately **validated domain-level compromise of its own `pliesovce-X.reb` Active Directory instance**.
 
-## Scenario Objectives
+A separate Linux-hosted public municipal VPS/CMS exists in the fake-Internet realm. It is not domain joined and is the Day-8 reconnaissance / Day-10 M13/M14 application target. It is not the same function as the radio-control access chain.
 
-TBD from scenario-design extract.
+### Educational end state
 
-## Selection Criteria
+Students should be able to demonstrate disciplined target development, host/service/web/AD enumeration, identity and ACL reasoning, evidence preservation, adaptation after the Day-9 instructional pause, coordination with supporting elements, scope discipline, and impact-focused reporting even if every intended technical state is not reached.
 
-S01 may be selected only when:
+## Supported delivery profile
 
-- the approved S01 scenario version is identified;
-- the compatible `S01-RANGE-001` contract version is identified;
-- an external range implementation declares that contract version;
-- contract validation has passed or approved exceptions are recorded;
-- the S01 scenario student-package build is ready;
-- staffing and supporting elements are ready; and
-- the cohort operating POI records a Phase 2 go decision.
+| Day | S01 state |
+|---|---|
+| 7 | Scenario introduction after M12; syndicate assignment, ROE, public `pliesovce-X.reb` URL and common simulated municipal location are disclosed. |
+| 8 | S01 operational start: public reconnaissance and authorized terrain/RF discovery; end-of-day state becomes the mandatory pause source. |
+| 9 | **S01 paused.** Student range access suspended; trigger/progression processing frozen; M13/M14 run in LAB-05. |
+| 10 | Resume preserved Day-8 state; public VPS/CMS becomes the bridge for applying M13/M14. Successful scenario work can expose the syndicate Wi-Fi credential and a default-domain-credential hint. |
+| 11–14 | Internal/radio/AD progression and coordination opportunities. Exact attack-path and inject control belongs to Pass 2. |
+| 15 | Final domain-impact validation/reporting transition and controlled convergence onto a separate non-AD final objective. Municipal A/B/C AD instances remain isolated. |
+| 16 | Final authorized objective support, reporting, briefing, handback, and Phase 2 AAR within the POI. |
+
+## Starting state and disclosure
+
+Students begin without pre-provided domain credentials or an internal network map. The initial lead is the assigned public/fake-Internet municipal presence plus the approved geographic/organizational context. Students are not told the intended user, host, ACL, service, vulnerability, or internal path.
+
+## Scope boundary
+
+S01 is limited to approved isolated range resources. Other syndicates, management/orchestration networks, infrastructure administrative systems, real Internet targets, and real Pliešovce systems are out of scope. The real municipality and real personnel are not targets; supplied identities and organizational data are treated as fictional scenario content.
+
+## Supporting-element concept
+
+S01 requires tasking/operations authority, intelligence/support capacity, effect/access support where later designed, and non-fictional range/cadre control. Detailed scripts, release conditions, and exact supporting-element behaviors belong to Pass 2.
+
+## Selection gate
+
+S01 may be selected for delivery only when the cohort binds an approved scenario version, compatible range-contract version, external range implementation release, validation record, student-package build, staffing/supporting elements, and Phase 2 go decision.
+
+## Pass 4 artifact model
+
+Concrete in-world content is controlled through the S01 artifact layer. The CODEC repository contains artifact manifests, representative samples, placement expectations, validation-marker control, and rehearsal/review checklists. Large corpora, actual deployed CMS data, generated A/B/C secrets, and final-objective device implementation may remain external range/content artifacts until rehearsal and validation.

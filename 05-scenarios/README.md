@@ -3,7 +3,7 @@ id: DOC-060
 title: Phase 2 Scenarios
 type: scenario-home
 status: draft
-version: "0.2.0"
+version: "0.3.0"
 owner: course-owner
 audience: [cadre]
 export: exclude
@@ -59,4 +59,4 @@ The first-run scenario, S01, is being designed against the fully specified **nin
 - selected simulated-Internet, DNS, and supporting services are shared range services; and
 - shared infrastructure must not create cross-syndicate side effects unless S01 deliberately defines such behavior as a scenario mechanic.
 
-See [[05-scenarios/S01-municipal-treason/README|S01 package control]] for the current S01 framework state.
+See [[05-scenarios/S01-municipal-treason/README|S01 package control]] for the integrated Pass 1 Municipal Treason design basis and current maturity state.

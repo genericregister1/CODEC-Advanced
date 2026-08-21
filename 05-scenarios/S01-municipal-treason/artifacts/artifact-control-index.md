@@ -1,0 +1,37 @@
+---
+id: S01-DOC-201
+title: S01 Artifact Control Index
+type: scenario-artifact-control
+status: draft
+version: 0.5.0
+owner: course-owner
+audience:
+- cadre
+- range-reference
+export: exclude
+last_reviewed: '2026-08-21'
+tags:
+- S01
+- artifacts
+- control-index
+scenario: S01
+---
+
+# S01 Artifact Control Index
+
+This index lists the artifact groups required by S01. It is a control file for cadre, range builders, and content builders.
+
+| Artifact group | Scenario purpose | Student encounter | Course repo handling | External/generated handling |
+|---|---|---|---|---|
+| Public CMS/VPS restricted content | Day-10 web phase; Wi-Fi/default clue; early suspicious pattern | Recovered from assigned public CMS/VPS after authorized web work | Exact required artifacts and representative text | CMS database, files, mailbox/text storage, benign page bulk |
+| Wi-Fi/default-password email | Unlock own Wi-Fi and default domain-password clue | Recovered from CMS/VPS, not pre-issued in student package | Cadre/range template and A/B/C values only | Rendered into each syndicate CMS/VPS instance |
+| Etela radio-maintenance material | Orient students toward radio system and Pi controller | Recovered from CMS/VPS or radio admin interface | Student-safe maintenance note and placement rules | Actual radio app pages/configuration |
+| Elena transition image | Supports `elena.blazkova` / `PLS-ROZ-01` transition | Found through `dana.cutova` share/workstation path | Source reference asset plus placement instruction | Deployed onto Dana/Kultura accessible location |
+| Municipal archive corpus | Background/noise and mission evidence | Discovered through AD/archive progression | Corpus manifest and representative artifacts | Full 2023-2025 archive dataset and seeded documents |
+| Delegated operations/service identity evidence | Late domain-impact chain | Partly discovered through AD enumeration and archive correlation | Cadre explanation and expected evidence | AD object permissions/relationships in range |
+| Protected validation marker | Safe primary proof of domain impact | Retrieved only after intended late-stage capability | Marker concept and control rules | Actual flag value/location rendered per syndicate |
+| Final objective artifacts | Day-15/16 supported-element support | Released/encountered after convergence gate | Manifest, allowed effects matrix, sample messages | Final non-AD LAN, cameras, alarm/security devices |
+
+## Version status
+
+This index is sufficient for `0.5.0 draft`. It does not by itself validate deployed artifact placement. Rehearsal evidence is required before S01 can progress toward `0.9.0 in-review` or `1.0.0 validated`.

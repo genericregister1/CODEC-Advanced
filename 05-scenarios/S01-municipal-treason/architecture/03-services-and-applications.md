@@ -2,8 +2,8 @@
 id: S01-DOC-014
 title: S01 Services and Applications
 type: scenario-architecture
-status: draft
-version: "0.5.0"
+status: in-review
+version: "0.9.0"
 owner: course-owner
 audience: [cadre]
 export: exclude

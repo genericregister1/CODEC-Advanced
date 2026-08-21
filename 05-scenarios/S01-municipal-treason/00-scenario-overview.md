@@ -2,8 +2,8 @@
 id: S01-DOC-002
 title: S01 Scenario Overview
 type: scenario-overview
-status: draft
-version: "0.5.0"
+status: in-review
+version: "0.9.0"
 owner: course-owner
 audience: [cadre]
 export: exclude
@@ -40,7 +40,7 @@ A separate Linux-hosted public municipal VPS/CMS exists in the fake-Internet rea
 
 ### Educational end state
 
-Students should be able to demonstrate disciplined target development, host/service/web/AD enumeration, identity and ACL reasoning, evidence preservation, adaptation after the Day-9 instructional pause, coordination with supporting elements, scope discipline, and impact-focused reporting even if every intended technical state is not reached.
+Students should be able to demonstrate disciplined target development, host/service/web/AD enumeration, identity and ACL reasoning, evidence preservation, adaptation after the Day-9 instructional pause, coordination with the supported element and exercise-control roles, scope discipline, and impact-focused reporting even if every intended technical state is not reached.
 
 ## Supported delivery profile
 
@@ -68,7 +68,7 @@ S01 requires tasking/operations authority, intelligence/support capacity, effect
 
 ## Selection gate
 
-S01 may be selected for delivery only when the cohort binds an approved scenario version, compatible range-contract version, external range implementation release, validation record, student-package build, staffing/supporting elements, and Phase 2 go decision.
+S01 may be selected for delivery only when the cohort binds an approved scenario version, compatible range-contract version, external range implementation release, validation record, student-package build, staffing, supported-element liaison, and Phase 2 go decision.
 
 ## Pass 4 artifact model
 

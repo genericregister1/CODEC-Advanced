@@ -2,12 +2,12 @@
 id: S01-DOC-170
 title: S01 Range Contract Pass 2 Deltas
 type: scenario-range-contract-deltas
-status: draft
-version: "0.3.0"
+status: in-review
+version: "0.9.0"
 owner: course-owner
 audience: [cadre]
 export: exclude
-last_reviewed: 2026-08-20
+last_reviewed: 2026-08-21
 tags: [S01, range-contract, pass2]
 scenario: S01
 ---
@@ -16,7 +16,7 @@ scenario: S01
 
 Pass 2 adds requirement specificity for the web artifact, radio-to-Pi transition, allowed pivot services, stage-gated Windows-side event, mayor delegation chain, protected domain validation marker, and final-objective timebox.
 
-The authoritative machine-readable requirements are in [[range-contract|range-contract.yaml]]. This file explains the intent of newly added `0.3.0` requirements.
+The authoritative machine-readable requirements are in `range-contract.yaml`. This file explains the intent of newly added `0.3.0` requirements.
 
 ## Added requirement groups
 

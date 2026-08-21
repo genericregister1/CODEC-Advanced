@@ -2,12 +2,12 @@
 id: S01-DOC-018
 title: S01 Pass 1 Authority and Open Items
 type: scenario-design-control
-status: draft
-version: "0.2.0"
+status: in-review
+version: "0.9.0"
 owner: course-owner
 audience: [cadre]
 export: exclude
-last_reviewed: 2026-08-19
+last_reviewed: 2026-08-21
 tags: [S01, pass-1, authority, open-items]
 scenario: S01
 ---

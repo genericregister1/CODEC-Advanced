@@ -2,12 +2,12 @@
 id: DOC-060
 title: Phase 2 Scenarios
 type: scenario-home
-status: draft
-version: "0.3.0"
+status: in-review
+version: "0.9.0"
 owner: course-owner
 audience: [cadre]
 export: exclude
-last_reviewed: 2026-08-19
+last_reviewed: 2026-08-21
 tags: [phase-2, scenarios, range-contracts]
 ---
 
@@ -60,3 +60,8 @@ The first-run scenario, S01, is being designed against the fully specified **nin
 - shared infrastructure must not create cross-syndicate side effects unless S01 deliberately defines such behavior as a scenario mechanic.
 
 See [[05-scenarios/S01-municipal-treason/README|S01 package control]] for the integrated Pass 1 Municipal Treason design basis and current maturity state.
+
+
+## Current Review State
+
+S01 — Municipal Treason is the first authored scenario package and is promoted to `0.9.0 in-review` for manual review. The package contains the scenario architecture, range contract, cadre control layer, student release model, artifact controls, assessment mappings, review checklists, and validation gate tracking needed for review. Validation evidence and range implementation records remain external until the scenario is promoted beyond in-review.

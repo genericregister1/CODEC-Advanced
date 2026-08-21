@@ -2,13 +2,13 @@
 id: S01-DOC-021
 title: S01 Student Artifact Control Manifest
 type: scenario-artifact-control
-status: draft
-version: 0.5.0
+status: in-review
+version: "0.9.0"
 owner: course-owner
 audience:
 - cadre
 export: exclude
-last_reviewed: '2026-08-21'
+last_reviewed: 2026-08-21
 tags:
 - S01
 - artifact-control

@@ -2,12 +2,12 @@
 id: S01-DOC-112
 title: S01-AP-007 — Domain-Level Validation
 type: scenario-attack-path
-status: draft
-version: "0.3.0"
+status: in-review
+version: "0.9.0"
 owner: course-owner
 audience: [cadre]
 export: exclude
-last_reviewed: 2026-08-20
+last_reviewed: 2026-08-21
 tags: [S01, attack-paths, pass2]
 scenario: S01
 ---
@@ -24,7 +24,7 @@ S01-ST-120 reached and mayor evidence/context assembled.
 
 ## Student-visible observations
 
-Delegation relationships showing `stefan.sykora` control over a non-protected operations/service identity such as `svc_backup_ops`, with `andrej.kovac` as normal IT spravca and `adm.andrej.kovac` as protected admin identity.
+Delegation relationships showing `stefan.sykora` control over the non-protected operations/service identity `svc_backup_ops`, with `andrej.kovac` as the normal IT administrator identity and `adm.andrej.kovac` as the protected privileged administrator identity.
 
 ## Cadre-only truth
 

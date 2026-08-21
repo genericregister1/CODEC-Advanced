@@ -2,12 +2,12 @@
 id: S01-DOC-108
 title: S01-AP-003 — Linux Foothold and Controlled AD Reachability
 type: scenario-attack-path
-status: draft
-version: "0.3.0"
+status: in-review
+version: "0.9.0"
 owner: course-owner
 audience: [cadre]
 export: exclude
-last_reviewed: 2026-08-20
+last_reviewed: 2026-08-21
 tags: [S01, attack-paths, pass2]
 scenario: S01
 ---

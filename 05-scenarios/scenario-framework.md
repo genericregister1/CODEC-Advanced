@@ -2,12 +2,12 @@
 id: DOC-061
 title: Scenario Framework
 type: scenario-framework
-status: draft
-version: "0.2.0"
+status: in-review
+version: "0.9.0"
 owner: course-owner
 audience: [cadre]
 export: exclude
-last_reviewed: 2026-08-19
+last_reviewed: 2026-08-21
 tags: [phase-2, scenarios, range-contracts, release-control]
 ---
 

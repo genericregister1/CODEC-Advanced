@@ -2,14 +2,14 @@
 id: S01-DOC-207
 title: Final Objective Artifact Control
 type: scenario-final-objective-artifacts
-status: draft
-version: 0.5.0
+status: in-review
+version: "0.9.0"
 owner: course-owner
 audience:
 - cadre
 - range-reference
 export: exclude
-last_reviewed: '2026-08-21'
+last_reviewed: 2026-08-21
 tags:
 - S01
 - artifacts

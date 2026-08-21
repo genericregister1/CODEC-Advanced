@@ -122,7 +122,7 @@ Every approved Phase 2 scenario must:
 - support final activity, reporting, handback, and Phase 2 AAR by the end of Day 16; and
 - coordinate with LAB-05 for both M13 enumeration and M14 vulnerability validation.
 
-The current `S01-scenario-name` directory is a scaffold and is not referenced as an approved scenario. Program documents use the generic activity name **Phase 2 Integrated Scenario** until a scenario receives approval.
+`S01-municipal-treason` is the current authored Phase 2 scenario package. Program documents continue to use the generic activity name **Phase 2 Integrated Scenario** unless they are specifically binding a cohort to S01 and its compatible range-contract and validation record.
 
 ## Module Workstream Placement Decisions
 

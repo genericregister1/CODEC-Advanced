@@ -2,8 +2,8 @@
 id: S01-DOC-001
 title: S01 Scenario Package Control
 type: scenario-package-control
-status: draft
-version: "0.5.0"
+status: in-review
+version: "0.9.0"
 owner: course-owner
 audience: [cadre]
 export: exclude
@@ -17,14 +17,14 @@ scenario: S01
 S01 is the first-run CODEC Advanced Phase 2 scenario. This package is authoritative for **what Municipal Treason is supposed to represent and require** once approved through the course review process. The separate cyber-range repository remains authoritative for **how those requirements are deployed**.
 
 > [!important] Scenario package maturity
-> Pass 1 establishes the scenario/range architecture, Pass 2 establishes the cadre exercise-control layer, Pass 3 establishes the first controlled student release package, and Pass 4 establishes artifact/control manifests plus readiness checklists. S01 remains draft until student release review, scenario rehearsal, and range validation are complete.
+> Pass 1 establishes the scenario/range architecture, Pass 2 establishes the cadre exercise-control layer, Pass 3 establishes the controlled student release package, Pass 4 establishes artifact/control manifests and readiness checklists, Pass 5 records consistency review, and Pass 6 closes file-level 0.9.0 readiness items. S01 is now `0.9.0 in-review`; remaining activities are manual review, rehearsal, range validation, placement evidence, and release sign-off before any later `1.0.0 validated` promotion.
 
 ## Scenario identity
 
 - Scenario ID: `S01`
 - Title: **Municipal Treason**
-- Scenario version: `0.5.0` (`draft`, Pass 4 artifact and validation readiness integrated)
-- Range contract: `S01-RANGE-001` v`0.3.0`
+- Scenario version: `0.9.0` (`in-review`, file-level review readiness integrated)
+- Range contract: `S01-RANGE-001` v`0.9.0` (`in-review`)
 - Delivery profile: reference Phase 2 Days 8–16
 - Operational S01 days: Day 8 and Days 10–16
 - Day 9: S01 access/progression pause while M13/M14 run in LAB-05
@@ -84,7 +84,7 @@ The full municipal archive corpus, deployed CMS database/files, exact final-obje
 
 ## Current maturity boundary
 
-Pass 4 is integrated, but S01 is not yet `0.9.0 in-review`. Remaining work includes full end-to-end rehearsal, final deployed archive/CMS content population, final-objective implementation detail, external range validation evidence, and formal review sign-off.
+S01 is now `0.9.0 in-review`. No known repository-file blocker remains before manual review. The remaining items are review, validation and delivery gates: end-to-end rehearsal evidence, range-contract validation evidence, deployed CMS/archive/final-objective placement evidence, staged-release rehearsal, and chief-instructor/range-master sign-off. These are tracked under `cadre/review-checklists/` and should be closed before any later `1.0.0 validated` promotion.
 
 ## Pass 2 exercise-control layer
 

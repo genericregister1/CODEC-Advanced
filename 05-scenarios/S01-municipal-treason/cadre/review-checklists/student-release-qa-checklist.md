@@ -2,13 +2,13 @@
 id: S01-DOC-212
 title: S01 Student Release QA Checklist
 type: scenario-student-release-qa
-status: draft
-version: 0.5.0
+status: in-review
+version: "0.9.0"
 owner: course-owner
 audience:
 - cadre
 export: exclude
-last_reviewed: '2026-08-21'
+last_reviewed: 2026-08-21
 tags:
 - S01
 - review

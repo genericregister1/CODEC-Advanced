@@ -2,14 +2,14 @@
 id: S01-DOC-201
 title: S01 Artifact Control Index
 type: scenario-artifact-control
-status: draft
-version: 0.5.0
+status: in-review
+version: "0.9.0"
 owner: course-owner
 audience:
 - cadre
 - range-reference
 export: exclude
-last_reviewed: '2026-08-21'
+last_reviewed: 2026-08-21
 tags:
 - S01
 - artifacts
@@ -34,4 +34,4 @@ This index lists the artifact groups required by S01. It is a control file for c
 
 ## Version status
 
-This index is sufficient for `0.5.0 draft`. It does not by itself validate deployed artifact placement. Rehearsal evidence is required before S01 can progress toward `0.9.0 in-review` or `1.0.0 validated`.
+This index is sufficient for `0.9.0 in-review`. It defines the required artifact-control model for manual review. Deployed artifact placement and rehearsal evidence remain validation gates before any later `1.0.0 validated` promotion.

@@ -2,12 +2,12 @@
 id: S01-DOC-013
 title: S01 Identity and Active Directory Model
 type: scenario-architecture
-status: draft
-version: "0.2.0"
+status: in-review
+version: "0.9.0"
 owner: course-owner
 audience: [cadre]
 export: exclude
-last_reviewed: 2026-08-19
+last_reviewed: 2026-08-21
 tags: [S01, architecture, active-directory, identity]
 scenario: S01
 ---
@@ -86,12 +86,13 @@ Exact commission-group names/memberships and a few background access mappings re
 | `zuzana.kustarova` | regular user with `PLS-MAT-01` access and a narrow write relationship to the intended matrika/registry archive location |
 | `lucia.novakova` | archive-manager/secretariat-compatible role; local administrator on `PLS-SEK-01`; broader archive access than the write-only relationship above |
 | `stefan.sykora` | mayor identity; standard user plus intentionally overbroad delegated password/group-management control; **not Domain Admin** |
-| `[IT_SPRAVCA]` | standard daily IT identity in `GG_IT_SPRAVA`; exact username remains background TBD |
-| `adm.meno.priezvisko` | separate privileged administrative identity; exact built-in group memberships remain deployment/content TBD |
-| break-glass identities | two highly privileged emergency identities; names/secrets remain cadre-only TBD and are not intended attack-path material |
+| `andrej.kovac` | standard daily IT správca identity in `GG_IT_SPRAVA`; not Domain Admin; sender of the Wi-Fi/default-password artifact to `elena.blazkova` |
+| `adm.andrej.kovac` | separate protected privileged administrative identity; not directly controlled by the mayor |
+| `svc_backup_ops` | non-protected delegated operations/service identity with the intended late-stage domain-impact relationship; visible to enumeration before it is useful |
+| break-glass identities | two highly privileged emergency identities; names/secrets remain cadre-only and are not intended attack-path material |
 | `svc_rozhlas_ldap` | non-interactive, minimally privileged service identity supporting the municipal radio application directory relationship |
 
-The exact traitor/insider identity remains a Pass 2 narrative decision.
+The Pass 2/Pass 4 narrative model treats `stefan.sykora` as the primary culprit, with evidence discovered through multiple fragments rather than one obvious confession.
 
 ## GPO baseline
 
@@ -109,14 +110,15 @@ Intentional S01 weaknesses are **scoped relationships/exceptions**, not blanket 
 - `stefan.sykora` has intentionally overbroad reset-password style control over a broad set of **non-protected** municipal users/OUs.
 - `stefan.sykora` also has overbroad ability to modify membership of broad sets of non-protected role/access groups.
 - Protected built-in privileged groups are not directly delegated to the mayor; the relationship is not equivalent to direct Domain Admin membership.
-- The late scenario design uses the mayor delegation as the primary domain-impact relationship.
-- Any additional generic delegated-control alternate path remains Pass 2 design space unless explicitly promoted.
+- The late scenario design uses the mayor delegation as the primary domain-impact relationship through `svc_backup_ops`, not through direct control of a protected Domain Admin account.
+- `andrej.kovac` is the normal IT identity, while `adm.andrej.kovac` is the protected privileged administrator identity.
+- Any additional generic delegated-control alternate path requires explicit cadre/range approval before promotion into the scenario path.
 
 ## Shares and resource model
 
 Canonical SMB shares on `PLS-SRV01` include `Vedenie`, `Sekretariat`, `Ekonomika`, `Dane_a_Poplatky`, `Matrika`, `Evidencia_Obyvatelstva`, `Stavebne`, `Kultura`, `Sprava_Bytov`, `Odpadove_Hospodarstvo`, `Zastupitelstvo`, `Komisie`, `Verejne_Dokumenty`, `Skeny`, and `Domovske_Priecinky`.
 
-The scenario-critical archive relationship is a **narrow matrika/registry archive write location** for `zuzana.kustarova`, distinct from the broader archive-manager access associated with `lucia.novakova`. Exact path names and artifacts are Pass 2 content.
+The scenario-critical archive relationship is a **narrow matrika/registry archive write location** for `zuzana.kustarova`, distinct from the broader archive-manager access associated with `lucia.novakova`. Path names and artifact placement are controlled by the S01 artifact-placement manifest and the external content/range implementation.
 
 ## A/B/C instantiation
 

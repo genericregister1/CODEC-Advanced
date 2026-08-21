@@ -2,12 +2,12 @@
 id: S01-DOC-042
 title: S01 Range Contract Validation Matrix
 type: scenario-range-validation-matrix
-status: draft
-version: "0.2.0"
+status: in-review
+version: "0.9.0"
 owner: course-owner
 audience: [cadre]
 export: exclude
-last_reviewed: 2026-08-19
+last_reviewed: 2026-08-21
 tags: [S01, range-contract, validation]
 scenario: S01
 ---

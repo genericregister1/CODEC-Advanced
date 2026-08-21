@@ -2,8 +2,8 @@
 id: S01-DOC-020
 title: S01 Student Release Control
 type: scenario-student-release-control
-status: draft
-version: "0.5.0"
+status: in-review
+version: "0.9.0"
 owner: course-owner
 audience:
 - cadre
@@ -31,6 +31,11 @@ Student-facing scenario artifacts must:
 Supported release modes are `baseline`, `scenario-start`, `scheduled`, `triggered`, `on-request`, and `syndicate-specific`.
 
 The generator determines whether an artifact is eligible for packaging. Cadre decide whether the real exercise condition has been met and when/where the generated material is delivered.
+
+
+## Staged release warning
+
+Baseline and scenario-start bundles may be exported by release mode. Scheduled and triggered scenario materials represent multiple delivery moments and may include items that are not safe for early release. For Day-9, Day-10, Day-15, closeout, VPS/CMS, final-objective, or other staged material, cadre should normally export by explicit artifact ID and release only the approved item for that moment.
 
 ## Current Pass 3 release model
 

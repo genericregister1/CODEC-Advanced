@@ -2,8 +2,8 @@ schema_version: '1.0'
 scenario_id: S01
 title: Municipal Treason
 slug: municipal-treason
-version: 0.5.0
-status: draft
+version: 0.9.0
+status: in-review
 owner: TCOD
 last_reviewed: '2026-08-21'
 authority:
@@ -105,7 +105,7 @@ fixed_pass1_decisions:
     route_or_trust_to_municipal_ad: prohibited
 range_contract:
   id: S01-RANGE-001
-  version: 0.3.0
+  version: 0.9.0
   path: range-contract/range-contract.yaml
 student_release:
   include_in_generic_student_export: false
@@ -150,12 +150,9 @@ fixed_pass2_decisions:
   supported_element_terminology: true
   intervention_model: adaptive-level-ladder-protecting-co16
 pass2_deferred:
-- exact-student-facing-inject-wording
-- exact-public-cms-implementation-and-reset-mechanism
-- exact-range-network-addressing-and-firewall-syntax
-- final-objective-device-implementation-details
-- polished-student-release-artifacts
-- rehearsal-derived-timing-adjustments
+- exact-range-network-addressing-and-firewall-syntax-remains-external
+- final-objective-device-implementation-details-remain-range-validation-item
+- rehearsal-derived-delivery-timing-adjustments-can-be-added-after-review
 fixed_pass3_decisions:
   student_release_structure: baseline-scenario-start-scheduled-triggered-on-request-syndicate-specific-reporting
   baseline_disclosure: mission-orientation-roe-syndicate-assignment-public-url-location-evidence-expectations
@@ -204,3 +201,21 @@ artifact_control:
   elena_transition_source_asset: artifacts/source-assets/stupid-colleagues.png
   student_release_direct_wifi_email_removed: true
   primary_domain_validation: protected-validation-marker
+pass5_review:
+  status: superseded-by-pass6-review-readiness
+  scenario_ready_for_0_9_0: true
+  content_blockers_closed: true
+  remaining_items_reclassified_as: manual-review-validation-and-pre-1.0-delivery-gates
+pass6_review:
+  status: 0.9.0-in-review-readiness-integrated
+  scenario_ready_for_manual_review: true
+  scenario_section_file_blockers_closed: true
+  release_blocking_file_changes_remaining: false
+  manual_review_required_before_validated_release: true
+  pre_1_0_validation_gates:
+  - end-to-end-rehearsal-record
+  - range-contract-validation-record
+  - deployed-cms-and-archive-corpus-placement-evidence
+  - staged-release-operation-rehearsal
+  - final-objective-timebox-validation
+  - chief-instructor-and-range-master-release-signoff

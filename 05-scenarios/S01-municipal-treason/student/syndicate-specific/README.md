@@ -2,13 +2,13 @@
 id: S01-STU-090
 title: S01 Syndicate-Specific Release Notes
 type: scenario-student-release
-status: draft
-version: 0.5.0
+status: in-review
+version: "0.9.0"
 owner: course-owner
 audience:
 - student
 export: generated
-last_reviewed: '2026-08-21'
+last_reviewed: 2026-08-21
 tags:
 - S01
 - syndicate-specific

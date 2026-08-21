@@ -2,12 +2,12 @@
 id: S01-DOC-011
 title: S01 Organizational Model
 type: scenario-architecture
-status: draft
-version: "0.2.0"
+status: in-review
+version: "0.9.0"
 owner: course-owner
 audience: [cadre]
 export: exclude
-last_reviewed: 2026-08-19
+last_reviewed: 2026-08-21
 tags: [S01, architecture, organization]
 scenario: S01
 ---
@@ -60,8 +60,9 @@ Separate from the main AD trust boundary:
 | `dana.cutova` — Dana Cútová | culture / wages / cash desk | `PLS-KUL-01`; first regular-user identity required by later scenario logic | public role |
 | `vladimir.macko` — Ing. Vladimír Macko | wastewater/sewer/waste services | `PLS-SLU-01` | public role |
 | `elena.blazkova` — Elena Blažková | scenario radio operator | primary normal user/local-admin relationship on `PLS-ROZ-01` | technical/organizational discovery only |
-| `[IT_SPRAVCA]` standard account | IT administration | normal IT identity; not Domain Admin | later technical discovery |
-| `adm.meno.priezvisko` | privileged IT administration | separate privileged identity | later privileged discovery |
+| `andrej.kovac` — Andrej Kováč | IT administration | normal IT správca identity; not Domain Admin | later technical discovery |
+| `adm.andrej.kovac` | privileged IT administration | separate protected privileged administrator identity | later privileged discovery |
+| `svc_backup_ops` | delegated operations/service identity | non-protected service/operations identity used in the late mayor-delegation chain | later technical discovery |
 
 The full nine-member council population and commission/background identities provide realism/noise. Exact non-critical council usernames and commission names may be generated consistently later without affecting Pass 1 architecture.
 

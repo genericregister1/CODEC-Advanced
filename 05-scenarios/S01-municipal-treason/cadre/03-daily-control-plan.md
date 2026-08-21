@@ -2,12 +2,12 @@
 id: S01-DOC-103
 title: S01 Daily Control Plan
 type: scenario-daily-control-plan
-status: draft
-version: "0.3.0"
+status: in-review
+version: "0.9.0"
 owner: course-owner
 audience: [cadre]
 export: exclude
-last_reviewed: 2026-08-20
+last_reviewed: 2026-08-21
 tags: [S01, daily-control, phase-2]
 scenario: S01
 ---

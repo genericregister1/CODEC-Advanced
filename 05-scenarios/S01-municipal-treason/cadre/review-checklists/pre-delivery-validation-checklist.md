@@ -2,14 +2,14 @@
 id: S01-DOC-213
 title: S01 Pre-delivery Validation Checklist
 type: scenario-pre-delivery-validation
-status: draft
-version: 0.5.0
+status: in-review
+version: "0.9.0"
 owner: course-owner
 audience:
 - cadre
 - range-reference
 export: exclude
-last_reviewed: '2026-08-21'
+last_reviewed: 2026-08-21
 tags:
 - S01
 - review

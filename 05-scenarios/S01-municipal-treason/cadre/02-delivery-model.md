@@ -2,12 +2,12 @@
 id: S01-DOC-102
 title: S01 Delivery Model
 type: scenario-delivery-model
-status: draft
-version: "0.3.0"
+status: in-review
+version: "0.9.0"
 owner: course-owner
 audience: [cadre]
 export: exclude
-last_reviewed: 2026-08-20
+last_reviewed: 2026-08-21
 tags: [S01, delivery, exercise-control]
 scenario: S01
 ---

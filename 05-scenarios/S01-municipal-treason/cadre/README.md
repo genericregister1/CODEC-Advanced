@@ -2,19 +2,19 @@
 id: S01-DOC-030
 title: S01 Cadre Control
 type: scenario-cadre-control
-status: draft
-version: "0.2.0"
+status: in-review
+version: "0.9.0"
 owner: course-owner
 audience: [cadre]
 export: exclude
-last_reviewed: 2026-08-19
+last_reviewed: 2026-08-21
 tags: [S01, cadre-control]
 scenario: S01
 ---
 
 # S01 Cadre Control
 
-This directory owns spoiler-bearing S01 control material: master scenario state, delivery logic, attack paths, injects, supporting-element behavior, interventions, and closeout control.
+This directory owns spoiler-bearing S01 control material: master scenario state, delivery logic, attack paths, injects, supported-element coordination, exercise-control roles, interventions, and closeout control.
 
 ## Pass 1 design dependencies
 
@@ -41,7 +41,7 @@ Pass 2 must not redesign these boundaries merely to simplify an attack path.
 
 - [[05-scenarios/S01-municipal-treason/cadre/attack-paths/README|Attack Paths]]
 - [[05-scenarios/S01-municipal-treason/cadre/injects/README|Injects]]
-- [[05-scenarios/S01-municipal-treason/cadre/supporting-elements/README|Supporting Elements]]
+- [[05-scenarios/S01-municipal-treason/cadre/supporting-elements/README|Supported Element and Control Roles]]
 - [[05-scenarios/S01-municipal-treason/cadre/interventions/README|Interventions]]
 
 Detailed master-state, daily-control, attack-path, inject and closeout files are Pass 2 work.

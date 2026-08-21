@@ -2,12 +2,12 @@
 id: S01-DOC-040
 title: S01 Range Contract Control
 type: scenario-range-contract-control
-status: draft
-version: "0.2.0"
+status: in-review
+version: "0.9.0"
 owner: course-owner
 audience: [cadre]
 export: exclude
-last_reviewed: 2026-08-19
+last_reviewed: 2026-08-21
 tags: [S01, range-contract, validation]
 scenario: S01
 ---
@@ -48,7 +48,7 @@ Without a contract, course design and range engineering can drift while each rep
 
 ## Version boundary
 
-S01 scenario, S01 range contract and range implementation are independently versioned. This Pass 1 contract is `0.2.0 draft`: requirements are sufficiently concrete for implementation/review planning, but full rehearsal evidence and later Pass 2 scenario dependencies are not yet complete.
+S01 scenario, S01 range contract and range implementation are independently versioned. This S01 range contract is `0.2.0 draft`: requirements are sufficiently concrete for implementation/review planning, but full rehearsal evidence and later Pass 2 scenario dependencies are not yet complete.
 
 ## Validation principle
 

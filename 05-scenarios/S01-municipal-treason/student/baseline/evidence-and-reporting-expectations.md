@@ -2,13 +2,13 @@
 id: S01-STU-004
 title: S01 Evidence and Reporting Expectations
 type: scenario-student-guidance
-status: draft
-version: 0.4.0
+status: in-review
+version: "0.9.0"
 owner: course-owner
 audience:
 - student
 export: generated
-last_reviewed: '2026-08-20'
+last_reviewed: 2026-08-21
 tags:
 - S01
 - evidence

@@ -19,6 +19,42 @@ All notable changes to the controlled course repository are recorded here. Pre-r
 
 
 
+
+## 0.9.0 — 2026-08-21 — In-review readiness
+
+Commit basis: S01 Municipal Treason Pass 6 review/readiness closure after Pass 5 overlay application.
+
+### Changed
+
+- Promoted S01 Municipal Treason to `0.9.0 in-review` and aligned the scenario catalog, scenario manifest, release manifest, and range contract version references.
+- Promoted `S01-RANGE-001` to `0.9.0 in-review` for manual review and range-validation evidence collection.
+- Reclassified former pre-0.9 blockers into manual review / pre-`1.0.0 validated` gates so no further repository-file authoring blocks the in-review package.
+- Added the S01 0.9.0 readiness report, validation evidence index, manual review sign-off template, and review gate register.
+- Updated S01 package wording to distinguish repository readiness from external rehearsal, deployed-content evidence, and range-validation evidence.
+
+## 0.9.0 — 2026-08-21 — Pre-release
+
+Commit basis: S01 Municipal Treason Pass 5 readiness review, consistency fixes, and 0.9.0 blocker assessment from the post-Pass-4 scenario baseline.
+
+### Added
+
+- Added the S01 Pass 5 readiness report and explicit `0.9.0 in-review` blocker list under the S01 review-checklists area.
+- Added scenario metadata recording the Pass 5 readiness state and remaining pre-review blockers.
+
+### Changed
+
+- Promoted S01 from `0.5.0` to `0.6.0` draft while keeping `S01-RANGE-001` at `0.3.0`.
+- Replaced remaining S01 IT identity placeholders with the established `andrej.kovac`, `adm.andrej.kovac`, and `svc_backup_ops` identity model.
+- Corrected the stale program reference to the old `S01-scenario-name` scaffold.
+- Normalized S01 wording around supported-element coordination and exercise-control roles.
+- Reworded the radio-to-Pi transition as an unsafe maintenance/admin control-panel path rather than generic shell wording.
+- Added explicit student-release operating guidance for staged scheduled/triggered artifacts.
+
+### Review outcome
+
+- Determined that S01 remains `draft` and should not advance to `0.9.0 in-review` until end-to-end rehearsal, range-contract validation evidence, deployed content-placement evidence, final-objective validation, staged-release rehearsal, leak-check sign-off, and formal review sign-off are complete.
+
+
 ## 0.9.0 — 2026-08-21 — Pre-release
 
 Commit basis: S01 Municipal Treason Pass 4 artifact, content-placement, and validation-readiness integration from the post-Pass-3 scenario baseline and approved course-owner artifact decisions.

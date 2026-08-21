@@ -2,12 +2,12 @@
 id: DOC-064
 title: Scenario Control Schemas
 type: scenario-schema-index
-status: draft
-version: "0.1.0"
+status: in-review
+version: "0.9.0"
 owner: course-owner
 audience: [cadre, range-reference]
 export: exclude
-last_reviewed: 2026-08-19
+last_reviewed: 2026-08-21
 tags: [scenarios, schemas, validation]
 ---
 

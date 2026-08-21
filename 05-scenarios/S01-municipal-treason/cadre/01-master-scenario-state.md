@@ -2,12 +2,12 @@
 id: S01-DOC-101
 title: S01 Master Scenario State
 type: scenario-master-state
-status: draft
-version: "0.3.0"
+status: in-review
+version: "0.9.0"
 owner: course-owner
 audience: [cadre]
 export: exclude
-last_reviewed: 2026-08-20
+last_reviewed: 2026-08-21
 tags: [S01, state, attack-paths]
 scenario: S01
 ---

@@ -2,12 +2,12 @@
 id: S01-DOC-130
 title: S01-INJ-009 — Mayor Evidence Context
 type: scenario-inject
-status: draft
-version: "0.3.0"
+status: in-review
+version: "0.9.0"
 owner: course-owner
 audience: [cadre]
 export: exclude
-last_reviewed: 2026-08-20
+last_reviewed: 2026-08-21
 tags: [S01, injects, pass2]
 scenario: S01
 ---

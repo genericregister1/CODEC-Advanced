@@ -2,12 +2,12 @@
 id: S01-DOC-015
 title: S01 Security and Trust Boundaries
 type: scenario-architecture
-status: draft
-version: "0.2.0"
+status: in-review
+version: "0.9.0"
 owner: course-owner
 audience: [cadre]
 export: exclude
-last_reviewed: 2026-08-19
+last_reviewed: 2026-08-21
 tags: [S01, architecture, security-boundaries, trust]
 scenario: S01
 ---

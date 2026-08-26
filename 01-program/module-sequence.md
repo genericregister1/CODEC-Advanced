@@ -2,14 +2,19 @@
 id: DOC-024
 title: CODEC Advanced Module Sequence
 type: module-sequence
-status: in-review
-version: "0.9.0"
+status: validated
+version: "1.0.0"
 owner: TCOD
 audience: [cadre, student]
 export: include
-last_reviewed: 2026-08-19
+last_reviewed: 2026-08-24
 tags: [modules, sequence, prerequisites, phase-2]
 phase: course-wide
+reviewers:
+  - technical-reviewer
+  - instructional-reviewer
+approved_by: TCOD
+release_date: 2026-08-24
 ---
 
 # CODEC Advanced Module Sequence
@@ -123,17 +128,6 @@ Every approved Phase 2 scenario must:
 - coordinate with LAB-05 for both M13 enumeration and M14 vulnerability validation.
 
 `S01-municipal-treason` is the current authored Phase 2 scenario package. Program documents continue to use the generic activity name **Phase 2 Integrated Scenario** unless they are specifically binding a cohort to S01 and its compatible range-contract and validation record.
-
-## Module Workstream Placement Decisions
-
-The following content questions are intentionally deferred to the relevant module-development chats and must not be silently resolved in the POI:
-
-1. determine whether the Samba 2.2 / `trans2open` / Kioptrix exploit execution belongs in M03 or M04 after M03 performs vulnerability research;
-2. introduce SMB enumeration in M03 and define the distinct domain-context revisit required in M07;
-3. classify PlumHound and PingCastle as mandatory, enrichment, demonstration-only, or excluded in M07;
-4. preserve the approved current-vulnerability selection model in M10 and avoid treating any static “recent CVE” list as authoritative;
-5. constrain M11 persistence to instructor-directed awareness, reversible activity, cleanup, and restoration rather than unrestricted maintaining access; and
-6. constrain M02 “evading detection” to controlled transfer-method awareness and authorized lab behavior rather than production-control evasion.
 
 ## Activity and Day Independence
 

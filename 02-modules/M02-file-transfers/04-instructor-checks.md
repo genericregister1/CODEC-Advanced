@@ -2,15 +2,20 @@
 id: M02-CHECKS
 title: M02 Instructor Checks
 type: instructor-checks
-status: in-review
-version: "0.9.0"
+status: validated
+version: "1.0.0"
 owner: TCOD
 audience: [cadre]
 export: exclude
-last_reviewed: 2026-08-03
+last_reviewed: 2026-08-26
 tags: [file-transfer, observation, readiness, evidence, troubleshooting]
 module: M02
 module_objectives: [M02-LO-01, M02-LO-02, M02-LO-03, M02-LO-04, M02-LO-05, M02-LO-06]
+reviewers:
+  - technical-reviewer
+  - instructional-reviewer
+approved_by: TCOD
+release_date: 2026-08-26
 ---
 
 # M02 Instructor Checks

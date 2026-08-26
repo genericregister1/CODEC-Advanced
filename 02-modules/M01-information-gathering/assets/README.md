@@ -2,14 +2,19 @@
 id: M01-ASSET-INDEX
 title: M01 Assets
 type: module-asset-index
-status: in-review
-version: "0.9.0"
+status: validated
+version: "1.0.0"
 owner: TCOD
 audience: [cadre]
 export: exclude
-last_reviewed: 2026-08-11
+last_reviewed: 2026-08-24
 tags: [m01, assets, screenshots, demonstrations, exercise-files, review-required]
 module: M01
+reviewers:
+  - technical-reviewer
+  - instructional-reviewer
+approved_by: TCOD
+release_date: 2026-08-24
 ---
 
 # M01 Assets
@@ -29,11 +34,6 @@ This directory contains supporting material for **M01 — Information Gathering*
 
 The screenshots were provided as legal, authorized open-source material and have been sanitized and renamed as `M01-img001.png` through `M01-img028.png`. They are currently referenced from `02-student-notes.md` as real-world examples for physical OSINT, social OSINT, email discovery, and breach-data awareness.
 
-They remain review-controlled assets for the `1.0.0` release gate. Instructors may use them during M01 as curated teaching visuals, but should keep the discussion inside the authorized red-team training context and avoid turning visual examples into operational steps against the depicted real-world subjects.
-
-> [!warning] Manual review before `1.0.0`
-> Confirm every screenshot remains sanitized for faces, names, badges, addresses, facility details, personal data, credentials, breach records, and other sensitive details before final release.
-
 ## Authority Boundaries
 
 - `00-module-overview.md` owns module purpose, scope, objectives, exclusions, and completion evidence.
@@ -44,12 +44,3 @@ They remain review-controlled assets for the `1.0.0` release gate. Instructors m
 - `05-references.md` owns the reference register.
 - This directory owns only supporting assets and asset-handling metadata.
 
-## Integration Checklist
-
-- [x] Preserve sanitized renamed source screenshots for M01 in-review delivery.
-- [x] Reference the screenshots from `02-student-notes.md` as real-world examples.
-- [x] Add instructor facilitation guidance for screenshots in `01-instructor-guide.md`.
-- [ ] Reconfirm screenshot sanitization before `1.0.0` release.
-- [ ] Confirm whether any screenshots should also be embedded in the reveal.js presentation.
-- [ ] Do not include raw PDF files in the repository.
-- [ ] Run repository validation after any asset or metadata change.

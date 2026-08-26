@@ -2,14 +2,19 @@
 id: M02-INSTRUCTOR
 title: M02 Instructor Guide
 type: instructor-guide
-status: in-review
-version: "0.9.0"
+status: validated
+version: "1.0.0"
 owner: TCOD
 audience: [cadre]
 export: exclude
-last_reviewed: 2026-08-03
+last_reviewed: 2026-08-26
 tags: [file-transfer, delivery, demonstration, troubleshooting, readiness]
 module: M02
+reviewers:
+  - technical-reviewer
+  - instructional-reviewer
+approved_by: TCOD
+release_date: 2026-08-26
 ---
 
 # M02 Instructor Guide
@@ -23,7 +28,13 @@ M02 is a fundamentals module, not a transfer-technique catalogue. The required o
 3. Kali and Ubuntu using SCP; and
 4. Kali and Windows using authenticated SMB.
 
-`certutil` is the only required living-off-the-land demonstration. FTP, Raven, Raven-plus-Stunnel, base64, archives, and Windows SCP are optional expansions. Optional content remains fully documented in student notes but is not inserted into the scheduled core unless every student has reached readiness.
+`certutil` is the only required living-off-the-land demonstration. FTP, Raven, Raven-plus-Stunnel, base64, archives, and Windows SCP are optional expansions. 
+
+>[!important] Optional content
+>Optional content remains fully documented in student notes but is not inserted into the scheduled core unless every student has reached readiness.
+>
+>If time permits - optional content should be included in lecture.
+
 
 ## Authority and Boundaries
 
@@ -52,7 +63,7 @@ M02 is a fundamentals module, not a transfer-technique catalogue. The required o
 - [ ] Ubuntu 20.04 `ubu-ws` is at `10.10.8.10/24` and the `baseline` snapshot is restorable.
 - [ ] Windows 10 Pro `WINDOWS-TRANSFER` is at `10.10.8.20/24` and the `baseline` snapshot is restorable.
 - [ ] No default gateway or external DNS is configured on the lab path.
-- [ ] Ubuntu OpenSSH is running and the disposable `ubuntu/ubuntu` credential works.
+- [ ] Ubuntu OpenSSH is running and the disposable `ubuntu:ubuntu` credential works.
 - [ ] Windows PowerShell 5.1 and `curl.exe` are available.
 - [ ] Windows OpenSSH client and server are installed for the optional Windows SCP challenge.
 - [ ] Kali provides Python 3, `curl`, `wget`, OpenSSH client, Impacket SMB server, Raven, Stunnel, OpenSSL, and pyftpdlib.
@@ -128,17 +139,16 @@ Do not consume the protected independent check or closeout period to add optiona
 
 ## Opening Script and Transition
 
-State:
 
-> “M02 is not about memorizing every way to move a file. It is about selecting one approved method that fits the systems and network, proving the file arrived intact, recording what happened, and leaving no unnecessary service behind.”
+> [!info] State
+> "M02 is not about memorizing every way to move a file. It is about selecting one approved method that fits the systems and network, proving the file arrived intact, recording what happened, and leaving no unnecessary service behind."
 
-Ask:
-
-- Which system currently has the file?
-- Which system must receive it?
-- Which side will run the service or listener?
-- Which side initiates the connection?
-- What evidence will prove the exact file arrived?
+>[!question] Ask
+>- Which system currently has the file?
+>- Which system must receive it?
+>- Which side will run the service or listener?
+>- Which side initiates the connection?
+>- What evidence will prove the exact file arrived?
 
 Expected responses must use source, destination, client, service, direction, and integrity language.
 

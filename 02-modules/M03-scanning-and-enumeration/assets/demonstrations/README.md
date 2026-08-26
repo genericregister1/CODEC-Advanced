@@ -2,14 +2,19 @@
 id: M03-DEMO-ASSETS-README
 title: M03 Demonstration Assets
 type: asset-readme
-status: in-review
-version: "0.9.0"
+status: validated
+version: "1.0.0"
 owner: TCOD
 audience: [cadre]
 export: exclude
-last_reviewed: 2026-08-03
+last_reviewed: 2026-08-26
 tags: [m03, demonstration-assets, fallback-output]
 module: M03
+reviewers:
+  - technical-reviewer
+  - instructional-reviewer
+approved_by: TCOD
+release_date: 2026-08-26
 ---
 
 # M03 Demonstration Assets
@@ -23,6 +28,5 @@ These files support instructor demonstration, fallback interpretation, remediati
 - `expected-8080-comparison.txt`
 - `expected-kioptrix-focused.txt`
 - `troubleshooting-scenarios.md`
-- `validation-record.md`
 
 Do not distribute the full directory as an answer key before independent Kioptrix activity.

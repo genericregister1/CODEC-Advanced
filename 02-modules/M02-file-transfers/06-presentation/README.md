@@ -2,14 +2,19 @@
 id: PRES-M02-README
 title: M02 Presentation
 type: presentation-readme
-status: in-review
-version: "0.9.0"
+status: validated
+version: "1.0.0"
 owner: TCOD
 audience: [cadre]
 export: exclude
-last_reviewed: 2026-08-03
+last_reviewed: 2026-08-26
 tags: [presentation, revealjs, file-transfer]
 module: M02
+reviewers:
+  - technical-reviewer
+  - instructional-reviewer
+approved_by: TCOD
+release_date: 2026-08-26
 ---
 
 # M02 Presentation

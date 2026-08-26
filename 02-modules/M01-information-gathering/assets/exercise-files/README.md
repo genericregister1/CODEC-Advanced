@@ -2,14 +2,19 @@
 id: M01-ASSET-EXERCISE-INDEX
 title: M01 Exercise Files
 type: module-exercise-asset-index
-status: in-review
-version: "0.9.0"
+status: validated
+version: "1.0.0"
 owner: TCOD
 audience: [cadre]
 export: exclude
-last_reviewed: 2026-08-11
+last_reviewed: 2026-08-24
 tags: [m01, exercise-files, evidence-template, reserved]
 module: M01
+reviewers:
+  - technical-reviewer
+  - instructional-reviewer
+approved_by: TCOD
+release_date: 2026-08-24
 ---
 
 # M01 Exercise Files

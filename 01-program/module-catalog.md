@@ -2,19 +2,25 @@
 id: DOC-022
 title: CODEC Advanced Module Catalog
 type: module-catalog
-status: in-review
-version: "0.9.0"
+status: validated
+version: "1.0.0"
 owner: TCOD
-audience: [cadre, student]
+audience:
+  - cadre
+  - student
 export: include
-last_reviewed: 2026-08-17
-tags: [modules, catalog, planning, maturity]
+last_reviewed: 2026-08-24
+tags:
+  - modules
+  - catalog
+  - planning
+  - maturity
 phase: course-wide
 reviewers:
   - technical-reviewer
   - instructional-reviewer
 approved_by: TCOD
-release_date: 2026-08-17
+release_date: 2026-08-24
 ---
 
 # CODEC Advanced Module Catalog
@@ -24,9 +30,6 @@ release_date: 2026-08-17
 This catalog records the approved program architecture, reference-day placement, net planning allocation, and current implementation maturity of each module source. The linked module-overview files are authoritative for module names and paths. The POI owns actual scheduling.
 
 Reference durations exclude prior-day recap, cross-module transitions, immediate-feedback checks, daily closeout, flexible breaks, remediation, and cohort-specific adaptations.
-
-> [!warning] Module-development status
-> The program mapping is approved for the 0.9.0 review baseline. M00 through M14 now have 0.9.0 in-review implementations. M13 and M14 share LAB-05: M13 owns web enumeration and handoff, while M14 owns vulnerability validation. Final release still requires technical rehearsal, export validation, and scenario integration review.
 
 ## Module Catalog
 
@@ -58,7 +61,7 @@ The M00–M11 reference allocations total **37.25 net module hours** across Days
 | [[03-labs/LAB-02-scanning-enumeration-exploitation/02-quick-reference\|LAB-02 — Scanning, Enumeration & Exploitation]] | M03, M04                     | Network discovery, enumeration, vulnerability validation, and introductory exploitation                             |
 | [[03-labs/LAB-03-play-ground/02-quick-reference\|LAB-03 — Play Ground]]                                                | M06, M07, M08, M09, M10, M11 | Active Directory initial access through controlled pivoting, persistence awareness, cleanup, and LAB-03 final state |
 | [[03-labs/LAB-04-proving-grounds/02-quick-reference\|LAB-04 — Proving Grounds]]                                        | M12                          | Dedicated individual full mission profile and reset state                                                           |
-| LAB-05 — Web Application                                                                                               | M13; M14                     | Dedicated Debian 12 Docker-hosted FailSafe web application for enumeration and vulnerability validation             |
+| [[03-labs/LAB-05-web-app/02-quick-reference\|LAB-05 — Web Application]]                                                | M13; M14                     | Dedicated Debian 12 Docker-hosted FailSafe web application for enumeration and vulnerability validation             |
 
 M05 has no dedicated lab relationship. Its classroom diagrams and oral checks establish the CO-06 foundation; the concepts are reinforced when students later operate in LAB-03, LAB-04, and Phase 2.
 
@@ -82,13 +85,7 @@ M11 is required and owns the primary implementation of CO-12. Its two-hour refer
 
 ## M13/M14 Release Dependency
 
-LAB-05 is now the approved dedicated web application environment for M13 and M14 pre-release review. It uses a Debian 12 VM on `10.10.9.10/24` with Docker-hosted FailSafe and an isolated host-only network. M13 produces the web-enumeration handoff packet; M14 consumes that packet for controlled vulnerability validation.
-
-Remaining release work before `1.0.0`:
-
-- validate LAB-05 delivery, reset, and student export boundaries for both M13 and M14;
-- validate the M13 and M14 technical flows and presentation packages; and
-- ensure every future Phase 2 scenario reserves an authorized web application requirement.
+LAB-05 is now the approved dedicated web application environment for M13 and M14. It uses a Debian 12 VM on `10.10.9.10/24` with Docker-hosted FailSafe and an isolated host-only network. M13 produces the web-enumeration handoff packet; M14 consumes that packet for controlled vulnerability validation.
 
 ## Maturity Interpretation
 
@@ -98,4 +95,4 @@ Remaining release work before `1.0.0`:
 | `in-review` | Module content is complete enough for structured technical and editorial review. |
 | `validated` | Module has required validation, reviewers, approval, and release evidence. |
 
-The catalog document itself is `in-review / 0.9.0` because the program architecture is specified for review, while the listed source files retain their own independent maturity values.
+The catalog document itself is `validated / 1.0.0` because the program architecture is specified for review, while the listed source files retain their own independent maturity values.

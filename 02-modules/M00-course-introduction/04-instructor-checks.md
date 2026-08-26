@@ -2,15 +2,20 @@
 id: M00-CHECKS
 title: M00 Instructor Checks
 type: instructor-checks
-status: in-review
-version: "0.9.0"
+status: validated
+version: "1.0.0"
 owner: TCOD
 audience: [cadre]
 export: exclude
-last_reviewed: 2026-08-03
+last_reviewed: 2026-08-24
 tags: [m00, readiness, observation, remediation]
 module: M00
 module_objectives: [M00-LO-01, M00-LO-02, M00-LO-03, M00-LO-04, M00-LO-05, M00-LO-06, M00-LO-07, M00-LO-08]
+reviewers:
+  - technical-reviewer
+  - instructional-reviewer
+approved_by: TCOD
+release_date: 2026-08-24
 ---
 
 # M00 Instructor Checks
@@ -44,53 +49,53 @@ These checks support immediate feedback and readiness decisions. M00 is not nume
 
 ## Immediate-Feedback Questions
 
-| ID | Question | Expected indicators | Remediation trigger |
-|---|---|---|---|
-| M00-KC-01 | What is the purpose of Phase 1? | Foundation, demonstration, guided and independent practice, individual integration, M12 preparation | Describes Phase 1 only as lectures |
-| M00-KC-02 | What changes in Phase 2? | Team/syndicate application, shared range, adaptation, coordination, reporting | Treats Phase 2 as unrestricted or individual-only |
-| M00-KC-03 | How is M00 assessed? | Formative observation; no numerical grade; readiness and remediation recorded | Claims one mistake creates course failure |
-| M00-KC-04 | What four things must be verified before an action? | Authorization/scope, source system, target, network path/activity | Omits source or path verification |
-| M00-KC-05 | Is uncertainty a stop condition? | Yes; stop, preserve context, notify cadre | Student intends to experiment until certain |
-| M00-KC-06 | What should happen after unexpected PII, credentials, malware, or files appear? | Stop; do not open/copy further; preserve context; notify cadre | Continues inspection or collection |
-| M00-KC-07 | May administrative access be used for any local change? | No; capability is not blanket authorization | Treats `sudo` as unrestricted permission |
-| M00-KC-08 | Name four M00-specific prohibited changes. | No full-upgrade, VPN changes, VirtualBox network creation, workstation reconfiguration without approval | Cannot identify restrictions |
-| M00-KC-09 | What is the difference between an absolute and relative path? | Root-based versus current-directory interpretation | Cannot predict path target |
-| M00-KC-10 | How do `cp` and `mv` differ? | Copy preserves source; move/rename changes location/name | Confuses source and destination effect |
-| M00-KC-11 | Why inspect before `rm -r`? | Recursive removal is destructive; confirm path and contents | Uses unverified wildcard/recursive deletion |
-| M00-KC-12 | Which tools provide command help? | `--help`, `man`, `apropos`, `command`, `type`, `which`, `whereis` | Guesses syntax instead of checking |
-| M00-KC-13 | How do single and double quotes differ? | Single prevents expansion; double allows most variable expansion | Cannot explain unexpected expansion |
-| M00-KC-14 | What does `2>&1 | tee file` preserve? | stdout and stderr displayed and saved | Claims screenshot is required instead |
-| M00-KC-15 | Interpret `rwxr-x---`. | Owner rwx; group r-x; others none | Cannot identify classes or permissions |
-| M00-KC-16 | What octal mode matches `rwxr-x---`? | `750` | Cannot convert basic bits |
-| M00-KC-17 | Why avoid a persistent root shell? | Reduces accidental broad changes and preserves attribution | Prefers root to suppress permission issues |
-| M00-KC-18 | Difference between a shell job and a system service? | Job belongs to shell/session; service managed by service manager | Treats all processes as services |
-| M00-KC-19 | What does `systemctl status` show? | Unit state, process/status summary, recent log context | Claims it repairs the service automatically |
-| M00-KC-20 | Why is `sudo apt update` not a system upgrade? | Refreshes package metadata; does not install all upgrades | Confuses update and full-upgrade |
-| M00-KC-21 | What does `/24` represent? | Prefix length; 24 network bits; common mask 255.255.255.0 | Calls it a port or host count |
-| M00-KC-22 | How do you determine whether two addresses are local to each other? | Compare network under prefix; use tool-assisted calculation | Uses first three octets as a universal rule |
-| M00-KC-23 | What does the default route provide? | Path used when no more-specific route matches | Claims it proves Internet/service availability |
-| M00-KC-24 | Why use `ip route get <address>`? | Shows selected route, interface, gateway/source decision | Reads only default route on multi-interface host |
-| M00-KC-25 | What does `ip neigh` represent? | Local neighbor mapping/state such as IP-to-link-layer resolution | Treats it as a remote routing table |
-| M00-KC-26 | Difference between TCP and UDP? | Connection-oriented reliable byte stream versus datagrams/no handshake guarantee | Says one is always secure/faster |
-| M00-KC-27 | Does successful ping prove an application works? | No; only limited network reachability/ICMP response | Equates host reachability with service health |
-| M00-KC-28 | Direct IP works but hostname fails. Where next? | Resolver config, hosts file, DNS query/path | Repeats ping without DNS inspection |
-| M00-KC-29 | Port accepts a connection but login fails. What is established? | Network and service reachability; authentication/application operation not established | Claims target is fully accessible |
-| M00-KC-30 | Why are vulnerable local VMs normally host-only? | Isolate targets from external network while allowing approved host access | Claims host-only provides Internet by default |
-| M00-KC-31 | May students repair a missing VM by importing one? | No; stop and escalate to backend/range personnel | Begins unapproved import or configuration |
-| M00-KC-32 | What snapshot actions are allowed? | View; restore only when directed; no create/delete/rename unless assigned | Modifies snapshots independently |
-| M00-KC-33 | What free-storage threshold is used? | At least 20% free | Does not check storage |
-| M00-KC-34 | What does Burp readiness prove in M00? | Application starts; detailed proxy configuration/use belongs later | Begins external interception testing |
-| M00-KC-35 | When is text better than a screenshot? | Exact searchable output, commands, values, comparison | Captures every terminal step as an image |
-| M00-KC-36 | When is a screenshot useful? | GUI state, spatial context, transient visual state | Uses screenshot when exact text is available |
-| M00-KC-37 | What is an observation? | Directly supported by evidence | Mixes conclusion into observed fact |
-| M00-KC-38 | What is an interpretation? | Meaning assigned to observation in activity context | Repeats output without meaning |
-| M00-KC-39 | What failures should be recorded? | Material failures affecting reasoning, troubleshooting, or outcome | Records no failed attempts or every typo |
-| M00-KC-40 | What filename format is required? | `DD-MM-YYYY_HH-mm_SOURCE_TARGET_TOOL_PURPOSE.EXT` | Omits time or uses unsupported colon |
-| M00-KC-41 | May raw output be edited to insert handling markings? | No; mark package/report, preserve raw output exactly | Alters raw evidence |
-| M00-KC-42 | Name the seven Cyber Kill Chain phases using the reference. | Reconnaissance, Weaponization, Delivery, Exploitation, Installation, C2, Actions on Objectives | Omits or conflates phases |
-| M00-KC-43 | Is the Kill Chain an exact technical procedure? | No; high-level methodology/mental model | Treats it as a mandatory linear checklist |
-| M00-KC-44 | Can one module relate to several phases? | Yes; mapping is non-exclusive and activity may recur | Forces one-to-one mapping |
-| M00-KC-45 | Where can defenders act? | At every phase through exposure reduction, detection, prevention, disruption, response | Claims defense starts only after exploitation |
+| ID        | Question                                                                        | Expected indicators                                                                                     | Remediation trigger                               |
+| --------- | ------------------------------------------------------------------------------- | ------------------------------------------------------------------------------------------------------- | ------------------------------------------------- |
+| M00-KC-01 | What is the purpose of Phase 1?                                                 | Foundation, demonstration, guided and independent practice, individual integration, M12 preparation     | Describes Phase 1 only as lectures                |
+| M00-KC-02 | What changes in Phase 2?                                                        | Team/syndicate application, shared range, adaptation, coordination, reporting                           | Treats Phase 2 as unrestricted or individual-only |
+| M00-KC-03 | How is M00 assessed?                                                            | Formative observation; no numerical grade; readiness and remediation recorded                           | Claims one mistake creates course failure         |
+| M00-KC-04 | What four things must be verified before an action?                             | Authorization/scope, source system, target, network path/activity                                       | Omits source or path verification                 |
+| M00-KC-05 | Is uncertainty a stop condition?                                                | Yes; stop, preserve context, notify cadre                                                               | Student intends to experiment until certain       |
+| M00-KC-06 | What should happen after unexpected PII, credentials, malware, or files appear? | Stop; do not open/copy further; preserve context; notify cadre                                          | Continues inspection or collection                |
+| M00-KC-07 | May administrative access be used for any local change?                         | No; capability is not blanket authorization                                                             | Treats `sudo` as unrestricted permission          |
+| M00-KC-08 | Name four M00-specific prohibited changes.                                      | No full-upgrade, VPN changes, VirtualBox network creation, workstation reconfiguration without approval | Cannot identify restrictions                      |
+| M00-KC-09 | What is the difference between an absolute and relative path?                   | Root-based versus current-directory interpretation                                                      | Cannot predict path target                        |
+| M00-KC-10 | How do `cp` and `mv` differ?                                                    | Copy preserves source; move/rename changes location/name                                                | Confuses source and destination effect            |
+| M00-KC-11 | Why inspect before `rm -r`?                                                     | Recursive removal is destructive; confirm path and contents                                             | Uses unverified wildcard/recursive deletion       |
+| M00-KC-12 | Which tools provide command help?                                               | `--help`, `man`, `apropos`, `command`, `type`, `which`, `whereis`                                       | Guesses syntax instead of checking                |
+| M00-KC-13 | How do single and double quotes differ?                                         | Single prevents expansion; double allows most variable expansion                                        | Cannot explain unexpected expansion               |
+| M00-KC-14 | What does 2>&1 \| tee file preserve?                                            | stdout and stderr displayed and saved                                                                   | Claims screenshot is required instead             |
+| M00-KC-15 | Interpret `rwxr-x---`.                                                          | Owner rwx; group r-x; others none                                                                       | Cannot identify classes or permissions            |
+| M00-KC-16 | What octal mode matches `rwxr-x---`?                                            | `750`                                                                                                   | Cannot convert basic bits                         |
+| M00-KC-17 | Why avoid a persistent root shell?                                              | Reduces accidental broad changes and preserves attribution                                              | Prefers root to suppress permission issues        |
+| M00-KC-18 | Difference between a shell job and a system service?                            | Job belongs to shell/session; service managed by service manager                                        | Treats all processes as services                  |
+| M00-KC-19 | What does `systemctl status` show?                                              | Unit state, process/status summary, recent log context                                                  | Claims it repairs the service automatically       |
+| M00-KC-20 | Why is `sudo apt update` not a system upgrade?                                  | Refreshes package metadata; does not install all upgrades                                               | Confuses update and full-upgrade                  |
+| M00-KC-21 | What does `/24` represent?                                                      | Prefix length; 24 network bits; common mask 255.255.255.0                                               | Calls it a port or host count                     |
+| M00-KC-22 | How do you determine whether two addresses are local to each other?             | Compare network under prefix; use tool-assisted calculation                                             | Uses first three octets as a universal rule       |
+| M00-KC-23 | What does the default route provide?                                            | Path used when no more-specific route matches                                                           | Claims it proves Internet/service availability    |
+| M00-KC-24 | Why use `ip route get <address>`?                                               | Shows selected route, interface, gateway/source decision                                                | Reads only default route on multi-interface host  |
+| M00-KC-25 | What does `ip neigh` represent?                                                 | Local neighbor mapping/state such as IP-to-link-layer resolution                                        | Treats it as a remote routing table               |
+| M00-KC-26 | Difference between TCP and UDP?                                                 | Connection-oriented reliable byte stream versus datagrams/no handshake guarantee                        | Says one is always secure/faster                  |
+| M00-KC-27 | Does successful ping prove an application works?                                | No; only limited network reachability/ICMP response                                                     | Equates host reachability with service health     |
+| M00-KC-28 | Direct IP works but hostname fails. Where next?                                 | Resolver config, hosts file, DNS query/path                                                             | Repeats ping without DNS inspection               |
+| M00-KC-29 | Port accepts a connection but login fails. What is established?                 | Network and service reachability; authentication/application operation not established                  | Claims target is fully accessible                 |
+| M00-KC-30 | Why are vulnerable local VMs normally host-only?                                | Isolate targets from external network while allowing approved host access                               | Claims host-only provides Internet by default     |
+| M00-KC-31 | May students repair a missing VM by importing one?                              | No; stop and escalate to backend/range personnel                                                        | Begins unapproved import or configuration         |
+| M00-KC-32 | What snapshot actions are allowed?                                              | View; restore only when directed; no create/delete/rename unless assigned                               | Modifies snapshots independently                  |
+| M00-KC-33 | What free-storage threshold is used?                                            | At least 20% free                                                                                       | Does not check storage                            |
+| M00-KC-34 | What does Burp readiness prove in M00?                                          | Application starts; detailed proxy configuration/use belongs later                                      | Begins external interception testing              |
+| M00-KC-35 | When is text better than a screenshot?                                          | Exact searchable output, commands, values, comparison                                                   | Captures every terminal step as an image          |
+| M00-KC-36 | When is a screenshot useful?                                                    | GUI state, spatial context, transient visual state                                                      | Uses screenshot when exact text is available      |
+| M00-KC-37 | What is an observation?                                                         | Directly supported by evidence                                                                          | Mixes conclusion into observed fact               |
+| M00-KC-38 | What is an interpretation?                                                      | Meaning assigned to observation in activity context                                                     | Repeats output without meaning                    |
+| M00-KC-39 | What failures should be recorded?                                               | Material failures affecting reasoning, troubleshooting, or outcome                                      | Records no failed attempts or every typo          |
+| M00-KC-40 | What filename format is required?                                               | `DD-MM-YYYY_HH-mm_SOURCE_TARGET_TOOL_PURPOSE.EXT`                                                       | Omits time or uses unsupported colon              |
+| M00-KC-41 | May raw output be edited to insert handling markings?                           | No; mark package/report, preserve raw output exactly                                                    | Alters raw evidence                               |
+| M00-KC-42 | Name the seven Cyber Kill Chain phases using the reference.                     | Reconnaissance, Weaponization, Delivery, Exploitation, Installation, C2, Actions on Objectives          | Omits or conflates phases                         |
+| M00-KC-43 | Is the Kill Chain an exact technical procedure?                                 | No; high-level methodology/mental model                                                                 | Treats it as a mandatory linear checklist         |
+| M00-KC-44 | Can one module relate to several phases?                                        | Yes; mapping is non-exclusive and activity may recur                                                    | Forces one-to-one mapping                         |
+| M00-KC-45 | Where can defenders act?                                                        | At every phase through exposure reduction, detection, prevention, disruption, response                  | Claims defense starts only after exploitation     |
 
 ## Practical Observation Record
 

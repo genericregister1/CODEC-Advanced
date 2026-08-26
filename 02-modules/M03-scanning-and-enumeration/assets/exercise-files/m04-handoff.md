@@ -2,14 +2,19 @@
 id: M03-EXERCISE-M04-HANDOFF
 title: M03-to-M04 Kioptrix Handoff
 type: exercise-file
-status: in-review
-version: "0.9.0"
+status: validated
+version: "1.0.0"
 owner: TCOD
 audience: [cadre, student]
 export: include
-last_reviewed: 2026-08-03
+last_reviewed: 2026-08-23
 tags: [m03, m04-handoff, evidence]
 module: M03
+reviewers:
+  - technical-reviewer
+  - instructional-reviewer
+approved_by: TCOD
+release_date: 2026-08-26
 ---
 
 # M03-to-M04 Kioptrix Handoff

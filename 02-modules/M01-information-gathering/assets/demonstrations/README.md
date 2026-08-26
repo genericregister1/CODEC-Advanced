@@ -2,14 +2,19 @@
 id: M01-ASSET-DEMO-INDEX
 title: M01 Demonstration Assets
 type: module-demonstration-asset-index
-status: in-review
-version: "0.9.0"
+status: validated
+version: "1.0.0"
 owner: TCOD
 audience: [cadre]
 export: exclude
-last_reviewed: 2026-08-11
+last_reviewed: 2026-08-24
 tags: [m01, demonstrations, cadre-only, approved-public-resources]
 module: M01
+reviewers:
+  - technical-reviewer
+  - instructional-reviewer
+approved_by: TCOD
+release_date: 2026-08-24
 ---
 
 # M01 Demonstration Assets

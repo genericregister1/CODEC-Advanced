@@ -2,17 +2,22 @@
 id: M03-INSTRUCTOR
 title: M03 Instructor Guide
 type: instructor-guide
-status: in-review
-version: "0.9.0"
+status: validated
+version: "1.0.0"
 owner: TCOD
 audience: [cadre]
 export: exclude
-last_reviewed: 2026-08-03
+last_reviewed: 2026-08-26
 tags: [m03, instructor-guide, scanning, enumeration, nmap, evidence, lab-02]
 module: M03
 module_objectives: [M03-LO-01, M03-LO-02, M03-LO-03, M03-LO-04, M03-LO-05, M03-LO-06]
 poi_activities: [P1-M03-01, P1-M03-LAB]
 labs: [LAB-02]
+reviewers:
+  - technical-reviewer
+  - instructional-reviewer
+approved_by: TCOD
+release_date: 2026-08-26
 ---
 
 # M03 Instructor Guide

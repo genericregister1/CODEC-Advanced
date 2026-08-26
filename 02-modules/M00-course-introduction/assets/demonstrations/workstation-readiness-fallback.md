@@ -2,14 +2,19 @@
 id: M00-ASSET-WORKSTATION-FALLBACK
 title: M00 Workstation Readiness Fallback
 type: module-demonstration-fallback
-status: in-review
-version: "0.9.0"
+status: validated
+version: "1.0.0"
 owner: TCOD
 audience: [cadre]
 export: exclude
-last_reviewed: 2026-08-03
+last_reviewed: 2026-08-24
 tags: [m00, workstation, virtualbox, fallback]
 module: M00
+reviewers:
+  - technical-reviewer
+  - instructional-reviewer
+approved_by: TCOD
+release_date: 2026-08-24
 ---
 
 # M00 Workstation Readiness Fallback

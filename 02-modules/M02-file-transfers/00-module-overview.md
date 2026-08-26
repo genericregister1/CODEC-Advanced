@@ -2,12 +2,12 @@
 id: M02-OVERVIEW
 title: M02 — File Transfers
 type: module-overview
-status: in-review
-version: "0.9.0"
+status: validated
+version: "1.0.0"
 owner: TCOD
 audience: [cadre, student]
 export: include
-last_reviewed: 2026-08-03
+last_reviewed: 2026-08-26
 tags: [file-transfer, http, scp, smb, integrity, troubleshooting]
 module: M02
 phase: phase-1
@@ -25,6 +25,11 @@ labs: [LAB-01]
 prerequisites: [M00]
 enables: [M03, M04, M10, M11, M12, P2-OPS]
 module_objectives: [M02-LO-01, M02-LO-02, M02-LO-03, M02-LO-04, M02-LO-05, M02-LO-06]
+reviewers:
+  - technical-reviewer
+  - instructional-reviewer
+approved_by: TCOD
+release_date: 2026-08-26
 ---
 
 # M02 — File Transfers

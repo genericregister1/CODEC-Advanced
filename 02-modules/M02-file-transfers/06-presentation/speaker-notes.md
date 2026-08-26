@@ -2,14 +2,19 @@
 id: PRES-M02-NOTES
 title: M02 Presentation Speaker Notes
 type: presentation-notes
-status: in-review
-version: "0.9.0"
+status: validated
+version: "1.0.0"
 owner: TCOD
 audience: [cadre]
 export: exclude
-last_reviewed: 2026-08-03
+last_reviewed: 2026-08-26
 tags: [presentation, file-transfer, delivery]
 module: M02
+reviewers:
+  - technical-reviewer
+  - instructional-reviewer
+approved_by: TCOD
+release_date: 2026-08-26
 ---
 
 # M02 Speaker Notes

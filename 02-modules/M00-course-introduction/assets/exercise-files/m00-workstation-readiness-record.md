@@ -2,14 +2,19 @@
 id: M00-ASSET-READINESS-RECORD
 title: M00 Workstation Readiness Record
 type: student-readiness-record
-status: in-review
-version: "0.9.0"
+status: validated
+version: "1.0.0"
 owner: TCOD
 audience: [student]
 export: include
-last_reviewed: 2026-08-03
+last_reviewed: 2026-08-24
 tags: [m00, readiness, workstation, virtualbox]
 module: M00
+reviewers:
+  - technical-reviewer
+  - instructional-reviewer
+approved_by: TCOD
+release_date: 2026-08-24
 ---
 
 # CODEC Advanced — Controlled Training Material

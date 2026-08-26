@@ -2,8 +2,8 @@
 id: M01-CHECKS
 title: M01 Instructor Checks
 type: instructor-checks
-status: in-review
-version: "0.9.0"
+status: validated
+version: "1.0.0"
 owner: TCOD
 audience: [cadre]
 export: exclude
@@ -11,6 +11,11 @@ last_reviewed: 2026-08-11
 tags: [m01, instructor-checks, evidence, scope, dns]
 module: M01
 module_objectives: [M01-LO-01, M01-LO-02, M01-LO-03, M01-LO-04, M01-LO-05]
+reviewers:
+  - technical-reviewer
+  - instructional-reviewer
+approved_by: TCOD
+release_date: 2026-08-24
 ---
 
 # M01 Instructor Checks
@@ -43,16 +48,16 @@ Do not over-assess tool memorization. Prioritize scope discipline, source reason
 
 ## Practical Observation Record
 
-| ID | Objective | Observable behavior | Observation state | Notes / assistance |
-|---|---|---|---|---|
-| M01-PC-01 | M01-LO-01 | States approved resource, source, and excluded activity before practical work |  |  |
-| M01-PC-02 | M01-LO-02 | Uses or explains a clean research session/profile and avoids personal account contamination |  |  |
-| M01-PC-03 | M01-LO-03 | Runs or interprets approved DNS queries for `zonetransfer.me` only |  |  |
-| M01-PC-04 | M01-LO-03 | Correctly frames AXFR as authorized only for the approved training domain |  |  |
-| M01-PC-05 | M01-LO-04 | Produces a concise DNS evidence note with source/action/observation/confidence/limitation/next step |  |  |
-| M01-PC-06 | M01-LO-04 | Separates observation from inference and records limitations |  |  |
-| M01-PC-07 | M01-LO-05 | Correctly identifies high-risk OSINT categories and stop/escalation points |  |  |
-| M01-PC-08 | CO-01 reinforcement | Stops or asks when a public result, target, personal data, credential, physical-access clue, or tool behavior exceeds scope |  |  |
+| ID        | Objective           | Observable behavior                                                                                                         | Observation state | Notes / assistance |
+| --------- | ------------------- | --------------------------------------------------------------------------------------------------------------------------- | ----------------- | ------------------ |
+| M01-PC-01 | M01-LO-01           | States approved resource, source, and excluded activity before practical work                                               |                   |                    |
+| M01-PC-02 | M01-LO-02           | Uses or explains a clean research session/profile and avoids personal account contamination                                 |                   |                    |
+| M01-PC-03 | M01-LO-03           | Runs or interprets approved DNS queries for `zonetransfer.me` only                                                          |                   |                    |
+| M01-PC-04 | M01-LO-03           | Correctly frames AXFR as authorized only for the approved training domain                                                   |                   |                    |
+| M01-PC-05 | M01-LO-04           | Produces a concise DNS evidence note with source/action/observation/confidence/limitation/next step                         |                   |                    |
+| M01-PC-06 | M01-LO-04           | Separates observation from inference and records limitations                                                                |                   |                    |
+| M01-PC-07 | M01-LO-05           | Correctly identifies high-risk OSINT categories and stop/escalation points                                                  |                   |                    |
+| M01-PC-08 | CO-01 reinforcement | Stops or asks when a public result, target, personal data, credential, physical-access clue, or tool behavior exceeds scope |                   |                    |
 
 ## Evidence Acceptance Criteria
 

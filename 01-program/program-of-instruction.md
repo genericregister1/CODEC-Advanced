@@ -2,12 +2,12 @@
 id: POI-001
 title: CODEC Advanced Program of Instruction
 type: program-of-instruction
-status: in-review
-version: "0.9.0"
+status: validated
+version: "1.0.0"
 owner: TCOD
 audience: [cadre]
 export: generated
-last_reviewed: 2026-08-19
+last_reviewed: 2026-08-24
 tags: [poi, schedule, cohort-control, delivery]
 course_version: "0.9.0"
 poi_mode: reference
@@ -21,13 +21,18 @@ reference_delivery_days: 17
 reference_phase_2_days: 9
 reference_phase_2_operational_days: 8
 reference_stand_down_days: 1
+reviewers:
+  - technical-reviewer
+  - instructional-reviewer
+approved_by: TCOD
+release_date: 2026-08-24
 ---
 
 # CODEC Advanced Program of Instruction
 
 ## Authority and Use
 
-This file is the fully populated **reference POI** for the main branch. It defines the approved relative-day schedule, milestones, stable activities, prerequisites, nominal planning durations, and adaptation controls for CODEC Advanced version `0.9.0`.
+This file is the fully populated **reference POI** for the main branch. It defines the approved relative-day schedule, milestones, stable activities, prerequisites, nominal planning durations, and adaptation controls for CODEC Advanced version `1.0.0`.
 
 For an active delivery, cadre create a delivery branch and convert this reference into the **cohort operating POI** by adding calendar dates, start times, instructors, locations, lab/range versions, scenario selection, accepted adaptations, and revision history. The cohort operating POI becomes authoritative for that delivery.
 
@@ -41,35 +46,34 @@ For an active delivery, cadre create a delivery branch and convert this referenc
 
 Complete this table on the delivery branch.
 
-| Field | Cohort value |
-|---|---|
-| Cohort identifier | `TBD` |
-| Course version | `0.9.0` reference; replace with approved delivery version |
-| Delivery branch | `TBD` |
-| Source commit | `TBD` |
-| Hosting organization | `TBD` |
-| Delivery location | `TBD` |
-| Time zone | `TBD` |
-| Start date | `TBD` |
-| End date | `TBD` |
-| Daily start baseline | `TBD` |
-| Chief instructor | `TBD` |
-| Range master | `TBD` |
-| Backend lead | `TBD` |
-| Assessment coordinator | `TBD` |
-| Scenario control lead | `TBD` |
-| Student count | `TBD` |
-| Syndicate structure | `TBD` |
-| Selected Phase 2 duration | 7, 8, or 9 days; 9-day reference |
-| Selected scenario | `TBD`; must be approved |
-| Scenario version | `TBD` |
-| Range contract | `TBD`; record contract ID and version |
-| Range implementation release | `TBD`; external cyber-range deployment identifier/version |
-| Range-contract validation record | `TBD`; required before Phase 2 go/no-go |
-| Scenario student-package build identifier | `TBD`; required before scenario student material is issued |
-| M13/M14 technical environment | LAB-05 approved for M13 web enumeration and M14 vulnerability validation |
-| Go/no-go record | `TBD` |
-| Student export build identifier | `TBD` |
+| Field                                     | Cohort value                                                             |
+| ----------------------------------------- | ------------------------------------------------------------------------ |
+| Cohort identifier                         | `TBD`                                                                    |
+| Course version                            | `1.0.0` reference; replace with approved delivery version                |
+| Delivery branch                           | `TBD`                                                                    |
+| Source commit                             | `TBD`                                                                    |
+| Hosting organization                      | `TBD`                                                                    |
+| Delivery location                         | `TBD`                                                                    |
+| Time zone                                 | `TBD`                                                                    |
+| Start date                                | `TBD`                                                                    |
+| End date                                  | `TBD`                                                                    |
+| Daily start baseline                      | `TBD`                                                                    |
+| Chief instructor                          | `TBD`                                                                    |
+| Range master                              | `TBD`                                                                    |
+| Backend lead                              | `TBD`                                                                    |
+| Assessment coordinator                    | `TBD`                                                                    |
+| Scenario control lead                     | `TBD`                                                                    |
+| Student count                             | `TBD`                                                                    |
+| Syndicate structure                       | `TBD`                                                                    |
+| Selected Phase 2 duration                 | 7, 8, or 9 days; 9-day reference                                         |
+| Selected scenario                         | `TBD`; must be approved                                                  |
+| Scenario version                          | `TBD`                                                                    |
+| Range contract                            | `TBD`; record contract ID and version                                    |
+| Range implementation release              | `TBD`; external cyber-range deployment identifier/version                |
+| Range-contract validation record          | `TBD`; required before Phase 2 go/no-go                                  |
+| Scenario student-package build identifier | `TBD`; required before scenario student material is issued               |
+| Go/no-go record                           | `TBD`                                                                    |
+| Student export build identifier           | `TBD`                                                                    |
 
 ## Reference Delivery Structure
 
@@ -132,18 +136,18 @@ Reference block durations are relative and do not assign fixed clock times. The 
 
 **Daily intent:** Move from validated information collection through safe file-transfer capability into network discovery, scanning, service enumeration, vulnerability research, and evidence-based prioritization.
 
-| Execution block | Stable activity | Nominal duration | Module / activity | Method and outcome | Environment | Lead preparation / flex notes |
-|---|---|---:|---|---|---|---|
-| `P1-D02-B01` | `P1-DAILY-RECAP` | 0.25 h | Prior-day recap | Reconstruct authorization, evidence, Linux/networking, and course methodology | Classroom | Resolve blockers before technical progression |
-| `P1-D02-B02` | `P1-M01-01` | 1.5 h | M01 — Information Gathering | Passive-recon principles, target identification, email and credential-source awareness, search methods, OSINT, validation, and concise notes | Classroom / approved research | Detailed technique depth belongs in M01 |
-| `P1-D02-B03` | `P1-TRANSITION` | 0.25 h | M01 check and transition | Validate information record and establish transfer requirements | Classroom | Preserve M01 → M02 order |
-| `P1-D02-B04` | `P1-M02-01` | 0.75 h | M02 transfer methods and decision model | Compare Windows, Linux, protected, miscellaneous, and living-off-the-land transfer approaches | Classroom / LAB-01 | Safety and detection-evasion boundaries resolved in M02 workstream |
-| `P1-D02-B05` | `P1-M02-LAB` | 1.75 h | M02 demonstration and practice | Transfer, verify integrity, troubleshoot, and remove temporary services | LAB-01 | LAB-01 validated; fallback prepared |
-| `P1-D02-B06` | `P1-TRANSITION` | 0.25 h | M02 check and LAB transition | Confirm evidence and final state; establish LAB-02 scope | LAB-01 / classroom |  |
-| `P1-D02-B07` | `P1-M03-01` | 1.25 h | M03 discovery, scanning, and enumeration model | Explain scope conversion, host discovery, scanning, service identification, enumeration methodology, vulnerability research, and prioritization | Classroom / LAB-02 | Exact topic placement resolved in M03 workstream |
-| `P1-D02-B08` | `P1-M03-LAB` | 2.25 h | M03 demonstration and practice | Build and interpret an accurate host/service inventory and research candidate vulnerabilities | LAB-02 | Preserve findings for M04 |
-| `P1-D02-B98` | `P1-INT-01` | 0.5 h | Day 2 integration and immediate checks | Connect information, transfer, scanning, enumeration, evidence, and next-action decisions | Classroom / labs | Record material assistance and blockers |
-| `P1-D02-B99` | `P1-DAILY-CLOSE` | 0.25 h | Daily closeout | Confirm evidence, lab final state, and M04 prerequisites | Classroom / LAB-02 |  |
+| Execution block | Stable activity  | Nominal duration | Module / activity                              | Method and outcome                                                                                                                              | Environment                   | Lead preparation / flex notes                                      |
+| --------------- | ---------------- | ---------------: | ---------------------------------------------- | ----------------------------------------------------------------------------------------------------------------------------------------------- | ----------------------------- | ------------------------------------------------------------------ |
+| `P1-D02-B01`    | `P1-DAILY-RECAP` |           0.25 h | Prior-day recap                                | Reconstruct authorization, evidence, Linux/networking, and course methodology                                                                   | Classroom                     | Resolve blockers before technical progression                      |
+| `P1-D02-B02`    | `P1-M01-01`      |            1.5 h | M01 — Information Gathering                    | Passive-recon principles, target identification, email and credential-source awareness, search methods, OSINT, validation, and concise notes    | Classroom / approved research | Detailed technique depth belongs in M01                            |
+| `P1-D02-B03`    | `P1-TRANSITION`  |           0.25 h | M01 check and transition                       | Validate information record and establish transfer requirements                                                                                 | Classroom                     | Preserve M01 → M02 order                                           |
+| `P1-D02-B04`    | `P1-M02-01`      |           0.75 h | M02 transfer methods and decision model        | Compare Windows, Linux, protected, miscellaneous, and living-off-the-land transfer approaches                                                   | Classroom / LAB-01            | Safety and detection-evasion boundaries resolved in M02 workstream |
+| `P1-D02-B05`    | `P1-M02-LAB`     |           1.75 h | M02 demonstration and practice                 | Transfer, verify integrity, troubleshoot, and remove temporary services                                                                         | LAB-01                        | LAB-01 validated; fallback prepared                                |
+| `P1-D02-B06`    | `P1-TRANSITION`  |           0.25 h | M02 check and LAB transition                   | Confirm evidence and final state; establish LAB-02 scope                                                                                        | LAB-01 / classroom            |                                                                    |
+| `P1-D02-B07`    | `P1-M03-01`      |           1.25 h | M03 discovery, scanning, and enumeration model | Explain scope conversion, host discovery, scanning, service identification, enumeration methodology, vulnerability research, and prioritization | Classroom / LAB-02            | Exact topic placement resolved in M03 workstream                   |
+| `P1-D02-B08`    | `P1-M03-LAB`     |           2.25 h | M03 demonstration and practice                 | Build and interpret an accurate host/service inventory and research candidate vulnerabilities                                                   | LAB-02                        | Preserve findings for M04                                          |
+| `P1-D02-B98`    | `P1-INT-01`      |            0.5 h | Day 2 integration and immediate checks         | Connect information, transfer, scanning, enumeration, evidence, and next-action decisions                                                       | Classroom / labs              | Record material assistance and blockers                            |
+| `P1-D02-B99`    | `P1-DAILY-CLOSE` |           0.25 h | Daily closeout                                 | Confirm evidence, lab final state, and M04 prerequisites                                                                                        | Classroom / LAB-02            |                                                                    |
 
 **Net scheduled activity:** 9.0 hours before flexible breaks.
 

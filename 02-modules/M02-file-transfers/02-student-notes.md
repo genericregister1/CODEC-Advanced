@@ -2,14 +2,19 @@
 id: M02-STUDENT
 title: M02 Student Notes
 type: student-notes
-status: in-review
-version: "0.9.0"
+status: validated
+version: "1.0.0"
 owner: TCOD
 audience: [cadre, student]
 export: include
-last_reviewed: 2026-08-03
+last_reviewed: 2026-08-26
 tags: [file-transfer, http, scp, smb, integrity, evidence, troubleshooting]
 module: M02
+reviewers:
+  - technical-reviewer
+  - instructional-reviewer
+approved_by: TCOD
+release_date: 2026-08-26
 ---
 
 # M02 — File Transfers

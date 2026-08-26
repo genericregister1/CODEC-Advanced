@@ -2,12 +2,12 @@
 id: M03-OVERVIEW
 title: M03 — Scanning & Enumeration
 type: module-overview
-status: in-review
-version: "0.9.0"
+status: validated
+version: "1.0.0"
 owner: TCOD
 audience: [cadre, student]
 export: include
-last_reviewed: 2026-08-03
+last_reviewed: 2026-08-26
 tags: [scanning, enumeration, nmap, service-detection, evidence, vulnerability-research]
 module: M03
 phase: phase-1
@@ -25,6 +25,11 @@ labs: [LAB-02]
 prerequisites: [M00, M02]
 enables: [M04, M12, P2-OPS]
 module_objectives: [M03-LO-01, M03-LO-02, M03-LO-03, M03-LO-04, M03-LO-05, M03-LO-06]
+reviewers:
+  - technical-reviewer
+  - instructional-reviewer
+approved_by: TCOD
+release_date: 2026-08-26
 ---
 
 # M03 — Scanning & Enumeration
@@ -121,14 +126,14 @@ M01 research and evidence discipline supports M03, but M03 does not depend on a 
 
 ## Module Learning Objectives
 
-| ID | Objective | Condition | Standard | Primary evidence |
-|---|---|---|---|---|
-| **M03-LO-01** | Confirm scope and select an appropriate discovery or scanning method. | Given an instructor-issued LAB-02 scope, scanning objective, bare-metal Kali workstation, references, and evidence location. | Verifies source interface/address, direct route, target expression, authorized systems, scan purpose, privilege requirement, evidence path, and stop conditions before execution; selects a method appropriate to the objective without broadening scope. | Method-selection explanation, source-path record, and instructor questioning |
-| **M03-LO-02** | Discover hosts and conduct required TCP scanning. | Given LAB-02 at `10.10.7.0/24`, the three approved targets, and Nmap. | Discovers expected systems, conducts selected/common-port and complete TCP scans, saves `-oA` output, identifies unexpected results, and does not treat missing discovery response as proof that a target is absent. | Host inventory and saved discovery/full-scan output |
-| **M03-LO-03** | Interpret scan and fingerprint output accurately. | Given representative and live Nmap output containing responsive, open, closed, filtered, ambiguous, version, OS, and script results. | Distinguishes observation from inference; explains host and port states, state reasons, service/product/version output, OS confidence, incomplete results, and material inconsistencies without overstating certainty. | Output-interpretation record and immediate-feedback responses |
-| **M03-LO-04** | Perform focused unauthenticated service enumeration. | Given approved Windows, LinuxServices, and Kioptrix targets and a validated tool/script allowlist. | Uses focused Nmap and approved manual checks to collect service-specific details, records exact output and uncertainty, stops at the authentication or exploitation boundary, and selects a justified follow-up. | Windows/Linux guided records and Kioptrix independent record |
-| **M03-LO-05** | Research and prioritize candidate vulnerabilities. | Given exact Kioptrix Samba and Apache/mod_ssl fingerprints, Searchsploit, approved supplementary research, and the M04 handoff requirement. | Uses precise search terms, inspects candidate metadata, compares assumptions with observed evidence, identifies match/mismatch/uncertainty, prioritizes the two approved M04 paths, and does not execute code. | Candidate-research records and applicability rationale |
-| **M03-LO-06** | Troubleshoot, document, and hand off M03 results. | Given one routine scanning/enumeration fault, the course evidence model, and M04 handoff template. | Applies the authorized troubleshooting sequence, corrects or safely escalates the fault, records commands/results/limitations/material assistance, confirms final state, and produces an M04-ready Kioptrix summary. | Practical observation, evidence record, and M04 handoff |
+| ID            | Objective                                                             | Condition                                                                                                                                   | Standard                                                                                                                                                                                                                                                  | Primary evidence                                                             |
+| ------------- | --------------------------------------------------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------- | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ---------------------------------------------------------------------------- |
+| **M03-LO-01** | Confirm scope and select an appropriate discovery or scanning method. | Given an instructor-issued LAB-02 scope, scanning objective, bare-metal Kali workstation, references, and evidence location.                | Verifies source interface/address, direct route, target expression, authorized systems, scan purpose, privilege requirement, evidence path, and stop conditions before execution; selects a method appropriate to the objective without broadening scope. | Method-selection explanation, source-path record, and instructor questioning |
+| **M03-LO-02** | Discover hosts and conduct required TCP scanning.                     | Given LAB-02 at `10.10.7.0/24`, the three approved targets, and Nmap.                                                                       | Discovers expected systems, conducts selected/common-port and complete TCP scans, saves `-oA` output, identifies unexpected results, and does not treat missing discovery response as proof that a target is absent.                                      | Host inventory and saved discovery/full-scan output                          |
+| **M03-LO-03** | Interpret scan and fingerprint output accurately.                     | Given representative and live Nmap output containing responsive, open, closed, filtered, ambiguous, version, OS, and script results.        | Distinguishes observation from inference; explains host and port states, state reasons, service/product/version output, OS confidence, incomplete results, and material inconsistencies without overstating certainty.                                    | Output-interpretation record and immediate-feedback responses                |
+| **M03-LO-04** | Perform focused unauthenticated service enumeration.                  | Given approved Windows, LinuxServices, and Kioptrix targets and a validated tool/script allowlist.                                          | Uses focused Nmap and approved manual checks to collect service-specific details, records exact output and uncertainty, stops at the authentication or exploitation boundary, and selects a justified follow-up.                                          | Windows/Linux guided records and Kioptrix independent record                 |
+| **M03-LO-05** | Research and prioritize candidate vulnerabilities.                    | Given exact Kioptrix Samba and Apache/mod_ssl fingerprints, Searchsploit, approved supplementary research, and the M04 handoff requirement. | Uses precise search terms, inspects candidate metadata, compares assumptions with observed evidence, identifies match/mismatch/uncertainty, prioritizes the two approved M04 paths, and does not execute code.                                            | Candidate-research records and applicability rationale                       |
+| **M03-LO-06** | Troubleshoot, document, and hand off M03 results.                     | Given one routine scanning/enumeration fault, the course evidence model, and M04 handoff template.                                          | Applies the authorized troubleshooting sequence, corrects or safely escalates the fault, records commands/results/limitations/material assistance, confirms final state, and produces an M04-ready Kioptrix summary.                                      | Practical observation, evidence record, and M04 handoff                      |
 
 ## Course and Program Mapping
 

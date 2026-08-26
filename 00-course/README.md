@@ -84,18 +84,6 @@ This directory is the authoritative course-wide policy and definition layer for 
 | `08-templates` | Maintained authoring templates |
 | `09-tools` | Validation, export, scaffolding, and presentation tooling |
 
-## Known Release Blockers
-
-The following items must be resolved before `1.0.0` approval:
-
-- Complete and approve module learning objectives and detailed module traceability for M00–M14.
-- Provide and validate the authoritative M13/M14 web application environment and supporting lab package.
-- Complete M12, Phase 2 assessment, scenario, reporting, and instructor-operations artifacts.
-- Complete technical validation of all student-facing commands, demonstrations, labs, presentations, and alternative activities.
-- Approve an issue-reporting route and replace the current `TBD` control.
-- Record the formal approval decision and source/build traceability for the release candidate.
-- Generate and inspect a fresh student export to confirm no cadre-only or personally identifying information is exposed.
-
 ## Ownership and Support
 
 | Function | Role or route |

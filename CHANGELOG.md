@@ -19,6 +19,15 @@ All notable changes to the controlled course repository are recorded here. Pre-r
 
 
 
+### 0.9.0 — 2026-08-26 — In-review readiness
+
+- Promoted the `01-program` baseline to `validated` / `1.0.0`.
+- Promoted reviewed M00–M03 content and supporting files to `validated` / `1.0.0`.
+- Added role-based reviewer, TCOD approval, and release-date metadata to validated content.
+- Reconciled programme, module, dependency, reference, and traceability information following validation review.
+- Removed obsolete M03 demonstration validation material.
+- Confirmed repository metadata and structural validation passes successfully.
+
 
 ## 0.9.0 — 2026-08-21 — In-review readiness
 

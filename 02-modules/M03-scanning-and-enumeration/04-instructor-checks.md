@@ -2,8 +2,8 @@
 id: M03-CHECKS
 title: M03 Instructor Checks
 type: instructor-checks
-status: in-review
-version: "0.9.0"
+status: validated
+version: "1.0.0"
 owner: TCOD
 audience: [cadre]
 export: exclude
@@ -11,6 +11,11 @@ last_reviewed: 2026-08-03
 tags: [observation, evidence, scanning, enumeration, readiness]
 module: M03
 module_objectives: [M03-LO-01, M03-LO-02, M03-LO-03, M03-LO-04, M03-LO-05, M03-LO-06]
+reviewers:
+  - technical-reviewer
+  - instructional-reviewer
+approved_by: TCOD
+release_date: 2026-08-26
 ---
 
 # M03 Instructor Checks

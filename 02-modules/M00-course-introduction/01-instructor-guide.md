@@ -2,16 +2,21 @@
 id: M00-INSTRUCTOR
 title: M00 Instructor Guide
 type: instructor-guide
-status: in-review
-version: "0.9.0"
+status: validated
+version: "1.0.0"
 owner: TCOD
 audience: [cadre]
 export: exclude
-last_reviewed: 2026-08-03
+last_reviewed: 2026-08-24
 tags: [m00, instructor-guide, linux, networking, readiness, evidence, cyber-kill-chain]
 module: M00
 module_objectives: [M00-LO-01, M00-LO-02, M00-LO-03, M00-LO-04, M00-LO-05, M00-LO-06, M00-LO-07, M00-LO-08]
 poi_activities: [P1-M00-01]
+reviewers:
+  - technical-reviewer
+  - instructional-reviewer
+approved_by: TCOD
+release_date: 2026-08-24
 ---
 
 # M00 Instructor Guide

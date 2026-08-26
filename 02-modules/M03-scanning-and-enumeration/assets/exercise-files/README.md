@@ -2,14 +2,19 @@
 id: M03-EXERCISE-FILES-README
 title: M03 Exercise Files
 type: asset-readme
-status: in-review
-version: "0.9.0"
+status: validated
+version: "1.0.0"
 owner: TCOD
 audience: [cadre, student]
 export: include
-last_reviewed: 2026-08-03
+last_reviewed: 2026-08-26
 tags: [m03, exercise-files, evidence]
 module: M03
+reviewers:
+  - technical-reviewer
+  - instructional-reviewer
+approved_by: TCOD
+release_date: 2026-08-26
 ---
 
 # M03 Exercise Files

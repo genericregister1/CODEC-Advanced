@@ -2,12 +2,12 @@
 id: M00-OVERVIEW
 title: M00 — Course Introduction
 type: module-overview
-status: in-review
-version: "0.9.0"
+status: validated
+version: "1.0.0"
 owner: TCOD
 audience: [cadre, student]
 export: include
-last_reviewed: 2026-08-03
+last_reviewed: 2026-08-24
 tags: [course-orientation, authorization, linux, networking, readiness, evidence, cyber-kill-chain]
 module: M00
 phase: phase-1
@@ -25,6 +25,11 @@ labs: []
 prerequisites: []
 enables: [M01, M02, M03, M04, M12, P2-OPS]
 module_objectives: [M00-LO-01, M00-LO-02, M00-LO-03, M00-LO-04, M00-LO-05, M00-LO-06, M00-LO-07, M00-LO-08]
+reviewers:
+  - technical-reviewer
+  - instructional-reviewer
+approved_by: TCOD
+release_date: 2026-08-24
 ---
 
 # M00 — Course Introduction
@@ -151,18 +156,6 @@ Each student should complete:
 2. one lightweight practice entry using [[assets/exercise-files/m00-evidence-practice-record|M00 Evidence Practice Record]].
 
 Cadre record topic-specific observations in the cadre-only M00 instructor checks. Safety, authorization, source/target/interface verification, and unresolved unsafe infrastructure states may trigger a temporary readiness hold.
-
-## Release Dependencies
-
-Before M00 can become `validated`:
-
-- the cohort environment brief and build manifest must be instantiated;
-- commands must be rehearsed on the delivered Kali 2026.2 cohort image;
-- the exact VirtualBox version and VM inventory must be verified;
-- the Print Screen shortcut procedure must be confirmed on the delivered desktop configuration;
-- the approved evidence root, submission route, local test endpoint, designated VM, and support route must be resolved;
-- student and cadre presentation builds must be inspected; and
-- the module must receive technical, instructional, export, and approval review.
 
 ## Student Navigation
 

@@ -3,16 +3,21 @@ id: M00-LABS
 title: M00 Lab Integration
 type: lab-integration
 status: in-review
-version: "0.9.0"
+version: "1.0.0"
 owner: TCOD
 audience: [cadre]
 export: exclude
-last_reviewed: 2026-08-03
+last_reviewed: 2026-08-24
 tags: [m00, readiness, virtualbox, isolation, bare-metal-kali]
 module: M00
 labs: []
 module_objectives: [M00-LO-02, M00-LO-05, M00-LO-06, M00-LO-07]
 poi_activities: [P1-M00-01]
+reviewers:
+  - technical-reviewer
+  - instructional-reviewer
+approved_by: TCOD
+release_date: 2026-08-24
 ---
 
 # M00 Lab Integration

@@ -2,14 +2,19 @@
 id: DOC-021
 title: CODEC Advanced Program Overview
 type: program-overview
-status: in-review
-version: "0.9.0"
+status: validated
+version: "1.0.0"
 owner: TCOD
 audience: [cadre, student]
 export: include
-last_reviewed: 2026-08-19
+last_reviewed: 2026-08-24
 tags: [program, delivery, student-navigation]
 phase: course-wide
+reviewers:
+  - technical-reviewer
+  - instructional-reviewer
+approved_by: TCOD
+release_date: 2026-08-24
 ---
 
 # CODEC Advanced Program Overview
@@ -85,7 +90,7 @@ M13 and M14 are mandatory in every normal delivery. In the reference schedule, D
 5. Day 9 closes with Day 10 handoff preparation while scenario access remains suspended.
 6. Authorized scenario access is restored on Day 10 and operations continue from the preserved state using the new capability.
 
-LAB-05 is the approved M13/M14 technical environment for pre-release review. M13 uses LAB-05 for web enumeration and handoff; M14 uses the same environment for controlled vulnerability validation. Phase 2 scenario operations remain suspended through Day 9 and resume on Day 10 from the preserved scenario state.
+Phase 2 scenario operations remain suspended through Day 9 and resume on Day 10 from the preserved scenario state.
 
 ### Phase 2 and Course Closeout
 

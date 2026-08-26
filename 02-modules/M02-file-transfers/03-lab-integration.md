@@ -2,16 +2,21 @@
 id: M02-LABS
 title: M02 Lab Integration
 type: lab-integration
-status: in-review
-version: "0.9.0"
+status: validated
+version: "1.0.0"
 owner: TCOD
 audience: [cadre]
 export: exclude
-last_reviewed: 2026-08-03
+last_reviewed: 2026-08-26
 tags: [lab-01, file-transfer, http, scp, smb, integration]
 module: M02
 labs: [LAB-01]
 module_objectives: [M02-LO-01, M02-LO-02, M02-LO-03, M02-LO-04, M02-LO-05, M02-LO-06]
+reviewers:
+  - technical-reviewer
+  - instructional-reviewer
+approved_by: TCOD
+release_date: 2026-08-26
 ---
 
 # M02 Lab Integration
@@ -23,8 +28,6 @@ module_objectives: [M02-LO-01, M02-LO-02, M02-LO-03, M02-LO-04, M02-LO-05, M02-L
 | [[../../03-labs/LAB-01-file-transfers/00-lab-overview\|LAB-01 — File Transfers]] | Required HTTP, SCP, SMB, verification, troubleshooting, evidence, and cleanup practice | [[../../03-labs/LAB-01-file-transfers/02-quick-reference\|LAB-01 quick reference]] | [[../../03-labs/LAB-01-file-transfers/01-lab-guide\|LAB-01 guide]]; [[../../03-labs/LAB-01-file-transfers/03-validation-checklist\|LAB-01 validation checklist]] |
 
 LAB-01 owns topology, accounts, service installation, snapshots, reset, validation, and infrastructure troubleshooting. M02 owns the instructional sequence, readiness standard, evidence expectations, and method classifications.
-
-M02 does not use LAB-02. Any stale M02-to-LAB-02 reference is invalid.
 
 ## Required Topology and Roles
 

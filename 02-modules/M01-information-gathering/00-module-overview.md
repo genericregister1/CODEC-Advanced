@@ -2,12 +2,12 @@
 id: M01-OVERVIEW
 title: M01 — Information Gathering
 type: module-overview
-status: in-review
-version: "0.9.0"
+status: validated
+version: "1.0.0"
 owner: TCOD
 audience: [cadre, student]
 export: include
-last_reviewed: 2026-08-11
+last_reviewed: 2026-08-24
 tags: [information-gathering, osint, evidence, search, dns, certificate-transparency, opsec]
 module: M01
 phase: phase-1
@@ -25,6 +25,11 @@ labs: []
 prerequisites: [M00]
 enables: [M02, M03, M12, P2-OPS, P2-REPORT]
 module_objectives: [M01-LO-01, M01-LO-02, M01-LO-03, M01-LO-04, M01-LO-05]
+reviewers:
+  - technical-reviewer
+  - instructional-reviewer
+approved_by: TCOD
+release_date: 2026-08-24
 ---
 
 # M01 — Information Gathering

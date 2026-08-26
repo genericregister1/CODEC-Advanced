@@ -3,14 +3,19 @@ id: M01-INSTRUCTOR
 title: M01 Instructor Guide
 type: instructor-guide
 status: in-review
-version: "0.9.0"
+version: "1.0.0"
 owner: TCOD
 audience: [cadre]
 export: exclude
-last_reviewed: 2026-08-11
+last_reviewed: 2026-08-24
 tags: [m01, instructor-guide, information-gathering, osint, dns, demonstration-control]
 module: M01
 module_objectives: [M01-LO-01, M01-LO-02, M01-LO-03, M01-LO-04, M01-LO-05]
+reviewers:
+  - technical-reviewer
+  - instructional-reviewer
+approved_by: TCOD
+release_date: 2026-08-24
 ---
 
 # M01 Instructor Guide

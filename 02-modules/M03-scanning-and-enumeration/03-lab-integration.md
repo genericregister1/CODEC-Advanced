@@ -2,16 +2,21 @@
 id: M03-LABS
 title: M03 Lab Integration
 type: lab-integration
-status: in-review
-version: "0.9.0"
+status: validated
+version: "1.0.0"
 owner: TCOD
 audience: [cadre]
 export: exclude
-last_reviewed: 2026-08-03
+last_reviewed: 2026-08-26
 tags: [lab-integration, lab-02, scanning, enumeration, readiness]
 module: M03
 labs: [LAB-02]
 module_objectives: [M03-LO-01, M03-LO-02, M03-LO-03, M03-LO-04, M03-LO-05, M03-LO-06]
+reviewers:
+  - technical-reviewer
+  - instructional-reviewer
+approved_by: TCOD
+release_date: 2026-08-26
 ---
 
 # M03 Lab Integration
@@ -37,8 +42,6 @@ DHCP in final state:          disabled
 ```
 
 The actual host-only interface name is deployment-variable and must be resolved before delivery. Do not hard-code `vboxnet0`, `vboxnet1`, `eth1`, or another interface name into the student workflow.
-
-The August 2026 technical validation used a temporary Kali VM at `10.10.7.40`. That source configuration validates the target baselines only; it is not the classroom source design.
 
 ## Objective-to-Lab Mapping
 
@@ -230,14 +233,4 @@ When the source path, target VM, service, UDP timing, or complete scan prevents 
 
 Prepared output is a substitute for interpretation evidence, not automatic proof of independent execution.
 
-## Direct LAB-02 Changes Approved for M03
 
-- Normalize the source to bare-metal Kali and remove the stale Kali-VM/`10.10.7.50` classroom assumption.
-- Preserve the deployment-variable interface name.
-- Preserve the three targets, addresses, services, snapshots, and TCP/8080 behavior.
-- Separate M03 enumeration from M04 exploitation boundaries.
-- Pin validated target results and add fallback output.
-- Revise the student quick reference.
-- Retain unresolved TODO items until substantively resolved.
-
-No LAB-02 redesign, additional VM, target replacement, or authenticated-enumeration expansion is authorized by this workstream.

@@ -2,29 +2,33 @@
 id: M02-REFS
 title: M02 References
 type: references
-status: in-review
-version: "0.9.0"
+status: validated
+version: "1.0.0"
 owner: TCOD
 audience: [cadre]
 export: exclude
-last_reviewed: 2026-08-03
+last_reviewed: 2026-08-26
 tags: [file-transfer, technical-reference, version-sensitive]
 module: M02
+reviewers:
+  - technical-reviewer
+  - instructional-reviewer
+approved_by: TCOD
+release_date: 2026-08-26
 ---
 
 # M02 References
 
 ## Repository-Authoritative Sources
 
-| Source | Use in M02 | Authority |
-|---|---|---|
-| [[../../00-course/course-objectives#CO-03 — File Transfers\|CO-03 — File Transfers]] | Required capability, integrity, safeguards, troubleshooting, evidence, and cleanup | Course objective |
-| [[../../01-program/program-of-instruction#Day 02 — M01 Information Gathering, M02 File Transfers, M03 Scanning and Enumeration\|Day 2 POI]] | `P1-M02-01` 45-minute concept block and `P1-M02-LAB` 105-minute practical block | Scheduling |
-| [[../../01-program/module-sequence\|Module sequence]] | M00 prerequisite, M01 research/evidence discipline, M02 non-blocking context boundary, M03 downstream dependency | Program sequence |
-| [[../../03-labs/LAB-01-file-transfers/01-lab-guide\|LAB-01 guide]] | Topology, accounts, services, snapshots, reset, and backend validation | Laboratory |
-| [[../../04-assessments/reporting/lightweight-evidence-report\|Lightweight evidence report]] | Course-wide evidence structure | Assessment/reporting |
-| `File Transfer.md` supplied to the M02 workstream | Intended method progression, Windows/Linux examples, operational framing, and candidate methods | Primary content notes; adapted to approved scope |
-| `M02 clarifications.md` supplied to the M02 workstream | Approved method classifications, environment, timing, exercise, evidence, presentation, and delivery decisions | Workstream decisions |
+| Source                                                                                                                                      | Use in M02                                                                                                       | Authority                                        |
+| ------------------------------------------------------------------------------------------------------------------------------------------- | ---------------------------------------------------------------------------------------------------------------- | ------------------------------------------------ |
+| [[../../00-course/course-objectives#CO-03 — File Transfers\|CO-03 — File Transfers]]                                                        | Required capability, integrity, safeguards, troubleshooting, evidence, and cleanup                               | Course objective                                 |
+| [[../../01-program/program-of-instruction#Day 02 — M01 Information Gathering, M02 File Transfers, M03 Scanning and Enumeration\|Day 2 POI]] | `P1-M02-01` 45-minute concept block and `P1-M02-LAB` 105-minute practical block                                  | Scheduling                                       |
+| [[../../01-program/module-sequence\|Module sequence]]                                                                                       | M00 prerequisite, M01 research/evidence discipline, M02 non-blocking context boundary, M03 downstream dependency | Program sequence                                 |
+| [[../../03-labs/LAB-01-file-transfers/01-lab-guide\|LAB-01 guide]]                                                                          | Topology, accounts, services, snapshots, reset, and backend validation                                           | Laboratory                                       |
+| [[../../04-assessments/reporting/lightweight-evidence-report\|Lightweight evidence report]]                                                 | Course-wide evidence structure                                                                                   | Assessment/reporting                             |
+
 
 ## External Primary Technical References
 
@@ -100,6 +104,3 @@ Record in the LAB-01 validation checklist:
 - optional FTP authentication and write behavior if selected; and
 - student/cadre export and presentation-build results.
 
-## Source Adaptation Record
-
-The supplied flow notes included public payload examples, fileless execution, real sensitive-file examples, user-agent modification, control bypasses, WebDAV, and numerous alternative methods. M02 preserves the transfer-role reasoning and representative Windows/Linux method families while replacing all payloads with benign controlled files and excluding execution, evasion, public downloads, sensitive data, and methods that do not fit the 150-minute fundamentals allocation.

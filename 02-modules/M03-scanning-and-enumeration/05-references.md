@@ -2,14 +2,19 @@
 id: M03-REFS
 title: M03 References
 type: references
-status: in-review
-version: "0.9.0"
+status: validated
+version: "1.0.0"
 owner: TCOD
 audience: [cadre]
 export: exclude
-last_reviewed: 2026-08-03
+last_reviewed: 2026-08-26
 tags: [references, nmap, searchsploit, validation]
 module: M03
+reviewers:
+  - technical-reviewer
+  - instructional-reviewer
+approved_by: TCOD
+release_date: 2026-08-26
 ---
 
 # M03 References
@@ -44,30 +49,6 @@ module: M03
 | SearchSploit documentation — `https://www.exploit-db.com/searchsploit/` and official PDF | Reviewed 2026-08-03 | Exact-term offline candidate research and XML awareness | Local database results vary by update state; record query and result date |
 | curl command-line documentation — `https://curl.se/docs/manpage.html` | Current online reference, reviewed 2026-08-03 | HTTP response and header review | Use unauthenticated requests only in M03 |
 | OpenSSL command documentation — `https://docs.openssl.org/` | Current online reference, reviewed 2026-08-03 | Optional TLS certificate/session inspection | Delivered target is intentionally legacy; do not modernize it |
-
-## Validation Record
-
-Technical validation performed on 2026-08-03 used:
-
-```text
-Nmap 7.99
-Temporary validation source: 10.10.7.40/24
-Target network: 10.10.7.0/24
-Windows: 10.10.7.10
-LinuxServices: 10.10.7.20
-Kioptrix: 10.10.7.30
-```
-
-The temporary source validates target behavior but does not replace the bare-metal Kali classroom design.
-
-Validated results include:
-
-- discovery of the three targets;
-- complete TCP scans completing in approximately 18–31 seconds on the validation system;
-- Windows TCP and selected UDP baselines;
-- LinuxServices service versions and HTTP behavior;
-- normal SYN `filtered` and SYN+URG `open` results on TCP/8080; and
-- Kioptrix Apache/mod_ssl/OpenSSL, RPC, SSH, and Samba exposure.
 
 ## Version-Sensitive Controls
 
@@ -126,9 +107,7 @@ The instructor may remove a script when the delivered version behaves differentl
 ## Known Limitations
 
 - The validated Nmap output identified `Samba smbd` but did not establish an exact Samba version.
-- Searchsploit candidate output was not captured in the 2026-08-03 validation archive and must be validated before first delivery.
 - Target clocks may differ from the source workstation; use source-side timestamps and record target time differences.
 - Nmap OS detection is condition-dependent and may return broad or inaccurate guesses.
 - UDP results may remain ambiguous.
 - Windows dynamic RPC ports can change.
-- Prepared output supports interpretation but does not prove independent execution.

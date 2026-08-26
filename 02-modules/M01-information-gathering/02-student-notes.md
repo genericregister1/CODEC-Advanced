@@ -2,15 +2,20 @@
 id: M01-STUDENT
 title: M01 Student Notes
 type: student-notes
-status: in-review
-version: "0.9.0"
+status: validated
+version: "1.0.0"
 owner: TCOD
 audience: [cadre, student]
 export: include
-last_reviewed: 2026-08-11
+last_reviewed: 2026-08-24
 tags: [m01, information-gathering, osint, search, dns, evidence, opsec]
 module: M01
 module_objectives: [M01-LO-01, M01-LO-02, M01-LO-03, M01-LO-04, M01-LO-05]
+reviewers:
+  - technical-reviewer
+  - instructional-reviewer
+approved_by: TCOD
+release_date: 2026-08-24
 ---
 
 # M01 Student Notes

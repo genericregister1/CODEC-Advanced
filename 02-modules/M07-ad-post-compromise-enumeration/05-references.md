@@ -2,14 +2,19 @@
 id: M07-REFS
 title: M07 References
 type: references
-status: in-review
-version: "0.9.0"
+status: validated
+version: "1.0.0"
 owner: TCOD
 audience: [cadre]
 export: exclude
-last_reviewed: 2026-08-05
+last_reviewed: 2026-08-29
 tags: [active-directory, post-compromise, enumeration, ldap, bloodhound, references]
 module: M07
+reviewers:
+  - technical-reviewer
+  - instructional-reviewer
+approved_by: TCOD
+release_date: 2026-08-29
 ---
 
 # M07 References
@@ -52,32 +57,6 @@ module: M07
 - ldapdomaindump output names are stable conceptually, but exact files can vary by options and domain content.
 - Impacket examples evolve; M07 uses them for enumeration awareness, not complete tool training.
 - Microsoft AD behavior and default permissions vary by domain policy and object ACLs. Teach validation of the current lab state, not memorization of a universal enterprise default.
-
-## Placeholder Register
-
-| Conceptual area | Placeholder |
-|---|---|
-| NXC target scope | `<TARGET_IP_OR_CIDR>` |
-| Specific target host | `<TARGET_IP>` |
-| Domain | `<DOMAIN>` |
-| Domain user | `<DOMAIN_USER>` |
-| Password | `<PASSWORD>` |
-| Domain controller IP | `<DC_IP>` |
-| ldapdomaindump execution | `<PLACEHOLDER - CODE to RUN ldapdomain dump>` |
-| bloodhound-ce-python execution | `<PLACEHOLDER - BH-CE-PY CODE HERE>` |
-| bloodhound-ce-python output | `<PLACEHOLDER - BH-CE-PY OUTPUT>` |
-| NXC BloodHound collector execution | `<PLACEHOLDER - NXC BH COLLECTOR CODE>` |
-| NXC BloodHound output | `<PLACEHOLDER - NXC BH OUTPUT>` |
-| SharpHound staging | `<PLACEHOLDER - CREATE FOLDER ON KALI, USE IMPACKET-SMBERVER, PREPARE SHARPHOUND BINARY>` |
-| SharpHound Windows execution/retrieval | `<PLACEHOLDER - PSEXEC SHELL, MOUNT SHARE, DOWNLOAD BINARY, EXECUTE, MOV ZIP TO SHARE, CLEANUP>` |
-| SharpHound output handling | `<PLACEHOLDER - ON KALI UNZIP, SHOW ..>` |
-
-## Placeholder Corrections Applied
-
-| Correction | Result | Reason |
-|---|---|---|
-| NXC BloodHound output placeholder spelling | `<PLACEHOLDER - NXC BH OUTPUT>` | Approved spelling correction |
-| SharpHound transfer placeholder spelling | `<PLACEHOLDER - PSEXEC SHELL, MOUNT SHARE, DOWNLOAD BINARY, EXECUTE, MOV ZIP TO SHARE, CLEANUP>` | Approved spelling correction |
 
 ## Revalidation Triggers
 

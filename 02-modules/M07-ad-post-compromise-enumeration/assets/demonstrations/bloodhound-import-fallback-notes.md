@@ -2,14 +2,19 @@
 id: M07-ASSET-BLOODHOUND-FALLBACK
 title: M07 BloodHound Import Fallback Notes
 type: demonstration-fallback-output
-status: in-review
-version: "0.9.0"
+status: validated
+version: "1.0.0"
 owner: TCOD
 audience: [cadre]
 export: exclude
-last_reviewed: 2026-08-05
+last_reviewed: 2026-08-29
 tags: [m07, bloodhound, sanitized-output, fallback]
 module: M07
+reviewers:
+  - technical-reviewer
+  - instructional-reviewer
+approved_by: TCOD
+release_date: 2026-08-29
 ---
 
 # M07 BloodHound Import Fallback Notes

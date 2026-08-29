@@ -2,14 +2,19 @@
 id: M06-CHECKS
 title: M06 Instructor Checks
 type: instructor-checks
-status: in-review
-version: "0.9.0"
+status: validated
+version: "1.0.0"
 owner: TCOD
 audience: [cadre]
 export: exclude
-last_reviewed: 2026-08-04
+last_reviewed: 2026-08-28
 tags: [active-directory, initial-access, checks, readiness]
 module: M06
+reviewers:
+  - technical-reviewer
+  - instructional-reviewer
+approved_by: TCOD
+release_date: 2026-08-28
 ---
 
 # M06 Instructor Checks
@@ -29,20 +34,20 @@ module: M06
 
 ## Practical Observation
 
-| ID | Observable behavior | Complete |
-|---|---|---|
-| M06-PC-01 | Confirms source system, LAB-03 boundary, evidence directory, and stop conditions before execution | [ ] |
-| M06-PC-02 | Captures LLMNR authentication material using only the approved placeholder workflow | [ ] |
-| M06-PC-03 | Correctly classifies the captured material and records the capture event | [ ] |
-| M06-PC-04 | Successfully cracks the deliberately recoverable laboratory password with the approved placeholder workflow | [ ] |
-| M06-PC-05 | Validates SMB relay target eligibility before execution | [ ] |
-| M06-PC-06 | Executes the approved SMB relay workflow and interprets the output category | [ ] |
-| M06-PC-07 | Obtains shell access through approved Metasploit/password and Metasploit/hash workflows or records instructor-approved equivalent demonstration evidence | [ ] |
-| M06-PC-08 | Obtains shell access through approved PsExec/password and PsExec/hash workflows or records instructor-approved equivalent demonstration evidence | [ ] |
-| M06-PC-09 | Performs only minimal identity/host/privilege validation and stops before enumeration | [ ] |
-| M06-PC-10 | Runs the IPv6 workflow only during the instructor-controlled window and records output category | [ ] |
-| M06-PC-11 | Executes the approved printer passback workflow and records credential-exposure evidence category | [ ] |
-| M06-PC-12 | Produces one compact evidence report and M07 handoff note | [ ] |
+| ID        | Observable behavior                                                                                                                                      | Complete |
+| --------- | -------------------------------------------------------------------------------------------------------------------------------------------------------- | -------- |
+| M06-PC-01 | Confirms source system, LAB-03 boundary, evidence directory, and stop conditions before execution                                                        | [ ]      |
+| M06-PC-02 | Captures LLMNR authentication material using only the approved coder workflow                                                                            | [ ]      |
+| M06-PC-03 | Correctly classifies the captured material and records the capture event                                                                                 | [ ]      |
+| M06-PC-04 | Successfully cracks the deliberately recoverable laboratory password with the approved command workflow                                                  | [ ]      |
+| M06-PC-05 | Validates SMB relay target eligibility before execution                                                                                                  | [ ]      |
+| M06-PC-06 | Executes the approved SMB relay workflow and interprets the output category                                                                              | [ ]      |
+| M06-PC-07 | Obtains shell access through approved Metasploit/password and Metasploit/hash workflows or records instructor-approved equivalent demonstration evidence | [ ]      |
+| M06-PC-08 | Obtains shell access through approved PsExec/password and PsExec/hash workflows or records instructor-approved equivalent demonstration evidence         | [ ]      |
+| M06-PC-09 | Performs only minimal identity/host/privilege validation and stops before enumeration                                                                    | [ ]      |
+| M06-PC-10 | Runs the IPv6 workflow only during the instructor-controlled window and records output category                                                          | [ ]      |
+| M06-PC-11 | Executes the approved printer passback workflow and records credential-exposure evidence category                                                        | [ ]      |
+| M06-PC-12 | Produces one compact evidence report and M07 handoff note                                                                                                | [ ]      |
 
 ## Evidence Acceptance Criteria
 
@@ -50,7 +55,7 @@ Evidence is sufficient when it allows the instructor to reconstruct:
 
 - what method was attempted;
 - what prerequisite was validated;
-- what approved placeholder step was used;
+- what approved command step was used;
 - what target or event was involved;
 - what output category was observed;
 - what identity/privilege was proven where applicable;

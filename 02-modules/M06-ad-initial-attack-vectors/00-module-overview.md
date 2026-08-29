@@ -2,12 +2,12 @@
 id: M06-OVERVIEW
 title: M06 — AD Initial Attack Vectors
 type: module-overview
-status: in-review
-version: "0.9.0"
+status: validated
+version: "1.0.0"
 owner: TCOD
 audience: [cadre, student]
 export: include
-last_reviewed: 2026-08-04
+last_reviewed: 2026-08-28
 tags: [active-directory, initial-access, llmnr, smb-relay, ipv6, passback, shell-access]
 module: M06
 phase: phase-1
@@ -25,6 +25,11 @@ labs: [LAB-03]
 prerequisites: [M00, M02, M03, M04, M05]
 enables: [M07, M08, M09, M10, M11, M12, P2-OPS]
 module_objectives: [M06-LO-01, M06-LO-02, M06-LO-03, M06-LO-04, M06-LO-05, M06-LO-06]
+reviewers:
+  - technical-reviewer
+  - instructional-reviewer
+approved_by: TCOD
+release_date: 2026-08-28
 ---
 
 # M06 — AD Initial Attack Vectors
@@ -125,12 +130,11 @@ The AD foundation check before M06, Day 3 immediate checks, daily closeout, brea
 Students require:
 
 - M00 authorization, scope, stop-work, safe lab conduct, workstation, and evidence discipline;
+- M01 information-source and research discipline;
 - M02 local file organization and controlled artifact handling;
 - M03 host/service observation and prerequisite validation;
 - M04 access validation, shell identity checks, supported troubleshooting, and exploitation boundaries; and
 - M05 Active Directory identity, domain controller, domain member, DNS, authentication, authorization, NTLM, LDAP, SMB, RDP, and WinRM awareness.
-
-M01 remains scaffold maturity and is not a direct content dependency.
 
 The M06-to-M07 handoff must contain:
 
@@ -202,5 +206,3 @@ A student is ready for M07 when the instructor observes that the student can:
 - Use the presentation package supplied for the cohort.
 - Follow instructor direction for all LAB-03 activity.
 - Use the repository-approved lightweight evidence model and local per-student evidence directory.
-
-<NOTE: LINK TO M06 OR LAB-03 EXACT TOOLING QUICK REFERENCE SHOULD BE HERE>

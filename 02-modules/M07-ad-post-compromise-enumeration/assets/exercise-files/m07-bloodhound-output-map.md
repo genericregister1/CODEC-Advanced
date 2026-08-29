@@ -2,14 +2,19 @@
 id: M07-ASSET-BLOODHOUND-MAP
 title: M07 BloodHound Output Map
 type: exercise-file
-status: in-review
-version: "0.9.0"
+status: validated
+version: "1.0.0"
 owner: TCOD
 audience: [student]
 export: include
-last_reviewed: 2026-08-05
+last_reviewed: 2026-08-29
 tags: [m07, bloodhound, output-map, graph-analysis]
 module: M07
+reviewers:
+  - technical-reviewer
+  - instructional-reviewer
+approved_by: TCOD
+release_date: 2026-08-29
 ---
 
 # M07 BloodHound Output Map

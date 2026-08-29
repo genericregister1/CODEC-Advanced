@@ -2,14 +2,19 @@
 id: M07-ASSET-FALLBACK-INDEX
 title: M07 Fallback Output Index
 type: demonstration-fallback-index
-status: in-review
-version: "0.9.0"
+status: validated
+version: "1.0.0"
 owner: TCOD
 audience: [cadre]
 export: exclude
-last_reviewed: 2026-08-05
+last_reviewed: 2026-08-29
 tags: [m07, fallback, demonstrations, ldap, bloodhound]
 module: M07
+reviewers:
+  - technical-reviewer
+  - instructional-reviewer
+approved_by: TCOD
+release_date: 2026-08-29
 ---
 
 # M07 Fallback Output Index

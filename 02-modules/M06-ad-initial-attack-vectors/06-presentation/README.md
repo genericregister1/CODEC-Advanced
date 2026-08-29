@@ -2,14 +2,19 @@
 id: PRES-M06-README
 title: M06 Presentation
 type: presentation-readme
-status: in-review
-version: "0.9.0"
+status: validated
+version: "1.0.0"
 owner: TCOD
 audience: [cadre]
 export: exclude
-last_reviewed: 2026-08-04
+last_reviewed: 2026-08-28
 tags: [presentation, revealjs, active-directory, initial-access]
 module: M06
+reviewers:
+  - technical-reviewer
+  - instructional-reviewer
+approved_by: TCOD
+release_date: 2026-08-28
 ---
 
 # M06 Presentation

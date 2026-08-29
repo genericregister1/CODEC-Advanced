@@ -2,14 +2,19 @@
 id: M06-REFS
 title: M06 References
 type: references
-status: in-review
-version: "0.9.0"
+status: validated
+version: "1.0.0"
 owner: TCOD
 audience: [cadre]
 export: exclude
-last_reviewed: 2026-08-04
+last_reviewed: 2026-08-28
 tags: [active-directory, initial-access, references, validation]
 module: M06
+reviewers:
+  - technical-reviewer
+  - instructional-reviewer
+approved_by: TCOD
+release_date: 2026-08-28
 ---
 
 # M06 References
@@ -55,37 +60,6 @@ module: M06
 - IPv6 and LDAP hardening guidance may evolve; revalidate defensive guidance before pilot and before release `1.0.0`.
 - Tool behavior, option names, output formatting, and package locations must be validated on the delivered Kali build before first delivery.
 - This module intentionally preserves placeholders. Populated command syntax and exact expected output belong to the controlled instructor command pack, not this source package.
-
-## Placeholder Register
-
-| Conceptual area | Placeholder |
-|---|---|
-| Responder help | `<PLACEHOLDER - RESPONDER HELP COMMAND>` |
-| Responder run | `<PLACEHOLDER - RESPONDER RUN COMMAND>` |
-| LLMNR capture output | `<PLACEHOLDER - EXPECTED OUTPUT FROM CAPTURING NTLM HASH SHOULD BE HERE>` |
-| LLMNR cracking command | `<PLACEHOLDER - CODE TO CRACK CAPTURED HASH FROM RESPONDER>` |
-| LLMNR cracked output | `<PLACEHOLDER - EXAMPLE OUTPUT SNIPPED OF CRACKED HASH>` |
-| SMB target identification | `<PLACEHOLDER - CODE FOR NMAP TO FIND SUITABLE HOST>` |
-| SMB relay Responder | `<PLACEHOLDER - CODE TO RUN APPROPRIATE RESPONDER>` |
-| SMB relay tool | `<PLACEHOLDER - CODE TO RUN IMPACKET-NTLMRELAY>` |
-| SMB relay expected output | `<PLACEHOLDER - OUTPUT SHOWING EXPECTED OUTPUT>` |
-| SMB relay interactive | `<PLACEHOLDER - CODE TO RUN impacket-ntlmrelayx in interactive mode with output example>` |
-| SMB relay interactive marker | `<PLACEHOLDER - OUTPUT EXAMPLE PART WITH Started interactive SMB client shell>` |
-| SMB relay bind | `<PLACEHOLDER - CODE FOR NC BIND TO THAT CONNECTION>` |
-| SMB relay bind output | `<PLACEHOLDER - EXAMPLE OUTPUT FROM BINDING, TYPE HELP, LS, etc...>` |
-| SMB relay command proof | `<PLACEHOLDER - CODE FOR impacket-ntlmrelayx with -c "whoami">` |
-| SMB relay command proof output | `<PLACEHOLDER - OUTPUT FOR impacket-ntlmrelayx with -c "whoami" HERE>` |
-| Metasploit password | `<PLACEHOLDER - CODE FOR MSFCONSOLE, SET EXPLOIT, OPTIONS ETC. USE PASSWORD>` |
-| Metasploit hash | `<PLACEHOLDER - CODE FOR MSFCONSOLE, SET EXPLOIT, OPTIONS ETC. USE HASH>` |
-| Metasploit session handling | `<PLACEHOLDER - CODE TO OPEN SESSION IN METASPLOIT, LIST SESSIONS, SWITCH SESSIONS...>` |
-| PsExec password | `<PLACEHOLDER - CODE FOR impacket-psexec - PASSWORD>` |
-| PsExec hash | `<PLACEHOLDER - CODE FOR impacket-psexec - HASH>` |
-| IPv6 relay | `<PLACEHOLDER - CODE FOR impacket-ntlmrelayx setting for MITM6>` |
-| mitm6 run | `<PLACEHOLDER - CODE TO RUN MITM6>` |
-| IPv6 artifact listing | `<PLACEHOLDER - CODE WITH LS FOR LOOTME DIR>` |
-| IPv6 new-user output | `<PLACEHOLDER - EXAMPLE OUTPUT WITH NEW USER CREATED>` |
-| Passback listener | `<PLACEHOLDER - CODE TO RUN RESPONDER>` |
-| Passback output | `<PLACEHOLDER - EXAMPLE OUTPUT>` |
 
 ## Revalidation Triggers
 

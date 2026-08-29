@@ -2,15 +2,20 @@
 id: M05-STUDENT
 title: M05 Student Notes
 type: student-notes
-status: in-review
-version: "0.9.0"
+status: validated
+version: "1.0.0"
 owner: TCOD
 audience: [cadre, student]
 export: include
-last_reviewed: 2026-08-04
+last_reviewed: 2026-08-28
 tags: [active-directory, identity, authentication, authorization, domains, permissions]
 module: M05
 module_objectives: [M05-LO-01, M05-LO-02, M05-LO-03, M05-LO-04]
+reviewers:
+  - technical-reviewer
+  - instructional-reviewer
+approved_by: TCOD
+release_date: 2026-08-28
 ---
 
 # M05 Student Notes

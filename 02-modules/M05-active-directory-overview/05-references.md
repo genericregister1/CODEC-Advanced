@@ -2,32 +2,37 @@
 id: M05-REFS
 title: M05 References
 type: references
-status: in-review
-version: "0.9.0"
+status: validated
+version: "1.0.0"
 owner: TCOD
 audience: [cadre]
 export: exclude
-last_reviewed: 2026-08-04
+last_reviewed: 2026-08-28
 tags: [active-directory, references, microsoft-learn, technical-validation]
 module: M05
 module_objectives: [M05-LO-01, M05-LO-02, M05-LO-03, M05-LO-04]
+reviewers:
+  - technical-reviewer
+  - instructional-reviewer
+approved_by: TCOD
+release_date: 2026-08-28
 ---
 
 # M05 References
 
 ## Repository Authority Reviewed
 
-| Source | Use in M05 | Last validated |
-|---|---|---|
-| `00-course/course-objectives.md` | CO-06 objective, condition, standard, and expected proficiency | 2026-08-04 |
-| `00-course/glossary.md` | Controlled terminology and required domain/forest clarification | 2026-08-04 |
-| `01-program/program-of-instruction.md` | Day 3 placement, `P1-M05-01`, 45-minute duration, classroom method, and no-lab boundary | 2026-08-04 |
-| `01-program/module-catalog.md` | Authoritative M05 path, duration, maturity, and laboratory relationship | 2026-08-04 |
-| `01-program/course-traceability-matrix.md` | CO-06 implementation, observation, later reinforcement, and deliverable model | 2026-08-04 |
-| M00, M02, M03, and M04 `0.9.0` modules | Metadata, beginner-note, instructor-guide, checks, reference, and Reveal.js quality patterns | 2026-08-04 |
-| `03-labs/LAB-03-play-ground/02-quick-reference.md` | Student-safe `lospollos.local` names used in the conceptual diagrams | 2026-08-04 |
-| `03-labs/LAB-04-proving-grounds/` | Confirmation that M05 concepts are later applied in the M12 environment | 2026-08-04 |
-| Course-owner supplied `AD Components.md` | Primary lecture-content source and candidate physical/logical component material | 2026-08-04 |
+| Source                                             | Use in M05                                                                                   | Last validated |
+| -------------------------------------------------- | -------------------------------------------------------------------------------------------- | -------------- |
+| `00-course/course-objectives.md`                   | CO-06 objective, condition, standard, and expected proficiency                               | 2026-08-04     |
+| `00-course/glossary.md`                            | Controlled terminology and required domain/forest clarification                              | 2026-08-04     |
+| `01-program/program-of-instruction.md`             | Day 3 placement, `P1-M05-01`, 45-minute duration, classroom method, and no-lab boundary      | 2026-08-04     |
+| `01-program/module-catalog.md`                     | Authoritative M05 path, duration, maturity, and laboratory relationship                      | 2026-08-04     |
+| `01-program/course-traceability-matrix.md`         | CO-06 implementation, observation, later reinforcement, and deliverable model                | 2026-08-04     |
+| M00, M02, M03, and M04 `1.0.0` modules             | Metadata, beginner-note, instructor-guide, checks, reference, and Reveal.js quality patterns | 2026-08-04     |
+| `03-labs/LAB-03-play-ground/02-quick-reference.md` | Student-safe `lospollos.local` names used in the conceptual diagrams                         | 2026-08-04     |
+| `03-labs/LAB-04-proving-grounds/`                  | Confirmation that M05 concepts are later applied in the M12 environment                      | 2026-08-04     |
+| Course-owner supplied `AD Components.md`           | Primary lecture-content source and candidate physical/logical component material             | 2026-08-04     |
 
 ## Official Technical Sources
 

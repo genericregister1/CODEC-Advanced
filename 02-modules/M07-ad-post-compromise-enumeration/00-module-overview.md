@@ -2,12 +2,12 @@
 id: M07-OVERVIEW
 title: M07 — AD Post-Compromise Enumeration
 type: module-overview
-status: in-review
-version: "0.9.0"
+status: validated
+version: "1.0.0"
 owner: TCOD
 audience: [cadre, student]
 export: include
-last_reviewed: 2026-08-05
+last_reviewed: 2026-08-29
 tags: [active-directory, post-compromise, enumeration, ldap, bloodhound, nxc, impacket]
 module: M07
 phase: phase-1
@@ -25,6 +25,11 @@ labs: [LAB-03]
 prerequisites: [M00, M02, M03, M04, M05, M06]
 enables: [M08, M09, M10, M11, M12, P2-OPS]
 module_objectives: [M07-LO-01, M07-LO-02, M07-LO-03, M07-LO-04, M07-LO-05, M07-LO-06, M07-LO-07, M07-LO-08, M07-LO-09, M07-LO-10]
+reviewers:
+  - technical-reviewer
+  - instructional-reviewer
+approved_by: TCOD
+release_date: 2026-08-29
 ---
 
 # M07 — AD Post-Compromise Enumeration

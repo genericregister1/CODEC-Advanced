@@ -2,15 +2,20 @@
 id: M07-LAB
 title: M07 Lab Integration
 type: lab-integration
-status: in-review
-version: "0.9.0"
+status: validated
+version: "1.0.0"
 owner: TCOD
 audience: [cadre]
 export: exclude
-last_reviewed: 2026-08-05
+last_reviewed: 2026-08-29
 tags: [active-directory, lab-03, post-compromise, enumeration]
 module: M07
 labs: [LAB-03]
+reviewers:
+  - technical-reviewer
+  - instructional-reviewer
+approved_by: TCOD
+release_date: 2026-08-29
 ---
 
 # M07 Lab Integration
@@ -82,15 +87,15 @@ The module content should refer to “selected workstation” in most places and
 
 ## Tool Readiness
 
-| Tool | M07 role | Required validation |
+| Tool | M07 role | Required validation                                                                                 |
 |---|---|---|
-| NXC | Required student SMB/LDAP enumeration | Credential validation, users, groups, computers, shares, policy, DC list, SID |
+| NXC | Required student SMB/LDAP enumeration | Credential validation, users, groups, computers, shares, policy, DC list, SID                       |
 | Impacket | Demonstration/reference and optional selected practice | `GetADUsers`, `GetADComputers`, `lookupsid`, `smbclient`, `rpcdump`, `GetUserSPNs` enumeration-only |
-| ldapdomaindump | Required student collection where stable | Output path, HTML/JSON/grep files, fallback excerpts |
-| BloodHound CE | Required student import and bounded analysis | `bloodhound-start`, login, file ingest, current user node search |
-| bloodhound-ce-python | Required student collector | CE-compatible output archive or JSON files |
-| NXC BloodHound collector | Instructor demo | Placeholder workflow and expected output category |
-| SharpHound CE | Instructor demo / optional expansion | Windows-side execution, archive retrieval, cleanup, endpoint-control behavior |
+| ldapdomaindump | Required student collection where stable | Output path, HTML/JSON/grep files, fallback excerpts                                                |
+| BloodHound CE | Required student import and bounded analysis | `bloodhound-start`, login, file ingest, current user node search                                    |
+| bloodhound-ce-python | Required student collector | CE-compatible output archive or JSON files                                                          |
+| NXC BloodHound collector | Instructor demo | Approved workflow and expected output category                                                      |
+| SharpHound CE | Instructor demo / optional expansion | Windows-side execution, archive retrieval, cleanup, endpoint-control behavior                       |
 
 ## LAB-03 Quick Reference Impact
 
@@ -131,17 +136,3 @@ Stop M07 activity on:
 - SharpHound or collector detection followed by bypass attempts;
 - disruptive LDAP/DNS/SMB behavior; or
 - uncertainty about whether an action belongs to M07.
-
-## Deferred LAB-03 Redesign Items
-
-The following items should be owned by the later LAB-03 redevelopment workstream:
-
-- resolve Host-only Adapter versus Internal Network wording;
-- validate final host inventory and IP plan;
-- validate account/credential model for M06-to-M07 handoff;
-- validate deterministic workstation state for host enumeration;
-- validate whether session/logged-on-user output can be safely made repeatable;
-- update legacy BloodHound Python references;
-- separate M07 enumeration guidance from M08 ticket/cracking and M10 AD CS abuse material;
-- validate BloodHound CE package, collector compatibility, and import behavior on the final Kali build;
-- establish version-pinned fallback artifacts for first delivery.

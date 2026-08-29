@@ -2,16 +2,21 @@
 id: M05-LABS
 title: M05 Lab Integration
 type: lab-integration
-status: in-review
-version: "0.9.0"
+status: validated
+version: "1.0.0"
 owner: TCOD
 audience: [cadre]
 export: exclude
-last_reviewed: 2026-08-04
+last_reviewed: 2026-08-28
 tags: [active-directory, lab-boundary, downstream-integration]
 module: M05
 labs: []
 module_objectives: [M05-LO-01, M05-LO-02, M05-LO-03, M05-LO-04]
+reviewers:
+  - technical-reviewer
+  - instructional-reviewer
+approved_by: TCOD
+release_date: 2026-08-28
 ---
 
 # M05 Lab Integration
@@ -97,4 +102,4 @@ This fallback preserves the complete M05 outcome without requiring infrastructur
 
 ## Laboratory and Scenario Impact
 
-No changes to LAB-03, LAB-04, their exports, or Phase 2 scenarios are required for M05 `0.9.0`.
+No changes to LAB-03, LAB-04, their exports, or Phase 2 scenarios are required for M05 `1.0.0`.

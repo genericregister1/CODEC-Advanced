@@ -2,15 +2,20 @@
 id: M06-LABS
 title: M06 Lab Integration
 type: lab-integration
-status: in-review
-version: "0.9.0"
+status: validated
+version: "1.0.0"
 owner: TCOD
 audience: [cadre]
 export: exclude
-last_reviewed: 2026-08-04
+last_reviewed: 2026-08-28
 tags: [lab-03, active-directory, initial-access]
 module: M06
 labs: [LAB-03]
+reviewers:
+  - technical-reviewer
+  - instructional-reviewer
+approved_by: TCOD
+release_date: 2026-08-28
 ---
 
 # M06 Lab Integration
@@ -145,16 +150,3 @@ If a live technique fails due to lab drift, use the prepared fallback output for
 5. mitigation explanation.
 
 Fallback does not replace remediation for a student who targeted the wrong system, ignored stop conditions, or cannot classify the method.
-
-## Deferred LAB-03 Work
-
-Do not alter LAB-03 files during this M06 content package. Record any implementation defects through the improvement backlog and backend operator validation process.
-
-Deferred validation items:
-
-- final technical rehearsal of every M06 placeholder against the delivery LAB-03 image;
-- confirmation of printer passback reset behavior;
-- confirmation of IPv6 stop and snapshot restoration timing;
-- confirmation that `10.10.10.50` is documented in the future LAB-03 build/release package;
-- confirmation that all expected outputs match the instructor command pack; and
-- update LAB-03 documentation during the dedicated LAB-03 redevelopment workstream.

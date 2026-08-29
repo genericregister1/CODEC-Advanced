@@ -2,14 +2,19 @@
 id: M07-ASSET-INDEX
 title: M07 Assets
 type: module-asset-index
-status: in-review
-version: "0.9.0"
+status: validated
+version: "1.0.0"
 owner: TCOD
 audience: [cadre]
 export: exclude
-last_reviewed: 2026-08-05
+last_reviewed: 2026-08-29
 tags: [m07, assets, demonstrations, exercise-files, export-control]
 module: M07
+reviewers:
+  - technical-reviewer
+  - instructional-reviewer
+approved_by: TCOD
+release_date: 2026-08-29
 ---
 
 # M07 Assets
@@ -30,7 +35,6 @@ This directory contains supporting material for **M07 — AD Post-Compromise Enu
 - Do not add full BloodHound ZIP/JSON datasets to student-facing assets.
 - Use sanitized excerpts for fallback teaching.
 - Keep real credentials, hashes, object solutions, and final attack paths outside this module source.
-- Preserve placeholders exactly where the module uses placeholders.
 - Record whether an artifact is live student output or fallback material.
 
 ## Integration Checklist

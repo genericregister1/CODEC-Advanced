@@ -2,14 +2,19 @@
 id: M07-ASSET-M08-HANDOFF
 title: M08 Handoff Template
 type: exercise-file
-status: in-review
-version: "0.9.0"
+status: validated
+version: "1.0.0"
 owner: TCOD
 audience: [student]
 export: include
-last_reviewed: 2026-08-05
+last_reviewed: 2026-08-29
 tags: [m07, m08, handoff, evidence]
 module: M07
+reviewers:
+  - technical-reviewer
+  - instructional-reviewer
+approved_by: TCOD
+release_date: 2026-08-29
 ---
 
 # M08 Handoff Template

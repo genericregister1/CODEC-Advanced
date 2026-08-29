@@ -2,15 +2,20 @@
 id: M05-CHECKS
 title: M05 Instructor Checks
 type: instructor-checks
-status: in-review
-version: "0.9.0"
+status: validated
+version: "1.0.0"
 owner: TCOD
 audience: [cadre]
 export: exclude
-last_reviewed: 2026-08-04
+last_reviewed: 2026-08-28
 tags: [active-directory, formative-checks, readiness]
 module: M05
 module_objectives: [M05-LO-01, M05-LO-02, M05-LO-03, M05-LO-04]
+reviewers:
+  - technical-reviewer
+  - instructional-reviewer
+approved_by: TCOD
+release_date: 2026-08-28
 ---
 
 # M05 Instructor Checks

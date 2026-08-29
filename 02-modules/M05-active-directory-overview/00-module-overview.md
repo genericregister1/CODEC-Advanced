@@ -2,12 +2,12 @@
 id: M05-OVERVIEW
 title: M05 — Active Directory Overview
 type: module-overview
-status: in-review
-version: "0.9.0"
+status: validated
+version: "1.0.0"
 owner: TCOD
 audience: [cadre, student]
 export: include
-last_reviewed: 2026-08-04
+last_reviewed: 2026-08-28
 tags: [active-directory, identity, authentication, authorization, domains, domain-controllers]
 module: M05
 phase: phase-1
@@ -25,6 +25,11 @@ labs: []
 prerequisites: [M00, M01, M02, M03, M04]
 enables: [M06, M07, M08, M09, M10, M11, M12, P2-OPS]
 module_objectives: [M05-LO-01, M05-LO-02, M05-LO-03, M05-LO-04]
+reviewers:
+  - technical-reviewer
+  - instructional-reviewer
+approved_by: TCOD
+release_date: 2026-08-28
 ---
 
 # M05 — Active Directory Overview
@@ -116,8 +121,6 @@ The separate POI AD-foundation check after M05 may reinforce terminology but doe
 ## Prerequisites and Handoff
 
 Students require the M00–M04 foundation in authorization, systems, services, networking, DNS, accounts, permissions, Windows-oriented services, evidence, and basic privilege terminology.
-
-M01 remains part of the protected course sequence but is not a content dependency while its module source remains at scaffold maturity. M05 must remain understandable without relying on unfinished M01 detail.
 
 M04 provides the immediate transition: compromise of one host or account is not the same as understanding or controlling a centrally managed domain environment.
 

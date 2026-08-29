@@ -2,15 +2,20 @@
 id: M05-INSTRUCTOR
 title: M05 Instructor Guide
 type: instructor-guide
-status: in-review
-version: "0.9.0"
+status: validated
+version: "1.0.0"
 owner: TCOD
 audience: [cadre]
 export: exclude
-last_reviewed: 2026-08-04
+last_reviewed: 2026-08-28
 tags: [active-directory, instructor-delivery, identity, authorization, classroom]
 module: M05
 module_objectives: [M05-LO-01, M05-LO-02, M05-LO-03, M05-LO-04]
+reviewers:
+  - technical-reviewer
+  - instructional-reviewer
+approved_by: TCOD
+release_date: 2026-08-28
 ---
 
 # M05 Instructor Guide
@@ -153,6 +158,7 @@ Security observation: centralized identity improves consistency but concentrates
 ### 4–9 minutes — Physical environment
 
 Use `lospollos-ad-environment.svg`.
+![Simplified lospollos.local environment](06-presentation/assets/diagrams/lospollos-ad-environment.svg)
 
 Required explanation:
 
@@ -237,6 +243,8 @@ Security observation: excessive or incorrect permissions can become attack paths
 ### 22–28 minutes — Logical hierarchy
 
 Use `ad-logical-hierarchy.svg`.
+![Forest, domain, OU, and object hierarchy](06-presentation/assets/diagrams/ad-logical-hierarchy.svg)
+
 
 Required model:
 
@@ -317,6 +325,7 @@ Security observation: trust and delegated rights expand relationships and must b
 ### 37–42 minutes — End-to-end example
 
 Use `end-to-end-domain-access.svg`.
+![End-to-end domain access sequence](06-presentation/assets/diagrams/end-to-end-domain-access.svg)
 
 Narrate:
 

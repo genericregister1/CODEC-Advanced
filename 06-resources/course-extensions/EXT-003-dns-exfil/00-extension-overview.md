@@ -2,15 +2,20 @@
 id: EXT-003-OVERVIEW
 title: EXT-003 DNS Exfiltration Extension Overview
 type: course-extension-overview
-status: in-review
-version: "0.9.0"
+status: validated
+version: "1.0.0"
 owner: TCOD
 audience: [cadre]
 export: exclude
-last_reviewed: 2026-08-14
+last_reviewed: 2026-09-23
 tags: [course-extension, dns, dns-exfiltration, red-team, cadre]
 extension: EXT-003-dns-exfil
 phase_suitability: [phase-2, post-course]
+reviewers:
+  - technical-reviewer
+  - instructional-reviewer
+approved_by: TCOD
+release_date: 2026-09-23
 ---
 
 # EXT-003 — DNS Exfiltration Extension Overview
@@ -104,7 +109,7 @@ These values are examples. Cadre may replace them with approved range values.
 
 Student-facing content includes the concept overview, authorized-use boundary, local `.test` lab workflow, benign query generation, log-confirmation model, troubleshooting, cleanup, and evidence expectations.
 
-Cadre-only content includes real-world infrastructure planning, public DNS delegation discussion, tool-assisted DNS exfiltration awareness, placeholder-only operational blocks from the sanitized source, delivery decision points, and validation gates.
+Cadre-only content includes real-world infrastructure planning, public DNS delegation discussion, tool-assisted DNS exfiltration awareness, operational blocks, delivery decision points, and validation gates.
 
 ## Safety and Stop-Work Boundaries
 

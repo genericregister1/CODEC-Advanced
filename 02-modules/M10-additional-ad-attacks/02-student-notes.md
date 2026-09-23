@@ -96,7 +96,7 @@ Where does the module stop?
 | Vulnerability path | Recent CVE briefing | Patch state, hardening, and exposed services can change whether an attack path exists |
 | Operational path | Pivoting, tunneling, persistence | Deferred to M11 |
 
----
+***
 
 # Part 1 — AD CS and ESC1
 
@@ -598,7 +598,7 @@ Do not paste private keys, PFX contents, certificate blobs, reusable tokens, tic
 > [!tip]
 > Use this phrase: AD CS can become an identity factory when templates are misconfigured.
 
----
+***
 
 # Part 2 — Patch-State Awareness
 
@@ -925,7 +925,7 @@ M10 Part 2 does not authorize you to:
 > [!danger]
 > Patch-state awareness is not permission to reproduce public exploits. In this course, Part 2 is briefing, triage, and reporting only.
 
----
+***
 
 # Method Selection and Comparison
 
@@ -971,7 +971,7 @@ Use the course method-classification model to keep M10 bounded.
 | RBCD | Excluded from M10 | Powerful but conceptually large; not appropriate immediately after AD CS in this module |
 | Pivoting and persistence | Excluded from M10 | Owned by M11 |
 
----
+***
 
 # Evidence and Reporting
 
@@ -997,7 +997,7 @@ The reviewed exploit path was not treated as practical in LAB-03 because the req
 
 Evidence should support conclusions without exposing reusable authentication material or encouraging uncontrolled exploit execution.
 
----
+***
 
 # M11 Handoff
 
@@ -1022,7 +1022,7 @@ M10 gives students a broader attack-path model.
 M11 teaches controlled operations after access exists.
 ```
 
----
+***
 
 # Summary
 

@@ -15,6 +15,7 @@ reviewers:
   - instructional-reviewer
 approved_by: TCOD
 release_date: 2026-08-17
+
 ---
 
 # EXT-010 — GhostPack Toolset Assets

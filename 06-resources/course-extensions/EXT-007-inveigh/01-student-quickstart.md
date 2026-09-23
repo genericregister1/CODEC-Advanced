@@ -2,12 +2,12 @@
 id: EXT-007-STUDENT
 title: EXT-007 Inveigh C# / InveighZero Student Quickstart
 type: course-extension-student-quickstart
-status: in-review
-version: "0.9.0"
+status: validated
+version: "1.0.0"
 owner: TCOD
 audience: [student]
 export: include
-last_reviewed: 2026-08-17
+last_reviewed: 2026-09-23
 tags: [course-extension, inveigh, windows, name-resolution, sensitive, student]
 extension: EXT-007-inveigh
 delivery_required: false
@@ -20,6 +20,11 @@ cadre_controlled_components:
   - coercive-name-resolution-behavior
   - capture-material-handling
   - listener-mode-delivery
+reviewers:
+  - technical-reviewer
+  - instructional-reviewer
+approved_by: TCOD
+release_date: 2026-09-23
 ---
 
 # EXT-007 — Inveigh C# / InveighZero
@@ -28,7 +33,7 @@ cadre_controlled_components:
 
 This is a sensitive extension. It is included so students understand the capability, risk, evidence implications, and stop-work boundaries. Run hands-on activity only in lab-only or explicitly cadre-approved scope.
 
-Do not treat optional extension material as authorization to test public systems, production services, third-party infrastructure, personal accounts, real credentials, customer data, or unassigned networks. Replace placeholders only with instructor-approved or rules-of-engagement-approved values, and stop if scope, identity, routing, data handling, or monitoring expectations are unclear.
+Do not treat optional extension material as authorization to test public systems, production services, third-party infrastructure, personal accounts, real credentials, customer data, or unassigned networks. Use only authorized workflow with instructor-approved or rules-of-engagement-approved values, and stop if scope, identity, routing, data handling, or monitoring expectations are unclear.
 
 > [!important] Student package standard
 > Course extensions are optional for live delivery but intentionally detailed for student export. Use this guide as post-course reference material only inside approved environments and with the same evidence, cleanup, and authorization discipline used during the course.
@@ -50,7 +55,7 @@ This course extension is best used after basic Windows orientation and before de
 > [!warning] Authorized-use boundary
 > Inveigh is a dual-use penetration-testing tool. Use it only in environments where you have explicit written authorization, a defined test window, and approved rules of engagement. Captured authentication material is sensitive test evidence and must be handled according to the engagement's data-handling rules. This course extension avoids credential cracking, evasion, persistence, covert collection, or instructions for use against systems you do not own or administer.
 
----
+***
 
 ## Overview
 
@@ -60,7 +65,7 @@ In practical Windows internal assessment work, Inveigh is usually used to evalua
 
 This course extension treats Inveigh as an **assessment and validation tool**, not as a credential-abuse tool. Captured authentication material should be treated as sensitive test evidence and handled according to the engagement's data-handling rules.
 
----
+***
 
 ## C# Inveigh vs. PowerShell Inveigh
 
@@ -73,7 +78,7 @@ The Inveigh repository contains both the legacy PowerShell version and the newer
 
 For a current Windows tooling course extension, treat **C# Inveigh** as the modern version and mention the PowerShell edition mainly for historical context or environments where PowerShell tooling is specifically being studied.
 
----
+***
 
 ## Core concepts
 
@@ -97,7 +102,7 @@ Listeners bind to protocol ports such as HTTP, HTTPS, LDAP, SMB, or proxy-authen
 
 Inveigh can record NTLMv1, NTLMv2, and cleartext authentication material depending on enabled listeners, client behavior, and protocol settings. Treat any such material as highly sensitive. Store it only in the approved evidence location, mask it in reports unless explicitly authorized, and delete it according to the engagement retention policy.
 
----
+***
 
 ## Supported protocols
 
@@ -118,7 +123,7 @@ The C# version documents support for the following assessment areas:
 | WebDAV | Listener over HTTP/HTTPS | Are WebDAV authentication paths exposed? |
 | Proxy Auth / WPAD | Listener | Are proxy discovery and proxy authentication behaviors hardened? |
 
----
+***
 
 ## Requirements
 
@@ -150,7 +155,7 @@ dotnet --list-runtimes
 dotnet Inveigh.dll -?
 ```
 
----
+***
 
 ## Getting and building Inveigh
 
@@ -199,7 +204,7 @@ dotnet publish .\Inveigh\Inveigh.csproj -c Release -r win-x64 --self-contained t
 
 > **Documentation note:** The README examples may lag behind current release framework targets. Prefer the current `.csproj`, release notes, and `-?` output from the binary you are actually using.
 
----
+***
 
 ## Running Inveigh
 
@@ -260,7 +265,7 @@ mkdir .\output
 .\Inveigh.exe -FileDirectory .\output -FilePrefix LabTest -RunTime 15
 ```
 
----
+***
 
 ## Safe operating model
 
@@ -275,7 +280,7 @@ Use this model for authorized work:
 7. **Stop cleanly.** Use the interactive console `STOP` command or terminate the process, then validate that no test listeners remain.
 8. **Remediate and retest.** Use findings to harden systems and rerun inspect-mode validation.
 
----
+***
 
 ## Parameter syntax
 
@@ -300,7 +305,7 @@ Examples:
 .\Inveigh.exe -ReplyToDomains lab.example -IgnoreIPs 10.10.10.10,10.10.10.11
 ```
 
----
+***
 
 ## Parameter reference
 
@@ -427,7 +432,7 @@ Recommended scoping pattern:
 | `-WPADAuth` | `Anonymous`, `Basic`, `NTLM` | Authentication mode for `wpad.dat` requests. |
 | `-WPADResponse` | String | Custom `wpad.dat` response content. Use only approved benign test content. |
 
----
+***
 
 ## Interactive console
 
@@ -471,7 +476,7 @@ C(unique:total) NTLMv1(unique:total) NTLMv2(unique:total)>
 
 Do not paste raw captures, usernames, or cleartext material into tickets, chats, or reports unless your engagement policy explicitly allows it. Prefer summarized evidence such as host counts, protocol exposure, and representative masked examples.
 
----
+***
 
 ## Common authorized workflows
 
@@ -557,7 +562,7 @@ mkdir ".\output-$stamp"
 .\Inveigh.exe -RunTime 15 -Console 1 -FileOutput Y -FileDirectory ".\output-$stamp" -FilePrefix "ROE-approved-test"
 ```
 
----
+***
 
 ## Output and evidence handling
 
@@ -589,7 +594,7 @@ Observed LLMNR and NBNS fallback traffic from 14 Windows workstations in VLAN 20
 
 Avoid raw secret material in the report body unless explicitly required.
 
----
+***
 
 ## Troubleshooting
 
@@ -647,7 +652,7 @@ Prefer this order:
 
 Document any difference in your notes.
 
----
+***
 
 ## Cleanup after testing
 
@@ -669,7 +674,7 @@ Get-NetTCPConnection -State Listen | Where-Object { $_.LocalPort -in 80,443,389,
 6. Restore any lab firewall, route, proxy, or interface changes.
 7. Notify stakeholders that the active test window has ended.
 
----
+***
 
 ## Defensive hardening notes
 
@@ -723,7 +728,7 @@ Use Inveigh results to validate mitigations, not merely to demonstrate exposure.
 - Monitor for authentication attempts to unusual internal hosts.
 - Correlate endpoint firewall events, DNS fallback behavior, and NTLM audit events.
 
----
+***
 
 ## Quick reference
 
@@ -778,7 +783,7 @@ ESC        enter/exit console
 STOP       stop Inveigh
 ```
 
----
+***
 
 ## Sources
 

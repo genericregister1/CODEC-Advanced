@@ -33,7 +33,7 @@ A pivot, proxy, route, or port forward may make an approved internal target reac
 
 The required practical method is Ligolo-ng single-hop route-based pivoting. Proxychains and port forwarding are used as instructor demonstrations to compare other reachability methods. Persistence is covered as awareness and may include a short instructor-led demonstration if authorized.
 
----
+***
 
 ## Operating Boundary
 
@@ -55,7 +55,7 @@ This module does not authorize:
 > [!danger]
 > Pivoting can make previously unreachable systems accessible. That does not expand authorization. The approved target list, evidence requirement, and stop condition still control the activity.
 
----
+***
 
 ## M10 to M11 Transition
 
@@ -82,7 +82,7 @@ M11:
 Control reachability and post-access behavior through approved pivots.
 ```
 
----
+***
 
 # Part 1 — Post-Access Operating Model
 
@@ -146,7 +146,7 @@ What action is explicitly prohibited?
 Where does the workflow stop?
 ```
 
----
+***
 
 # Part 2 — LAB-03 M11 Topology
 
@@ -189,7 +189,7 @@ CODEC-M11-PIVOT-TARGET:OK
 > [!note]
 > The M11 Debian web application uses the fixed threaded target package. It is designed for reliable classroom validation and uses HTTP/1.0 / connection-close behavior to avoid hanging or stale connection issues.
 
----
+***
 
 # Part 3 — Ligolo-ng Route-Based Pivoting
 
@@ -613,7 +613,7 @@ Optional artifact cleanup on `hermanos-dc`:
 Remove-Item -Force C:\ProgramData\CODEC-M11\ligolo-agent.exe
 ```
 
----
+***
 
 # Part 4 — Proxychains and Per-Tool Proxying
 
@@ -658,7 +658,7 @@ Important lessons:
 - Nmap through proxychains may produce misleading filtered results.
 - Stop after the approved health page returns.
 
----
+***
 
 # Part 5 — Single-Service Port Forwarding
 
@@ -695,7 +695,7 @@ Cleanup removed the forward.
 
 Stop after the approved forwarded health page response is captured. Do not use the forward for additional services, broad browsing, scanning, credential activity, or lateral movement.
 
----
+***
 
 # Part 6 — Method Comparison
 
@@ -722,7 +722,7 @@ What stop condition applies?
 | Route-based tunnel | Traffic follows a route through a tunnel interface | Requires route discipline | Required Ligolo-ng practical |
 | Multi-hop pivot | More than one intermediary | Complex and time-consuming | Not required in M11 |
 
----
+***
 
 # Part 7 — Persistence Awareness
 
@@ -809,7 +809,7 @@ Approved endpoint:
 One approved persistence concept was demonstrated, evidenced, cleaned up or retired with the lab, and stopped.
 ```
 
----
+***
 
 # Part 8 — Evidence and Reporting
 
@@ -851,7 +851,7 @@ An instructor-directed LAB-03 demonstration showed how a durable access mechanis
 The pivoted path was not used for broad scanning, credential collection, lateral movement, stealth, evasion, data exfiltration, or additional post-exploitation activity.
 ```
 
----
+***
 
 # Troubleshooting and Fallback Guidance
 
@@ -877,7 +877,7 @@ What evidence supports the conclusion?
 Where did the student stop?
 ```
 
----
+***
 
 # Required, Optional, and Excluded Model
 
@@ -897,7 +897,7 @@ Where did the student stop?
 | Stealth and evasion | Excluded | Not required for course objectives |
 | Unapproved lateral movement | Excluded | M11 validates reachability, not unrestricted movement |
 
----
+***
 
 # Module Summary
 
@@ -911,7 +911,7 @@ Final takeaway:
 Post-access operations are governed by reachability, authorization, evidence, and stop conditions.
 ```
 
----
+***
 
 # Self-Check Questions
 
@@ -929,7 +929,7 @@ Post-access operations are governed by reachability, authorization, evidence, an
 12. What must happen after a persistence demonstration?
 13. Which activities remain excluded from M11?
 
----
+***
 
 # Readiness Criteria
 

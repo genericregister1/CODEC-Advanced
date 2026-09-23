@@ -2,12 +2,12 @@
 id: EXT-008-STUDENT
 title: EXT-008 Local Enumeration and Share Discovery Student Quickstart
 type: course-extension-student-quickstart
-status: in-review
-version: "0.9.0"
+status: validated
+version: "1.0.0"
 owner: TCOD
 audience: [student]
 export: include
-last_reviewed: 2026-08-17
+last_reviewed: 2026-09-23
 tags: [course-extension, windows, enumeration, shares, sensitive-data, student]
 extension: EXT-008-local-enum-and-share-discovery
 delivery_required: false
@@ -19,6 +19,11 @@ student_execution_boundary: approved-course-scope
 cadre_controlled_components: 
   - sensitive-file-evidence-handling
   - broad-share-enumeration
+reviewers:
+  - technical-reviewer
+  - instructional-reviewer
+approved_by: TCOD
+release_date: 2026-09-23
 ---
 
 # EXT-008 — Local Enumeration and Share Discovery
@@ -27,7 +32,7 @@ cadre_controlled_components:
 
 This extension may or may not be delivered live. It is still included in the student package as a standalone self-study guide for approved lab, cyber-range, or explicitly authorized environments.
 
-Do not treat optional extension material as authorization to test public systems, production services, third-party infrastructure, personal accounts, real credentials, customer data, or unassigned networks. Replace placeholders only with instructor-approved or rules-of-engagement-approved values, and stop if scope, identity, routing, data handling, or monitoring expectations are unclear.
+Do not treat optional extension material as authorization to test public systems, production services, third-party infrastructure, personal accounts, real credentials, customer data, or unassigned networks. Use only authorized workflow and instructor-approved or rules-of-engagement-approved values, and stop if scope, identity, routing, data handling, or monitoring expectations are unclear.
 
 > [!important] Student package standard
 > Course extensions are optional for live delivery but intentionally detailed for student export. Use this guide as post-course reference material only inside approved environments and with the same evidence, cleanup, and authorization discipline used during the course.
@@ -47,7 +52,7 @@ Do not treat optional extension material as authorization to test public systems
 > [!important] Manual scope
 > This course extension treats the tools as **enumeration and validation aids**. It does not require exploitation, payload placement, persistence, credential abuse, or destructive modification. Findings should be validated through controlled review and documented as security control gaps.
 
----
+***
 
 ## Where this course extension fits
 
@@ -74,7 +79,7 @@ The operational question is not simply “can a tool find privilege escalation?�
 > [!tip] Course positioning
 > This is a safe and useful course extension for students because the core task is **enumeration, evidence collection, and validation discipline**. The teaching outcome is to move from noisy tool output to clean, defensible findings.
 
----
+***
 
 ## Operating model
 
@@ -94,7 +99,7 @@ Use this sequence for controlled assessments:
 > [!note] Read-only principle
 > These tools are most valuable when used as discovery and validation instruments. Do not modify services, scheduled tasks, registry values, file permissions, or share contents unless the rules of engagement explicitly include remediation testing or exploitation validation.
 
----
+***
 
 ## Recommended folders
 
@@ -160,7 +165,7 @@ $Paths = @(
 $Paths | ForEach-Object { New-Item -ItemType Directory -Path $_ -Force | Out-Null }
 ```
 
----
+***
 
 ## Evidence and transcript standard
 
@@ -192,7 +197,7 @@ Get-FileHash "$Tools\Snaffler\Snaffler.exe" -Algorithm SHA256 | Tee-Object -File
 > [!tip] Evidence quality
 > Tool output is not a finding by itself. A finding should contain affected asset, observed condition, business impact, validation evidence, scope note, and remediation guidance.
 
----
+***
 
 ## Tool selection matrix
 
@@ -206,7 +211,7 @@ Get-FileHash "$Tools\Snaffler\Snaffler.exe" -Algorithm SHA256 | Tee-Object -File
 | You are on a production host with strict monitoring | Start with native commands and limited tool execution | Lower operational noise |
 | You are preparing a formal report | Use all raw output as backing evidence, but report only validated findings | Improves defensibility |
 
----
+***
 
 ## PrivescCheck
 
@@ -336,7 +341,7 @@ For every PrivescCheck candidate finding, capture:
 > [!tip] Validation discipline
 > A weak path or weak permission is only reportable when the access is real, reachable by an in-scope identity, and connected to a plausible business-impact condition.
 
----
+***
 
 ## winPEAS
 
@@ -468,7 +473,7 @@ if ([Environment]::Is64BitOperatingSystem) {
 > [!important] Reporting posture
 > winPEAS is an excellent discovery tool, but report language should not say “winPEAS found vulnerability X” without validation. Report the verified control failure and use tool output as supporting evidence.
 
----
+***
 
 ## Snaffler
 
@@ -610,7 +615,7 @@ Run the exact Snaffler direct-path or input-list mode supported by the current b
 > [!tip] Business-language framing
 > Snaffler findings are often most impactful when reported as **excessive data exposure** and **secret-management failure**, not as a tool-specific issue.
 
----
+***
 
 ## Cross-tool workflow
 
@@ -680,7 +685,7 @@ Date: $(Get-Date -Format s)
 "@ | Out-File "$Evidence\05-validation-notes\validation-notes-$env:COMPUTERNAME-$Stamp.md"
 ```
 
----
+***
 
 ## Finding validation model
 
@@ -705,7 +710,7 @@ Recommended evidence minimum:
 | Credential in file | Masked sample, file path, readable identity, owner, rotation recommendation |
 | Sensitive share exposure | Share path, group access, file category, owner, business impact |
 
----
+***
 
 ## Reporting guidance
 
@@ -736,7 +741,7 @@ Evidence location:
 > [!danger] Secret handling in reports
 > Mask secrets in the report body. Prefer partial values such as `passw***`, hash-only identifiers, or evidence references. Provide full raw values only through the approved confidential evidence channel if required.
 
----
+***
 
 ## Cleanup
 
@@ -770,7 +775,7 @@ Cleanup checklist:
 - [ ] Confirm no scans are still running.
 - [ ] Notify the engagement lead that the enumeration window is complete.
 
----
+***
 ## Quick reference
 
 ### Start course-extension variables
@@ -823,7 +828,7 @@ cd "$Tools\Snaffler"
 Stop-Transcript
 ```
 
----
+***
 
 ## Sources
 

@@ -2,12 +2,12 @@
 id: EXT-006-CADRE
 title: EXT-006 Windows Tooling Operating Model Cadre Guide
 type: course-extension-cadre-guide
-status: in-review
-version: "0.9.0"
+status: validated
+version: "1.0.0"
 owner: TCOD
 audience: [cadre]
 export: exclude
-last_reviewed: 2026-08-17
+last_reviewed: 2026-09-23
 tags: [course-extension, windows, tooling, evidence-handling, active-directory, cadre-only]
 extension: EXT-006-windows-tooling
 delivery_required: false
@@ -18,6 +18,11 @@ sensitivity: standard
 student_execution_boundary: approved-course-scope
 cadre_controlled_components: 
   - legacy-credential-exposure-tooling
+reviewers:
+  - technical-reviewer
+  - instructional-reviewer
+approved_by: TCOD
+release_date: 2026-09-23
 ---
 
 # EXT-006 — Windows Tooling Operating Model Cadre Guide

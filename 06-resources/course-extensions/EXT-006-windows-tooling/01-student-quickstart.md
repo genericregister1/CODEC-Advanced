@@ -2,12 +2,12 @@
 id: EXT-006-STUDENT
 title: EXT-006 Windows Tooling Operating Model Student Quickstart
 type: course-extension-student-quickstart
-status: in-review
-version: "0.9.0"
+status: validated
+version: "1.0.0"
 owner: TCOD
 audience: [student]
 export: include
-last_reviewed: 2026-08-17
+last_reviewed: 2026-09-23
 tags: [course-extension, windows, tooling, evidence-handling, active-directory, student]
 extension: EXT-006-windows-tooling
 delivery_required: false
@@ -18,6 +18,11 @@ sensitivity: standard
 student_execution_boundary: approved-course-scope
 cadre_controlled_components: 
   - legacy-credential-exposure-tooling
+reviewers:
+  - technical-reviewer
+  - instructional-reviewer
+approved_by: TCOD
+release_date: 2026-09-23
 ---
 
 # EXT-006 — Windows Tooling Operating Model
@@ -26,7 +31,7 @@ cadre_controlled_components:
 
 This extension may or may not be delivered live. It is still included in the student package as a standalone self-study guide for approved lab, cyber-range, or explicitly authorized environments.
 
-Do not treat optional extension material as authorization to test public systems, production services, third-party infrastructure, personal accounts, real credentials, customer data, or unassigned networks. Replace placeholders only with instructor-approved or rules-of-engagement-approved values, and stop if scope, identity, routing, data handling, or monitoring expectations are unclear.
+Do not treat optional extension material as authorization to test public systems, production services, third-party infrastructure, personal accounts, real credentials, customer data, or unassigned networks. Operate only with instructor-approved workflows or rules-of-engagement-approved values, and stop if scope, identity, routing, data handling, or monitoring expectations are unclear.
 
 > [!important] Student package standard
 > Course extensions are optional for live delivery but intentionally detailed for student export. Use this guide as post-course reference material only inside approved environments and with the same evidence, cleanup, and authorization discipline used during the course.
@@ -44,7 +49,7 @@ Do not treat optional extension material as authorization to test public systems
 > [!tip] Teaching position
 > This course extension prioritizes repeatable enumeration, validation, evidence handling, and defensive mapping. Tools should support the methodology; they should not replace manual analysis or become the objective of the lesson.
 
----
+***
 
 ## Why Windows-only tooling matters
 
@@ -63,7 +68,7 @@ Common scenarios:
 > [!note] Operational principle
 > Kali is convenient, not mandatory. A well-prepared tester should be able to perform Windows host triage, AD discovery, Kerberos review, AD CS validation, share review, local misconfiguration checks, and evidence cleanup from Windows alone.
 
----
+***
 
 ## Engagement flow from a Windows workstation
 
@@ -134,7 +139,7 @@ Normalize outputs into predictable folders, mask secrets in report artifacts, an
 
 Stop running processes, remove temporary files where required, preserve evidence according to policy, and translate findings into hardening recommendations.
 
----
+***
 
 ## Recommended portable layout
 
@@ -208,7 +213,7 @@ C:\Engagements\<Client>\
 > [!warning] Legacy-reference folders
 > The `00-legacy-reference` folders are not a recommendation to run those tools in every assessment. They are reserved for approved labs, concept review, or strict ROE-controlled validation.
 
----
+***
 
 ## Tool selection by task
 
@@ -260,31 +265,31 @@ C:\Engagements\<Client>\
 | Manual share validation | Native `net view`, PowerShell, File Explorer | Use to confirm tool findings and business impact |
 | Evidence classification | Manual review | Mask secrets and avoid bulk disclosure in reports |
 
----
+***
 
 ## Common Windows tool list
 
 This list covers the practical Windows-native, Windows-executable, C#, and PowerShell-based tools used across this course extension set. Python-based tooling is handled as an optional note below because it depends on whether Python is already present or can be installed under the rules of engagement.
 
-| Tool / family | Course extension | Core value | Runtime requirement | Course treatment |
-|---|---|---|---|---|
-| Inveigh C# / InveighZero | [[06-resources/course-extensions/EXT-007-inveigh/01-student-quickstart|EXT-007-inveigh]] | Name-resolution, WPAD, WebDAV, and authentication exposure assessment | .NET / Windows preferred | Practical course extension |
-| Sysinternals Suite | [[06-resources/course-extensions/EXT-011-living-off-the-land-windows-native/01-student-quickstart|EXT-011-living-off-the-land-windows-native]] | Microsoft-native process, network, autorun, ACL, and binary triage | Native Windows executables | Practical course extension |
-| AD Explorer | [[06-resources/course-extensions/EXT-011-living-off-the-land-windows-native/01-student-quickstart|EXT-011-living-off-the-land-windows-native]] | AD browsing and AD snapshot review | Native Windows executable | Practical course extension |
-| RSAT / AD PowerShell command set | [[06-resources/course-extensions/EXT-011-living-off-the-land-windows-native/01-student-quickstart|EXT-011-living-off-the-land-windows-native]] | Microsoft-supported AD enumeration and administration-aware review | Windows optional feature / RSAT | Practical course extension |
-| SharpHound / BloodHound CE collector | [[06-resources/course-extensions/EXT-009-ad-graph-and-powershell/01-student-quickstart|EXT-009-ad-graph-and-powershell]] | AD relationship collection for BloodHound CE | .NET / Windows executable | Practical course extension |
-| Seatbelt | [[06-resources/course-extensions/EXT-010-ghostpack-toolset/01-student-quickstart|EXT-010-ghostpack-toolset]] | Windows host security posture survey | .NET / Windows executable | Practical course extension |
-| Rubeus | [[06-resources/course-extensions/EXT-010-ghostpack-toolset/01-student-quickstart|EXT-010-ghostpack-toolset]] | Kerberos ticket inspection and controlled Kerberos validation | .NET / Windows executable | Practical course extension |
-| Certify | [[06-resources/course-extensions/EXT-010-ghostpack-toolset/01-student-quickstart|EXT-010-ghostpack-toolset]] | Windows-native AD CS enumeration and validation | .NET / Windows executable | Practical course extension |
-| SharpUp | [[06-resources/course-extensions/EXT-010-ghostpack-toolset/01-student-quickstart|EXT-010-ghostpack-toolset]] | Local privilege-escalation misconfiguration checks | .NET / Windows executable | Practical course extension |
-| SharpDPAPI | [[06-resources/course-extensions/EXT-010-ghostpack-toolset/01-student-quickstart|EXT-010-ghostpack-toolset]] | DPAPI exposure review and defensive validation | .NET / Windows executable | Sensitive practical course extension |
-| PrivescCheck | [[06-resources/course-extensions/EXT-008-local-enum-and-share-discovery/01-student-quickstart|EXT-008-local-enum-and-share-discovery]] | PowerShell local privilege-escalation checks | PowerShell | Practical course extension |
-| winPEAS | [[06-resources/course-extensions/EXT-008-local-enum-and-share-discovery/01-student-quickstart|EXT-008-local-enum-and-share-discovery]] | Local privilege-escalation enumeration | Native Windows executable | Practical course extension |
-| Snaffler | [[06-resources/course-extensions/EXT-008-local-enum-and-share-discovery/01-student-quickstart|EXT-008-local-enum-and-share-discovery]] | SMB share and sensitive-file exposure review | .NET / Windows executable | Practical course extension |
-| PowerView | This file, [[#PowerView legacy AD enumeration reference]] | Legacy PowerShell AD enumeration and ACL review concepts | PowerShell | Legacy reference / concept bridge |
-| Mimikatz | This file, [[#Mimikatz legacy credential-exposure awareness]] | Historical credential-exposure awareness and defensive validation framing | Native Windows executable | Legacy awareness only |
+| Tool / family                        | Course extension                                                                                                                                | Core value                                                                                                                | Runtime requirement             | Course treatment                     |
+| ------------------------------------ | ----------------------------------------------------------------------------------------------------------------------------------------------- | ------------------------------------------------------------------------------------------------------------------------- | ------------------------------- | ------------------------------------ |
+| Inveigh C# / InveighZero             | [[06-resources/course-extensions/EXT-007-inveigh/01-student-quickstart\|EXT-007-inveigh]]                                                       | Name-resolution, WPAD, WebDAV, and authentication exposure WPAD, WebDAV, and authentication exposure assessmentassessment | .NET / Windows preferred        | Practical course extension           |
+| Sysinternals Suite                   | [[06-resources/course-extensions/EXT-011-living-off-the-land-windows-native/01-student-quickstart\|EXT-011-living-off-the-land-windows-native]] | Microsoft-native process, network, autorun, ACL, and binary triage                                                        | Native Windows executables      | Practical course extension           |
+| AD Explorer                          | [[06-resources/course-extensions/EXT-011-living-off-the-land-windows-native/01-student-quickstart\|EXT-011-living-off-the-land-windows-native]] | AD browsing and AD snapshot review                                                                                        | Native Windows executable       | Practical course extension           |
+| RSAT / AD PowerShell command set     | [[06-resources/course-extensions/EXT-011-living-off-the-land-windows-native/01-student-quickstart\|EXT-011-living-off-the-land-windows-native]] | Microsoft-supported AD enumeration and administration-aware review                                                        | Windows optional feature / RSAT | Practical course extension           |
+| SharpHound / BloodHound CE collector | [[06-resources/course-extensions/EXT-009-ad-graph-and-powershell/01-student-quickstart\|EXT-009-ad-graph-and-powershell]]                       | AD relationship collection for BloodHound CE                                                                              | .NET / Windows executable       | Practical course extension           |
+| Seatbelt                             | [[06-resources/course-extensions/EXT-010-ghostpack-toolset/01-student-quickstart\|EXT-010-ghostpack-toolset]]                                   | Windows host security posture survey                                                                                      | .NET / Windows executable       | Practical course extension           |
+| Rubeus                               | [[06-resources/course-extensions/EXT-010-ghostpack-toolset/01-student-quickstart\|EXT-010-ghostpack-toolset]]                                   | Kerberos ticket inspection and controlled Kerberos validation                                                             | .NET / Windows executable       | Practical course extension           |
+| Certify                              | [[06-resources/course-extensions/EXT-010-ghostpack-toolset/01-student-quickstart\|EXT-010-ghostpack-toolset]]                                   | Windows-native AD CS enumeration and validation                                                                           | .NET / Windows executable       | Practical course extension           |
+| SharpUp                              | [[06-resources/course-extensions/EXT-010-ghostpack-toolset/01-student-quickstart\|EXT-010-ghostpack-toolset]]                                   | Local privilege-escalation misconfiguration checks                                                                        | .NET / Windows executable       | Practical course extension           |
+| SharpDPAPI                           | [[06-resources/course-extensions/EXT-010-ghostpack-toolset/01-student-quickstart\|EXT-010-ghostpack-toolset]]                                   | DPAPI exposure review and defensive validation                                                                            | .NET / Windows executable       | Sensitive practical course extension |
+| PrivescCheck                         | [[06-resources/course-extensions/EXT-008-local-enum-and-share-discovery/01-student-quickstart\|EXT-008-local-enum-and-share-discovery]]         | PowerShell local privilege-escalation checks                                                                              | PowerShell                      | Practical course extension           |
+| winPEAS                              | [[06-resources/course-extensions/EXT-008-local-enum-and-share-discovery/01-student-quickstart\|EXT-008-local-enum-and-share-discovery]]         | Local privilege-escalation enumeration                                                                                    | Native Windows executable       | Practical course extension           |
+| Snaffler                             | [[06-resources/course-extensions/EXT-008-local-enum-and-share-discovery/01-student-quickstart\|EXT-008-local-enum-and-share-discovery]]         | SMB share and sensitive-file exposure review                                                                              | .NET / Windows executable       | Practical course extension           |
+| PowerView                            | This file, [[#PowerView legacy AD enumeration reference]]                                                                                       | Legacy PowerShell AD enumeration and ACL review concepts                                                                  | PowerShell                      | Legacy reference / concept bridge    |
+| Mimikatz                             | This file, [[#Mimikatz legacy credential-exposure awareness]]                                                                                   | Historical credential-exposure awareness and defensive validation framing                                                 | Native Windows executable       | Legacy awareness only                |
 
----
+***
 
 ## Python-based tooling note
 
@@ -322,7 +327,7 @@ C:\Engagements\<Client>\Evidence\90-python-optional\
 > [!note] Course placement
 > Python-based tools are listed here for awareness and planning. They are not maintained as separate course extensions in this set. If a lab requires them, add lab-specific instructions under the lab instructions rather than duplicating a full standalone Python tooling file.
 
----
+***
 
 ## Legacy tooling awareness
 
@@ -416,7 +421,7 @@ Defensive controls to discuss:
 - monitoring unusual Kerberos ticket behavior;
 - secure evidence-handling and incident-response processes.
 
----
+***
 
 ## Recommended reading order
 
@@ -427,7 +432,7 @@ Defensive controls to discuss:
 5. [[06-resources/course-extensions/EXT-010-ghostpack-toolset/01-student-quickstart|EXT-010-ghostpack-toolset]] — C# assessment tooling.
 6. [[06-resources/course-extensions/EXT-008-local-enum-and-share-discovery/01-student-quickstart|EXT-008-local-enum-and-share-discovery]] — local privesc enumeration and SMB share review.
 
----
+***
 
 ## Course design note
 

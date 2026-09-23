@@ -2,14 +2,19 @@
 id: EXT-009-ASSETS
 title: EXT-009 AD Graph and PowerShell Enumeration Assets
 type: course-extension-assets-index
-status: in-review
-version: "0.9.0"
+status: validated
+version: "1.0.0"
 owner: TCOD
 audience: [cadre]
 export: exclude
-last_reviewed: 2026-08-17
+last_reviewed: 2026-09-23
 tags: [course-extension, active-directory, bloodhound, sharphound, powershell, assets]
 extension: EXT-009-ad-graph-and-powershell
+reviewers:
+  - technical-reviewer
+  - instructional-reviewer
+approved_by: TCOD
+release_date: 2026-09-23
 ---
 
 # EXT-009 — AD Graph and PowerShell Enumeration Assets

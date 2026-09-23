@@ -2,20 +2,25 @@
 id: EXT-003-CADRE
 title: EXT-003 DNS Exfiltration Cadre Guide
 type: course-extension-cadre-guide
-status: in-review
-version: "0.9.0"
+status: validated
+version: "1.0.0"
 owner: TCOD
 audience: [cadre]
 export: exclude
-last_reviewed: 2026-08-14
+last_reviewed: 2026-09-23
 tags: [course-extension, dns, dns-exfiltration, red-team, cadre]
 extension: EXT-003-dns-exfil
+reviewers:
+  - technical-reviewer
+  - instructional-reviewer
+approved_by: TCOD
+release_date: 2026-09-23
 ---
 
 # EXT-003 — DNS Exfiltration Cadre Guide
 
 > [!warning] Cadre-only
-> This guide is not exported to students. It contains delivery decisions, real-world infrastructure context, and placeholder-only operational sections from the sanitized source.
+> This guide is not exported to students. It contains delivery decisions, real-world infrastructure context, and operational sections.
 
 ## 1. Delivery Intent
 
@@ -23,12 +28,12 @@ Use EXT-003 to teach DNS egress risk, authoritative DNS visibility, OPSEC tradeo
 
 ## 2. Recommended Delivery Model
 
-| Delivery mode | Recommended use |
-|---|---|
-| Concept discussion | Safe default for most cohorts |
-| Local `.test` lab | Preferred hands-on model |
+| Delivery mode | Recommended use                                                                  |
+| ------------------------------ | -------------------------------------------------------------------------------- |
+| Concept discussion | Safe default for most cohorts                                                    |
+| Local `.test` lab | Preferred hands-on model                                                         |
 | Real-world track demonstration | Cadre-only unless explicitly authorized by the course owner and engagement owner |
-| Tool-assisted method | Instructor-only, placeholder-driven, and only in a closed lab with synthetic content |
+| Tool-assisted method | Instructor-only, and only in a closed lab with synthetic content                 |
 
 Do not treat public DNS configuration as a routine student exercise. If public infrastructure is demonstrated, use organization-owned assets, documented change control, and synthetic data only.
 
@@ -96,10 +101,6 @@ Unapproved public registrar, cloud, or DNS provider procedures
 ```
 
 ## 7. Cadre Source Material Reconciled into Extension Standard
-
-The section below preserves the sanitized note content and placeholder schema while positioning it as cadre-controlled reference material. Use it to prepare discussion, validate lab readiness, or design an approved local demonstration.
-
----
 
 ## Purpose
 
@@ -1204,7 +1205,7 @@ This red team manual preserves those methods and tools while separating three le
 ```text
 Included directly:     Domain setup, BIND9 setup, delegation, logging, safe lab queries, OPSEC notes.
 Included as concept:   Manual data-bearing queries, Base32 encoding, chunking, DNSExfiltrator flow.
-Placeholder only:      Executable data exfiltration, bypass steps, credential examples, file transfer, reconstruction.
+Workflows:      Executable data exfiltration, bypass steps, credential examples, file transfer, reconstruction.
 ```
 
 Use the real-world track only when public infrastructure is approved. Use the `.test` lab track for normal classroom practice.

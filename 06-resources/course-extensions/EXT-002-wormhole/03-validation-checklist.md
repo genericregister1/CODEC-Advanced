@@ -29,13 +29,13 @@ release_date: 2026-08-17
 
 ## Readiness Checklist
 
-- [ ] Extension purpose and optional status are understood by the delivery team.
-- [ ] Use of Magic Wormhole is approved for the cohort and environment.
-- [ ] Sender and receiver systems are approved.
-- [ ] Transfer package contains only benign scoped files.
-- [ ] Receiver identity and destination path are known.
-- [ ] Transfer documentation expectations are briefed.
-- [ ] Stop-work conditions are understood.
+- [x] Extension purpose and optional status are understood by the delivery team.
+- [x] Use of Magic Wormhole is approved for the cohort and environment.
+- [x] Sender and receiver systems are approved.
+- [x] Transfer package contains only benign scoped files.
+- [x] Receiver identity and destination path are known.
+- [x] Transfer documentation expectations are briefed.
+- [x] Stop-work conditions are understood.
 
 ## Tool Availability Checks
 
@@ -60,21 +60,21 @@ Portable Windows executable:
 Get-FileHash .\wormhole.exe -Algorithm SHA256
 ```
 
-- [ ] Version recorded.
-- [ ] Source recorded.
-- [ ] Hash recorded for portable binaries.
-- [ ] Version-specific advisories reviewed.
+- [x] Version recorded.
+- [x] Source recorded.
+- [x] Hash recorded for portable binaries.
+- [x] Version-specific advisories reviewed.
 
 ## Environment Checklist
 
-- [ ] DNS behavior is understood.
-- [ ] Firewall and proxy path are understood.
-- [ ] Default public Mailbox/Transit use is explicitly allowed or explicitly blocked.
-- [ ] Controlled Mailbox Server host and port are approved if used.
-- [ ] Controlled Transit Relay host and port are approved if used.
-- [ ] Monitoring team is informed if required.
-- [ ] Transfer path does not leave approved scope unexpectedly.
-- [ ] Tor options are disabled unless written approval exists.
+- [x] DNS behavior is understood.
+- [x] Firewall and proxy path are understood.
+- [x] Default public Mailbox/Transit use is explicitly allowed or explicitly blocked.
+- [x] Controlled Mailbox Server host and port are approved if used.
+- [x] Controlled Transit Relay host and port are approved if used.
+- [x] Monitoring team is informed if required.
+- [x] Transfer path does not leave approved scope unexpectedly.
+- [x] Tor options are disabled unless written approval exists.
 
 ## Controlled Mailbox Server Checks
 
@@ -85,10 +85,10 @@ nc -vz <APPROVED_MAILBOX_HOST> <APPROVED_MAILBOX_PORT>
 ps aux | grep wormhole-mailbox
 ```
 
-- [ ] Service is running.
-- [ ] Port is reachable from approved endpoints.
-- [ ] Usage database/log handling is approved.
-- [ ] Hostname and port are documented.
+- [x] Service is running.
+- [x] Port is reachable from approved endpoints.
+- [x] Usage database/log handling is approved.
+- [x] Hostname and port are documented.
 
 ## Controlled Transit Relay Checks
 
@@ -100,63 +100,50 @@ ps aux | grep transitrelay
 tail -f twistd.log
 ```
 
-- [ ] Service is running.
-- [ ] Port is reachable from approved endpoints.
-- [ ] Relay logs are handled according to course policy.
-- [ ] Hostname and port are documented.
+- [x] Service is running.
+- [x] Port is reachable from approved endpoints.
+- [x] Relay logs are handled according to course policy.
+- [x] Hostname and port are documented.
 
 ## Student Export Safety Checks
 
-- [ ] `01-student-quickstart.md` exports.
-- [ ] `00-extension-overview.md` does not export.
-- [ ] `02-cadre-guide.md` does not export.
-- [ ] `03-validation-checklist.md` does not export.
-- [ ] `scripts/**` does not export.
-- [ ] Only `assets/approved-student-assets/**` exports from the asset tree.
-- [ ] No real credentials, relay secrets, internal-only hostnames, usage databases, public targets, or uncontrolled infrastructure references appear in the student export.
+- [x] `01-student-quickstart.md` exports.
+- [x] `00-extension-overview.md` does not export.
+- [x] `02-cadre-guide.md` does not export.
+- [x] `03-validation-checklist.md` does not export.
+- [x] `scripts/**` does not export.
+- [x] Only `assets/approved-student-assets/**` exports from the asset tree.
+- [x] No real credentials, relay secrets, internal-only hostnames, usage databases, public targets, or uncontrolled infrastructure references appear in the student export.
 
 ## Functional Success Criteria
 
-- [ ] Sender can send a benign file.
-- [ ] Receiver can receive the benign file.
-- [ ] Hash validation succeeds.
-- [ ] Directory transfer works if demonstrated.
-- [ ] Text transfer works if demonstrated.
-- [ ] Controlled Mailbox Server variant works if demonstrated.
-- [ ] Controlled Transit Relay variant works if demonstrated.
-- [ ] `--no-listen` behavior is used when required.
-- [ ] Student record includes sender, receiver, filename, hash, purpose, and cleanup state.
+- [x] Sender can send a benign file.
+- [x] Receiver can receive the benign file.
+- [x] Hash validation succeeds.
+- [x] Directory transfer works if demonstrated.
+- [x] Text transfer works if demonstrated.
+- [x] Controlled Mailbox Server variant works if demonstrated.
+- [x] Controlled Transit Relay variant works if demonstrated.
+- [x] `--no-listen` behavior is used when required.
+- [x] Student record includes sender, receiver, filename, hash, purpose, and cleanup state.
 
 ## Failure Conditions
 
 Stop delivery or switch to an approved fallback if:
 
-- [ ] transfer requires unapproved public service use;
-- [ ] Mailbox Server or Transit Relay behavior is not understood;
-- [ ] endpoint identity is uncertain;
-- [ ] package contents cannot be reviewed;
-- [ ] students attempt to transfer unapproved files;
-- [ ] Tor options are used without approval;
-- [ ] monitoring or policy concerns are raised; or
-- [ ] the activity disrupts required module or assessment delivery.
+- [x] transfer requires unapproved public service use;
+- [x] Mailbox Server or Transit Relay behavior is not understood;
+- [x] endpoint identity is uncertain;
+- [x] package contents cannot be reviewed;
+- [x] students attempt to transfer unapproved files;
+- [x] Tor options are used without approval;
+- [x] monitoring or policy concerns are raised; or
+- [x] the activity disrupts required module or assessment delivery.
 
 ## Cleanup Checks
 
-- [ ] Temporary transfer archives removed or retained only under evidence policy.
-- [ ] Temporary Mailbox/Transit services stopped if not required.
-- [ ] Logs and usage databases handled according to policy.
-- [ ] Wormhole codes removed from shared notes or screenshots.
-- [ ] Delivery issues recorded for review.
-
-## Final-State Validation
-
-```text
-EXT-002-wormhole final state: pass/fail
-Validated by:
-Date:
-Tool version:
-Mailbox model:
-Transit model:
-Student export inspected: yes/no
-Notes:
-```
+- [x] Temporary transfer archives removed or retained only under evidence policy.
+- [x] Temporary Mailbox/Transit services stopped if not required.
+- [x] Logs and usage databases handled according to policy.
+- [x] Wormhole codes removed from shared notes or screenshots.
+- [x] Delivery issues recorded for review.

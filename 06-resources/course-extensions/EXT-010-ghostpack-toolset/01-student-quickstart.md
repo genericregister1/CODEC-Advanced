@@ -50,7 +50,7 @@ Do not treat optional extension material as authorization to test public systems
 > [!important] Sensitive capability handling in this course extension
 > This course extension intentionally documents sensitive capability areas at a high level and uses the marker `<NOT SAFE FOR WORK>` where operational content would cross into credential access, ticket manipulation, certificate abuse, DPAPI secret recovery, or similarly high-impact activity. Those placeholders are left for instructor-controlled discussion, lab governance review, or defensive awareness notes.
 
----
+***
 
 ## Introduction
 
@@ -124,7 +124,7 @@ Example pairing:
 | Rubeus ticket visibility | `klist`, Kerberos policy review, domain controller logs |
 | SharpDPAPI exposure category | Windows credential storage review, browser/application configuration review |
 
----
+***
 
 ## General Operating Model
 
@@ -294,7 +294,7 @@ Then:
 - record exact command categories used;
 - record any sensitive capability placeholders that were discussed but not executed.
 
----
+***
 
 ## Seatbelt
 
@@ -465,7 +465,7 @@ Seatbelt found many issues.
 - SpecterOps Seatbelt documentation: https://docs.specterops.io/ghostpack-docs/Seatbelt-mdx/overview
 - Seatbelt repository: https://github.com/GhostPack/Seatbelt
 
----
+***
 
 ## Rubeus
 
@@ -1121,7 +1121,7 @@ Do not include:
 - Microsoft `klist`: https://learn.microsoft.com/windows-server/administration/windows-commands/klist
 - Kerberos authentication overview: https://learn.microsoft.com/windows-server/security/kerberos/kerberos-authentication-overview
 
----
+***
 
 ## Certify
 
@@ -1321,7 +1321,7 @@ AD CS enumeration identified a published certificate template with client-authen
 - Certified Pre-Owned whitepaper: https://specterops.io/wp-content/uploads/sites/3/2022/06/Certified_Pre-Owned.pdf
 - Microsoft AD CS documentation: https://learn.microsoft.com/windows-server/networking/core-network-guide/cncg/server-certs/server-certificate-deployment
 
----
+***
 
 ## SharpUp
 
@@ -1467,7 +1467,7 @@ SharpUp identified a local misconfiguration lead related to <category>. Manual v
 - Sysinternals AccessChk: https://learn.microsoft.com/sysinternals/downloads/accesschk
 - Sysinternals Autoruns: https://learn.microsoft.com/sysinternals/downloads/autoruns
 
----
+***
 
 ## SharpDPAPI
 
@@ -1862,7 +1862,7 @@ DPAPI review identified categories of protected material present on the host. No
 - Microsoft DPAPI overview: https://learn.microsoft.com/windows/win32/seccng/data-protection
 
 
----
+***
 
 ## Decision tree: What tool should I use?
 
@@ -1895,7 +1895,7 @@ flowchart TD
 
 Use the decision tree as a routing aid. The best tool is the one that answers the current assessment question with the smallest reasonable evidence footprint.
 
----
+***
 
 ## Sources
 
@@ -1927,4 +1927,4 @@ Use the decision tree as a routing aid. The best tool is the one that answers th
 
 - Certified Pre-Owned whitepaper: https://specterops.io/wp-content/uploads/sites/3/2022/06/Certified_Pre-Owned.pdf
 
----
+***

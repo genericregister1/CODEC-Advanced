@@ -2,14 +2,19 @@
 id: EXT-011-SCRIPTS
 title: EXT-011 Living-off-the-Land Windows Native Tooling Scripts
 type: course-extension-scripts-index
-status: in-review
-version: "0.9.0"
+status: validated
+version: "1.0.0"
 owner: TCOD
 audience: [cadre]
 export: exclude
 last_reviewed: 2026-08-17
 tags: [course-extension, windows, living-off-the-land, powershell, active-directory, scripts]
 extension: EXT-011-living-off-the-land-windows-native
+reviewers:
+  - technical-reviewer
+  - instructional-reviewer
+approved_by: TCOD
+release_date: 2026-09-23
 ---
 
 # EXT-011 — Living-off-the-Land Windows Native Tooling Scripts

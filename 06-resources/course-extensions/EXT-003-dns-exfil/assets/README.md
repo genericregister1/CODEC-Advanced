@@ -2,14 +2,19 @@
 id: EXT-003-ASSETS
 title: EXT-003 DNS Exfiltration Assets README
 type: course-extension-assets-readme
-status: in-review
-version: "0.9.0"
+status: validated
+version: "1.0.0"
 owner: TCOD
 audience: [cadre]
 export: exclude
-last_reviewed: 2026-08-14
+last_reviewed: 2026-09-23
 tags: [course-extension, dns, assets, cadre]
 extension: EXT-003-dns-exfil
+reviewers:
+  - technical-reviewer
+  - instructional-reviewer
+approved_by: TCOD
+release_date: 2026-09-23
 ---
 
 # EXT-003 Assets

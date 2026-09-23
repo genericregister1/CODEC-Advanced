@@ -2,12 +2,12 @@
 id: EXT-009-STUDENT
 title: EXT-009 AD Graph and PowerShell Enumeration Student Quickstart
 type: course-extension-student-quickstart
-status: in-review
-version: "0.9.0"
+status: validated
+version: "1.0.0"
 owner: TCOD
 audience: [student]
 export: include
-last_reviewed: 2026-08-17
+last_reviewed: 2026-09-23
 tags: [course-extension, active-directory, bloodhound, sharphound, powershell, student]
 extension: EXT-009-ad-graph-and-powershell
 delivery_required: false
@@ -18,6 +18,11 @@ sensitivity: standard
 student_execution_boundary: approved-course-scope
 cadre_controlled_components: 
   - sensitive-ad-graph-evidence
+reviewers:
+  - technical-reviewer
+  - instructional-reviewer
+approved_by: TCOD
+release_date: 2026-09-23
 ---
 
 # EXT-009 — AD Graph and PowerShell Enumeration
@@ -26,7 +31,7 @@ cadre_controlled_components:
 
 This extension may or may not be delivered live. It is still included in the student package as a standalone self-study guide for approved lab, cyber-range, or explicitly authorized environments.
 
-Do not treat optional extension material as authorization to test public systems, production services, third-party infrastructure, personal accounts, real credentials, customer data, or unassigned networks. Replace placeholders only with instructor-approved or rules-of-engagement-approved values, and stop if scope, identity, routing, data handling, or monitoring expectations are unclear.
+Do not treat optional extension material as authorization to test public systems, production services, third-party infrastructure, personal accounts, real credentials, customer data, or unassigned networks. Use only authorized workflows or rules-of-engagement-approved values, and stop if scope, identity, routing, data handling, or monitoring expectations are unclear.
 
 > [!important] Student package standard
 > Course extensions are optional for live delivery but intentionally detailed for student export. Use this guide as post-course reference material only inside approved environments and with the same evidence, cleanup, and authorization discipline used during the course.
@@ -40,7 +45,7 @@ Do not treat optional extension material as authorization to test public systems
 > [!note] PowerView moved
 > PowerView is now covered in [[06-resources/course-extensions/EXT-006-windows-tooling/01-student-quickstart#PowerView legacy AD enumeration reference|EXT-006-windows-tooling#PowerView legacy AD enumeration reference]] because it is useful but legacy/deprecated. This file focuses on current BloodHound CE collection with SharpHound and lightweight PowerShell validation.
 
----
+***
 
 ## Recommended folders
 
@@ -59,7 +64,7 @@ $stamp = Get-Date -Format yyyyMMdd-HHmmss
 Start-Transcript -Path "C:\Engagements\<Client>\Evidence\00-transcripts\ad-graph-$stamp.txt"
 ```
 
----
+***
 
 ## SharpHound / BloodHound CE collector
 
@@ -144,7 +149,7 @@ C:\Engagements\<Client>\Evidence\03-ad-graph\SharpHound\
 ```
 
 
----
+***
 
 ## PowerShell-assisted AD validation
 
@@ -371,7 +376,7 @@ Record only the minimum output needed to support the finding:
 
 Avoid pasting full domain dumps or broad user/computer lists into report artifacts.
 
----
+***
 
 ## Sources
 
@@ -384,4 +389,4 @@ Avoid pasting full domain dumps or broad user/computer lists into report artifac
 - Microsoft Learn — `Get-ADTrust`: https://learn.microsoft.com/en-us/powershell/module/activedirectory/get-adtrust
 - Microsoft Learn — GroupPolicy PowerShell module: https://learn.microsoft.com/en-us/powershell/module/grouppolicy/
 
----
+***

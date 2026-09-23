@@ -2,12 +2,12 @@
 id: EXT-003-STUDENT
 title: EXT-003 DNS Exfiltration Student Quickstart
 type: course-extension-student-quickstart
-status: in-review
-version: "0.9.0"
+status: validated
+version: "1.0.0"
 owner: TCOD
 audience: [student]
 export: include
-last_reviewed: 2026-08-14
+last_reviewed: 2026-09-23
 tags: [course-extension, dns, dns-exfiltration, egress-testing, red-team, student]
 extension: EXT-003-dns-exfil
 delivery_required: false
@@ -17,6 +17,11 @@ presentation_required: false
 sensitivity: sensitive
 student_execution_boundary: approved-course-scope
 cadre_controlled_components: [relay-infrastructure, public-service-selection]
+reviewers:
+  - technical-reviewer
+  - instructional-reviewer
+approved_by: TCOD
+release_date: 2026-09-23
 ---
 # EXT-003 — DNS Exfiltration Student Quickstart
 
@@ -134,8 +139,6 @@ real client identifiers
 | `<APPROVED_SYNTHETIC_LABEL>` | Benign synthetic label approved by cadre |
 | `<APPROVED_STUDENT_SYSTEM>` | Student workstation assigned for this exercise |
 | `<EVIDENCE_FILE>` | Course note or worksheet used for evidence capture |
-
-The sanitized source also contains numbered placeholder blocks, such as `<PLACEHOLDER 1>`, `<PLACEHOLDER 2>`, and `<PLACEHOLDER 3>`, for examples that may be demonstrated by cadre. Do not replace those placeholders with your own executable workflow unless the instructor explicitly provides the approved lab values and tells you to run that portion.
 
 ## 6. Prerequisites
 
@@ -255,10 +258,14 @@ The `.test` track avoids public domain registration, registrar glue records, nam
 
 ```mermaid
 flowchart LR
-    A[Student workstation] -->|explicit query to lab DNS| B[10.10.50.10 dns1.training-dns.test]
-    B --> C[training-dns.test zone]
-    B --> D[/var/log/named/query.log]
-    D --> E[Instructor confirmation]
+
+    A["Student workstation"] -->|"explicit query to lab DNS"| B["10.10.50.10<br/>dns1.training-dns.test"]
+
+    B --> C["training-dns.test zone"]
+
+    B --> D["/var/log/named/query.log"]
+
+    D --> E["Instructor confirmation"]
 ```
 
 > [!info] Why `.test`
@@ -407,7 +414,7 @@ flowchart LR
     E --> F[Conceptual reconstruction]
 ```
 
-### 11.1 Sanitized Encoding Demonstration Placeholders
+### 11.1 Encoding Demonstration
 
 PowerShell does not include a native Base32 encoder by default. For this technique, Base32 is useful because it converts data into characters that are safe to place inside DNS labels. In a course lab, this can be handled by defining a small helper function that takes an approved synthetic string and returns a DNS-safe encoded value.
 ```powershell

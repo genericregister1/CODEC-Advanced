@@ -2,12 +2,12 @@
 id: EXT-009-OVERVIEW
 title: EXT-009 AD Graph and PowerShell Enumeration Extension Overview
 type: course-extension-overview
-status: in-review
-version: "0.9.0"
+status: validated
+version: "1.0.0"
 owner: TCOD
 audience: [cadre]
 export: exclude
-last_reviewed: 2026-08-17
+last_reviewed: 2026-09-23
 tags: [course-extension, active-directory, bloodhound, sharphound, powershell, overview, cadre]
 extension: EXT-009-ad-graph-and-powershell
 delivery_required: false
@@ -21,6 +21,11 @@ cadre_controlled_components:
 phase_suitability: 
   - phase-2
   - post-course-reading
+reviewers:
+  - technical-reviewer
+  - instructional-reviewer
+approved_by: TCOD
+release_date: 2026-09-23
 ---
 
 # EXT-009 — AD Graph and PowerShell Enumeration Extension Overview

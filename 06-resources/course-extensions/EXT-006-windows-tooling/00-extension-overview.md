@@ -2,12 +2,12 @@
 id: EXT-006-OVERVIEW
 title: EXT-006 Windows Tooling Operating Model Extension Overview
 type: course-extension-overview
-status: in-review
-version: "0.9.0"
+status: validated
+version: "1.0.0"
 owner: TCOD
 audience: [cadre]
 export: exclude
-last_reviewed: 2026-08-17
+last_reviewed: 2026-09-23
 tags: [course-extension, windows, tooling, evidence-handling, active-directory, overview, cadre]
 extension: EXT-006-windows-tooling
 delivery_required: false
@@ -22,6 +22,11 @@ phase_suitability:
   - phase-1
   - phase-2
   - post-course-reading
+reviewers:
+  - technical-reviewer
+  - instructional-reviewer
+approved_by: TCOD
+release_date: 2026-09-23
 ---
 
 # EXT-006 — Windows Tooling Operating Model Extension Overview

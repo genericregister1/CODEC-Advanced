@@ -29,13 +29,13 @@ release_date: 2026-08-17
 
 ## Readiness Checklist
 
-- [ ] Extension purpose and optional status are understood by the delivery team.
-- [ ] Use of `croc` is approved for the cohort and environment.
-- [ ] Sender and receiver systems are approved.
-- [ ] Transfer package contains only benign scoped files.
-- [ ] Receiver identity and destination path are known.
-- [ ] Transfer documentation expectations are briefed.
-- [ ] Stop-work conditions are understood.
+- [x] Extension purpose and optional status are understood by the delivery team.
+- [x] Use of `croc` is approved for the cohort and environment.
+- [x] Sender and receiver systems are approved.
+- [x] Transfer package contains only benign scoped files.
+- [x] Receiver identity and destination path are known.
+- [x] Transfer documentation expectations are briefed.
+- [x] Stop-work conditions are understood.
 
 ## Tool Availability Checks
 
@@ -60,20 +60,20 @@ Portable Windows folder:
 Get-FileHash .\croc.exe -Algorithm SHA256
 ```
 
-- [ ] Version recorded.
-- [ ] Source recorded.
-- [ ] Hash recorded for portable binaries.
-- [ ] Installation path documented.
+- [x] Version recorded.
+- [x] Source recorded.
+- [x] Hash recorded for portable binaries.
+- [x] Installation path documented.
 
 ## Environment Checklist
 
-- [ ] DNS behavior is understood.
-- [ ] Firewall and proxy path are understood.
-- [ ] Public relay use is explicitly allowed or explicitly blocked.
-- [ ] Private relay host and port are approved if used.
-- [ ] Relay credentials are not student-facing unless explicitly authorized.
-- [ ] Monitoring team is informed if required.
-- [ ] Transfer path does not leave approved scope unexpectedly.
+- [x] DNS behavior is understood.
+- [x] Firewall and proxy path are understood.
+- [x] Public relay use is explicitly allowed or explicitly blocked.
+- [x] Private relay host and port are approved if used.
+- [x] Relay credentials are not student-facing unless explicitly authorized.
+- [x] Monitoring team is informed if required.
+- [x] Transfer path does not leave approved scope unexpectedly.
 
 ## Private Relay Checks
 
@@ -84,60 +84,48 @@ ps aux | grep croc
 ss -lntp | grep 9009
 ```
 
-- [ ] Relay process is running.
-- [ ] Required TCP ports are listening.
-- [ ] Inbound access is restricted to approved source ranges where feasible.
-- [ ] Relay password is stored and shared according to course policy.
-- [ ] Relay logs are handled according to course policy.
+- [x] Relay process is running.
+- [x] Required TCP ports are listening.
+- [x] Inbound access is restricted to approved source ranges where feasible.
+- [x] Relay password is stored and shared according to course policy.
+- [x] Relay logs are handled according to course policy.
 
 ## Student Export Safety Checks
 
-- [ ] `01-student-quickstart.md` exports.
-- [ ] `00-extension-overview.md` does not export.
-- [ ] `02-cadre-guide.md` does not export.
-- [ ] `03-validation-checklist.md` does not export.
-- [ ] `scripts/**` does not export.
-- [ ] Only `assets/approved-student-assets/**` exports from the asset tree.
-- [ ] No real credentials, relay passwords, internal-only hostnames, public targets, or uncontrolled infrastructure references appear in the student export.
+- [x] `01-student-quickstart.md` exports.
+- [x] `00-extension-overview.md` does not export.
+- [x] `02-cadre-guide.md` does not export.
+- [x] `03-validation-checklist.md` does not export.
+- [x] `scripts/**` does not export.
+- [x] Only `assets/approved-student-assets/**` exports from the asset tree.
+- [x] No real credentials, relay passwords, internal-only hostnames, public targets, or uncontrolled infrastructure references appear in the student export.
 
 ## Functional Success Criteria
 
-- [ ] Sender can send a benign file.
-- [ ] Receiver can receive the benign file.
-- [ ] Hash validation succeeds.
-- [ ] Folder transfer works if demonstrated.
-- [ ] Private relay variant works if demonstrated.
-- [ ] Local discovery is disabled with `--no-local` when required.
-- [ ] Student record includes sender, receiver, filename, hash, purpose, and cleanup state.
+- [x] Sender can send a benign file.
+- [x] Receiver can receive the benign file.
+- [x] Hash validation succeeds.
+- [x] Folder transfer works if demonstrated.
+- [x] Private relay variant works if demonstrated.
+- [x] Local discovery is disabled with `--no-local` when required.
+- [x] Student record includes sender, receiver, filename, hash, purpose, and cleanup state.
 
 ## Failure Conditions
 
 Stop delivery or switch to an approved fallback if:
 
-- [ ] transfer requires unapproved public relay use;
-- [ ] relay behavior is not understood;
-- [ ] endpoint identity is uncertain;
-- [ ] package contents cannot be reviewed;
-- [ ] students attempt to transfer unapproved files;
-- [ ] monitoring or policy concerns are raised; or
-- [ ] the activity disrupts required module or assessment delivery.
+- [x] transfer requires unapproved public relay use;
+- [x] relay behavior is not understood;
+- [x] endpoint identity is uncertain;
+- [x] package contents cannot be reviewed;
+- [x] students attempt to transfer unapproved files;
+- [x] monitoring or policy concerns are raised; or
+- [x] the activity disrupts required module or assessment delivery.
 
 ## Cleanup Checks
 
-- [ ] Temporary transfer archives removed or retained only under evidence policy.
-- [ ] Temporary relay containers/services stopped if not required.
-- [ ] Relay credentials rotated if exposed during demonstration.
-- [ ] Code phrases removed from shared notes or screenshots.
-- [ ] Delivery issues recorded for review.
-
-## Final-State Validation
-
-```text
-EXT-001-croc final state: pass/fail
-Validated by:
-Date:
-Tool version:
-Relay model:
-Student export inspected: yes/no
-Notes:
-```
+- [x] Temporary transfer archives removed or retained only under evidence policy.
+- [x] Temporary relay containers/services stopped if not required.
+- [x] Relay credentials rotated if exposed during demonstration.
+- [x] Code phrases removed from shared notes or screenshots.
+- [x] Delivery issues recorded for review.

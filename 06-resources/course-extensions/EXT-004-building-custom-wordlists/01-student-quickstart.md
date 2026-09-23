@@ -48,7 +48,7 @@ Do not treat optional extension material as authorization to test public systems
 > [!important] Benign example dataset
 > Practical examples in this course extension use a football-themed demonstration dataset. Replace example terms only with lab-approved, synthetic, or explicitly authorized data. Do not collect personal information, employee details, breach data, or customer data unless the rules of engagement explicitly permit it and the data-handling plan is approved.
 
----
+***
 
 ## Where this course extension fits
 
@@ -58,7 +58,7 @@ A custom wordlist should answer a defined assessment question. For example, a we
 
 This course extension is intentionally focused on **building and managing wordlists**, not using them against real authentication systems. Any authentication testing must be governed by a separate lab guide or written rules of engagement.
 
----
+***
 
 ## Core concepts
 
@@ -93,7 +93,7 @@ Custom wordlists are useful because real environments are not random. Organizati
 
 Good custom lists also improve reporting. Instead of saying that a tool used an arbitrary generic list, the tester can explain that the list was built from approved sources, normalized consistently, deduplicated, and scoped to the assessment objective.
 
----
+***
 
 ## Safe operating model
 
@@ -113,7 +113,7 @@ Use this model for course and engagement work:
 > [!warning] Tool-assisted generation is not a replacement for methodology
 > Automated wordlist generation is fast and helpful, but it is not a substitute for manual reasoning. Generated lists can be too broad, too narrow, biased toward noisy patterns, or polluted with sensitive information. Treat automated output as a draft. Review, reduce, and document it before use.
 
----
+***
 
 ## Wordlist planning questions
 
@@ -130,7 +130,7 @@ Before building a list, answer these questions:
 | How will the list be stored? | Wordlists may become sensitive assessment artifacts |
 | How will the list be reviewed? | Prevents accidental inclusion of unsafe data |
 
----
+***
 
 ## Data sources for custom wordlists
 
@@ -168,7 +168,7 @@ Breach data is high-risk and may include stolen credentials, personal informatio
 Breach-derived intelligence may be discussed as a legal, ethical, and defensive concept. Do not use real leaked credentials or personal data in student exercises. Use synthetic datasets when teaching patterns.
 ```
 
----
+***
 
 ## Wordlist categories
 
@@ -217,7 +217,7 @@ Used to model hostnames or DNS labels:
 
 Fuzzing lists are specialized and can create operational noise. Use existing curated lists where possible and keep custom additions tied to the application being tested.
 
----
+***
 
 ## Recommended folders
 
@@ -277,7 +277,7 @@ Final SHA256:
 Storage location:
 ```
 
----
+***
 
 ## Benign lab dataset
 
@@ -349,7 +349,7 @@ Derby
 > [!note] Demo data
 > This list is a training seed dataset, not a claim about the current league table or season composition. The goal is to demonstrate transformation logic with benign words.
 
----
+***
 
 ## Normalization workflow
 
@@ -397,7 +397,7 @@ Get-Content .\football-seeds.txt |
   Set-Content .\football-normalized.txt
 ```
 
----
+***
 
 ## Controlled transformations
 
@@ -418,7 +418,7 @@ Common safe transformations for lab examples:
 
 Avoid uncontrolled transformations such as every possible symbol, every number range, or huge combinatorial patterns unless a lab specifically requires it.
 
----
+***
 
 ## Python wordlist builder
 
@@ -547,7 +547,7 @@ Expected evidence note:
 Generated a benign football-themed custom wordlist from instructor-provided seed terms. The list was normalized, deduplicated, reviewed, and hashed. No real target, employee, personal, breach-derived, or customer data was used.
 ```
 
----
+***
 
 ## Bash mini-builder
 
@@ -579,7 +579,7 @@ Hash the output:
 sha256sum football-mini-years.txt
 ```
 
----
+***
 
 ## Python wordlist quality checker
 
@@ -637,7 +637,7 @@ Run:
 python3 wordlist_quality.py football-custom.txt
 ```
 
----
+***
 
 ## Manual review checklist
 
@@ -655,7 +655,7 @@ Use this checklist before finalizing a custom wordlist:
 - [ ] Final file hash is recorded.
 - [ ] Final list is stored in the approved evidence location.
 
----
+***
 
 ## Tooling overview
 
@@ -728,7 +728,7 @@ To see which rule sections exist:
 john --list=rules
 ```
 
----
+***
 
 #### Preview what the rules generate
 
@@ -759,7 +759,7 @@ password!
 
 
 
----
+***
 
 #### Creating your own rules
 
@@ -786,7 +786,7 @@ Here:
 - `$1` → append `1`
 - `$!` → append `!`
 
----
+***
 
 ### Common rule commands
 
@@ -848,7 +848,7 @@ hashcat -m 1000 -a 0 hashes.txt rockyou.txt \
 -r rules/d3ad0ne.rule
 ```
 
----
+***
 
 ## Common rule files
 
@@ -863,7 +863,7 @@ Hashcat ships with several well-known rule sets:
 |`OneRuleToRuleThemAll.rule`|Very large, community-developed rule set|
 |`Incisive-leetspeak.rule`|Leetspeak substitutions|
 
----
+***
 
 #### Testing rules
 
@@ -899,7 +899,7 @@ PASSWORD
 ...
 ```
 
----
+***
 
 #### Writing your own rules
 
@@ -931,7 +931,7 @@ password1
 password!
 ```
 
----
+***
 
 ## Common rule commands
 
@@ -959,7 +959,7 @@ produces:
 Password1!
 ```
 
----
+***
 
 ## Finding available rules
 
@@ -975,7 +975,7 @@ or
 find /usr/share/hashcat/rules -name "*.rule"
 ```
 
----
+***
 
 ### Hashcat vs. John the Ripper
 
@@ -995,7 +995,7 @@ Tools that generate every possible combination can produce extremely large lists
 
 Use exhaustive generation only in tightly controlled labs where the purpose is to teach search-space growth and complexity.
 
----
+***
 
 ## Example: building a web content-discovery list
 
@@ -1058,7 +1058,7 @@ Evidence note:
 Created a small football-themed route list for lab web content discovery. The list contains generic route nouns and benign environment suffixes. No target-specific data or credentials are included.
 ```
 
----
+***
 
 ## Example: username-format generation with synthetic names
 
@@ -1120,7 +1120,7 @@ python3 make_usernames.py
 > [!warning] Use synthetic identity data in training
 > Do not use real employee names or personal data in student exercises unless the course environment is explicitly designed and approved for that use.
 
----
+***
 
 ## Example: exclusion filtering
 
@@ -1146,7 +1146,7 @@ Record why exclusions were applied:
 Removed terms that create poor training behavior, are too generic, or could encourage unsafe assumptions in student exercises.
 ```
 
----
+***
 
 ## Evidence handling
 
@@ -1179,7 +1179,7 @@ PowerShell equivalent:
 Get-FileHash .\football-custom-reviewed.txt -Algorithm SHA256
 ```
 
----
+***
 
 ## Reporting guidance
 
@@ -1201,7 +1201,7 @@ Avoid:
 We made a huge list from everything we could find online.
 ```
 
----
+***
 
 ## Quality control and list hygiene
 
@@ -1225,7 +1225,7 @@ A poor wordlist is usually:
 - impossible to reproduce;
 - used without review.
 
----
+***
 
 ## Common mistakes
 
@@ -1239,7 +1239,7 @@ A poor wordlist is usually:
 | Using breach data casually | Legal and ethical risk | Treat as restricted and conceptual unless approved |
 | Reporting raw wordlist contents unnecessarily | Sensitive data exposure | Report methodology and summary metrics |
 
----
+***
 
 ## Mini reference: useful text-processing commands
 
@@ -1291,7 +1291,7 @@ Remove entries found in another file:
 grep -v -x -f remove-these.txt input.txt > output.txt
 ```
 
----
+***
 
 ## Mermaid overview
 
@@ -1316,7 +1316,7 @@ flowchart TD
     L -- No --> F
 ```
 
----
+***
 
 ## Student exercise: football-themed list
 
@@ -1351,7 +1351,7 @@ Expected answer to question 7:
 No. Real target data requires explicit authorization, source approval, and evidence-handling rules. Training exercises should use synthetic or benign data.
 ```
 
----
+***
 
 ## Sources
 
@@ -1363,4 +1363,4 @@ No. Real target data requires explicit authorization, source approval, and evide
 - John the Ripper configuration documentation: https://www.openwall.com/john/doc/CONFIG.shtml
 - LOLBAS project: https://lolbas-project.github.io/
 
----
+***

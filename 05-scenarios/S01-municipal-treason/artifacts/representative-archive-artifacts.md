@@ -2,14 +2,19 @@
 id: S01-DOC-206
 title: Representative Archive Artifacts
 type: scenario-artifact-samples
-status: in-review
-version: "0.9.0"
+status: validated
+version: "1.0.0"
 owner: course-owner
 audience:
 - cadre
 - range-reference
 export: exclude
-last_reviewed: 2026-08-21
+last_reviewed: 2026-09-23
+reviewers:
+  - technical-reviewer
+  - instructional-reviewer
+approved_by: TCOD
+release_date: 2026-09-23
 tags:
 - S01
 - artifacts

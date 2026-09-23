@@ -2,14 +2,19 @@
 id: EXT-003-SCRIPTS
 title: EXT-003 DNS Exfiltration Scripts README
 type: course-extension-scripts-readme
-status: in-review
-version: "0.9.0"
+status: validated
+version: "1.0.0"
 owner: TCOD
 audience: [cadre]
 export: exclude
-last_reviewed: 2026-08-14
+last_reviewed: 2026-09-23
 tags: [course-extension, dns, scripts, cadre]
 extension: EXT-003-dns-exfil
+reviewers:
+  - technical-reviewer
+  - instructional-reviewer
+approved_by: TCOD
+release_date: 2026-09-23
 ---
 
 # EXT-003 Scripts
@@ -27,8 +32,4 @@ bypass or evasion logic
 runnable unsupervised DNS exfiltration workflows
 ```
 
-Where the sanitized source uses numbered placeholders, preserve them unless an approved replacement is explicitly authorized:
 
-```text
-<PLACEHOLDER 1> through <PLACEHOLDER 14>
-```

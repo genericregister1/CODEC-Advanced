@@ -2,15 +2,20 @@
 id: LAB-04-QUICK
 title: LAB-04 Quick Reference
 type: lab-quick-reference
-status: in-review
-version: "0.9.0"
+status: validated
+version: "1.0.0"
 owner: TCOD
 audience: [student]
 export: include
-last_reviewed: 2026-08-12
+last_reviewed: 2026-09-23
 tags: [lab-04, quick-reference, final-practical, sanitized]
 lab: LAB-04
 modules: [M12]
+reviewers:
+  - technical-reviewer
+  - instructional-reviewer
+approved_by: TCOD
+release_date: 2026-09-23
 ---
 
 # LAB-04 — Student Quick Reference

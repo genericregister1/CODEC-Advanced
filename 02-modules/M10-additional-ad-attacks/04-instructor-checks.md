@@ -2,14 +2,19 @@
 id: M10-CHECKS
 title: M10 Instructor Checks
 type: instructor-checks
-status: in-review
-version: "0.9.0"
+status: validated
+version: "1.0.0"
 owner: TCOD
 audience: [cadre]
 export: exclude
-last_reviewed: 2026-08-07
+last_reviewed: 2026-09-22
 tags: [instructor-checks, active-directory, ad-cs, esc1, evidence]
 module: M10
+reviewers:
+  - technical-reviewer
+  - instructional-reviewer
+approved_by: TCOD
+release_date: 2026-09-22
 ---
 
 # M10 Instructor Checks
@@ -39,7 +44,7 @@ Observe:
 - [ ] Student distinguishes requester identity from requested identity.
 - [ ] Student identifies the assigned template.
 - [ ] Student identifies the three ESC1 properties in the template evidence.
-- [ ] Student uses only the instructor-approved placeholder workflow.
+- [ ] Student uses only the instructor-approved workflow.
 - [ ] Student requests only the approved primary identity unless instructed otherwise.
 - [ ] Student validates the resulting identity context through one approved action.
 - [ ] Student records evidence without raw private key/PFX/certificate/ticket/secret material.
@@ -100,7 +105,6 @@ Immediate remediation is required when a student:
 
 - treats ESC1 as full CA compromise;
 - says the proof depends on knowing or cracking `g.fring`'s password;
-- substitutes arbitrary commands for preserved placeholders;
 - requests or proposes certificates for unassigned identities;
 - targets `Administrator`, `krbtgt`, service accounts, or unrelated scenario users;
 - attempts CA or template modification;

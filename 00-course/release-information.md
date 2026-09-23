@@ -15,8 +15,7 @@ tags:
   - traceability
 phase: course-wide
 target_release: 1.0.0
-target_approval_date: 2026-08-31
-
+target_approval_date: 2026-10-31
 ---
 
 # Release Information

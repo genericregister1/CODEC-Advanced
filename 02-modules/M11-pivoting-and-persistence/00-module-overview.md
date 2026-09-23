@@ -2,12 +2,12 @@
 id: M11-OVERVIEW
 title: M11 — Pivoting and Persistence
 type: module-overview
-status: in-review
-version: "0.9.0"
+status: validated
+version: "1.0.0"
 owner: TCOD
 audience: [cadre, student]
 export: include
-last_reviewed: 2026-08-07
+last_reviewed: 2026-09-22
 tags: [pivoting, proxychains, ligolo-ng, port-forwarding, persistence-awareness, lab-03]
 module: M11
 phase: phase-1
@@ -25,6 +25,11 @@ labs: [LAB-03]
 prerequisites: [M00, M02, M03, M05, M06, M07, M08, M09, M10]
 enables: [M12, P2-OPS]
 module_objectives: [M11-LO-01, M11-LO-02, M11-LO-03, M11-LO-04, M11-LO-05, M11-LO-06]
+reviewers:
+  - technical-reviewer
+  - instructional-reviewer
+approved_by: TCOD
+release_date: 2026-09-22
 ---
 
 # M11 — Pivoting and Persistence

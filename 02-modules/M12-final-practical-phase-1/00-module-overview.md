@@ -2,12 +2,12 @@
 id: M12-OVERVIEW
 title: "M12 — Final Practical: Phase 1"
 type: module-overview
-status: in-review
-version: "0.9.0"
+status: validated
+version: "1.0.0"
 owner: TCOD
 audience: [cadre, student]
 export: include
-last_reviewed: 2026-08-08
+last_reviewed: 2026-09-23
 tags: [final-practical, active-directory, evidence, lab-04, phase-1]
 module: M12
 phase: phase-1-final-practical
@@ -23,6 +23,11 @@ labs: [LAB-04]
 prerequisites: [M00, M02, M03, M04, M05, M06, M07, M08, M09, M10, M11]
 enables: [P2-START, P2-OPS]
 module_objectives: [M12-LO-01, M12-LO-02, M12-LO-03, M12-LO-04, M12-LO-05, M12-LO-06, M12-LO-07, M12-LO-08]
+reviewers:
+  - technical-reviewer
+  - instructional-reviewer
+approved_by: TCOD
+release_date: 2026-09-23
 ---
 # M12 — Final Practical: Phase 1
 
@@ -133,13 +138,13 @@ Students require the M00 and M02–M11 core capability foundation. Instructors c
 
 ## Course and Program Mapping
 
-| Relationship | Mapping |
-|---|---|
-| Primary course objective | [[00-course/course-objectives#CO-13 — Individual Active Directory Full Mission Profile|CO-13]] — independent end-to-end Active Directory assessment from no-credential start through validated highest compromise |
-| Reinforced course objectives | [[00-course/course-objectives#CO-01|CO-01]] authorization/safety; [[00-course/course-objectives#CO-02|CO-02]] evidence and research discipline; [[00-course/course-objectives#CO-04|CO-04]] discovery/enumeration; [[00-course/course-objectives#CO-05|CO-05]] controlled exploitation; [[00-course/course-objectives#CO-06|CO-06]] AD fundamentals; [[00-course/course-objectives#CO-07|CO-07]] initial AD attack vectors; [[00-course/course-objectives#CO-08|CO-08]] post-compromise enumeration; [[00-course/course-objectives#CO-09|CO-09]] post-compromise attacks; [[00-course/course-objectives#CO-10|CO-10]] domain compromise; [[00-course/course-objectives#CO-11|CO-11]] additional AD attack reasoning; [[00-course/course-objectives#CO-12|CO-12]] cleanup/final state |
-| Required POI activity | `P1-M12-FP` |
-| Direct laboratory | [[03-labs/LAB-04-proving-grounds/02-quick-reference|LAB-04 — Proving Grounds]] |
-| Student assessment artifacts | [[04-assessments/phase-1-final-practical/student-brief|Phase 1 final practical student brief]]; [[04-assessments/phase-1-final-practical/student-report-template|Student report template]] |
+| Relationship                 | Mapping                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                         |
+| ---------------------------- | ----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Primary course objective     | [[00-course/course-objectives#CO-13 — Individual Active Directory Full Mission Profile\|CO-13]] — independent end-to-end Active Directory assessment from no-credential start through validated highest compromise                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                              |
+| Reinforced course objectives | [[00-course/course-objectives#CO-01\|CO-01]] authorization/safety; [[00-course/course-objectives#CO-02\|CO-02]] evidence and research discipline; [[00-course/course-objectives#CO-04\|CO-04]] discovery/enumeration; [[00-course/course-objectives#CO-05\|CO-05]] controlled exploitation; [[00-course/course-objectives#CO-06\|CO-06]] AD fundamentals; [[00-course/course-objectives#CO-07\|CO-07]] initial AD attack vectors; [[00-course/course-objectives#CO-08\|CO-08]] post-compromise enumeration; [[00-course/course-objectives#CO-09\|CO-09]] post-compromise attacks; [[00-course/course-objectives#CO-10\|CO-10]] domain compromise; [[00-course/course-objectives#CO-11\|CO-11]] additional AD attack reasoning; [[00-course/course-objectives#CO-12\|CO-12]] cleanup/final state |
+| Required POI activity        | `P1-M12-FP`                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                     |
+| Direct laboratory            | [[03-labs/LAB-04-proving-grounds/02-quick-reference\|LAB-04 — Proving Grounds]]                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                 |
+| Student assessment artifacts | [[04-assessments/phase-1-final-practical/student-brief\|Phase 1 final practical student brief]]; [[04-assessments/phase-1-final-practical/student-report-template\|Student report template]]                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                    |
 
 ## Assessment Model
 

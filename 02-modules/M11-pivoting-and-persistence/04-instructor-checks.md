@@ -2,14 +2,19 @@
 id: M11-CHECKS
 title: M11 Instructor Checks
 type: instructor-checks
-status: in-review
+status: validated
 version: "0.9.0"
 owner: TCOD
 audience: [cadre]
 export: exclude
-last_reviewed: 2026-08-07
+last_reviewed: 2026-09-22
 tags: [instructor-checks, pivoting, ligolo-ng, proxychains, port-forwarding, persistence-awareness]
 module: M11
+reviewers:
+  - technical-reviewer
+  - instructional-reviewer
+approved_by: TCOD
+release_date: 2026-09-22
 ---
 
 # M11 Instructor Checks

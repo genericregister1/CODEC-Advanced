@@ -2,14 +2,19 @@
 id: PRES-M09-NOTES
 title: M09 Presentation Speaker Notes
 type: presentation-notes
-status: in-review
-version: "0.9.0"
+status: validated
+version: "1.0.0"
 owner: TCOD
 audience: [cadre]
 export: exclude
-last_reviewed: 2026-08-06
+last_reviewed: 2026-09-22
 tags: [presentation, speaker-notes, active-directory, domain-compromise]
 module: M09
+reviewers:
+  - technical-reviewer
+  - instructional-reviewer
+approved_by: TCOD
+release_date: 2026-09-22
 ---
 
 # M09 Speaker Notes
@@ -54,10 +59,10 @@ Expected answer: all can, because they influence authentication, authorization, 
 
 **Timing:** 8 minutes.
 
-Introduce DCSync as replication-path credential material. Do not display working syntax. Move from the slide into the student-notes placeholder block:
+Introduce DCSync as replication-path credential material. Do not display working syntax. Move from the slide into the student-notes block:
 
 ```text
-<PLACEHOLDER - impacket secretsdump with justdc and save to files>
+impacket-secretsdump -outputfile ~/M09/lospollos_hashes -just-dc LOSPOLLOS/superlab_svc:"MYpassword123#"@10.10.10.1
 ```
 
 Require students to record output-file references rather than raw secrets.
@@ -78,7 +83,7 @@ Expected answer: matching supporting material is needed to process protected cre
 
 Connect directly to `ehrmantraut`. Explain that Backup Operators is not Domain Admin, but backup-related access effective on the DC can expose domain-critical material.
 
-Move students to the prepared diskshadow template and the placeholder workflow. Correct students who attempt to improvise alternate methods.
+Move students to the prepared diskshadow template and the workflow. Correct students who attempt to improvise alternate methods.
 
 ## domain-hashes
 
@@ -102,7 +107,7 @@ Mention time synchronization and AES preference only as practical failure indica
 
 **Timing:** 8 minutes.
 
-Teach silver ticket as a narrower service-ticket proof. Use CIFS/SMB on `hermanos-dc` as the service context, but keep the exact SPN placeholder. Focus on key/SPN ownership alignment.
+Teach silver ticket as a narrower service-ticket proof. Use CIFS/SMB on `hermanos-dc` as the service context. Focus on key/SPN ownership alignment.
 
 Optional expansion only if required core is complete and the cohort is on schedule.
 

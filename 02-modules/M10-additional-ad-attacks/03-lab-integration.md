@@ -2,15 +2,20 @@
 id: M10-LABS
 title: M10 Lab Integration
 type: lab-integration
-status: in-review
-version: "0.9.0"
+status: validated
+version: "1.0.0"
 owner: TCOD
 audience: [cadre]
 export: exclude
-last_reviewed: 2026-08-07
+last_reviewed: 2026-09-22
 tags: [lab-integration, lab-03, active-directory, ad-cs, esc1]
 module: M10
 labs: [LAB-03]
+reviewers:
+  - technical-reviewer
+  - instructional-reviewer
+approved_by: TCOD
+release_date: 2026-09-22
 ---
 
 # M10 Lab Integration
@@ -28,19 +33,19 @@ labs: [LAB-03]
 
 M10 requires the following LAB-03 state before instruction begins:
 
-| Requirement | Expected state | Validation owner |
-|---|---|---|
-| AD DS / DNS / Kerberos / Netlogon | Healthy baseline from LAB-03 validation | Backend / instructor |
-| AD CS | Enterprise Root CA installed, running, and isolated | Backend / instructor |
-| Requester account | `m10.certuser` exists, is enabled, and is treated as a low-privileged M10 course-control user | Backend / instructor |
-| Enrollment group | `CODEC-M10-Cert-Enrollers` exists | Backend / instructor |
-| Group membership | `m10.certuser` is a member of `CODEC-M10-Cert-Enrollers` | Backend / instructor |
-| Certificate template | `CODEC-M10-UserAuth` exists and is available to the CA | Backend / instructor |
-| Template purpose | Template is authentication-capable for the controlled lab workflow | Backend / instructor |
-| Identity supply condition | Template permits requester-supplied identity information for the controlled lab workflow | Backend / instructor |
-| Approval condition | Manager approval and authorized signatures are not required for this lab workflow | Backend / instructor |
-| Primary validation identity | `g.fring` remains the approved primary validation identity | Instructor |
-| Optional comparison identity | `j.pinkman` is available only for instructor-directed comparison | Instructor |
+| Requirement                       | Expected state                                                                                | Validation owner     |
+| --------------------------------- | --------------------------------------------------------------------------------------------- | -------------------- |
+| AD DS / DNS / Kerberos / Netlogon | Healthy baseline from LAB-03 validation                                                       | Backend / instructor |
+| AD CS                             | Enterprise Root CA installed, running, and isolated                                           | Backend / instructor |
+| Requester account                 | `m10.certuser` exists, is enabled, and is treated as a low-privileged M10 course-control user | Backend / instructor |
+| Enrollment group                  | `CODEC-M10-Cert-Users` exists                                                                 | Backend / instructor |
+| Group membership                  | `m10.certuser` is a member of `CODEC-M10-Cert-Users`                                          | Backend / instructor |
+| Certificate template              | `CODEC-M10` exists and is available to the CA                                                 | Backend / instructor |
+| Template purpose                  | Template is authentication-capable for the controlled lab workflow                            | Backend / instructor |
+| Identity supply condition         | Template permits requester-supplied identity information for the controlled lab workflow      | Backend / instructor |
+| Approval condition                | Manager approval and authorized signatures are not required for this lab workflow             | Backend / instructor |
+| Primary validation identity       | `g.fring` remains the approved primary validation identity                                    | Instructor           |
+| Optional comparison identity      | `j.pinkman` is available only for instructor-directed comparison                              | Instructor           |
 
 ## Object Purpose
 
@@ -48,8 +53,8 @@ The M10 objects are deliberately outside the LAB-03 scenario naming style:
 
 ```text
 m10.certuser
-CODEC-M10-Cert-Enrollers
-CODEC-M10-UserAuth
+CODEC-M10-Cert-Users
+CODEC-M10
 ```
 
 This is intentional. These are course-control objects, not normal scenario users.
@@ -63,8 +68,7 @@ Before delivery:
 3. Confirm the M10 object state is present from the start of LAB-03 and was not introduced ad hoc during the teaching day.
 4. Confirm students have not already discovered or modified the M10 objects during M07, M08, or M09.
 5. Confirm the approved evidence root and artifact-handling location.
-6. Confirm placeholders are populated only in cadre-controlled rehearsal notes, not student-safe source.
-7. Confirm the optional `j.pinkman` comparison is enabled only if the instructor directs it.
+6. Confirm the optional `j.pinkman` comparison is enabled only if the instructor directs it.
 
 ## Student Prerequisites
 
@@ -75,23 +79,6 @@ Students should enter M10 with:
 - M07 awareness that AD CS can be identified but is not attacked during enumeration;
 - M08/M09 experience handling sensitive credential and ticket material; and
 - a clear understanding that validation is not authorization to continue.
-
-## Student-Safe Practical Interface
-
-Student-facing material uses only these placeholders:
-
-```text
-<PLACEHOLDER - CONFIRM M10 CERT REQUESTER CONTEXT>
-<PLACEHOLDER - ENUMERATE OR DISPLAY CODEC-M10-USERAUTH TEMPLATE>
-<PLACEHOLDER - REQUEST CERTIFICATE FOR APPROVED IDENTITY>
-<PLACEHOLDER - AUTHENTICATE USING ISSUED CERTIFICATE MATERIAL>
-<PLACEHOLDER - APPROVED G.FRING VALIDATION ACTION>
-<PLACEHOLDER - OPTIONAL J.PINKMAN COMPARISON DEMONSTRATION>
-<PLACEHOLDER - M10 PATCH-STATE TRIAGE CARD>
-```
-
-Do not replace these placeholders in `02-student-notes.md` or presentation slides.
-
 ## Expected Evidence
 
 Required ESC1 evidence:

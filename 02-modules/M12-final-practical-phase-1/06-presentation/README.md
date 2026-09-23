@@ -2,14 +2,19 @@
 id: PRES-M12-README
 title: M12 Presentation
 type: presentation-readme
-status: in-review
-version: "0.9.0"
+status: validated
+version: "1.0.0"
 owner: TCOD
 audience: [cadre]
 export: exclude
-last_reviewed: 2026-08-08
+last_reviewed: 2026-09-23
 tags: [presentation, revealjs, final-practical]
 module: M12
+reviewers:
+  - technical-reviewer
+  - instructional-reviewer
+approved_by: TCOD
+release_date: 2026-09-23
 ---
 
 # M12 Presentation

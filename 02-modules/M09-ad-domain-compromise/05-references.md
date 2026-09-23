@@ -2,21 +2,26 @@
 id: M09-REFERENCES
 title: M09 References
 type: references
-status: in-review
-version: "0.9.0"
+status: validated
+version: "1.0.0"
 owner: TCOD
 audience: [cadre]
 export: exclude
-last_reviewed: 2026-08-06
+last_reviewed: 2026-09-22
 tags: [references, active-directory, kerberos, ntds, dcsync]
 module: M09
+reviewers:
+  - technical-reviewer
+  - instructional-reviewer
+approved_by: TCOD
+release_date: 2026-09-22
 ---
 
 # M09 References
 
 ## Reference Use
 
-These references support technical review and instructor preparation. They do not authorize expansion of student-facing placeholders into unrestricted operational syntax.
+These references support technical review and instructor preparation. They do not authorize expansion of student-facing workflow into unrestricted operational syntax.
 
 ## Microsoft Active Directory and Kerberos References
 
@@ -42,12 +47,12 @@ These references support technical review and instructor preparation. They do no
 
 ## Tool Project References
 
-| Tool family | Reference | Course use |
-|---|---|---|
-| Impacket | [Fortra Impacket project repository](https://github.com/fortra/impacket) | Course-approved toolkit family for placeholder-governed DCSync, local extraction, SID lookup, and ticket workflows. |
-| Mimikatz | [gentilkiwi/mimikatz project repository](https://github.com/gentilkiwi/mimikatz) | Instructor demonstration/reference only for DCSync and Windows ticketing awareness. |
-| Rubeus | [GhostPack/Rubeus project repository](https://github.com/GhostPack/Rubeus) | Mention-only Windows tooling awareness for ticket workflows. |
-| PowerView | [PowerSploit/PowerView project repository](https://github.com/PowerShellMafia/PowerSploit) | Mention-only Windows domain-information gathering awareness. |
+| Tool family | Reference                                                                                  | Course use                                                                                              |
+| ----------- | ------------------------------------------------------------------------------------------ | ------------------------------------------------------------------------------------------------------- |
+| Impacket    | [Fortra Impacket project repository](https://github.com/fortra/impacket)                   | Course-approved toolkit family for workflow DCSync, local extraction, SID lookup, and ticket workflows. |
+| Mimikatz    | [gentilkiwi/mimikatz project repository](https://github.com/gentilkiwi/mimikatz)           | Instructor demonstration/reference only for DCSync and Windows ticketing awareness.                     |
+| Rubeus      | [GhostPack/Rubeus project repository](https://github.com/GhostPack/Rubeus)                 | Mention-only Windows tooling awareness for ticket workflows.                                            |
+| PowerView   | [PowerSploit/PowerView project repository](https://github.com/PowerShellMafia/PowerSploit) | Mention-only Windows domain-information gathering awareness.                                            |
 
 ## Internal Course References
 
@@ -63,5 +68,4 @@ These references support technical review and instructor preparation. They do no
 ## Review Notes
 
 - Detection and remediation are intentionally short awareness content in M09.
-- Persistence wording in CO-10 is treated as legacy objective drift and recorded in the backlog.
-- These references do not supersede the approved placeholder preservation rules.
+- These references do not supersede the approved workflow preservation rules.

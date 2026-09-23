@@ -2,32 +2,39 @@
 id: M11-CREATOR-PS1-PLACEHOLDER
 title: M11 Creator PS1 Placeholder
 type: instructor-demo-placeholder
-status: in-review
-version: "0.9.0"
+status: validated
+version: 1.0.0
 owner: TCOD
-audience: [cadre]
+audience:
+  - cadre
 export: exclude
-last_reviewed: 2026-08-07
-tags: [instructor-only, persistence-awareness, placeholder, powershell, lab-03]
+last_reviewed: 2026-09-22
+tags:
+  - instructor-only
+  - persistence-awareness
+  - powershell
+  - lab-03
 module: M11
 classification: instructor-controlled
 script_name: creator.ps1
+reviewers:
+  - technical-reviewer
+  - instructional-reviewer
+approved_by: TCOD
+release_date: 2026-09-22
 ---
 
-# M11 Creator PS1 Placeholder
-
-> [!danger] Instructor-only placeholder
-> This file intentionally does not contain the actual `creator.ps1` script. It preserves the course-design location, metadata, tags, and handling rules for the approved M11 persistence-awareness demonstration artifact.
+# M11 Creator PS1
 
 ## Purpose
 
-This placeholder represents the instructor-controlled `creator.ps1` artifact used only for the optional M11 persistence-awareness demonstration in LAB-03.
+The `creator.ps1` script is used only for the optional M11 persistence-awareness demonstration in LAB-03.
 
 The demonstration is intentionally simple, noisy, unrealistic, and bounded. It is used to show that a durable mechanism can recreate a visible indicator after an interruption. It is not a real-world persistence technique lab and must not be expanded into tradecraft.
 
-## Content Placeholder
+## Content 
 
-The actual script body is intentionally represented as:
+The actual script body:
 
 ```powershell
 # Simple creator.ps1 with proper error handling
@@ -105,7 +112,7 @@ try {
 Write-Host "[+] Persistence script completed"
 ```
 
-Do not replace this placeholder in repository source.
+Do not replace this script in repository source.
 
 ## Handling Rules
 

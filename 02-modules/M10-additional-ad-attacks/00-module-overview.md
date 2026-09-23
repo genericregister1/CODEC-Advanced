@@ -2,12 +2,12 @@
 id: M10-OVERVIEW
 title: M10 — Additional AD Attacks
 type: module-overview
-status: in-review
-version: "0.9.0"
+status: validated
+version: "1.0.0"
 owner: TCOD
 audience: [cadre, student]
 export: include
-last_reviewed: 2026-08-07
+last_reviewed: 2026-09-22
 tags: [active-directory, ad-cs, esc1, certificates, patch-state, lab-03]
 module: M10
 phase: phase-1
@@ -25,6 +25,11 @@ labs: [LAB-03]
 prerequisites: [M00, M02, M03, M04, M05, M06, M07, M08, M09]
 enables: [M11, M12, P2-OPS]
 module_objectives: [M10-LO-01, M10-LO-02, M10-LO-03, M10-LO-04, M10-LO-05, M10-LO-06, M10-LO-07]
+reviewers:
+  - technical-reviewer
+  - instructional-reviewer
+approved_by: TCOD
+release_date: 2026-09-22
 ---
 
 # M10 — Additional AD Attacks
@@ -54,7 +59,7 @@ Vulnerability-driven attack paths add a second professional decision requirement
 - Explain why certificates can become Active Directory identity material.
 - Define `ESC` as an AD CS escalation classification label and explain the ESC1 pattern at an introductory level.
 - Identify the three ESC1 properties used in this course: authentication-capable certificate, requester-supplied identity, and low-privileged enrollment path.
-- Execute only the instructor-approved ESC1 validation workflow using the preserved placeholders and assigned LAB-03 identities.
+- Execute only the instructor-approved ESC1 validation workflow using the authorized workflow and assigned LAB-03 identities.
 - Validate the resulting identity context through one approved proof action, record minimum sufficient evidence, and stop.
 - Treat certificate files, private keys, PFX files, tickets, and related authentication material as sensitive lab artifacts.
 - Explain why Part 2 is a briefing-level patch-state activity rather than a second exploit demonstration.
@@ -77,7 +82,6 @@ Vulnerability-driven attack paths add a second professional decision requirement
 - Running public proof-of-concept exploit code for current or historical CVEs in Part 2.
 - Downgrading Windows, weakening the domain controller, disabling updates, changing hardening settings, testing denial of service, or reproducing public zero-days.
 - Pivoting, tunneling, route manipulation, persistence, broad post-exploitation, broad lateral movement, or arbitrary data access.
-- Expanding preserved placeholders into working offensive syntax in course source.
 - Storing raw private keys, PFX content, certificate blobs, reusable tokens, tickets, hashes, or secrets in general notes.
 
 ## Nominal Duration
@@ -93,16 +97,16 @@ Breaks, prior-module spillover, daily closeout, and M11 transition management ar
 
 ## Delivery Schedule
 
-| Segment | Time | Outcome |
+| Segment | Time | Outcome                                                                                                     |
 |---|---:|---|
 | M09 handoff and M10 boundary | 10 min | Students distinguish M09 credential/ticket material from M10 certificate issuance and patch-state reasoning |
-| AD CS identity-trust model | 15 min | Students explain why certificates can represent identity in AD environments |
-| ESC and ESC1 model | 15 min | Students identify the three ESC1 properties and common misconceptions |
-| LAB-03 M10 setup and stop conditions | 20 min | Students understand requester, approved identity, template, sensitive artifacts, and prohibited actions |
-| Controlled ESC1 validation | 20 min | Students follow placeholder-governed practical workflow and validate only the approved identity impact |
-| Evidence and optional comparison | 15 min | Students record evidence, explain the result, stop, and observe optional comparison only if directed |
-| Patch-state briefing | 15 min | Students interpret vulnerability-driven AD risk without exploit execution |
-| M11 handoff and readiness check | 10 min | Students classify methods and articulate the boundary before post-exploitation |
+| AD CS identity-trust model | 15 min | Students explain why certificates can represent identity in AD environments                                 |
+| ESC and ESC1 model | 15 min | Students identify the three ESC1 properties and common misconceptions                                       |
+| LAB-03 M10 setup and stop conditions | 20 min | Students understand requester, approved identity, template, sensitive artifacts, and prohibited actions     |
+| Controlled ESC1 validation | 20 min | Students follow authorized practical workflow and validate only the approved identity impact                |
+| Evidence and optional comparison | 15 min | Students record evidence, explain the result, stop, and observe optional comparison only if directed        |
+| Patch-state briefing | 15 min | Students interpret vulnerability-driven AD risk without exploit execution                                   |
+| M11 handoff and readiness check | 10 min | Students classify methods and articulate the boundary before post-exploitation                              |
 
 Compression rule: preserve the M09 handoff, AD CS identity-trust model, ESC1 workflow, evidence, stop condition, and M11 handoff. Compress optional comparison and optional patch-state triage first.
 
@@ -134,15 +138,15 @@ M09 owns domain credential material, database-at-rest exposure, DCSync, and tick
 
 ## Module Learning Objectives
 
-| ID | Objective | Condition | Standard | Primary evidence |
-|---|---|---|---|---|
-| **M10-LO-01** | Explain the M09-to-M10 transition and M10 operating boundary. | Given M09 outputs, LAB-03 scope, and course stop-work rules. | Distinguishes credential/hash/ticket/database material from certificate issuance and vulnerability-driven patch-state exposure, and states the M10 stop conditions. | Boundary note and instructor questioning |
-| **M10-LO-02** | Explain why AD CS can affect Active Directory identity trust. | Given an introductory AD CS model and examples of certificate-based authentication. | Explains that certificates may represent user or computer identities and that AD CS can issue authentication material accepted by domain services. | Immediate-feedback response |
-| **M10-LO-03** | Identify the ESC1 risk pattern in the approved lab context. | Given the assigned requester, template name, approved identity, and sanitized template-property evidence. | Identifies authentication capability, requester-supplied identity, low-privileged enrollment, lack of required approval/signatures in the lab workflow, and why the combination is unsafe. | Template interpretation entry |
-| **M10-LO-04** | Perform the controlled ESC1 validation workflow using preserved placeholders. | Given LAB-03, `m10.certuser`, `CODEC-M10-UserAuth`, the approved primary identity, and instructor-governed placeholder steps. | Performs only the approved requester-context, template-review, certificate-request, certificate-authentication, and validation sequence without expanding scope or replacing placeholders in course source. | ESC1 workflow observation and sanitized output references |
-| **M10-LO-05** | Document ESC1 evidence and stop at the approved endpoint. | Given a successful, failed, or controlled partial validation result. | Records requester, template, requested identity, validation target category, result, sensitive-artifact reference, interpretation, and stop note without storing reusable authentication material. | ESC1 evidence table and stop note |
-| **M10-LO-06** | Interpret patch-state and vulnerability-driven AD risk at briefing level. | Given selected recent or historical vulnerability examples, advisories, and instructor framing. | Extracts affected component, exposure, prerequisite, impact, patch or mitigation question, safe evidence, and course boundary without running exploit code. | Briefing discussion or optional triage card |
-| **M10-LO-07** | Classify additional AD attack paths and hand off to M11. | Given the M06–M10 attack-path model and M11 boundary. | Distinguishes credential, directory exposure, ticket, certificate, vulnerability, and operational paths; identifies excluded activity; and explains that pivoting/persistence belongs to M11. | Method-selection checklist and M11 handoff response |
+| ID | Objective                                                                 | Condition                                                                                                                  | Standard                                                                                                                                                                                                           | Primary evidence |
+| ------------- | ------------------------------------------------------------------------- | -------------------------------------------------------------------------------------------------------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ | --------------------------------------------------------- |
+| **M10-LO-01** | Explain the M09-to-M10 transition and M10 operating boundary.             | Given M09 outputs, LAB-03 scope, and course stop-work rules.                                                               | Distinguishes credential/hash/ticket/database material from certificate issuance and vulnerability-driven patch-state exposure, and states the M10 stop conditions.                                                | Boundary note and instructor questioning |
+| **M10-LO-02** | Explain why AD CS can affect Active Directory identity trust.             | Given an introductory AD CS model and examples of certificate-based authentication.                                        | Explains that certificates may represent user or computer identities and that AD CS can issue authentication material accepted by domain services.                                                                 | Immediate-feedback response |
+| **M10-LO-03** | Identify the ESC1 risk pattern in the approved lab context.               | Given the assigned requester, template name, approved identity, and sanitized template-property evidence.                  | Identifies authentication capability, requester-supplied identity, low-privileged enrollment, lack of required approval/signatures in the lab workflow, and why the combination is unsafe.                         | Template interpretation entry |
+| **M10-LO-04** | Perform the controlled ESC1 validation workflow.                          | Given LAB-03, `m10.certuser`, `CODEC-M10-UserAuth`, the approved primary identity, and instructor-governed workflow steps. | Performs only the approved requester-context, template-review, certificate-request, certificate-authentication, and validation sequence without expanding scope or replacing authorized workflow in course source. | ESC1 workflow observation and sanitized output references |
+| **M10-LO-05** | Document ESC1 evidence and stop at the approved endpoint.                 | Given a successful, failed, or controlled partial validation result.                                                       | Records requester, template, requested identity, validation target category, result, sensitive-artifact reference, interpretation, and stop note without storing reusable authentication material.                 | ESC1 evidence table and stop note |
+| **M10-LO-06** | Interpret patch-state and vulnerability-driven AD risk at briefing level. | Given selected recent or historical vulnerability examples, advisories, and instructor framing.                            | Extracts affected component, exposure, prerequisite, impact, patch or mitigation question, safe evidence, and course boundary without running exploit code.                                                        | Briefing discussion or optional triage card |
+| **M10-LO-07** | Classify additional AD attack paths and hand off to M11.                  | Given the M06–M10 attack-path model and M11 boundary.                                                                      | Distinguishes credential, directory exposure, ticket, certificate, vulnerability, and operational paths; identifies excluded activity; and explains that pivoting/persistence belongs to M11.                      | Method-selection checklist and M11 handoff response |
 
 ## Supporting Knowledge and Demonstrations
 
@@ -181,7 +185,7 @@ M10 is complete when the student can:
 - identify the ESC1 risk pattern without treating all AD CS as automatically compromised;
 - explain why `m10.certuser` obtaining authentication material for the approved identity is significant;
 - distinguish certificate issuance from password cracking, hash reuse, and ticket forgery;
-- perform or interpret the controlled ESC1 workflow using the preserved placeholders;
+- perform or interpret the controlled ESC1 workflow;
 - capture evidence without storing reusable authentication material;
 - stop after the approved validation action;
 - explain why Part 2 does not execute public CVE exploit workflows;

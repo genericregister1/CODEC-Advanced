@@ -2,14 +2,19 @@
 id: M11-EXERCISE-FILES-README
 title: M11 Exercise Files
 type: asset-index
-status: in-review
-version: "0.9.0"
+status: validated
+version: "1.0.0"
 owner: TCOD
 audience: [cadre, student]
 export: include
-last_reviewed: 2026-08-07
+last_reviewed: 2026-09-22
 tags: [exercise-files, evidence, pivoting]
 module: M11
+reviewers:
+  - technical-reviewer
+  - instructional-reviewer
+approved_by: TCOD
+release_date: 2026-09-22
 ---
 
 # M11 Exercise Files

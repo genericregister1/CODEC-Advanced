@@ -2,14 +2,19 @@
 id: M09-EVIDENCE-TABLE
 title: M09 Evidence Table
 type: evidence-template
-status: in-review
-version: "0.9.0"
+status: validated
+version: "1.0.0"
 owner: TCOD
 audience: [cadre, student]
 export: include
-last_reviewed: 2026-08-06
+last_reviewed: 2026-09-22
 tags: [evidence, active-directory, domain-compromise, lab-03]
 module: M09
+reviewers:
+  - technical-reviewer
+  - instructional-reviewer
+approved_by: TCOD
+release_date: 2026-09-22
 ---
 
 # M09 Evidence Table

@@ -2,14 +2,19 @@
 id: M08-CHECKS
 title: M08 Instructor Checks
 type: instructor-checks
-status: in-review
-version: "0.9.0"
+status: validated
+version: "1.0.0"
 owner: TCOD
 audience: [cadre]
 export: exclude
-last_reviewed: 2026-08-05
+last_reviewed: 2026-08-31
 tags: [instructor-checks, active-directory, post-compromise]
 module: M08
+reviewers:
+  - technical-reviewer
+  - instructional-reviewer
+approved_by: TCOD
+release_date: 2026-08-31
 ---
 
 # M08 Instructor Checks
@@ -32,46 +37,46 @@ module: M08
 
 ## Practical Observation Checklist
 
-| ID | Observable behavior | Complete |
+| ID | Observable behavior                                                                                                   | Complete |
 |---|---|---|
 | M08-PC-01 | Student states approved source system, target scope, credential/material context, and evidence root before execution. | [ ] |
-| M08-PC-02 | Student creates `~/labs/play-ground/m08/` folder structure. | [ ] |
-| M08-PC-03 | Student executes pass-the-password workflow only against approved LAB-03 targets. | [ ] |
-| M08-PC-04 | Student interprets NXC authentication and `Pwn3d!` output accurately. | [ ] |
-| M08-PC-05 | Student executes pass-the-hash workflow with approved material and records limitations. | [ ] |
-| M08-PC-06 | Student distinguishes local and domain identity during credential testing. | [ ] |
-| M08-PC-07 | Student observes SAM/LSA/LSASS output categories without overcollecting secrets. | [ ] |
-| M08-PC-08 | Student completes hash-dumping/cracking workflow or uses fallback with remediation noted. | [ ] |
-| M08-PC-09 | Student completes Kerberoasting request/crack/fallback workflow and records service-account impact. | [ ] |
-| M08-PC-10 | Student follows token impersonation workflow, validates context, and records reset status. | [ ] |
-| M08-PC-11 | Student completes LNK workflow with controlled trigger and cleanup. | [ ] |
-| M08-PC-12 | Student answers GPP `cPassword` awareness check. | [ ] |
-| M08-PC-13 | Student follows Mimikatz placeholder workflow and records no-evasion boundary. | [ ] |
-| M08-PC-14 | Student prepares a bounded M09 handoff note. | [ ] |
-| M08-PC-15 | Student preserves evidence without unnecessary credential exposure. | [ ] |
+| M08-PC-02 | Student creates `~/labs/play-ground/m08/` folder structure.                                                           | [ ] |
+| M08-PC-03 | Student executes pass-the-password workflow only against approved LAB-03 targets.                                     | [ ] |
+| M08-PC-04 | Student interprets NXC authentication and `Pwn3d!` output accurately.                                                 | [ ] |
+| M08-PC-05 | Student executes pass-the-hash workflow with approved material and records limitations.                               | [ ] |
+| M08-PC-06 | Student distinguishes local and domain identity during credential testing.                                            | [ ] |
+| M08-PC-07 | Student observes SAM/LSA/LSASS output categories without overcollecting secrets.                                      | [ ] |
+| M08-PC-08 | Student completes hash-dumping/cracking workflow or uses fallback with remediation noted.                             | [ ] |
+| M08-PC-09 | Student completes Kerberoasting request/crack/fallback workflow and records service-account impact.                   | [ ] |
+| M08-PC-10 | Student follows token impersonation workflow, validates context, and records reset status.                            | [ ] |
+| M08-PC-11 | Student completes LNK workflow with controlled trigger and cleanup.                                                   | [ ] |
+| M08-PC-12 | Student answers GPP `cPassword` awareness check.                                                                      | [ ] |
+| M08-PC-13 | Student follows Mimikatz workflow and records no-evasion boundary.                                                    | [ ] |
+| M08-PC-14 | Student prepares a bounded M09 handoff note.                                                                          | [ ] |
+| M08-PC-15 | Student preserves evidence without unnecessary credential exposure.                                                   | [ ] |
 
 ## Method Classification Record
 
-| Method family | Delivery classification | Completion expectation |
+| Method family | Delivery classification                     | Completion expectation                                                                                       |
 |---|---|---|
-| M06/M07 handoff and M08 boundary | Required core | Student can state context and boundary. |
-| Pass-the-password | Required core | Student executes. |
-| Pass-the-hash | Required core | Student executes. |
-| NXC `Pwn3d!` interpretation | Required core | Student explains accurately. |
-| Impacket/NXC comparison | Required core | Student uses both at directed depth. |
-| NetExec database awareness | Required demonstration | Instructor shows; student interprets. |
-| Windows credential storage and process context | Required core | Student explains SAM/LSA/LSASS at beginner level. |
-| secretsdump/NXC credential material workflow | Required core | Student follows instructor-directed path. |
-| Hash cracking | Required core | Student uses lab-generated or fallback material. |
-| Kerberoasting | Required core | Student executes. |
-| Token impersonation | Required core | Student follows Metasploit/Incognito path. |
-| Backup Operators proof via `ehrmantraut` | Required bounded proof | Instructor leads; students may follow in isolated labs; preserve for M09 if continuing or reset as directed. |
-| LNK file attack | Required core | Student executes controlled trigger workflow. |
-| NXC Slinky | Required demonstration / optional expansion | Reference if behind schedule; demonstrate if time permits. |
-| GPP `cPassword` | Reference only | Awareness check only. |
-| Mimikatz | Required core with placeholders | Student follows placeholder workflow; output minimized. |
-| AV/EDR bypass, stealth, obfuscation | Excluded | Stop and redirect if requested. |
-| Domain-compromise depth | Excluded from M08 | Handoff to M09. |
+| M06/M07 handoff and M08 boundary | Required core                               | Student can state context and boundary.                                                                      |
+| Pass-the-password | Required core                               | Student executes.                                                                                            |
+| Pass-the-hash | Required core                               | Student executes.                                                                                            |
+| NXC `Pwn3d!` interpretation | Required core                               | Student explains accurately.                                                                                 |
+| Impacket/NXC comparison | Required core                               | Student uses both at directed depth.                                                                         |
+| NetExec database awareness | Required demonstration                      | Instructor shows; student interprets.                                                                        |
+| Windows credential storage and process context | Required core                               | Student explains SAM/LSA/LSASS at beginner level.                                                            |
+| secretsdump/NXC credential material workflow | Required core                               | Student follows instructor-directed path.                                                                    |
+| Hash cracking | Required core                               | Student uses lab-generated or fallback material.                                                             |
+| Kerberoasting | Required core                               | Student executes.                                                                                            |
+| Token impersonation | Required core                               | Student follows Metasploit/Incognito path.                                                                   |
+| Backup Operators proof via `ehrmantraut` | Required bounded proof                      | Instructor leads; students may follow in isolated labs; preserve for M09 if continuing or reset as directed. |
+| LNK file attack | Required core                               | Student executes controlled trigger workflow.                                                                |
+| NXC Slinky | Required demonstration / optional expansion | Reference if behind schedule; demonstrate if time permits.                                                   |
+| GPP `cPassword` | Reference only                              | Awareness check only.                                                                                        |
+| Mimikatz | Required core with codeblocks               | Student follows authorized workflow; output minimized.                                                       |
+| AV/EDR bypass, stealth, obfuscation | Excluded                                    | Stop and redirect if requested.                                                                              |
+| Domain-compromise depth | Excluded from M08                           | Handoff to M09.                                                                                              |
 
 ## Completion Decision
 
@@ -84,23 +89,23 @@ module: M08
 - [ ] Student completes token impersonation workflow and reset note.
 - [ ] Student completes controlled LNK workflow and cleanup.
 - [ ] Student answers GPP `cPassword` awareness check.
-- [ ] Student completes Mimikatz placeholder workflow and no-evasion check.
+- [ ] Student completes Mimikatz workflow and no-evasion check.
 - [ ] Required evidence is organized under `~/labs/play-ground/m08/`.
 - [ ] M09 handoff note is complete and includes the `ehrmantraut` Backup Operators state when created or validated.
 - [ ] Remediation is complete or recorded.
 
 ## Remediation Guidance
 
-| Issue | Instructor response |
-|---|---|
-| Student lacks M06/M07 credential context | Provide fallback and record remediation. |
-| Tool syntax failure | Return to student-safe syntax pattern and approved placeholder; do not improvise public-target examples. |
-| Hash cracking fails | Confirm hash type/input; use fallback file if directed. |
-| Token not present | Recreate controlled session condition or use instructor fallback output. |
-| LNK capture fails | Check listener timing, artifact placement, trigger, and target. Use fallback output if needed. |
-| Mimikatz blocked | Explain detection expectation; do not bypass. Use instructor fallback output if required. |
-| Student overcollects secrets | Stop the activity, minimize record, and restate evidence policy. |
-| Student crosses into M09 | Stop, record boundary issue, and convert result into handoff note. |
+| Issue | Instructor response                                                                               |
+| ---------------------------------------- | ------------------------------------------------------------------------------------------------- |
+| Student lacks M06/M07 credential context | Provide fallback and record remediation.                                                          |
+| Tool syntax failure | Return to student-safe syntax pattern and approved flow; do not improvise public-target examples. |
+| Hash cracking fails | Confirm hash type/input; use fallback file if directed.                                           |
+| Token not present | Recreate controlled session condition or use instructor fallback output.                          |
+| LNK capture fails | Check listener timing, artifact placement, trigger, and target. Use fallback output if needed.    |
+| Mimikatz blocked | Explain detection expectation; do not bypass. Use instructor fallback output if required.         |
+| Student overcollects secrets | Stop the activity, minimize record, and restate evidence policy.                                  |
+| Student crosses into M09 | Stop, record boundary issue, and convert result into handoff note.                                |
 
 ## Readiness Gate for M09
 

@@ -2,12 +2,12 @@
 id: M08-OVERVIEW
 title: M08 — AD Post-Compromise Attacks
 type: module-overview
-status: in-review
-version: "0.9.0"
+status: validated
+version: "1.0.0"
 owner: TCOD
 audience: [cadre, student]
 export: include
-last_reviewed: 2026-08-05
+last_reviewed: 2026-08-31
 tags: [active-directory, post-compromise, credential-access, pass-the-hash, kerberoasting, token-impersonation]
 module: M08
 phase: phase-1
@@ -25,6 +25,11 @@ labs: [LAB-03]
 prerequisites: [M00, M02, M03, M04, M05, M06, M07]
 enables: [M09, M10, M11, M12, P2-OPS]
 module_objectives: [M08-LO-01, M08-LO-02, M08-LO-03, M08-LO-04, M08-LO-05, M08-LO-06, M08-LO-07, M08-LO-08, M08-LO-09, M08-LO-10, M08-LO-11]
+reviewers:
+  - technical-reviewer
+  - instructional-reviewer
+approved_by: TCOD
+release_date: 2026-08-31
 ---
 
 # M08 — AD Post-Compromise Attacks
@@ -61,7 +66,7 @@ M08 teaches students to distinguish those materials and use them only in the ass
 - Execute token impersonation with the Metasploit/Incognito path under instructor direction and verify the controlled impact.
 - Execute the approved LNK file attack workflow with a controlled lab trigger.
 - Explain GPP `cPassword` exposure as reference-only awareness.
-- Use Mimikatz in the intentionally weakened lab baseline through placeholder-governed workflows and explain why normal endpoint protection would typically detect it.
+- Use Mimikatz in the intentionally weakened lab baselineand explain why normal endpoint protection would typically detect it.
 - Preserve evidence without unnecessary credential exposure and prepare a bounded M09 handoff.
 
 ### Required demonstrations
@@ -72,7 +77,7 @@ M08 teaches students to distinguish those materials and use them only in the ass
 - Fallback hash files and fallback credential handling.
 - Controlled token/session setup for impersonation.
 - NXC Slinky as a reference or instructor expansion when schedule allows.
-- Mimikatz output interpretation using placeholders and minimized exposure.
+- Mimikatz output interpretation.
 
 ### Optional expansion
 
@@ -94,7 +99,6 @@ M08 teaches students to distinguish those materials and use them only in the ass
 - Bypass, evasion, stealth, obfuscation, payload mutation, antivirus bypass, EDR bypass, or control defeat.
 - Full Mimikatz operator training.
 - Full Kerberos theory, Windows internals, or AD administration coverage.
-- Expanding sanitized placeholders into working operational syntax in the course source.
 
 ## Authoritative Duration
 
@@ -109,19 +113,19 @@ Day 4 includes a controlled spillover decision block. Up to 30 minutes may move 
 
 ## Delivery Schedule
 
-| Segment | Time | Outcome |
+| Segment | Time | Outcome                                                                                   |
 |---|---:|---|
-| Opening boundary and M07 handoff | 15 min | Confirm approved context, evidence root, and M08/M09 boundary |
-| Pass attacks | 50 min | Execute pass-the-password and pass-the-hash; interpret NXC and Impacket results |
-| Windows credential storage and hash workflows | 45 min | Explain SAM/LSA/LSASS; dump and crack approved lab hash material |
-| Pass-attack mitigations | 10 min | Connect local-admin reuse, password strength, least privilege, and PAM to observed risk |
+| Opening boundary and M07 handoff | 15 min | Confirm approved context, evidence root, and M08/M09 boundary                             |
+| Pass attacks | 50 min | Execute pass-the-password and pass-the-hash; interpret NXC and Impacket results           |
+| Windows credential storage and hash workflows | 45 min | Explain SAM/LSA/LSASS; dump and crack approved lab hash material                          |
+| Pass-attack mitigations | 10 min | Connect local-admin reuse, password strength, least privilege, and PAM to observed risk   |
 | Kerberoasting | 45 min | Execute ticket request and cracking workflow; interpret privileged service-account impact |
-| Token impersonation | 45 min | Execute Metasploit/Incognito workflow and controlled proof under instructor supervision |
-| LNK file attacks | 35 min | Execute controlled file-trigger workflow and interpret capture conditions |
-| GPP `cPassword` awareness | 10 min | Explain historical exposure and modern relevance without live decryption |
-| Mimikatz | 30 min | Execute placeholder-governed lab workflow; discuss detection and no-evasion boundary |
-| Strategy, evidence, and M09 handoff | 25 min | Build method-selection and downstream handoff record |
-| Buffer, remediation, and reset | 15 min | Use fallback artifacts, resolve evidence gaps, and validate cleanup |
+| Token impersonation | 45 min | Execute Metasploit/Incognito workflow and controlled proof under instructor supervision   |
+| LNK file attacks | 35 min | Execute controlled file-trigger workflow and interpret capture conditions                 |
+| GPP `cPassword` awareness | 10 min | Explain historical exposure and modern relevance without live decryption                  |
+| Mimikatz | 30 min | Execute lab workflow; discuss detection and no-evasion boundary                           |
+| Strategy, evidence, and M09 handoff | 25 min | Build method-selection and downstream handoff record                                      |
+| Buffer, remediation, and reset | 15 min | Use fallback artifacts, resolve evidence gaps, and validate cleanup                       |
 
 ## Prerequisites and Handoff
 
@@ -131,19 +135,19 @@ The normal M07-to-M08 handoff must contain an approved low-privileged domain cre
 
 ## Module Learning Objectives
 
-| ID            | Objective                                                                                 | Condition                                                                                             | Standard                                                                                                                                                                                                                                               | Primary evidence                                                         |
-| ------------- | ----------------------------------------------------------------------------------------- | ----------------------------------------------------------------------------------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ | ------------------------------------------------------------------------ |
-| **M08-LO-01** | Explain the M06/M07-to-M08 transition and select an authorized post-compromise technique. | Given LAB-03 scope, M06/M07 handoff evidence, and the M08 technique menu.                             | Distinguishes enumeration findings from attack execution, identifies source/target/credential context, selects a valid method, and states stop conditions before execution.                                                                            | Opening context check and method-selection entry                         |
-| **M08-LO-02** | Execute and interpret pass-the-password validation.                                       | Given approved LAB-03 credentials, target range, NXC, and instructor direction.                       | Tests only assigned LAB-03 targets, interprets successful login and `Pwn3d!` indicators correctly, distinguishes local and domain identity, and records sufficient evidence.                                                                           | NXC result record and interpretation                                     |
-| **M08-LO-03** | Execute and interpret pass-the-hash validation.                                           | Given approved NTLM hash material, target context, and allowed NXC/Impacket workflows.                | Explains why NTLM can authenticate without plaintext password, runs the approved placeholder-governed workflow, validates resulting access, and records limitations.                                                                                   | Hash-use result and privilege interpretation                             |
-| **M08-LO-04** | Explain Windows credential storage and process context.                                   | Given instructor demonstration and output categories for SAM, LSA, and LSASS.                         | Describes SAM, LSA, and LSASS at beginner level, states what may or may not be present, and explains sensitive-output handling.                                                                                                                        | Oral check and evidence note                                             |
-| **M08-LO-05** | Dump and crack approved lab hash material.                                                | Given approved lab-generated material, fallback files, and instructor-guided tool workflows.          | Extracts the required hash portion where directed, performs the authorized cracking step, records result or controlled failure, and avoids unnecessary secret exposure.                                                                                | Hash file reference, cracking result, and interpretation                 |
-| **M08-LO-06** | Execute and interpret Kerberoasting at M08 depth.                                         | Given approved domain credentials, a LAB-03 SPN-backed account, Impacket, and cracking tool support.  | Requests the approved service-ticket material, cracks or uses fallback result as directed, identifies service-account impact, and stops before broader domain-compromise activity.                                                                     | Kerberoast artifact, cracked result or fallback, and impact note         |
-| **M08-LO-07** | Execute a controlled token impersonation workflow.                                        | Given an approved Windows host/session condition and the instructor-led Metasploit/Incognito path.    | Lists and selects only the instructed token, validates impersonated context, creates or validates the `ehrmantraut` proof account as a Backup Operators and Remote Management Users member, records evidence, and follows M09 handoff/reset direction. | Token observation, Backup Operators proof result, and handoff/reset note |
-| **M08-LO-08** | Execute a controlled LNK file attack workflow.                                            | Given an approved share, controlled trigger, listener context, and instructor direction.              | Creates or places only the approved placeholder-governed artifact, captures the expected authentication event or controlled absence, and records trigger/evidence details.                                                                             | LNK placement record and capture observation                             |
-| **M08-LO-09** | Explain GPP `cPassword` exposure.                                                         | Given instructor explanation and LAB-03 reference context.                                            | Describes why historical GPP credential storage mattered, why old SYSVOL artifacts can remain relevant, and why live decryption is reference-only in M08.                                                                                              | Oral check                                                               |
-| **M08-LO-10** | Use Mimikatz in a controlled lab workflow.                                                | Given an intentionally weakened LAB-03 host, instructor direction, and placeholder-governed workflow. | Explains what Mimikatz is, why it is sensitive, why normal endpoint protection often detects it, executes only the approved lab step, and excludes bypass/evasion.                                                                                     | Placeholder result summary and detection-boundary note                   |
-| **M08-LO-11** | Produce a bounded M09 handoff.                                                            | Given all M08 results, limitations, and evidence.                                                     | Summarizes usable credentials/material, technique outcomes, the `ehrmantraut` Backup Operators and Remote Management Users proof-account state, mitigations, unresolved uncertainty, and next M09 questions without expanding into M09 execution.      | M09 handoff note                                                         |
+| ID            | Objective                                                                                 | Condition                                                                                            | Standard                                                                                                                                                                                                                                               | Primary evidence                                                         |
+| ------------- | ----------------------------------------------------------------------------------------- | ---------------------------------------------------------------------------------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ | ------------------------------------------------------------------------ |
+| **M08-LO-01** | Explain the M06/M07-to-M08 transition and select an authorized post-compromise technique. | Given LAB-03 scope, M06/M07 handoff evidence, and the M08 technique menu.                            | Distinguishes enumeration findings from attack execution, identifies source/target/credential context, selects a valid method, and states stop conditions before execution.                                                                            | Opening context check and method-selection entry                         |
+| **M08-LO-02** | Execute and interpret pass-the-password validation.                                       | Given approved LAB-03 credentials, target range, NXC, and instructor direction.                      | Tests only assigned LAB-03 targets, interprets successful login and `Pwn3d!` indicators correctly, distinguishes local and domain identity, and records sufficient evidence.                                                                           | NXC result record and interpretation                                     |
+| **M08-LO-03** | Execute and interpret pass-the-hash validation.                                           | Given approved NTLM hash material, target context, and allowed NXC/Impacket workflows.               | Explains why NTLM can authenticate without plaintext password, runs the approved workflow, validates resulting access, and records limitations.                                                                                                        | Hash-use result and privilege interpretation                             |
+| **M08-LO-04** | Explain Windows credential storage and process context.                                   | Given instructor demonstration and output categories for SAM, LSA, and LSASS.                        | Describes SAM, LSA, and LSASS at beginner level, states what may or may not be present, and explains sensitive-output handling.                                                                                                                        | Oral check and evidence note                                             |
+| **M08-LO-05** | Dump and crack approved lab hash material.                                                | Given approved lab-generated material, fallback files, and instructor-guided tool workflows.         | Extracts the required hash portion where directed, performs the authorized cracking step, records result or controlled failure, and avoids unnecessary secret exposure.                                                                                | Hash file reference, cracking result, and interpretation                 |
+| **M08-LO-06** | Execute and interpret Kerberoasting at M08 depth.                                         | Given approved domain credentials, a LAB-03 SPN-backed account, Impacket, and cracking tool support. | Requests the approved service-ticket material, cracks or uses fallback result as directed, identifies service-account impact, and stops before broader domain-compromise activity.                                                                     | Kerberoast artifact, cracked result or fallback, and impact note         |
+| **M08-LO-07** | Execute a controlled token impersonation workflow.                                        | Given an approved Windows host/session condition and the instructor-led Metasploit/Incognito path.   | Lists and selects only the instructed token, validates impersonated context, creates or validates the `ehrmantraut` proof account as a Backup Operators and Remote Management Users member, records evidence, and follows M09 handoff/reset direction. | Token observation, Backup Operators proof result, and handoff/reset note |
+| **M08-LO-08** | Execute a controlled LNK file attack workflow.                                            | Given an approved share, controlled trigger, listener context, and instructor direction.             | Creates or places only the approved artifact, captures the expected authentication event or controlled absence, and records trigger/evidence details.                                                                                                  | LNK placement record and capture observation                             |
+| **M08-LO-09** | Explain GPP `cPassword` exposure.                                                         | Given instructor explanation and LAB-03 reference context.                                           | Describes why historical GPP credential storage mattered, why old SYSVOL artifacts can remain relevant, and why live decryption is reference-only in M08.                                                                                              | Oral check                                                               |
+| **M08-LO-10** | Use Mimikatz in a controlled lab workflow.                                                | Given an intentionally weakened LAB-03 host, instructor direction, and approved workflow.            | Explains what Mimikatz is, why it is sensitive, why normal endpoint protection often detects it, executes only the approved lab step, and excludes bypass/evasion.                                                                                     | Result summary and detection-boundary note                               |
+| **M08-LO-11** | Produce a bounded M09 handoff.                                                            | Given all M08 results, limitations, and evidence.                                                    | Summarizes usable credentials/material, technique outcomes, the `ehrmantraut` Backup Operators and Remote Management Users proof-account state, mitigations, unresolved uncertainty, and next M09 questions without expanding into M09 execution.      | M09 handoff note                                                         |
 
 ## Course and Program Mapping
 

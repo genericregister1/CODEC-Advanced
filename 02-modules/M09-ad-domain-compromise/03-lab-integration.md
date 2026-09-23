@@ -2,15 +2,20 @@
 id: M09-LAB-INTEGRATION
 title: M09 LAB-03 Integration
 type: lab-integration
-status: in-review
-version: "0.9.0"
+status: validated
+version: "1.0.0"
 owner: TCOD
 audience: [cadre]
 export: exclude
-last_reviewed: 2026-08-06
+last_reviewed: 2026-09-22
 tags: [lab-03, active-directory, domain-compromise, integration]
 module: M09
 labs: [LAB-03]
+reviewers:
+  - technical-reviewer
+  - instructional-reviewer
+approved_by: TCOD
+release_date: 2026-09-22
 ---
 
 # M09 LAB-03 Integration
@@ -50,15 +55,15 @@ Students should start M09 with:
 
 ## Required Services and Access
 
-| Requirement | Purpose |
+| Requirement | Purpose                                                                 |
 |---|---|
-| AD DS and Kerberos/KDC on `hermanos-dc` | DCSync, SID lookup, Kerberos ticket validation |
-| DNS on `hermanos-dc` | FQDN and domain resolution |
-| SMB/CIFS on `hermanos-dc` | Controlled validation target and silver-ticket service context |
-| WinRM or approved remote shell path | Backup Operators workflow where instructor authorizes it |
+| AD DS and Kerberos/KDC on `hermanos-dc` | DCSync, SID lookup, Kerberos ticket validation                          |
+| DNS on `hermanos-dc` | FQDN and domain resolution                                              |
+| SMB/CIFS on `hermanos-dc` | Controlled validation target and silver-ticket service context          |
+| WinRM or approved remote shell path | Backup Operators workflow where instructor authorizes it                |
 | File transfer method | Transfer only approved `NTDS.dit`/SYSTEM artifacts and evidence outputs |
-| Impacket tooling on Kali | DCSync, local extraction, SID lookup, ticket workflow placeholders |
-| Kerberos client utilities | Ticket cache observation and troubleshooting |
+| Impacket tooling on Kali | DCSync, local extraction, SID lookup, ticket workflow                   |
+| Kerberos client utilities | Ticket cache observation and troubleshooting                            |
 
 ## Evidence Directory
 
@@ -76,23 +81,11 @@ Cadre should check that students do not place raw credential dumps in general no
 
 Dependency: authorized domain account or material with replication-capable rights.
 
-Student command block remains:
-
-```text
-<PLACEHOLDER - impacket secretsdump with justdc and save to files>
-```
-
 Cadre must verify that populated values remain within LAB-03 and that output files are written to the M09 evidence root.
 
 ### Mimikatz DCSync
 
 Dependency: instructor-controlled Windows demonstration context.
-
-Student-facing command block remains:
-
-```text
-<PLACEHOLDER - code to use mimikatz for this>
-```
 
 Do not convert this into student execution unless a future approved revision changes the classification.
 
@@ -100,47 +93,21 @@ Do not convert this into student execution unless a future approved revision cha
 
 Dependency: `ehrmantraut` effective Backup Operators and Remote Management Users membership on `hermanos-dc`.
 
-Student placeholder blocks:
-
-```text
-<PLACEHOLDER - CODE TO CHECK BACKUP OPERATORS OUTBOUND CONTROL>
-```
-
-```text
-<PLACEHOLDER - SCRIPT FOR DISKSHADOW>
-```
-
-```text
-<PLACEHOLDER - CODE FOR ROBOCOPY>
-```
-
-```text
-<PLACEHOLDER - CODE FOR ROBOCOPY CONTINUED>
-```
-
-```text
-<PLACEHOLDER - DOWNLOAD FILES>
-```
-
 Use [[assets/exercise-files/m09-diskshadow-template|m09-diskshadow-template]] as the student-facing typo-control asset. Cadre populate operational values only at delivery time.
 
 ### Offline extraction
 
 Dependency: approved `NTDS.dit` and matching SYSTEM/supporting material from LAB-03.
 
-```text
-<PLACEHOLDER - impacket-secretsdump LOCAL>
-```
-
 ### Golden ticket
 
 Dependency: domain SID, approved impersonation identity, and KRBTGT material from DCSync or offline extraction.
 
-Student placeholders remain in the student notes. Default validation uses SMB/CIFS against `hermanos-dc`.
+Default validation uses SMB/CIFS against `hermanos-dc`.
 
 ### Silver ticket
 
-Dependency: service-account or machine-account key material matching the service/SPN owner. M09 context is CIFS/SMB on `hermanos-dc`, with the exact SPN retained as `<PLACEHOLDER - SPN>`.
+Dependency: service-account or machine-account key material matching the service/SPN owner. M09 context is CIFS/SMB on `hermanos-dc`.
 
 Classification: required demonstration; optional student expansion.
 
@@ -152,14 +119,14 @@ Default M09 validation target:
 Kerberos-authenticated SMB/CIFS validation against hermanos-dc using the approved identity/ticket context.
 ```
 
-This target is preferred because it is narrow, evidence-light, and aligned with the CIFS/SMB silver-ticket context. Remote command validation is allowed only when the instructor explicitly authorizes the placeholder workflow.
+This target is preferred because it is narrow, evidence-light, and aligned with the CIFS/SMB silver-ticket context. Remote command validation is allowed only when the instructor explicitly authorizes the workflow.
 
 ## Stop Conditions
 
 Stop M09 execution when:
 
 - a student targets anything outside assigned LAB-03;
-- a student attempts to replace placeholders with unsupplied public examples;
+- a student attempts to replace authorized workflow with unsupplied public examples;
 - raw hashes, keys, tickets, or broad dumps are pasted into general notes;
 - validation succeeds and the student attempts to continue exploration;
 - pivoting, persistence, AD CS compromise, recovery, evasion, or broad lateral movement appears;
@@ -179,10 +146,3 @@ No other LAB-03 rebuild is part of M09 implementation.
 
 M09 does not teach full recovery or restoration. Cadre may direct safe lab artifact cleanup or snapshot reset according to LAB-03 operating procedure. M11 owns cleanup, restoration, session continuity, and post-exploitation final-state reasoning.
 
-## Deferred Lab Redesign Items
-
-Record for backlog rather than solving inside M09:
-
-- Harmonize LAB-03 network wording between “Internal Network” and “Host-only Adapter.”
-- Add a future full M09 technical rehearsal checklist with populated instructor-only command values.
-- Confirm whether M10’s moved persistence content requires CO-10 text changes or a new CO-11/CO-12 mapping note.

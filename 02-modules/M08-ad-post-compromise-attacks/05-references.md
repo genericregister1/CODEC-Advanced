@@ -2,29 +2,34 @@
 id: M08-REFS
 title: M08 References
 type: references
-status: in-review
-version: "0.9.0"
+status: validated
+version: "1.0.0"
 owner: TCOD
 audience: [cadre]
 export: exclude
-last_reviewed: 2026-08-05
+last_reviewed: 2026-08-31
 tags: [references, active-directory, windows-authentication, credential-access]
 module: M08
+reviewers:
+  - technical-reviewer
+  - instructional-reviewer
+approved_by: TCOD
+release_date: 2026-08-31
 ---
 
 # M08 References
 
 ## Repository Sources
 
-| Source | Use in module | Last validated |
-|---|---|---|
-| [[../../00-course/course-policies|Course Policies]] | Authorization, stop-work, restricted activity, evasion exclusion, credential handling | 2026-08-05 |
-| [[../../00-course/course-objectives#CO-09 — Active Directory Post-Compromise Attacks|CO-09]] | Primary objective statement and standard | 2026-08-05 |
-| [[../../01-program/program-of-instruction#Day 04 — M07 AD Post-Compromise Enumeration and M08 AD Post-Compromise Attacks|Program of Instruction — Day 04]] | Authoritative M08 duration and POI allocation | 2026-08-05 |
-| [[../../01-program/module-sequence|Module Sequence]] | M07 → M08 → M09 dependency | 2026-08-05 |
-| [[../../03-labs/LAB-03-play-ground/02-quick-reference|LAB-03 Quick Reference]] | Student-safe LAB-03 syntax, scope, evidence, and quick-reference patterns | 2026-08-05 |
-| [[../../03-labs/LAB-03-play-ground/01-lab-guide|LAB-03 Lab Guide]] | Cadre-only environment, credentials, host roles, and setup assumptions | 2026-08-05 |
-| [[../../04-assessments/evidence-requirements|Evidence Requirements]] | Minimum sufficient evidence and sensitive material handling | 2026-08-05 |
+| Source                                                                                                                                                      | Use in module                                                                         | Last validated |
+| ----------------------------------------------------------------------------------------------------------------------------------------------------------- | ------------------------------------------------------------------------------------- | -------------- |
+| [[../../00-course/course-policies\|Course Policies]]                                                                                                        | Authorization, stop-work, restricted activity, evasion exclusion, credential handling | 2026-08-31     |
+| [[../../00-course/course-objectives#CO-09 — Active Directory Post-Compromise Attacks\|CO-09]]                                                               | Primary objective statement and standard                                              | 2026-08-31     |
+| [[../../01-program/program-of-instruction#Day 04 — M07 AD Post-Compromise Enumeration and M08 AD Post-Compromise Attacks\|Program of Instruction — Day 04]] | Authoritative M08 duration and POI allocation                                         | 2026-08-31     |
+| [[../../01-program/module-sequence\|Module Sequence]]                                                                                                       | M07 → M08 → M09 dependency                                                            | 2026-08-31     |
+| [[../../03-labs/LAB-03-play-ground/02-quick-reference\|LAB-03 Quick Reference]]                                                                             | Student-safe LAB-03 syntax, scope, evidence, and quick-reference patterns             | 2026-08-31     |
+| [[../../03-labs/LAB-03-play-ground/01-lab-guide\|LAB-03 Lab Guide]]                                                                                         | Cadre-only environment, credentials, host roles, and setup assumptions                | 2026-08-31     |
+| [[../../04-assessments/evidence-requirements\|Evidence Requirements]]                                                                                       | Minimum sufficient evidence and sensitive material handling                           | 2026-08-31     |
 
 ## External Technical References
 
@@ -52,4 +57,4 @@ module: M08
 
 ## Reference Boundary
 
-External references support terminology, tool identification, and defensive framing. They do not authorize expansion of sanitized placeholders into complete operational syntax, addition of out-of-scope techniques, or activity outside LAB-03.
+External references support terminology, tool identification, and defensive framing. They do not authorize expansion of authorized workflows into complete operational syntax, addition of out-of-scope techniques, or activity outside LAB-03.

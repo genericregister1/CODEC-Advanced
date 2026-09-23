@@ -2,16 +2,21 @@
 id: M12-INSTRUCTOR
 title: M12 Instructor Guide
 type: instructor-guide
-status: in-review
-version: "0.9.0"
+status: validated
+version: "1.0.0"
 owner: TCOD
 audience: [cadre]
 export: exclude
-last_reviewed: 2026-08-08
+last_reviewed: 2026-09-23
 tags: [final-practical, instructor, lab-04, active-directory, assessment]
 module: M12
 phase: phase-1-final-practical
 labs: [LAB-04]
+reviewers:
+  - technical-reviewer
+  - instructional-reviewer
+approved_by: TCOD
+release_date: 2026-09-23
 ---
 # M12 Instructor Guide
 

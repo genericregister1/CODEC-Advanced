@@ -2,14 +2,19 @@
 id: M08-DIAGRAM-SAM-LSA-LSASS
 title: SAM LSA LSASS Model
 type: presentation-asset
-status: in-review
-version: "0.9.0"
+status: validated
+version: "1.0.0"
 owner: TCOD
 audience: [cadre, student]
 export: include
-last_reviewed: 2026-08-05
+last_reviewed: 2026-08-31
 tags: [diagram, windows-authentication]
 module: M08
+reviewers:
+  - technical-reviewer
+  - instructional-reviewer
+approved_by: TCOD
+release_date: 2026-08-31
 ---
 
 # SAM / LSA / LSASS Model

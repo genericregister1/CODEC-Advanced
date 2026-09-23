@@ -2,14 +2,19 @@
 id: M11-INSTRUCTOR
 title: M11 Instructor Guide
 type: instructor-guide
-status: in-review
-version: "0.9.0"
+status: validated
+version: "1.0.0"
 owner: TCOD
 audience: [cadre]
 export: exclude
-last_reviewed: 2026-08-07
+last_reviewed: 2026-09-22
 tags: [instructor-guide, pivoting, ligolo-ng, proxychains, chisel, portproxy, persistence-awareness, lab-03]
 module: M11
+reviewers:
+  - technical-reviewer
+  - instructional-reviewer
+approved_by: TCOD
+release_date: 2026-09-22
 ---
 
 # M11 Instructor Guide
@@ -30,7 +35,7 @@ Before delivery, the instructor must:
 - rehearse the Ligolo-ng path from a clean state immediately before delivery;
 - decide whether proxychains and portproxy will be shown live or from instructor-captured output;
 - decide whether the persistence-awareness demonstration will be shown live, from a controlled recording, or skipped;
-- keep all persistence script content placeholder-governed in repository source; and
+- keep all persistence script content in repository source; and
 - prepare a clean evidence-root path for M11 outputs and screenshots.
 
 Do not add real persistence script content to repository source. The instructor-only placeholder asset exists to preserve course structure and demonstrate handling rules, not to publish technique content.
@@ -193,11 +198,10 @@ ip -br -4 addr
 Expected relevant interfaces:
 
 ```text
-eth0    10.0.2.15/24
-eth1    10.10.10.1/24
+ethX    10.10.10.1/24
 ```
 
-The `10.0.2.15` address is the VirtualBox NAT-side address. It is not a blocker for this test. The final route validation only needs to show `dev ligolo`.
+The `10.10.10.1/24` address needs to be set on relevant interface connected to LAB 3. The final route validation only needs to show `dev ligolo`.
 
 ### 2. Confirm pre-pivot state from Kali
 
@@ -233,6 +237,12 @@ command -v ligolo-proxy
 find /usr -iname '*ligolo*agent*windows*amd64*.exe' 2>/dev/null
 ```
 
+Expected locations:
+```
+/usr/bin/ligolo-proxy
+/usr/share/ligolo-ng-common-binaries/ligolo-ng_agent_0.9.1_windows_amd64.exe
+```
+
 Copy the Windows agent into the working directory. Adjust the source path if your `find` output is different:
 
 ```bash
@@ -266,6 +276,10 @@ Copy the fingerprint. Use the fingerprint from the current proxy run only.
 Open Kali Terminal 2:
 
 ```bash
+export KALI_LAB_IP="10.10.10.1"
+export DC_IP="10.10.10.10"
+export M11_TARGET="172.16.0.1"
+
 cd ~/codec-m11-ligolo
 evil-winrm -i "$DC_IP" -u Administrator -p 'P@$$w0rd!'
 ```
@@ -881,29 +895,7 @@ The instructor may show the concept by logging on to `hermanos-dc`, opening **Se
 
 ### Placeholder-governed persistence flow
 
-Use the instructor asset [[02-modules/M11-pivoting-and-persistence/assets/demonstrations/m11-persistence-demo-flow|M11 Persistence Demo Flow]] and the placeholder wrapper [[02-modules/M11-pivoting-and-persistence/assets/demonstrations/m11-creator-ps1-placeholder|M11 Creator PS1 Placeholder]]. Preserve the placeholders exactly:
-
-```powershell
-<PLACEHOLDER - CONTENT FOR PS1 persistence script>
-```
-
-```text
-<PLACEHOLDER - EVIL-WINRM , UPLOAD SCRIPT>
-```
-
-```powershell
-<PLACEHOLDER - CODE FOR ADDING SCRIPT TO REGISTRY AND SCHEDULED TASKS>
-```
-
-```powershell
-<PLACEHOLDER - CODE FOR VALIDATION OF SUCCESS>
-```
-
-```powershell
-<PLACEHOLDER - CLEANUP, REMOVAL FROM REGISTRY>
-```
-
-Do not expand these placeholders in course source.
+Use the instructor asset [[02-modules/M11-pivoting-and-persistence/assets/demonstrations/m11-persistence-demo-flow|M11 Persistence Demo Flow]] and the placeholder wrapper [[02-modules/M11-pivoting-and-persistence/assets/demonstrations/m11-creator-ps1-placeholder|M11 Creator PS1 Placeholder]]. 
 
 ### Demonstration evidence
 

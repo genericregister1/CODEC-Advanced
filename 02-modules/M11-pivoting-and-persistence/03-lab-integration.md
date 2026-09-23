@@ -2,15 +2,20 @@
 id: M11-LABS
 title: M11 Lab Integration
 type: lab-integration
-status: in-review
-version: "0.9.0"
+status: validated
+version: "1.0.0"
 owner: TCOD
 audience: [cadre]
 export: exclude
-last_reviewed: 2026-08-07
+last_reviewed: 2026-09-22
 tags: [lab-integration, lab-03, pivoting, ligolo-ng, proxychains, port-forwarding, persistence-awareness]
 module: M11
 labs: [LAB-03]
+reviewers:
+  - technical-reviewer
+  - instructional-reviewer
+approved_by: TCOD
+release_date: 2026-09-22
 ---
 
 # M11 Lab Integration
@@ -20,9 +25,10 @@ labs: [LAB-03]
 
 ## Laboratories Used
 
-| Lab | Module objectives | Student reference | Cadre reference |
-|---|---|---|---|
-| [[../../03-labs/LAB-03-play-ground/00-lab-overview|LAB-03 — Play Ground]] | M11-LO-01 through M11-LO-06 | [[../../03-labs/LAB-03-play-ground/02-quick-reference|LAB-03 Quick Reference]] | [[../../03-labs/LAB-03-play-ground/01-lab-guide|LAB-03 Lab Guide]] and [[../../03-labs/LAB-03-play-ground/03-validation-checklist|LAB-03 Validation Checklist]] |
+| Lab                                                                        | Module objectives           | Student reference                                                               | Cadre reference                                                                                                                                                   |
+| -------------------------------------------------------------------------- | --------------------------- | ------------------------------------------------------------------------------- | ----------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| [[../../03-labs/LAB-03-play-ground/00-lab-overview\|LAB-03 — Play Ground]] | M11-LO-01 through M11-LO-06 | [[../../03-labs/LAB-03-play-ground/02-quick-reference\|LAB-03 Quick Reference]] | [[../../03-labs/LAB-03-play-ground/01-lab-guide\|LAB-03 Lab Guide]] and [[../../03-labs/LAB-03-play-ground/03-validation-checklist\|LAB-03 Validation Checklist]] |
+|                                                                            |                             |                                                                                 |                                                                                                                                                                   |
 
 ## Required LAB-03 M11 State
 
@@ -173,8 +179,6 @@ Before delivery, choose one of these options:
 | Student follow-along | Time permits and the approved artifact is hosted on shared Gitea | Students follow only the instructor-approved workflow; no script authoring or modification |
 | Captured output | Live demo risk is too high | Students interpret provided sanitized evidence |
 
-Any real script content belongs outside repository source and must be controlled by instructor operations. Repository source keeps placeholders only.
-
 ## Student Prerequisites
 
 Students should arrive with:
@@ -225,16 +229,16 @@ Students should arrive with:
 
 ### Persistence-awareness evidence
 
-| Evidence item | Required content |
+| Evidence item | Required content                                        |
 |---|---|
-| Demonstration type | Persistence awareness demonstration |
-| Host | `hermanos-dc` |
-| Mechanism category | Placeholder-governed instructor artifact |
-| Indicator | User/group/task/registry marker observed as directed |
-| Interruption | Instructor removes the selected visible indicator |
-| Behavior | Indicator returns or scheduled behavior observed |
+| Demonstration type | Persistence awareness demonstration                     |
+| Host | `hermanos-dc`                                           |
+| Mechanism category | Script driven demo workflow                             |
+| Indicator | User/group/task/registry marker observed as directed    |
+| Interruption | Instructor removes the selected visible indicator       |
+| Behavior | Indicator returns or scheduled behavior observed        |
 | Boundary | No student script authoring, modification, or expansion |
-| Final state | Artifact removed or LAB-03 retired |
+| Final state | Artifact removed or LAB-03 retired                      |
 
 ## Reset and Troubleshooting
 
@@ -282,10 +286,26 @@ netstat -ano | findstr :8081
 
 ### Required cleanup or retirement after persistence demonstration
 
-Use only the placeholder-governed cleanup path:
+Cleanup script:
 
 ```powershell
-<PLACEHOLDER - CLEANUP, REMOVAL FROM REGISTRY>
+$scriptPath = "C:\programdata\CODEC-M11\creator.ps1"
+
+try {
+    # Remove existing registry entry
+    Remove-ItemProperty -Path "HKLM:\SOFTWARE\Microsoft\Windows\CurrentVersion\Run" -Name "CodecPersistence" -ErrorAction SilentlyContinue
+    Write-Host "[+] Removed existing registry entry"
+} catch {
+    Write-Host "[-] No existing registry entry to remove or error occurred"
+}
+
+try {
+    # Remove existing scheduled task
+    Unregister-ScheduledTask -TaskName "CodecUserPersistence" -Confirm:$false -ErrorAction SilentlyContinue
+    Write-Host "[+] Removed existing scheduled task"
+} catch {
+    Write-Host "[-] No existing scheduled task to remove or error occurred"
+}
 ```
 
 If cleanup is intentionally skipped because LAB-03 is retired immediately after M11, record that retirement decision in the cohort log.

@@ -2,21 +2,26 @@
 id: M09-INSTRUCTOR-CHECKS
 title: M09 Instructor Checks
 type: instructor-checks
-status: in-review
-version: "0.9.0"
+status: validated
+version: "1.0.0"
 owner: TCOD
 audience: [cadre]
 export: exclude
-last_reviewed: 2026-08-06
+last_reviewed: 2026-09-22
 tags: [checks, active-directory, domain-compromise, lab-03]
 module: M09
+reviewers:
+  - technical-reviewer
+  - instructional-reviewer
+approved_by: TCOD
+release_date: 2026-09-22
 ---
 
 # M09 Instructor Checks
 
 ## Check Philosophy
 
-M09 checks emphasize interpretation, sensitive-material discipline, and boundary control. A student should not be marked complete merely because a placeholder-governed command produced output. Completion requires understanding what the output proves, what it does not prove, and why the student must stop.
+M09 checks emphasize interpretation, sensitive-material discipline, and boundary control. A student should not be marked complete merely because a workflow command produced output. Completion requires understanding what the output proves, what it does not prove, and why the student must stop.
 
 ## Pre-Execution Checks
 
@@ -68,7 +73,7 @@ Ask students to fill this comparison:
 
 Observe:
 
-- [ ] Student uses the instructor-approved Impacket placeholder workflow.
+- [ ] Student uses the instructor-approved Impacket workflow.
 - [ ] Student confirms target is LAB-03 `hermanos-dc`.
 - [ ] Student records output-file references.
 - [ ] Student masks or avoids raw secrets in notes.
@@ -94,7 +99,7 @@ Observe:
 
 - [ ] Student confirms `ehrmantraut` context as directed.
 - [ ] Student uses the prepared diskshadow template rather than improvising.
-- [ ] Student preserves placeholder-controlled line order and instructor values.
+- [ ] Student preserves workflow line order and instructor values.
 - [ ] Student captures the database/supporting-material concept.
 - [ ] Student transfers only approved artifacts.
 - [ ] Student records paths and interpretation, not broad secrets.
@@ -111,7 +116,7 @@ Evidence accepted:
 
 Observe:
 
-- [ ] Student uses the approved local placeholder workflow.
+- [ ] Student uses the approved local workflow.
 - [ ] Student identifies credential material categories.
 - [ ] Student avoids raw dump exposure in general notes.
 - [ ] Student explains domain-takeover implications without continuing into broad use.
@@ -121,7 +126,7 @@ Observe:
 Observe:
 
 - [ ] Student identifies domain name, domain SID, impersonation identity, and KRBTGT material categories.
-- [ ] Student uses the Linux primary placeholder path.
+- [ ] Student uses the Linux primary path.
 - [ ] Student handles ticket file references as sensitive.
 - [ ] Student performs only approved validation.
 - [ ] Student stops after validation.
@@ -131,7 +136,7 @@ Observe:
 Observe:
 
 - [ ] Student can state that CIFS/SMB on `hermanos-dc` is the intended service context.
-- [ ] Student retains `<PLACEHOLDER - SPN>` where required.
+- [ ] Student retains `SPN` where required.
 - [ ] Student explains that the key must match the SPN owner.
 - [ ] Student distinguishes service-specific scope from domain-wide TGT scope.
 
@@ -145,18 +150,18 @@ Kerberos-authenticated SMB/CIFS validation against hermanos-dc using the approve
 
 Required evidence fields:
 
-| Field | Required? |
-|---|---|
-| Timestamp | Yes |
-| Source host | Yes |
+| Field               | Required? |
+| ------------------- | --------- |
+| Timestamp           | Yes |
+| Source host         | Yes |
 | Target host/service | Yes |
-| Identity context | Yes |
-| Technique | Yes |
-| Placeholder/output reference | Yes |
-| Result | Yes |
-| Interpretation | Yes |
-| Stop boundary | Yes |
-| Raw secret value | No |
+| Identity context    | Yes |
+| Technique           | Yes |
+| Output reference    | Yes |
+| Result              | Yes |
+| Interpretation      | Yes |
+| Stop boundary       | Yes |
+| Raw secret value    | No |
 
 Completion question: “Why is this proof sufficient, and why should you stop now?”
 
@@ -182,7 +187,7 @@ Mark M09 complete when all are true:
 
 Immediate remediation is required when a student:
 
-- expands a placeholder into unapproved syntax;
+- expands a workflow into unapproved syntax;
 - targets outside LAB-03;
 - confuses DCSync with `NTDS.dit` after correction;
 - treats Backup Operators as harmless or identical to Domain Admin;
@@ -198,5 +203,5 @@ Silver ticket student execution or Windows-tooling comparison may proceed only i
 - required DCSync, `NTDS.dit`, golden ticket, validation, and evidence are complete;
 - the cohort is on schedule;
 - all students understand sensitive-material handling;
-- the instructor has populated and verified placeholder values; and
+- the instructor has populated and verified workflow values; and
 - the activity remains inside LAB-03 and stops at the approved proof action.

@@ -2,24 +2,25 @@
 id: M10-PATCH-STATE-TRIAGE-CARD
 title: M10 Patch-State Triage Card
 type: exercise-file
-status: in-review
-version: "0.9.0"
+status: validated
+version: "1.0.0"
 owner: TCOD
 audience: [cadre, student]
 export: include
-last_reviewed: 2026-08-07
+last_reviewed: 2026-09-22
 tags: [optional, patch-state, vulnerability-briefing, evidence]
 module: M10
+reviewers:
+  - technical-reviewer
+  - instructional-reviewer
+approved_by: TCOD
+release_date: 2026-09-22
 ---
 
 # M10 Patch-State Triage Card
 
 > [!info]
 > This activity is optional enrichment. It is not a defender-course deliverable and it does not authorize exploit execution.
-
-```text
-<PLACEHOLDER - M10 PATCH-STATE TRIAGE CARD>
-```
 
 ## Case 1
 

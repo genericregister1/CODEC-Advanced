@@ -2,16 +2,21 @@
 id: M12-LABS
 title: M12 Lab Integration
 type: lab-integration
-status: in-review
-version: "0.9.0"
+status: validated
+version: "1.0.0"
 owner: TCOD
 audience: [cadre]
 export: exclude
-last_reviewed: 2026-08-08
+last_reviewed: 2026-09-23
 tags: [lab-04, final-practical, integration]
 module: M12
 phase: phase-1-final-practical
 labs: [LAB-04]
+reviewers:
+  - technical-reviewer
+  - instructional-reviewer
+approved_by: TCOD
+release_date: 2026-09-23
 ---
 # M12 Lab Integration
 
@@ -20,9 +25,9 @@ labs: [LAB-04]
 
 ## Laboratories Used
 
-| Lab | Module objectives | Student reference | Cadre reference |
-|---|---|---|---|
-| [[03-labs/LAB-04-proving-grounds/00-lab-overview|LAB-04 — Proving Grounds]] | M12-LO-01 through M12-LO-08 | [[03-labs/LAB-04-proving-grounds/02-quick-reference|LAB-04 student quick reference]] | [[03-labs/LAB-04-proving-grounds/01-lab-guide|LAB-04 lab guide]]; [[03-labs/LAB-04-proving-grounds/03-validation-checklist|validation checklist]] |
+| Lab                                                                          | Module objectives           | Student reference                                                                     | Cadre reference                                                                                                                                     |
+| ---------------------------------------------------------------------------- | --------------------------- | ------------------------------------------------------------------------------------- | --------------------------------------------------------------------------------------------------------------------------------------------------- |
+| [[03-labs/LAB-04-proving-grounds/00-lab-overview\|LAB-04 — Proving Grounds]] | M12-LO-01 through M12-LO-08 | [[03-labs/LAB-04-proving-grounds/02-quick-reference\|LAB-04 student quick reference]] | [[03-labs/LAB-04-proving-grounds/01-lab-guide\|LAB-04 lab guide]]; [[03-labs/LAB-04-proving-grounds/03-validation-checklist\|validation checklist]] |
 
 ## LAB-04 Role in M12
 

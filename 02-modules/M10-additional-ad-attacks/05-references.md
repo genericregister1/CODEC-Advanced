@@ -2,14 +2,19 @@
 id: M10-REFS
 title: M10 References
 type: references
-status: in-review
-version: "0.9.0"
+status: validated
+version: "1.0.0"
 owner: TCOD
 audience: [cadre]
 export: exclude
-last_reviewed: 2026-08-07
+last_reviewed: 2026-09-22
 tags: [references, active-directory, ad-cs, esc1, patch-state, vulnerability-management]
 module: M10
+reviewers:
+  - technical-reviewer
+  - instructional-reviewer
+approved_by: TCOD
+release_date: 2026-09-22
 ---
 
 # M10 References
@@ -17,22 +22,6 @@ module: M10
 ## Reference Use
 
 These references support technical review and instructor preparation. They do not authorize expansion of student-facing placeholders into unrestricted operational syntax. M10 uses one controlled ESC1 case study and one briefing-level patch-state awareness block.
-
-## Placeholder and Validation Rule
-
-Exact certificate-request syntax, authentication syntax, private-key/PFX handling, validation target details, and target-specific operational values are intentionally represented by placeholders. A qualified validator must resolve them in cadre-only rehearsal notes, record the tested software versions and date, and keep resolved values out of student exports.
-
-Required student-facing placeholders:
-
-```text
-<PLACEHOLDER - CONFIRM M10 CERT REQUESTER CONTEXT>
-<PLACEHOLDER - ENUMERATE OR DISPLAY CODEC-M10-USERAUTH TEMPLATE>
-<PLACEHOLDER - REQUEST CERTIFICATE FOR APPROVED IDENTITY>
-<PLACEHOLDER - AUTHENTICATE USING ISSUED CERTIFICATE MATERIAL>
-<PLACEHOLDER - APPROVED G.FRING VALIDATION ACTION>
-<PLACEHOLDER - OPTIONAL J.PINKMAN COMPARISON DEMONSTRATION>
-<PLACEHOLDER - M10 PATCH-STATE TRIAGE CARD>
-```
 
 ## Source Authority
 
@@ -98,44 +87,16 @@ Before each delivery, select or refresh the Part 2 examples using this model:
 | Is the evidence safe? | Use advisory review, version state, configuration/hardening review, event/log observation, or instructor-provided output. |
 | Is uncertainty explicit? | For incomplete cases such as public reporting without a CVE, state what is known, unknown, and not authorized. |
 
-## Approved ESC1 Control Record
-
-Complete this record before delivery approval:
-
-| Field | Controlled value |
-|---|---|
-| Requester account | `m10.certuser` |
-| Enrollment group | `CODEC-M10-Cert-Enrollers` |
-| Certificate template | `CODEC-M10-UserAuth` |
-| Primary validation identity | `g.fring` |
-| Optional comparison identity | `j.pinkman` |
-| Approved validation target | `<INSTRUCTOR_APPROVED_LAB03_VALIDATION_TARGET>` |
-| Approved requester-context placeholder | `<PLACEHOLDER - CONFIRM M10 CERT REQUESTER CONTEXT>` |
-| Approved template-review placeholder | `<PLACEHOLDER - ENUMERATE OR DISPLAY CODEC-M10-USERAUTH TEMPLATE>` |
-| Approved request placeholder | `<PLACEHOLDER - REQUEST CERTIFICATE FOR APPROVED IDENTITY>` |
-| Approved certificate-authentication placeholder | `<PLACEHOLDER - AUTHENTICATE USING ISSUED CERTIFICATE MATERIAL>` |
-| Approved validation placeholder | `<PLACEHOLDER - APPROVED G.FRING VALIDATION ACTION>` |
-| Optional comparison placeholder | `<PLACEHOLDER - OPTIONAL J.PINKMAN COMPARISON DEMONSTRATION>` |
-| Sensitive artifact handling | File path or placeholder reference only; no raw private keys, PFX contents, certificates, tokens, tickets, hashes, or reusable secrets in general notes |
-| Last technical validation | `<YYYY-MM-DD>` |
-| Validator | `<NAME/ROLE>` |
-
 ## Revalidation Triggers
 
 Revalidate and update this file when:
 
 - Windows Server, cumulative updates, AD CS, domain-controller role state, template properties, or certificate-mapping behavior changes;
-- Kali tools used in instructor-governed placeholders change behavior;
-- `m10.certuser`, `CODEC-M10-Cert-Enrollers`, `CODEC-M10-UserAuth`, `g.fring`, or `j.pinkman` state changes;
+- Kali tools used in instructor-governed workflow change behavior;
+- `m10.certuser`, `CODEC-M10-Cert-Users`, `CODEC-M10`, `g.fring`, or `j.pinkman` state changes;
 - certificate request behavior, issued artifact format, or certificate-authentication behavior changes;
 - M11 scope changes require a different handoff;
 - Microsoft or NVD materially updates any Part 2 case;
-- a Part 2 example becomes stale, inaccurate, unsupported, or too operationally sensitive; or
-- any source introduces public exploit code, evasion, persistence, destructive behavior, or unsupported external retrieval.
+- a Part 2 example becomes stale, inaccurate, unsupported, or too operationally sensitive;
 
-## Current Release Dependencies
 
-- Final delivery must technically rehearse the ESC1 placeholder workflow in the isolated LAB-03 baseline.
-- LAB-03 validation now includes explicit checks for the M10 requester, group, and template.
-- Part 2 examples must be refreshed before every supported delivery because several references are time-sensitive.
-- Optional triage-card use remains an enrichment decision, not a required defender-course outcome.

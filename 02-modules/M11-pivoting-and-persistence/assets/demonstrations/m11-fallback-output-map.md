@@ -2,14 +2,19 @@
 id: M11-FALLBACK-OUTPUT-MAP
 title: M11 Fallback Output Map
 type: fallback-output-map
-status: in-review
-version: "0.9.0"
+status: validated
+version: "1.0.0"
 owner: TCOD
 audience: [cadre]
 export: exclude
-last_reviewed: 2026-08-07
+last_reviewed: 2026-09-22
 tags: [fallback, pivoting, ligolo-ng, proxychains, port-forwarding, evidence]
 module: M11
+reviewers:
+  - technical-reviewer
+  - instructional-reviewer
+approved_by: TCOD
+release_date: 2026-09-22
 ---
 
 # M11 Fallback Output Map

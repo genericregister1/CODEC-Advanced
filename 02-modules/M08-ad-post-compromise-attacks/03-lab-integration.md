@@ -2,24 +2,29 @@
 id: M08-LABS
 title: M08 Lab Integration
 type: lab-integration
-status: in-review
-version: "0.9.0"
+status: validated
+version: "1.0.0"
 owner: TCOD
 audience: [cadre]
 export: exclude
-last_reviewed: 2026-08-05
+last_reviewed: 2026-08-31
 tags: [lab-integration, lab-03, active-directory, credential-access]
 module: M08
 labs: [LAB-03]
+reviewers:
+  - technical-reviewer
+  - instructional-reviewer
+approved_by: TCOD
+release_date: 2026-08-31
 ---
 
 # M08 Lab Integration
 
 ## Laboratories Used
 
-| Lab | Module objectives | Student reference | Cadre reference |
-|---|---|---|---|
-| [[../../03-labs/LAB-03-play-ground/00-lab-overview|LAB-03 — Play Ground]] | M08-LO-01 through M08-LO-11 | [[../../03-labs/LAB-03-play-ground/02-quick-reference|LAB-03 Quick Reference]] | [[../../03-labs/LAB-03-play-ground/01-lab-guide|LAB-03 Lab Guide]]; [[../../03-labs/LAB-03-play-ground/03-validation-checklist|LAB-03 Validation Checklist]] |
+| Lab                                                                        | Module objectives           | Student reference                                                               | Cadre reference                                                                                                                                                |
+| -------------------------------------------------------------------------- | --------------------------- | ------------------------------------------------------------------------------- | -------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| [[../../03-labs/LAB-03-play-ground/00-lab-overview\|LAB-03 — Play Ground]] | M08-LO-01 through M08-LO-11 | [[../../03-labs/LAB-03-play-ground/02-quick-reference\|LAB-03 Quick Reference]] | [[../../03-labs/LAB-03-play-ground/01-lab-guide\|LAB-03 Lab Guide]]; [[../../03-labs/LAB-03-play-ground/03-validation-checklist\|LAB-03 Validation Checklist]] |
 
 ## Integration Role
 
@@ -46,17 +51,17 @@ M06 initial access → M07 enumeration → M08 controlled attack validation → 
 
 ## Required Environmental States by Method Family
 
-| Method family | Required state | Lab dependency | Fallback |
+| Method family | Required state | Lab dependency | Fallback                                                |
 |---|---|---|---|
-| Pass the password | Approved plaintext credential works against at least one LAB-03 host/service | M06/M07 credential path and target reachability | Instructor fallback credential and output |
+| Pass the password | Approved plaintext credential works against at least one LAB-03 host/service | M06/M07 credential path and target reachability | Instructor fallback credential and output               |
 | Pass the hash | Approved NT hash material exists or can be derived in lab | Secretsdump/NXC path and local/domain account relationships | Prepared hash material and expected NXC/Impacket output |
-| SAM/LSA/LSASS observation | Host allows instructor-directed credential-output category demonstration | `heisenberg` or other designated host state | Sanitized output snippets |
-| Hash cracking | Lab-generated hash material and cracking tool available | Hashcat/wordlist state | Prepared fallback hash file and result |
-| Kerberoasting | SPN-backed service account exists and can produce ticket material | Domain account, DC reachability, service-account condition | Prepared Kerberoast hash and cracked/fallback result |
-| Token impersonation | Controlled user/session condition exists on assigned host | Domain-admin session condition and Metasploit/Incognito path | Instructor demonstration output and reset path |
-| LNK attack | Approved share/location and controlled trigger are available | Share write/access condition and listener timing | Instructor demonstration output |
-| GPP `cPassword` | Awareness only | No live vulnerable artifact required | Conceptual explanation |
-| Mimikatz | Intentionally weakened Windows lab condition and approved transfer/use workflow | `capncook` or instructor-designated host | Placeholder output summary and instructor demonstration |
+| SAM/LSA/LSASS observation | Host allows instructor-directed credential-output category demonstration | `heisenberg` or other designated host state | Sanitized output snippets                               |
+| Hash cracking | Lab-generated hash material and cracking tool available | Hashcat/wordlist state | Prepared fallback hash file and result                  |
+| Kerberoasting | SPN-backed service account exists and can produce ticket material | Domain account, DC reachability, service-account condition | Prepared Kerberoast hash and cracked/fallback result    |
+| Token impersonation | Controlled user/session condition exists on assigned host | Domain-admin session condition and Metasploit/Incognito path | Instructor demonstration output and reset path          |
+| LNK attack | Approved share/location and controlled trigger are available | Share write/access condition and listener timing | Instructor demonstration output                         |
+| GPP `cPassword` | Awareness only | No live vulnerable artifact required | Conceptual explanation                                  |
+| Mimikatz | Intentionally weakened Windows lab condition and approved transfer/use workflow | `capncook` or instructor-designated host | Output summary and instructor demonstration             |
 
 ## Instructor Setup
 
@@ -92,18 +97,18 @@ Students must be able to:
 
 ## Expected Evidence
 
-| Evidence category | Minimum acceptable evidence |
+| Evidence category | Minimum acceptable evidence                                                                                                     |
 |---|---|
-| Starting context | Source, domain, target set, credential/material category, evidence root |
-| Pass-the-password | NXC result with interpretation of authentication and `Pwn3d!` where present |
-| Pass-the-hash | Hash-use result with account/host/protocol interpretation |
-| Credential storage | SAM/LSA/LSASS category explanation and evidence path |
-| Dumping/cracking | Dump output category, hash file reference, cracking result or controlled failure |
-| Kerberoasting | SPN/account result, ticket/hash artifact, cracking/fallback result, privilege impact |
-| Token impersonation | Token presence, impersonated context, `ehrmantraut` Backup Operators proof, M09 handoff/reset note |
-| LNK | Artifact location, listener timing, trigger timing, capture or controlled absence, cleanup |
-| GPP `cPassword` | Awareness note only |
-| Mimikatz | Placeholderized output summary and no-evasion note |
+| Starting context | Source, domain, target set, credential/material category, evidence root                                                         |
+| Pass-the-password | NXC result with interpretation of authentication and `Pwn3d!` where present                                                     |
+| Pass-the-hash | Hash-use result with account/host/protocol interpretation                                                                       |
+| Credential storage | SAM/LSA/LSASS category explanation and evidence path                                                                            |
+| Dumping/cracking | Dump output category, hash file reference, cracking result or controlled failure                                                |
+| Kerberoasting | SPN/account result, ticket/hash artifact, cracking/fallback result, privilege impact                                            |
+| Token impersonation | Token presence, impersonated context, `ehrmantraut` Backup Operators proof, M09 handoff/reset note                              |
+| LNK | Artifact location, listener timing, trigger timing, capture or controlled absence, cleanup                                      |
+| GPP `cPassword` | Awareness note only                                                                                                             |
+| Mimikatz | Output summary and no-evasion note                                                                                              |
 | M09 handoff | Current material, validated outcomes, `ehrmantraut` Backup Operators state, evidence paths, unresolved question, cleanup status |
 
 ## Reset and Cleanup
@@ -119,13 +124,6 @@ Reset or cleanup is mandatory after high-impact or artifact-generating sections.
 | LNK | Remove shortcut artifact from share and stop listener |
 | Mimikatz | Remove copied tooling where required or restore snapshot |
 | Evidence | Preserve sufficient evidence before cleanup |
-
-## Known LAB-03 Documentation Gaps
-
-- LAB-03 still contains contradictory wording between Internal Network and Host-only Adapter. M08 uses “assigned isolated LAB-03 network” until the dedicated lab redevelopment resolves this.
-- LAB-03 overview remains draft while several LAB-03 operational files are in-review. M08 depends on the tested/approved live lab state, not the stale scaffold maturity of every lab file.
-- GPP `cPassword` is reference-only for M08 and does not require a live lab artifact.
-- LAB-03 should eventually document the M08-to-M09 `ehrmantraut` Backup Operators proof-user handoff/reset, LNK cleanup, Mimikatz baseline, and fallback artifacts in the dedicated lab workstream.
 
 ## Alternative Activity
 

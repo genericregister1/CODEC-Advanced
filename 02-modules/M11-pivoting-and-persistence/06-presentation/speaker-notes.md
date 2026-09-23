@@ -10,6 +10,11 @@ export: exclude
 last_reviewed: 2026-08-07
 tags: [presentation, speaker-notes, pivoting, persistence-awareness]
 module: M11
+reviewers:
+  - technical-reviewer
+  - instructional-reviewer
+approved_by: TCOD
+release_date: 2026-09-22
 ---
 
 # M11 Presentation Speaker Notes

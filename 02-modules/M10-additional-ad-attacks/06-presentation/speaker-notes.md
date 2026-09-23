@@ -2,14 +2,19 @@
 id: PRES-M10-NOTES
 title: M10 Presentation Speaker Notes
 type: presentation-notes
-status: in-review
-version: "0.9.0"
+status: validated
+version: "1.0.0"
 owner: TCOD
 audience: [cadre]
 export: exclude
-last_reviewed: 2026-08-07
+last_reviewed: 2026-09-22
 tags: [presentation, speaker-notes, active-directory, ad-cs, esc1]
 module: M10
+reviewers:
+  - technical-reviewer
+  - instructional-reviewer
+approved_by: TCOD
+release_date: 2026-09-22
 ---
 
 # Speaker Notes
@@ -53,10 +58,6 @@ This is the key M10 business logic. Students must understand that the point is n
 ## workflow
 
 Keep the workflow narrow and instructor-directed. Do not add resolved syntax to slides.
-
-## placeholders
-
-The placeholders must remain exact in student-facing material. Resolved values belong only in live instruction or cadre-controlled rehearsal notes.
 
 ## evidence
 

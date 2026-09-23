@@ -2,7 +2,7 @@
 id: M00-LABS
 title: M00 Lab Integration
 type: lab-integration
-status: in-review
+status: validated
 version: "1.0.0"
 owner: TCOD
 audience: [cadre]

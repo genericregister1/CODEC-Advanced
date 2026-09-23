@@ -2,7 +2,7 @@
 id: M01-INSTRUCTOR
 title: M01 Instructor Guide
 type: instructor-guide
-status: in-review
+status: validated
 version: "1.0.0"
 owner: TCOD
 audience: [cadre]

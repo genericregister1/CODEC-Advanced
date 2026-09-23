@@ -2,14 +2,19 @@
 id: EXT-004-SCRIPTS
 title: EXT-004 Building Custom Wordlists Scripts
 type: course-extension-scripts-index
-status: in-review
-version: "0.9.0"
+status: validated
+version: "1.0.0"
 owner: TCOD
 audience: [cadre]
 export: exclude
 last_reviewed: 2026-08-17
 tags: [course-extension, wordlists, osint, enumeration, authorized-assessment, scripts]
 extension: EXT-004-building-custom-wordlists
+reviewers:
+  - technical-reviewer
+  - instructional-reviewer
+approved_by: TCOD
+release_date: 2026-08-17
 ---
 
 # EXT-004 — Building Custom Wordlists Scripts

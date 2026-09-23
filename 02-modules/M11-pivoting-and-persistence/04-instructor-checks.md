@@ -3,7 +3,7 @@ id: M11-CHECKS
 title: M11 Instructor Checks
 type: instructor-checks
 status: validated
-version: "0.9.0"
+version: "1.0.0"
 owner: TCOD
 audience: [cadre]
 export: exclude

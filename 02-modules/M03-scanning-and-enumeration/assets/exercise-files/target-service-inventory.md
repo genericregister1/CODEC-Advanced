@@ -2,7 +2,7 @@
 id: M03-EXERCISE-TARGET-SERVICE-INVENTORY
 title: M03 Target and Service Inventory
 type: exercise-file
-status: in-review
+status: validated
 version: "1.0.0"
 owner: TCOD
 audience: [cadre, student]

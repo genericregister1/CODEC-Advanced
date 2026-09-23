@@ -2,7 +2,7 @@
 id: EXT-011-ASSETS
 title: EXT-011 Living-off-the-Land Windows Native Tooling Assets
 type: course-extension-assets-index
-status: in-review
+status: validated
 version: "1.0.0"
 owner: TCOD
 audience: [cadre]

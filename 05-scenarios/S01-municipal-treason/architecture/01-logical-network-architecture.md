@@ -108,8 +108,8 @@ The course defines logical names and namespace behavior but does not prescribe i
 
 Canonical namespaces:
 
-- A: `pliesovce-a.reb` / `PLIESOVCE-A`
-- B: `pliesovce-b.reb` / `PLIESOVCE-B`
-- C: `pliesovce-c.reb` / `PLIESOVCE-C`
+- A: `pliesovce-a.reb` / `PLIESOVCEA`
+- B: `pliesovce-b.reb` / `PLIESOVCEB`
+- C: `pliesovce-c.reb` / `PLIESOVCEC`
 
 Short hostnames remain canonical across isolated instances.

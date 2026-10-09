@@ -36,9 +36,9 @@ One logical municipal enterprise is authored once and instantiated three times:
 
 | Syndicate | AD / public namespace | NetBIOS | Mutable enterprise state |
 |---|---|---|---|
-| A | `pliesovce-a.reb` | `PLIESOVCE-A` | A-only |
-| B | `pliesovce-b.reb` | `PLIESOVCE-B` | B-only |
-| C | `pliesovce-c.reb` | `PLIESOVCE-C` | C-only |
+| A | `pliesovce-a.reb` | `PLIESOVCEA` | A-only |
+| B | `pliesovce-b.reb` | `PLIESOVCEB` | B-only |
+| C | `pliesovce-c.reb` | `PLIESOVCEC` | C-only |
 
 A/B/C enterprise instances remain logically isolated. Day-15 convergence gives the combined team access to a **separate non-AD final-objective environment**; it does not merge or route the municipal AD instances together.
 
@@ -74,6 +74,11 @@ Machine-readable control files:
 - `PLS-ROZ-01` is domain joined and exposes the intended radio-control application to the syndicate-local Wi-Fi side without becoming a router, NAT device, L2 bridge, or unintended Windows-management path into AD.
 - Wi-Fi handshake/PSK cracking is **not a required S01 path**. Students obtain their team Wi-Fi credential from an artifact recovered from the assigned public VPS/CMS during the Day-10 web phase.
 - Supplied person and organization names are authoritative fictional S01 scenario identities. No external research is required to validate or replace them.
+- A/B/C NetBIOS names follow the implemented lab convention: `PLIESOVCEA`, `PLIESOVCEB`, and `PLIESOVCEC`.
+- AD CS is present for infrastructure certificate support such as LDAPS; it is not an intended S01 exploitation path and vulnerable templates / ESC paths must not be introduced.
+- LLMNR remains enabled by design, but useful name-resolution events must be stage-gated and must not appear prematurely or from unintended positions.
+- The accepted domain-impact path is the implemented narrow chain: `stefan.sykora` reset/control relationship to `svc_backup_ops`, `svc_backup_ops` replication-rights relationship, then the protected validation marker.
+- The implemented normal IT role group is `GG_IT`.
 
 
 ## Pass 4 artifact and validation readiness

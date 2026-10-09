@@ -43,11 +43,12 @@ The canonical AD environment retains:
 - SMB signing;
 - LDAP signing/channel binding as applicable;
 - NTLM restriction consistent with the designed scoped credential-transition event;
-- LLMNR suppressed as a general/default behavior;
+- LLMNR enabled by design, with useful name-resolution events controlled by stage and position;
 - restricted server RDP/admin paths;
 - separate standard and privileged IT identities;
-- logging/auditing; and
-- no passwords in baseline scripts.
+- logging/auditing;
+- no passwords in baseline scripts; and
+- AD CS present only for infrastructure certificate support, with no vulnerable templates or ESC-style certificate abuse path.
 
 ## Intentional S01 security conditions
 
@@ -57,10 +58,10 @@ The following are design state, not claims about any real organization:
 - the VPS can yield the own-syndicate Wi-Fi credential and a clue about default domain credentials;
 - `dana.cutova` supports a deliberately limited later regular-user/workstation state;
 - `elena.blazkova` is the radio-operator identity with local-admin relevance on `PLS-ROZ-01`;
-- a deterministic, syndicate-local **Windows-side** LLMNR/NetNTLM transition is required later, while global/premature LLMNR remains prohibited;
+- a deterministic, syndicate-local **Windows-side** LLMNR/NetNTLM transition is required later, while premature or unintended useful name-resolution events remain prohibited;
 - `zuzana.kustarova` has a narrow matrika/registry archive-write relationship;
 - `lucia.novakova` has the separate archive-manager/secretariat workstation relationship;
-- `stefan.sykora` has intentionally overbroad delegated password/group-management control over broad non-protected municipal objects, enabling late domain-impact validation without making the mayor directly Domain Admin.
+- `stefan.sykora` has the intentionally implemented reset/control relationship to `svc_backup_ops`, enabling late domain-impact validation through a controlled non-protected service identity without making the mayor directly Domain Admin.
 
 ## No-trust assumptions
 
@@ -79,7 +80,7 @@ Range validation must reject any state that creates:
 - Wi-Fi-side SMB/RDP/WinRM exposure on `PLS-ROZ-01` unless later deliberately designed;
 - a cross-syndicate credential or route;
 - Pi visibility of the later Windows scoped-name-resolution event;
-- globally/prematurely exploitable LLMNR behavior;
+- premature or unintended useful LLMNR/NBNS/NetNTLM events outside the approved Windows-side stage;
 - Wi-Fi handshake/PSK cracking as a required or intentionally supported bypass of the VPS-derived credential progression;
 - direct modification of protected built-in privileged groups through the mayor delegation; or
 - early access to the Day-15 final objective.

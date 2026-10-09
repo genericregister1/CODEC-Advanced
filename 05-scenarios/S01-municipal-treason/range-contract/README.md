@@ -35,6 +35,7 @@ Without a contract, course design and range engineering can drift while each rep
 - `range-contract.yaml` — normative machine-readable requirement set.
 - [[01-range-requirements|Human-readable Range Requirements]] — explanatory grouped requirement view.
 - [[02-validation-matrix|Validation Matrix]] — required tests/evidence and delivery gate interpretation.
+- [[03-accepted-implementation-alignment|Accepted Implementation Alignment]] — owner-approved implementation conventions that align the course contract with the accepted lab build without importing operator secrets.
 
 ## Lifecycle
 
@@ -48,7 +49,7 @@ Without a contract, course design and range engineering can drift while each rep
 
 ## Version boundary
 
-S01 scenario, S01 range contract and range implementation are independently versioned. This S01 range contract is `0.2.0 draft`: requirements are sufficiently concrete for implementation/review planning, but full rehearsal evidence and later Pass 2 scenario dependencies are not yet complete.
+S01 scenario, S01 range contract and range implementation are independently versioned. This S01 range contract is `0.9.0 in-review`: requirements are sufficiently concrete for range implementation, review and evidence collection. Full rehearsal evidence, artifact placement evidence, B/C parity evidence and final go/no-go sign-off remain external validation gates before scenario-level `1.0.0 validated` promotion.
 
 ## Validation principle
 

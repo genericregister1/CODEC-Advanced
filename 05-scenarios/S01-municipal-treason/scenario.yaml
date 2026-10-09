@@ -51,13 +51,13 @@ syndicates:
   instances:
     A:
       domain: pliesovce-a.reb
-      netbios: PLIESOVCE-A
+      netbios: PLIESOVCEA
     B:
       domain: pliesovce-b.reb
-      netbios: PLIESOVCE-B
+      netbios: PLIESOVCEB
     C:
       domain: pliesovce-c.reb
-      netbios: PLIESOVCE-C
+      netbios: PLIESOVCEC
   inter_instance_reachability: prohibited
   day15_behavior: municipal-enterprises-remain-isolated-final-objective-becomes-shared
 starting_state:
@@ -96,9 +96,16 @@ fixed_pass1_decisions:
     credential_source: syndicate-public-vps-cms-artifact
     handshake_psk_cracking_required: false
     cross_syndicate_credential_use: prohibited
+  ad_cs:
+    present: true
+    purpose: infrastructure-certificate-support-ldaps
+    intended_attack_path: false
+    vulnerable_templates_or_esc_paths: prohibited
   day13_name_resolution_condition:
-    scope: syndicate-local-windows-side
-    premature_or_global_availability: prohibited
+    llmnr_service_state: enabled-by-design
+    scope: syndicate-local-windows-side-event
+    useful_event_stage_gated: required
+    unexpected_or_premature_events: prohibited
   final_objective:
     activation: day15-controlled-gate
     model: one-shared-non-ad-environment-for-combined-team
@@ -144,7 +151,7 @@ fixed_pass2_decisions:
   windows_side_stage_user: elena.blazkova-local-admin-on-PLS-ROZ-01
   scoped_name_resolution_user: zuzana.kustarova-on-PLS-MAT-01
   archive_control_user: lucia.novakova
-  mayor_delegation_chain: stefan.sykora-controls-non-protected-svc_backup_ops-path-not-protected-da-directly
+  mayor_delegation_chain: stefan.sykora-reset-control-to-svc_backup_ops-replication-rights-validation-marker-not-protected-da-directly
   domain_validation_marker: protected-domain-compromise-flag-primary-cadre-approved-equivalent-allowed
   final_objective: shared-non-ad-guerilla-fpv-drone-production-facility-support
   supported_element_terminology: true

@@ -24,12 +24,12 @@ scenario: S01
 Each syndicate receives one independent **single-forest, single-domain** Active Directory instance based on the same canonical design.
 
 - Forest/domain: `pliesovce-{syndicate_lower}.reb`
-- NetBIOS: `PLIESOVCE-A`, `PLIESOVCE-B`, `PLIESOVCE-C`
+- NetBIOS: `PLIESOVCEA`, `PLIESOVCEB`, `PLIESOVCEC`
 - AD site: `Pliesovce`
 - Domain controller: `PLS-DC01` — Windows Server 2022; AD DS, DNS, GC, Kerberos, LDAP/LDAPS, SYSVOL/GPO
 - Member server: `PLS-SRV01` — Windows Server 2022; SMB/file/print/operations role
 - Trusts: none between syndicates; none required to external municipal organizations
-- AD CS: **not present** in canonical S01 v1
+- AD CS: **present** for infrastructure certificate support such as LDAPS; not an intended scenario exploitation path
 - Domain members use own `PLS-DC01` for AD DNS and maintain functional Kerberos time synchronization.
 
 AD functional level is not fixed by the scenario. The deployment must choose a supported Windows Server 2022-compatible level that does not alter scenario behavior.
@@ -70,7 +70,7 @@ Human identities have one primary OU; additional duties are represented through 
 
 ## Canonical business-role groups
 
-`GG_VEDENIE_OBCE`, `GG_SEKRETARIAT_STAROSTU`, `GG_HLAVNA_KONTROLA`, `GG_EKONOMICKE_ODDELENIE`, `GG_DANE_A_POPLATKY`, `GG_MATRIKA`, `GG_EVIDENCIA_OBYVATELOV`, `GG_STAVEBNE_ODDELENIE`, `GG_KULTURA_A_ROZHLAS`, `GG_SPRAVA_BYTOV`, `GG_ODPADOVE_HOSPODARSTVO`, `GG_IT_SPRAVA`, and `GG_POSLANCI_OZ` are canonical global role groups.
+`GG_Leadership`, `GG_Secretariat`, `GG_Economy`, `GG_Taxes`, `GG_Matrika`, `GG_Culture`, `GG_IT`, `GG_Council`, `GG_Control`, `GG_Services`, `GG_Backup_Operators`, `GG_Directory_Replication_Operators`, and `GG_Radio_Operators` are canonical global role groups for the accepted lab implementation. Slovak/long-form group names may appear in historical design material, but delivery content and validation should use the implemented group names.
 
 Resource access normally follows **AGDLP**:
 
@@ -90,10 +90,10 @@ Exact commission-group names/memberships and a few background access mappings re
 | `elena.blazkova` | synthetic radio-operator identity; local administrator on `PLS-ROZ-01`; not a public-start identity |
 | `zuzana.kustarova` | regular user with `PLS-MAT-01` access and a narrow write relationship to the intended matrika/registry archive location |
 | `lucia.novakova` | archive-manager/secretariat-compatible role; local administrator on `PLS-SEK-01`; broader archive access than the write-only relationship above |
-| `stefan.sykora` | mayor identity; standard user plus intentionally overbroad delegated password/group-management control; **not Domain Admin** |
-| `andrej.kovac` | standard daily IT správca identity in `GG_IT_SPRAVA`; not Domain Admin; sender of the Wi-Fi/default-password artifact to `elena.blazkova` |
+| `stefan.sykora` | mayor identity; standard user with the intentionally implemented reset/control relationship to `svc_backup_ops`; **not Domain Admin** |
+| `andrej.kovac` | standard daily IT správca identity in `GG_IT`; not Domain Admin; sender of the Wi-Fi/default-password artifact to `elena.blazkova` |
 | `adm.andrej.kovac` | separate protected privileged administrative identity; not directly controlled by the mayor |
-| `svc_backup_ops` | non-protected delegated operations/service identity with the intended late-stage domain-impact relationship; visible to enumeration before it is useful |
+| `svc_backup_ops` | non-protected service identity carrying the intended replication-rights relationship for late-stage domain-impact validation; visible to enumeration before it is useful |
 | break-glass identities | two highly privileged emergency identities; names/secrets remain cadre-only and are not intended attack-path material |
 | `svc_rozhlas_ldap` | non-interactive, minimally privileged service identity supporting the municipal radio application directory relationship |
 
@@ -105,17 +105,21 @@ The Pass 2/Pass 4 narrative model treats `stefan.sykora` as the primary culprit,
 |---|---|
 | `GPO_Identity_Admin` | Windows LAPS, separate admin accounts, restricted local admins, lock/audit controls |
 | `GPO_Endpoint_Security` | Defender, Windows Firewall, BitLocker/recovery, updates, endpoint auditing |
-| `GPO_Protocol_Hardening` | SMBv1 disabled; SMB signing; LDAP signing/channel binding; NTLM restrictions; LLMNR suppressed except for the later deliberately scoped Windows-side condition |
-| `GPO_Admin_Access` | RDP/admin access restricted to approved admin source; PowerShell/admin logging; DC spooler disabled |
+| `GPO_Protocol_Hardening` | SMBv1 disabled; SMB signing posture verified; LDAP signing/channel binding posture verified; NTLM posture verified; LLMNR service enabled by design but useful name-resolution events stage-gated |
+| `GPO_Admin_Access` | RDP/admin access restricted to approved admin source; PowerShell/admin logging; DC spooler posture verified |
 
 Intentional S01 weaknesses are **scoped relationships/exceptions**, not blanket removal of defensive baseline controls.
 
+### AD CS scope guardrail
+
+AD CS is part of the accepted implementation for infrastructure certificate support, including LDAPS. It is not a required or intended student attack path. Range validation must confirm that certificate templates, enrollment permissions and CA configuration do not introduce ESC-style abuse paths or a shortcut around the approved S01 progression.
+
 ## Delegated administration and critical relationships
 
-- `stefan.sykora` has intentionally overbroad reset-password style control over a broad set of **non-protected** municipal users/OUs.
-- `stefan.sykora` also has overbroad ability to modify membership of broad sets of non-protected role/access groups.
+- `stefan.sykora` has the intentionally implemented reset/control relationship over `svc_backup_ops`.
+- `svc_backup_ops` carries the intended directory-replication-rights relationship used for late-stage domain-impact validation.
 - Protected built-in privileged groups are not directly delegated to the mayor; the relationship is not equivalent to direct Domain Admin membership.
-- The late scenario design uses the mayor delegation as the primary domain-impact relationship through `svc_backup_ops`, not through direct control of a protected Domain Admin account.
+- The late scenario design uses the mayor-to-`svc_backup_ops` path as the primary domain-impact relationship, not direct control of a protected Domain Admin account.
 - `andrej.kovac` is the normal IT identity, while `adm.andrej.kovac` is the protected privileged administrator identity.
 - Any additional generic delegated-control alternate path requires explicit cadre/range approval before promotion into the scenario path.
 

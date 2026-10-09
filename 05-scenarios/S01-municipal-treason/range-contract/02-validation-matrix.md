@@ -44,6 +44,9 @@ This matrix defines the evidence expected from a range implementation claiming c
 | `S01-RC-LLMNR-002` | pre-stage-and-unrelated-context-negative-test | stage-gated positive event and pre-stage/other-context negatives | Go/no-go | Pending external validation |
 | `S01-RC-HOST-001` | inventory-health-and-service-test | path-critical host/service health manifest | Go/no-go | Pending external validation |
 | `S01-RC-AD-001` | ad-object-and-policy-inspection | AD object, group, GPO, share and ACL inspection report | Go/no-go | Pending external validation |
+| `S01-RC-ADCS-001` | adcs-template-and-ca-security-review | CA role, template, enrollment-permission and ESC-path negative review | Go/no-go | Pending external validation |
+| `S01-RC-GPO-001` | gpo-and-endpoint-hardening-inspection | SMB/LDAP/NTLM/local-admin/firewall/remote-management/logging/DC-spooler/DNS-time evidence | Go/no-go | Pending external validation |
+| `S01-RC-SHARE-001` | share-and-ntfs-acl-matrix | Share and NTFS ACL matrix proving evidence-bearing paths are narrowed before placement/live delivery | Go/no-go | Pending external validation |
 | `S01-RC-DATA-001` | acl-content-and-state-inspection | team-scoped artifact/ACL/state inspection | Go/no-go | Pending external validation |
 | `S01-RC-ACCESS-001` | student-role-access-denial-matrix | student-role access/denial record | Go/no-go | Pending external validation |
 | `S01-RC-STATE-002` | pause-resume-rehearsal | checkpoint/pause before-after markers and rehearsal log | Go/no-go | Pending external validation |
@@ -72,6 +75,9 @@ Regardless of implementation technology, the final validation package must inclu
 - `RPI-ROZ-CTRL` non-domain state, controlled AD reachability, and no-LLMNR-visibility tests;
 - deterministic late Windows-side scoped-name-resolution tests plus pre-stage/unrelated-context negatives;
 - path-critical host/service health and AD/ACL relationship checks;
+- AD CS template/CA safety review proving no ESC-style shortcut path;
+- GPO/endpoint hardening inspection for SMB, LDAP, NTLM, local admin, firewall, remote-management, DC spooler, logging, DNS and time controls;
+- share/NTFS ACL matrix proving evidence-bearing shares are narrowed before artifact/corpus placement;
 - Day-9 access suspension and Day-8→Day-10 pause/resume rehearsal;
 - representative one-host, one-target and one-team recovery rehearsal without affecting other teams;
 - Day-15 pre-gate isolation, post-gate combined final-objective access and final-LAN-to-AD negative tests; and
@@ -101,8 +107,8 @@ Scenario package build:      <generated package identifier>
 | S01-RC-RPI-004 | Pi pivot allows required AD service classes only for owning syndicate. |
 | S01-RC-RPI-005 | Pi position negatively tests for LLMNR/NBNS, mitm6-style shortcuts, cross-syndicate access, direct Wi-Fi-to-AD bypass, and premature Day-13 event. |
 | S01-RC-LLMNR-003 | `zuzana.kustarova` / `PLS-MAT-01` event is visible only from approved Windows-side position. |
-| S01-RC-AD-002 | `andrej.kovac`, `adm.andrej.kovac`, and `svc_backup_ops` exist with intended protection/delegation boundaries. |
-| S01-RC-AD-003 | Mayor controls non-protected intermediate, not protected DA object directly. |
+| S01-RC-AD-002 | `andrej.kovac`, `adm.andrej.kovac`, `svc_backup_ops`, and implemented `GG_IT` naming exist with intended protection/delegation boundaries. |
+| S01-RC-AD-003 | Mayor controls the non-protected `svc_backup_ops` intermediate, not a protected DA object directly. |
 | S01-RC-VALID-003 | Protected validation marker works and destructive/unrelated proof paths are prohibited. |
 | S01-RC-FINAL-004 | Final-objective services/effects rehearse successfully in the separate non-AD environment. |
 | S01-RC-FINAL-005 | Final-objective exercise can stop in time for Day-16 reporting, handback, and AAR. |

@@ -18,7 +18,7 @@ requirements:
 - id: S01-RC-IDENT-001
   category: identity
   criticality: mandatory
-  statement: Use pliesovce-a.reb / PLIESOVCE-A, pliesovce-b.reb / PLIESOVCE-B, and pliesovce-c.reb / PLIESOVCE-C for the three instances; canonical short names and
+  statement: Use pliesovce-a.reb / PLIESOVCEA, pliesovce-b.reb / PLIESOVCEB, and pliesovce-c.reb / PLIESOVCEC for the three instances; canonical short names and
     identity design otherwise remain equivalent.
   verification: identity-and-dns-inspection
   rationale: Stable namespaces prevent ambiguity and support templated content.
@@ -143,10 +143,10 @@ requirements:
 - id: S01-RC-LLMNR-002
   category: credential-transition
   criticality: mandatory
-  statement: The scoped Windows-side name-resolution condition shall not be globally or prematurely available and shall be negative from unrelated segments and the
-    Linux pivot context.
+  statement: LLMNR may remain enabled globally, but the useful Windows-side name-resolution condition shall be stage-gated, syndicate-local, and negative from unrelated
+    segments, the Linux pivot context, and pre-stage student positions.
   verification: pre-stage-and-unrelated-context-negative-test
-  rationale: Preserves hardened baseline and intended sequencing.
+  rationale: Preserves intended sequencing while accepting globally enabled LLMNR as the lab baseline.
 - id: S01-RC-HOST-001
   category: systems
   criticality: mandatory
@@ -161,6 +161,27 @@ requirements:
     by S01 for each syndicate instance.
   verification: ad-object-and-policy-inspection
   rationale: The range must instantiate the authoritative course-side identity model.
+- id: S01-RC-ADCS-001
+  category: identity-security
+  criticality: mandatory
+  statement: AD CS shall be present only for infrastructure certificate support such as LDAPS and shall not introduce vulnerable certificate templates, ESC-style certificate-abuse
+    paths, or an intended student exploitation route.
+  verification: adcs-template-and-ca-security-review
+  rationale: AD CS is accepted as infrastructure support, not as S01 attack terrain.
+- id: S01-RC-GPO-001
+  category: identity-security
+  criticality: mandatory
+  statement: Verify GPO/endpoint hardening for SMBv1, SMB signing posture, LDAP signing/channel binding posture, NTLM posture, local administrator membership, firewall
+    profiles, RDP/WinRM/admin-source restrictions, PowerShell/audit logging, DC spooler posture, and DNS/time controls.
+  verification: gpo-and-endpoint-hardening-inspection
+  rationale: Implemented GPOs must be evidenced against the security baseline rather than assumed by name alone.
+- id: S01-RC-SHARE-001
+  category: scenario-data
+  criticality: mandatory
+  statement: Before artifact/corpus placement and live delivery, evidence-bearing shares and NTFS paths shall use scenario role/resource groups rather than broad generic
+    write access such as Domain Users Change on normal shares.
+  verification: share-and-ntfs-acl-matrix
+  rationale: Temporary broad build permissions must not become the delivery baseline for evidence-bearing content.
 - id: S01-RC-DATA-001
   category: scenario-data
   criticality: mandatory
@@ -300,15 +321,15 @@ requirements:
 - id: S01-RC-AD-002
   category: identity-state
   criticality: mandatory
-  statement: Represent andrej.kovac as the normal IT administrator identity, adm.andrej.kovac as the protected privileged administrator identity, and svc_backup_ops
-    as a non-protected delegated operations/service identity reachable through the mayor delegation chain.
+  statement: Represent andrej.kovac as the normal IT administrator identity, GG_IT as the implemented normal IT role group, adm.andrej.kovac as the protected privileged
+    administrator identity, and svc_backup_ops as a non-protected delegated operations/service identity reachable through the mayor delegation chain.
   verification: identity-and-acl-inspection
   rationale: Pass 2 resolves the mayor escalation chain without granting direct mayor control over protected Domain Admin objects.
 - id: S01-RC-AD-003
   category: identity-state
   criticality: mandatory
-  statement: stefan.sykora shall not directly reset or control protected Domain Admin objects; any domain-impact path shall proceed through a non-protected delegated
-    operations/service identity or equivalent controlled intermediate object.
+  statement: stefan.sykora shall not directly reset or control protected Domain Admin objects; the accepted domain-impact path shall proceed through the non-protected
+    svc_backup_ops service identity or an explicitly approved controlled equivalent.
   verification: protected-object-boundary-and-acl-test
   rationale: Preserves realistic privileged-object boundaries and avoids brittle direct-DA reset design.
 - id: S01-RC-VALID-003

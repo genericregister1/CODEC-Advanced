@@ -33,8 +33,11 @@ Use this checklist before a cohort runs S01.
 | Radio application | `PLS-ROZ-01` exposes only intended application behavior from Wi-Fi side. |
 | Etela / Pi transition | Students can reach the intended non-domain `RPI-ROZ-CTRL` path after appropriate progression. |
 | Controlled AD pivot | Required AD services are reachable through the Pi; prohibited shortcuts remain blocked. |
+| AD CS safety | AD CS supports infrastructure certificate needs such as LDAPS without vulnerable templates or ESC-style shortcut paths. |
+| GPO / endpoint hardening | SMBv1, SMB signing posture, LDAP signing/channel binding posture, NTLM posture, local admin membership, firewall profiles, RDP/WinRM/admin-source restrictions, PowerShell/audit logging, DC spooler posture, and DNS/time controls are verified. |
 | Elena image | `stupid-colleagues.png` is placed in the intended Dana/Kultura context. |
-| Day-13 Windows event | Scoped event occurs only from the intended Windows-side position. |
+| Day-13 Windows event | LLMNR may be enabled globally, but useful events occur only from the intended Windows-side position and are negative before stage and from unintended positions. |
+| Share / NTFS ACLs | Evidence-bearing shares and paths use scenario role/resource groups; broad generic write access is removed before placement/live delivery. |
 | Archive corpus | Full corpus and seeded evidence are present and searchable. |
 | Mayor/service chain | `stefan.sykora` → `svc_backup_ops` chain behaves as intended without direct protected DA control. |
 | Validation marker | Protected marker is present and reachable only after intended capability. |

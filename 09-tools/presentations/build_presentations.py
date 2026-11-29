@@ -60,7 +60,7 @@ def runtime_paths(root: Path) -> tuple[Path, Path, Path]:
     theme = root / "06-resources/shared-media/reveal-theme/course-theme.css"
     dist = reveal / "dist"
     required = ("reveal.js", "reveal.css", "theme/black.css", "plugin/markdown.js",
-                "plugin/highlight.js", "plugin/monokai.css", "plugin/notes.js")
+                "plugin/highlight.js", "plugin/highlight/monokai.css", "plugin/notes.js")
     missing = [name for name in required if not (dist / name).is_file()]
     if missing:
         raise RuntimeError(f"Incomplete reveal.js 6 runtime: {', '.join(missing)}; run npm ci")
@@ -82,7 +82,7 @@ def html_template(title: str, markdown: str, manifest: dict) -> str:
   <title>{html.escape(title)}</title>
   <link rel="stylesheet" href="reveal/dist/reveal.css">
   <link rel="stylesheet" href="reveal/dist/theme/black.css">
-  <link rel="stylesheet" href="reveal/dist/plugin/monokai.css">
+  <link rel="stylesheet" href="reveal/dist/plugin/highlight/monokai.css">
   <link rel="stylesheet" href="course-theme.css">
 </head>
 <body>

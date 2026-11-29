@@ -332,33 +332,61 @@ Use only the targets, credentials, and activities assigned by the instructor.
     return relative
 
 
+# A Unicode-capable engine is required for mathematical symbols, Slovak text,
+# and technical code blocks. Use explicit fonts rather than platform defaults.
+PDF_ENGINE = "xelatex"
+PDF_OPTIONS = [
+    f"--pdf-engine={PDF_ENGINE}",
+    "-V", "mainfont=DejaVu Sans",
+    "-V", "sansfont=DejaVu Sans",
+    "-V", "monofont=DejaVu Sans Mono",
+]
+
+
+def check_export_dependencies(formats: set[str], pandoc_command: str) -> None:
+    required = []
+    if formats - {"markdown"}:
+        required.append(pandoc_command)
+    if "pdf" in formats:
+        required.append(PDF_ENGINE)
+    missing = [command for command in required if shutil.which(command) is None]
+    if missing:
+        raise RuntimeError(
+            f"Missing export dependencies: {', '.join(missing)}. "
+            "On Parrot/Kali/Debian run: bash 09-tools/bootstrap_linux.sh --with-pdf"
+        )
+    # On Linux, fontconfig verifies the exact installed family rather than a fallback.
+    if "pdf" in formats and shutil.which("fc-match"):
+        for family in ("DejaVu Sans", "DejaVu Sans Mono"):
+            matched = subprocess.run(
+                ["fc-match", "-f", "%{family}", family],
+                check=True, capture_output=True, text=True,
+            ).stdout.strip().split(",")
+            if family not in [name.strip() for name in matched]:
+                raise RuntimeError(
+                    f"Required PDF font not installed: {family}. "
+                    "On Parrot/Kali/Debian install fonts-dejavu-core."
+                )
+
+
 def run_pandoc(
     markdown_root: Path,
     output_root: Path,
     output_format: str,
     command: str,
 ) -> None:
-    if shutil.which(command) is None:
-        raise RuntimeError(
-            f"{command!r} is required for {output_format} export "
-            "but was not found"
-        )
-
-    for source in markdown_root.rglob("*.md"):
+    sources = sorted(markdown_root.rglob("*.md"))
+    options = PDF_OPTIONS if output_format == "pdf" else []
+    for number, source in enumerate(sources, 1):
         relative = source.relative_to(markdown_root).with_suffix(
             "." + output_format
         )
         destination = output_root / output_format / relative
         destination.parent.mkdir(parents=True, exist_ok=True)
+        print(f"[{output_format.upper()} {number}/{len(sources)}] {relative.as_posix()}", flush=True)
 
         subprocess.run(
-            [
-                command,
-                str(source),
-                "--standalone",
-                "-o",
-                str(destination),
-            ],
+            [command, str(source), "--standalone", *options, "-o", str(destination)],
             check=True,
         )
 
@@ -394,6 +422,12 @@ def main() -> int:
         / args.profile
     )
 
+    formats = set(profile.get("formats") or ["markdown"])
+    pandoc_command = config["settings"].get("pandoc_command", "pandoc")
+    check_export_dependencies(formats, pandoc_command)
+    print(f"Starting student export: {args.profile}", flush=True)
+    print("Collecting and checking student documents...", flush=True)
+
     if output.exists():
         shutil.rmtree(output)
 
@@ -407,6 +441,7 @@ def main() -> int:
     if config["settings"].get("fail_on_cadre_link", True):
         validate_student_links(root, included)
 
+    print(f"Copying {len(included)} approved Markdown documents and assets...", flush=True)
     copied = copy_included_markdown(root, output, included)
     copied.extend(copy_lab_manifest_assets(root, output))
     copied.extend(copy_course_extension_assets(root, output))
@@ -420,20 +455,16 @@ def main() -> int:
         )
     )
 
-    formats = set(profile.get("formats") or ["markdown"])
-
     for output_format in sorted(formats - {"markdown"}):
         run_pandoc(
             output / "markdown",
             output,
             output_format,
-            config["settings"].get(
-                "pandoc_command",
-                "pandoc",
-            ),
+            pandoc_command,
         )
 
     if profile.get("include_presentations"):
+        print("Building student presentations...", flush=True)
         script = (
             root
             / "09-tools"

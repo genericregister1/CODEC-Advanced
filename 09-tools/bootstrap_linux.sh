@@ -26,7 +26,7 @@ cd "$ROOT"
 if ((APT)); then
   command -v apt-get >/dev/null || { echo "apt-get not found; use --no-apt after installing dependencies." >&2; exit 1; }
   packages=(git python3 python3-venv python3-pip nodejs npm ca-certificates xdg-utils)
-  if ((PDF)); then packages+=(pandoc texlive-latex-base texlive-latex-recommended texlive-latex-extra texlive-fonts-recommended); fi
+  if ((PDF)); then packages+=(pandoc texlive-latex-base texlive-latex-recommended texlive-latex-extra texlive-fonts-recommended texlive-xetex fontconfig fonts-dejavu-core); fi
   sudo apt-get update
   sudo apt-get install -y "${packages[@]}"
 fi
@@ -35,7 +35,7 @@ for tool in git python3 node npm; do
 done
 python3 -c 'import sys; sys.exit(0 if sys.version_info >= (3, 11) else "Python 3.11+ is required")'
 if ((PDF)); then
-  for tool in pandoc pdflatex; do command -v "$tool" >/dev/null || { echo "Missing optional PDF tool: $tool" >&2; exit 1; }; done
+  for tool in pandoc xelatex fc-match; do command -v "$tool" >/dev/null || { echo "Missing optional PDF tool: $tool" >&2; exit 1; }; done
 fi
 # Install exactly the declared Python dependencies, not an editable flat-layout package.
 python3 -m venv .venv

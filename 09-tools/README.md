@@ -49,6 +49,8 @@ python 09-tools/export_student_package.py --root . --profile standard
 
 The generic student export excludes scenario-control material and cadre-only content. Scenario releases are built separately.
 
+The `standard` profile uses Pandoc with XeLaTeX and the DejaVu Sans / DejaVu Sans Mono fonts to preserve Unicode symbols in technical text and code. Install these dependencies with `bash 09-tools/bootstrap_linux.sh --with-pdf` on Parrot/Kali/Debian before running the export. For Windows PDF generation, install Pandoc, XeLaTeX and the same fonts separately. The exporter checks required executables before deleting an existing output and prints per-document HTML/PDF progress. Distribute only a successfully completed export, including its manifest.
+
 ## Presentation Tools
 
 Presentation tooling is documented in [[presentations/README]]. Common commands:

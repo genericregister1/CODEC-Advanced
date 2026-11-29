@@ -267,6 +267,28 @@ def copy_course_extension_assets(root: Path, output: Path) -> list[Path]:
     return copied
 
 
+def copy_approved_module_assets(root: Path, output: Path, included: dict[Path, dict], config: dict, formats: set[str]) -> list[Path]:
+    """Copy only explicitly approved assets attached to an included student note."""
+    copied = []
+    for note, assets in config.get("student_note_assets", {}).items():
+        note_path = Path(note)
+        if note_path not in included:
+            continue
+        for asset in assets:
+            relative = note_path.parent / asset
+            source = root / relative
+            if not source.resolve().is_relative_to((root / note_path.parent).resolve()) or not source.is_file() or source.is_symlink() or source.suffix.lower() != ".svg":
+                raise RuntimeError(f"Missing or invalid approved student SVG: {relative}")
+            for fmt in ("markdown", "html"):
+                if fmt not in formats and fmt != "markdown":
+                    continue
+                destination = output / fmt / relative
+                destination.parent.mkdir(parents=True, exist_ok=True)
+                shutil.copy2(source, destination)
+            copied.append(relative)
+    return copied
+
+
 def write_student_home(
     output: Path,
     profile: str,
@@ -348,7 +370,7 @@ def check_export_dependencies(formats: set[str], pandoc_command: str) -> None:
     if formats - {"markdown"}:
         required.append(pandoc_command)
     if "pdf" in formats:
-        required.append(PDF_ENGINE)
+        required.extend([PDF_ENGINE, "rsvg-convert"])
     missing = [command for command in required if shutil.which(command) is None]
     if missing:
         raise RuntimeError(
@@ -376,7 +398,9 @@ def run_pandoc(
     command: str,
 ) -> None:
     sources = sorted(markdown_root.rglob("*.md"))
-    options = PDF_OPTIONS if output_format == "pdf" else []
+    options = ["--from=markdown-raw_tex", "--fail-if-warnings"]
+    if output_format == "pdf":
+        options += PDF_OPTIONS + ["--lua-filter", str(Path(__file__).with_name("pdf_render.lua"))]
     for number, source in enumerate(sources, 1):
         relative = source.relative_to(markdown_root).with_suffix(
             "." + output_format
@@ -387,6 +411,7 @@ def run_pandoc(
 
         subprocess.run(
             [command, str(source), "--standalone", *options, "-o", str(destination)],
+            cwd=source.parent,
             check=True,
         )
 
@@ -445,6 +470,7 @@ def main() -> int:
     copied = copy_included_markdown(root, output, included)
     copied.extend(copy_lab_manifest_assets(root, output))
     copied.extend(copy_course_extension_assets(root, output))
+    copied.extend(copy_approved_module_assets(root, output, included, config, formats))
 
     repository_metadata = frontmatter(root / "README.md")
     copied.append(

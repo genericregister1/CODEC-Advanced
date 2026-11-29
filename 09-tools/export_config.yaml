@@ -17,3 +17,11 @@ settings:
   fail_on_missing_metadata: true
   fail_on_cadre_link: true
   pandoc_command: pandoc
+# Explicit student asset allowlist; never copy entire presentation asset trees.
+student_note_assets:
+  02-modules/M05-active-directory-overview/02-student-notes.md:
+    - 06-presentation/assets/diagrams/workgroup-vs-domain.svg
+    - 06-presentation/assets/diagrams/lospollos-ad-environment.svg
+    - 06-presentation/assets/diagrams/authentication-authorization-acl.svg
+    - 06-presentation/assets/diagrams/ad-logical-hierarchy.svg
+    - 06-presentation/assets/diagrams/end-to-end-domain-access.svg

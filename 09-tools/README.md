@@ -51,6 +51,8 @@ The generic student export excludes scenario-control material and cadre-only con
 
 The `standard` profile uses Pandoc with XeLaTeX and the DejaVu Sans / DejaVu Sans Mono fonts to preserve Unicode symbols in technical text and code. Install these dependencies with `bash 09-tools/bootstrap_linux.sh --with-pdf` on Parrot/Kali/Debian before running the export. For Windows PDF generation, install Pandoc, XeLaTeX and the same fonts separately. The exporter checks required executables before deleting an existing output and prints per-document HTML/PDF progress. Distribute only a successfully completed export, including its manifest.
 
+PDF export also requires `rsvg-convert` (Debian package `librsvg2-bin`) for SVG diagrams. The exporter copies the explicit student-note SVG allowlist from `export_config.yaml` into both Markdown and HTML output; PDF conversion resolves resources from each note's own directory. Raw LaTeX parsing is disabled so literal Windows path separators survive. `pdf_render.lua` normalizes the decorative Kali prompt separator to `@` in PDF code blocks only, leaving Markdown and HTML unchanged. Pandoc warnings fail the export rather than silently dropping resources or glyphs. Do not distribute output from a failed run.
+
 ## Presentation Tools
 
 Presentation tooling is documented in [[presentations/README]]. Common commands:

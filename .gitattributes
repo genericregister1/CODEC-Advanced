@@ -32,3 +32,6 @@
 *.docx binary
 *.pptx binary
 *.xlsx binary
+
+# Preserve exact, hash-locked third-party Obsidian plugin bytes.
+09-tools/obsidian/vendor/** -text

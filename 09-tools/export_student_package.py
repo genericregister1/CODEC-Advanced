@@ -12,6 +12,8 @@ from pathlib import Path
 
 import yaml
 
+from build_student_vault import build_student_vault, check_plugin
+
 WIKILINK = re.compile(r"\[\[([^\]|#]+)(?:#[^\]|]+)?(?:\|[^\]]+)?\]\]")
 
 EXCLUDED_DIRECTORIES = {
@@ -450,6 +452,8 @@ def main() -> int:
     formats = set(profile.get("formats") or ["markdown"])
     pandoc_command = config["settings"].get("pandoc_command", "pandoc")
     check_export_dependencies(formats, pandoc_command)
+    if profile.get("include_obsidian_vault"):
+        check_plugin(root)
     print(f"Starting student export: {args.profile}", flush=True)
     print("Collecting and checking student documents...", flush=True)
 
@@ -511,6 +515,11 @@ def main() -> int:
             check=True,
         )
 
+    obsidian = None
+    if profile.get("include_obsidian_vault"):
+        print("Building portable student Obsidian vault...", flush=True)
+        obsidian = build_student_vault(root, output, copied, args.profile)
+
     manifest = {
         "profile": args.profile,
         "built_at": datetime.now(timezone.utc).isoformat(),
@@ -529,6 +538,9 @@ def main() -> int:
             }
         ),
     }
+
+    if obsidian is not None:
+        manifest["obsidian_vault"] = obsidian
 
     manifest_path = output / "export-manifest.json"
     manifest_path.write_text(

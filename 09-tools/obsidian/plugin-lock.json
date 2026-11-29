@@ -1,0 +1,12 @@
+{
+  "id": "dataview",
+  "version": "0.5.68",
+  "source": "https://github.com/blacksmithgu/obsidian-dataview/releases/tag/0.5.68",
+  "provenance": "Existing plugin files from supplied CODEC Advanced repository archive; hashes pin those bytes, not independent upstream attestation. License notice from upstream tag.",
+  "sha256": {
+    "LICENSE.txt": "35563884704f44c2eb6c77330c6724e979f000d90a83e20993928f2e6c7ebe0b",
+    "main.js": "bcdb7a7882051a30427a3fa370533c1052019591e7551bcc12611bb9a726bbb3",
+    "manifest.json": "9235db47112da81b85591c79ecb9ae2574e5e72207056e976472f90616286185",
+    "styles.css": "3306dd9032e00f989ba7233a37fd255bc4d3f4340cee661762e952f3f6aa1de9"
+  }
+}

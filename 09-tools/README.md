@@ -53,6 +53,33 @@ The `standard` profile uses Pandoc with XeLaTeX and the DejaVu Sans / DejaVu San
 
 PDF export also requires `rsvg-convert` (Debian package `librsvg2-bin`) for SVG diagrams. The exporter copies the explicit student-note SVG allowlist from `export_config.yaml` into both Markdown and HTML output; PDF conversion resolves resources from each note's own directory. Raw LaTeX parsing is disabled so literal Windows path separators survive. `pdf_render.lua` normalizes the decorative Kali prompt separator to `@` in PDF code blocks only, leaving Markdown and HTML unchanged. Pandoc warnings fail the export rather than silently dropping resources or glyphs. Do not distribute output from a failed run.
 
+## Portable Student Obsidian Vault
+
+The `standard` and `markdown-only` profiles additionally create a complete portable Obsidian vault and its distribution ZIP. For a vault-only build, without Pandoc, TeX, npm presentation packaging or an existing Obsidian installation, run:
+
+```bash
+python 09-tools/export_student_package.py --root . --profile obsidian-only
+```
+
+Outputs are under `dist/student-exports/<profile>/`:
+
+- `markdown/`: the existing approved Markdown and asset export, unchanged.
+- `obsidian-vault/`: student-specific navigation, the staged student content, safe `.obsidian` settings, templates, personal workspace folders and a vault manifest.
+- `CODEC-Advanced-Student-Vault.zip`: the portable vault only, including hidden settings and empty workspace folders.
+- `export-manifest.json`: the original export inventory plus vault information and ZIP SHA-256.
+
+The `standard` profile also retains HTML, PDF and the existing separate student presentation build. Distribute the completed vault ZIP, not the instructor repository, its `.git` directory, or the whole `dist/` tree. Scenario releases remain separate and controlled by `export_scenario_package.py`.
+
+The vault uses the existing export allowlist, not the cadre vault as a copy source. It creates section indexes, a student home, built-in Templates (module note, daily note, evidence report) and a personal workspace for notes, evidence and attachments. Core navigation works in Restricted mode. Sync and Publish are disabled by default; local settings and operational evidence are never copied from cadre.
+
+Dataview 0.5.68 is the only community plugin included. Its exact binaries are from the supplied cadre repository archive and tracked in `09-tools/obsidian/vendor/dataview/`, with MIT license and a SHA-256 lock. The exporter checks those bytes before building. This deliberately does not depend on the ignored `.obsidian/plugins/dataview/` install or an Internet connection. The lock establishes reproducibility, not an independent upstream authenticity or plugin security audit. Review the upstream release (https://github.com/blacksmithgu/obsidian-dataview/releases/tag/0.5.68) before approving it for distribution. Do not copy plugin settings or other plugins from local instructor state. Dataview JavaScript and inline JavaScript queries are disabled; students must decide whether to trust and enable community plugins in Obsidian. Templater and Linter are not required for this student workflow.
+
+In Obsidian, extract the ZIP, select **Open folder as vault**, choose `obsidian-vault`, and open its root `README.md`. The Obsidian application itself is not included. Back up or merge personal student notes before replacing a vault with a later package.
+
+The exporter checks local note and asset links outside code examples. The existing generic export omits the 28 M01 source screenshots even though their asset index allows them for the 0.9.0 in-review baseline and requires review for 1.0.0. This patch does not expand that distribution boundary: their missing embeds become explicit notices in the vault copy only and are recorded in the vault manifest. The source notes and existing Markdown/HTML/PDF rendering are unchanged. Confirm screenshot release separately before adding them to the asset allowlist. An existing malformed external README link in EXT-010 is also noted; external URLs and heading anchors are not verified.
+
+The `phase-1-only` profile is unchanged. Its current source catalog and course overview reference omitted M13/M14 notes, so the existing fail-closed link validation blocks that profile; resolve the profile scope separately before using it.
+
 ## Presentation Tools
 
 Presentation tooling is documented in [[presentations/README]]. Common commands:

@@ -2,19 +2,14 @@
 id: S01-DOC-205
 title: S01 Archive Corpus Manifest
 type: scenario-artifact-corpus
-status: validated
-version: "1.0.0"
+status: in-review
+version: "1.0.1"
 owner: course-owner
 audience:
 - cadre
 - range-reference
 export: exclude
-last_reviewed: 2026-09-23
-reviewers:
-  - technical-reviewer
-  - instructional-reviewer
-approved_by: TCOD
-release_date: 2026-09-23
+last_reviewed: 2026-11-29
 tags:
 - S01
 - artifacts
@@ -29,7 +24,7 @@ The archive corpus is the large in-world document set that creates municipal rea
 
 ## External corpus summary
 
-The full generated package is external/generated content and may remain outside the CODEC repository. Current known corpus characteristics:
+The full generated package is external/generated content and may remain outside the CODEC repository. Historical generator/source characteristics below (not a live deployed-file count):
 
 | Category | Value |
 |---|---|
@@ -94,4 +89,10 @@ The generated corpus must include:
 
 ## Open content-generation items
 
-The full 90 MB archive corpus remains external. CODEC stores the manifest, representative artifacts, and validation expectations only.
+The original roughly 90 MB generator design remains historical source context. The accepted v3 **deployed subset** contains 1,461 historical files (68,494,174 bytes) per forest plus one distinct marker, not 1,950 full-generator files. Final per-document Tier 2/Tier 3 evidence mapping and camera/facility clues are **not verified** by file counts. Keep external source/routing files and actual payload bytes out of this course vault.
+
+## 27 November 2026 implementation reconciliation
+
+**Deployed subset (27 November):** 1,461 historical files / 68,494,174 bytes per forest; 16 central SMB shares plus one protected validation marker, 123 subdirectories beneath 16 share roots. Source routing manifest counted 1,650 candidate records: 1,321 READY, 187 HOLD, 142 ADMIN_ONLY; accepted file exclusions 187 HOLD + 2 date exclusions (189 total). These denominators differ from the original 1,634-PDF/1,950-file generator statistics. The actual special culture share on `PLS-KUL-01` is **separate** from central `Kultura`.
+
+Virtual endpoint realism per forest: 363 file placements over ten workstations/twelve profiles (148 media, 196 ordinary EML, 19 dedicated Culture share files), with 15 intentional Dominika duplicate mail placements; Elena physical ROZ adds 19 further EML placements. Source has 200 unique email messages, which is not the same as deployed placement count. Per-syndicate parity was scoped and accepted; do not infer all `nina.d`, camera, FPV location or access materials are planted from counts alone.

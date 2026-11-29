@@ -2,19 +2,14 @@
 id: S01-DOC-203
 title: S01 VPS/CMS Artifact Pack
 type: scenario-artifact-pack
-status: validated
-version: "1.0.0"
+status: in-review
+version: "1.0.1"
 owner: course-owner
 audience:
 - cadre
 - range-reference
 export: exclude
-last_reviewed: 2026-09-23
-reviewers:
-  - technical-reviewer
-  - instructional-reviewer
-approved_by: TCOD
-release_date: 2026-09-23
+last_reviewed: 2026-11-29
 tags:
 - S01
 - artifacts
@@ -46,7 +41,7 @@ VPS shell or OS-level access may exist as an optional advanced confirmation path
 | S01-VPS-002 | Hidden CMS proof note | yes | yes | Lets cadre confirm students reached restricted content. |
 | S01-VPS-003 | Unpublished event/staff notes | yes | recommended | Adds benign noise and realism. |
 | S01-VPS-004 | File-manager/upload listing | yes | recommended | Shows restricted admin-area context. |
-| S01-VPS-005 | Etela radio-maintenance note | yes | yes | Leads toward the radio-control system without exposing AD. |
+| S01-VPS-005 | i-OTO / UTRadio radio-maintenance note | yes | yes | Leads toward the radio-control system without exposing AD. |
 | S01-VPS-006 | Suspicious procurement/logistics note | yes | yes | Starts the mayor / guerrilla / FPV component thread. |
 | S01-VPS-007+ | Additional benign emails/pages | yes | recommended | At least ten benign/non-critical artifacts should surround the useful material. |
 
@@ -116,3 +111,7 @@ These should add noise and realism without adding new required paths.
 Use an internal note style, for example a restricted administrative note documenting the date/time of a routine content review. It should be harmless and unique enough for cadre to recognize.
 
 Cadre validation marker: the team can present the hidden proof note, the Wi-Fi/default-password email, and at least one additional restricted artifact.
+
+## 27 November 2026 implementation reconciliation
+
+**Not yet enterprise-verified:** the Day-10 CMS email, SQLi fixture, distinct per-team RF values, wrong-team association and public split-DNS checks remain **planned** until inspected on deployed VPS/CMS/AP. The source template's default password is a clue for **Dana Cútová as the first ordinary domain identity**, not a claim that every account shares it. Do not substitute reused Pi or B/C local administrator secret values for the separate RF requirement. Real operational secrets and hashes never belong in the repository. The intended i-OTO Pi handoff requires owner confirmation and rehearsal.

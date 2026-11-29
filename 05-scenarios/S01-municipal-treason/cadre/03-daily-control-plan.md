@@ -2,17 +2,12 @@
 id: S01-DOC-103
 title: S01 Daily Control Plan
 type: scenario-daily-control-plan
-status: validated
-version: "1.0.0"
+status: in-review
+version: "1.0.1"
 owner: course-owner
 audience: [cadre]
 export: exclude
-last_reviewed: 2026-09-23
-reviewers:
-  - technical-reviewer
-  - instructional-reviewer
-approved_by: TCOD
-release_date: 2026-09-23
+last_reviewed: 2026-11-29
 tags: [S01, daily-control, phase-2]
 scenario: S01
 ---
@@ -47,7 +42,7 @@ scenario: S01
 ## Day 11 — Wi-Fi, radio, and Pi foothold
 
 - Students use their own VPS-derived SSID/password.
-- Radio-control application and unsafe maintenance panel enable the `RPI-ROZ-CTRL` access transition.
+- The implemented i-OTO service has Wi-Fi/maintenance controls and a non-domain Pi controller. The intended student handoff to Pi SSH is **not independently rehearsed** and requires owner-approved guidance before delivery.
 - Expected end state: controlled Linux pivot with own-syndicate AD reachability.
 
 ## Day 12 — Initial AD reasoning
@@ -58,13 +53,13 @@ scenario: S01
 
 ## Day 13 — Scoped Windows-side credential transition
 
-- The deterministic `zuzana.kustarova` / `PLS-MAT-01` condition is armed only after students reach the approved Windows-side observation position.
-- `RPI-ROZ-CTRL` cannot observe the event.
+- After approved ROZ Windows-side context, instructors assess the intended Elena ordinary domain-profile EML clue and its relationship to `zuzana.kustarova` / Matrika. Message presence is verified; current credential-content match was waived/unverified. No deterministic LLMNR condition is required.
+- There must be no unauthorized Pi/Case A shortcut into Windows management or unintended name-resolution exposure; negative-path proof is still required.
 - Expected unlock: narrow matrika/archive write access.
 
 ## Day 14 — Archive, mayor, and delegated-control chain
 
-- Students expand from narrow archive access to broader evidence and `lucia.novakova` / secretariat context.
+- Students correlate the narrow Zuzana Matrika inbox and Lucia Secretariat local-admin context. Lucia has **read** (not add) in the Matrika inbox; broader archive access must be demonstrated separately.
 - Evidence points to the mayor, `nina.d`, hostile logistics, and the final-objective lead.
 - `stefan.sykora` leads through `svc_backup_ops` or equivalent non-protected delegated operations identity, not direct Domain Admin reset.
 
@@ -80,3 +75,7 @@ scenario: S01
 - Supported element controls tactical scenario timing; chief instructor controls course timebox.
 - Technical activity stops early enough for reporting, briefing, handback, and AAR.
 - Final products distinguish facts, hypotheses, evidence confidence, and supported-element effects.
+
+## 27 November 2026 implementation reconciliation
+
+**Delivery evidence status:** enterprise placement and scoped tests accepted, not a complete Day 8→16 rehearsal. Public CMS/SQLi, three own RF credentials, stage release operations, tiered mayor/nina.d archive clues, final facility/camera/true drone storage and Day-9 suspension remain delivery gates. Day-15 combined objective is separate non-AD and remains gated by chief instructor.

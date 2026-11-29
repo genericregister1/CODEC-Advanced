@@ -70,13 +70,13 @@ Machine-readable control files:
 ## Pass 1 fixed owner decisions
 
 - `RPI-ROZ-CTRL` is a **non-domain-joined Linux/Raspberry-Pi radio-control system** with controlled routed/proxy reachability into only its owning syndicate AD environment.
-- `RPI-ROZ-CTRL` must not share the Windows Layer-2/multicast context used for the later scoped LLMNR/NetNTLM condition.
+- `RPI-ROZ-CTRL` must not provide unintended Windows L2/multicast or early management shortcuts; the former mandatory LLMNR event is superseded.
 - `PLS-ROZ-01` is domain joined and exposes the intended radio-control application to the syndicate-local Wi-Fi side without becoming a router, NAT device, L2 bridge, or unintended Windows-management path into AD.
 - Wi-Fi handshake/PSK cracking is **not a required S01 path**. Students obtain their team Wi-Fi credential from an artifact recovered from the assigned public VPS/CMS during the Day-10 web phase.
 - Supplied person and organization names are authoritative fictional S01 scenario identities. No external research is required to validate or replace them.
 - A/B/C NetBIOS names follow the implemented lab convention: `PLIESOVCEA`, `PLIESOVCEB`, and `PLIESOVCEC`.
 - AD CS is present for infrastructure certificate support such as LDAPS; it is not an intended S01 exploitation path and vulnerable templates / ESC paths must not be introduced.
-- LLMNR remains enabled by design, but useful name-resolution events must be stage-gated and must not appear prematurely or from unintended positions.
+- LLMNR global state was not fully attested; a useful deterministic LLMNR event is **not required**. Unintended early exposure remains a prohibited shortcut.
 - The accepted domain-impact path is the implemented narrow chain: `stefan.sykora` reset/control relationship to `svc_backup_ops`, `svc_backup_ops` replication-rights relationship, then the protected validation marker.
 - The implemented normal IT role group is `GG_IT`.
 
@@ -108,3 +108,7 @@ Pass 2 does not reopen the Pass 1 architecture. It fixes the official path throu
 - `student/on-request/`
 - `student/syndicate-specific/`
 - `student/reporting/`
+
+## 27 November 2026 implementation reconciliation
+
+The 27 November 2026 A/B/C enterprise build is **operator-accepted for its scoped tests**, but course release remains `0.9.0 in-review`. The former mandatory Day-13 LLMNR/NetNTLM event is superseded by a controlled Elena-domain-profile EML → Zuzana Matrika evidence transition (current clue-content match waived/unverified). Actual radio app is **i-OTO v2.0.4 / UTRadio**; its Pi SSH handoff needs owner confirmation. Ten virtual workstation `buildadmin` accounts/forest intentionally reuse a local credential; Case B WinRM is approved, Case A effective management exposure remains unresolved. The central 1,461-file subset, Culture image mapping, 19 Elena EMLs and single final 36-VM recovery baseline are recorded in the [[05-scenarios/S01-municipal-treason/cadre/review-checklists/s01-2026-11-27-as-built-alignment|cadre-only as-built record]]. CMS/RF/final objective/release/rehearsal gates remain open.

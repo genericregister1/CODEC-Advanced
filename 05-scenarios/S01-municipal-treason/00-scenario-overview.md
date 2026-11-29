@@ -2,17 +2,12 @@
 id: S01-DOC-002
 title: S01 Scenario Overview
 type: scenario-overview
-status: validated
-version: "1.0.0"
+status: in-review
+version: "1.0.1"
 owner: course-owner
 audience: [cadre]
 export: exclude
-last_reviewed: 2026-09-23
-reviewers:
-  - technical-reviewer
-  - instructional-reviewer
-approved_by: TCOD
-release_date: 2026-09-23
+last_reviewed: 2026-11-29
 tags: [S01, municipal-treason, phase-2, overview]
 scenario: S01
 ---
@@ -78,3 +73,7 @@ S01 may be selected for delivery only when the cohort binds an approved scenario
 ## Pass 4 artifact model
 
 Concrete in-world content is controlled through the S01 artifact layer. The CODEC repository contains artifact manifests, representative samples, placement expectations, validation-marker control, and rehearsal/review checklists. Large corpora, actual deployed CMS data, generated A/B/C secrets, and final-objective device implementation may remain external range/content artifacts until rehearsal and validation.
+
+## 27 November 2026 implementation reconciliation
+
+The wartime stabilization fiction, `stefan.sykora` cadre-only culpability, CO-16 and scheduled Days 8–16 remain unchanged. Accepted three-forest virtual/physical enterprise implementation is not proof of the separately required CMS, RF entitlement, Day-9 pause/restart, tiered mission clues, combined final facility or full cohort rehearsal. The later Windows clue is an approved **mailbox-based instructional transition**, not the previous mandatory deterministic name-resolution event. Exact path/rights and all exceptions remain excluded from student release; see the cadre as-built record.

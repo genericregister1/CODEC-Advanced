@@ -5,7 +5,7 @@ slug: municipal-treason
 version: 0.9.0
 status: in-review
 owner: TCOD
-last_reviewed: '2026-08-21'
+last_reviewed: '2026-11-29'
 authority:
   exercise_design: 05-scenarios/S01-municipal-treason
   deployment_implementation: external-cyber-range-repository
@@ -87,10 +87,10 @@ fixed_pass1_decisions:
     role: radio-control-linux-foothold-pivot
     ad_reachability: controlled-routed-or-proxied-own-syndicate-only
     l2_bridge: prohibited
-    scoped_llmnr_visibility: prohibited
+    scoped_llmnr_visibility: no-unintended-windows-l2-name-resolution-exposure-required-not-yet-fully-tested
   pls_roz_01:
     domain_joined: true
-    wifi_exposure: radio-application-only
+    wifi_exposure: i-oto-application-intended-case-a-windows-management-exposure-unverified
     wifi_to_ad_forwarding: prohibited
   wifi_access:
     credential_source: syndicate-public-vps-cms-artifact
@@ -102,10 +102,10 @@ fixed_pass1_decisions:
     intended_attack_path: false
     vulnerable_templates_or_esc_paths: prohibited
   day13_name_resolution_condition:
-    llmnr_service_state: enabled-by-design
-    scope: syndicate-local-windows-side-event
-    useful_event_stage_gated: required
-    unexpected_or_premature_events: prohibited
+    llmnr_service_state: not-a-required-path-event-global-state-not-verified
+    scope: syndicate-local-elena-domain-profile-eml-transition
+    useful_event_stage_gated: cadre-authorized-evidence-gate-not-a-technical-mail-unlock
+    unexpected_or_premature_events: prohibited-and-subject-to-negative-path-testing
   final_objective:
     activation: day15-controlled-gate
     model: one-shared-non-ad-environment-for-combined-team
@@ -133,6 +133,7 @@ diagrams:
 pass1_deferred:
 - exact-ip-vlan-ssid-and-firewall-implementation
 - exact-final-objective-device-inventory
+- case-a-wifi-windows-management-effective-reachability-test
 fixed_pass2_decisions:
   insider_model: evidence-led-ambiguity-with-mayor-as-primary-culprit
   public_web_required_path: sqli-to-admin-only-cms-content
@@ -147,11 +148,13 @@ fixed_pass2_decisions:
   domain_default_password_clue: Passw0rd!
   first_domain_user: dana.cutova
   radio_operator_user: elena.blazkova
-  radio_to_pi_transition: unsafe-maintenance-panel-predefined-radio-actions-and-pi-access-material
-  windows_side_stage_user: elena.blazkova-local-admin-on-PLS-ROZ-01
-  scoped_name_resolution_user: zuzana.kustarova-on-PLS-MAT-01
+  radio_to_pi_transition: 
+    i-oto-maintenance-and-controller-handoff-actual-access-material-mechanism-pending-owner-review
+  windows_side_stage_user: elena.blazkova-local-admin-PLS-ROZ-01-distinct-from-ordinary-domain-profile
+  scoped_name_resolution_user: superseded-by-elena-domain-profile-eml-clue-for-zuzana-kustarova-matrika-access
   archive_control_user: lucia.novakova
-  mayor_delegation_chain: stefan.sykora-reset-control-to-svc_backup_ops-replication-rights-validation-marker-not-protected-da-directly
+  mayor_delegation_chain: 
+    stefan.sykora-reset-control-to-svc_backup_ops-replication-rights-validation-marker-not-protected-da-directly
   domain_validation_marker: protected-domain-compromise-flag-primary-cadre-approved-equivalent-allowed
   final_objective: shared-non-ad-guerilla-fpv-drone-production-facility-support
   supported_element_terminology: true
@@ -160,8 +163,12 @@ pass2_deferred:
 - exact-range-network-addressing-and-firewall-syntax-remains-external
 - final-objective-device-implementation-details-remain-range-validation-item
 - rehearsal-derived-delivery-timing-adjustments-can-be-added-after-review
+- live-cms-rf-and-final-facility-proof-pending
+- elena-eml-current-password-content-match-waived
+- pi-ssh-access-material-handoff-owner-review
 fixed_pass3_decisions:
-  student_release_structure: baseline-scenario-start-scheduled-triggered-on-request-syndicate-specific-reporting
+  student_release_structure: 
+    baseline-scenario-start-scheduled-triggered-on-request-syndicate-specific-reporting
   baseline_disclosure: mission-orientation-roe-syndicate-assignment-public-url-location-evidence-expectations
   baseline_non_disclosure:
   - wifi-credentials

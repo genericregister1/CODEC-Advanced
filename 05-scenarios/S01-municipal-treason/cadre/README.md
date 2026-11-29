@@ -2,17 +2,12 @@
 id: S01-DOC-030
 title: S01 Cadre Control
 type: scenario-cadre-control
-status: validated
-version: "1.0.0"
+status: in-review
+version: "1.0.1"
 owner: course-owner
 audience: [cadre]
 export: exclude
-last_reviewed: 2026-09-23
-reviewers:
-  - technical-reviewer
-  - instructional-reviewer
-approved_by: TCOD
-release_date: 2026-09-23
+last_reviewed: 2026-11-29
 tags: [S01, cadre-control]
 scenario: S01
 ---
@@ -50,3 +45,7 @@ Pass 2 must not redesign these boundaries merely to simplify an attack path.
 - [[05-scenarios/S01-municipal-treason/cadre/interventions/README|Interventions]]
 
 Detailed master-state, daily-control, attack-path, inject and closeout files are Pass 2 work.
+
+## 27 November 2026 implementation reconciliation
+
+Current S01 cadre authority: use the **Elena domain-profile EML → Zuzana Matrika** instructional evidence gate under AP005/INJ008 (filenames retained for historical links), not a deterministic Windows name-resolution event. Radio branding/behavior is i-OTO; Case A exposure and Pi SSH handoff need owner review. All technical clues remain cadre-only. See [[05-scenarios/S01-municipal-treason/cadre/review-checklists/s01-2026-11-27-as-built-alignment|As-built reconciliation]] for scoped evidence and still-open 10 course gates.

@@ -41,3 +41,7 @@ Pass 5 reviewed the post-Pass-4 scenario package for stale placeholders, student
 ## Current status
 
 Pass 5 findings have been closed or reclassified by Pass 6. Remaining rehearsal, range validation, and placement evidence items are manual review / pre-`1.0.0` validation gates rather than repository-file blockers for `0.9.0 in-review`.
+
+## 27 November 2026 implementation reconciliation
+
+This is a **historical review snapshot** and must not be read as final 27 November 2026 enterprise or delivery approval. Later operator-accepted i-OTO, mailbox-based transition, local administrator exceptions, archive subset and single recovery baseline supersede incompatible historical assumptions. Current evidence and owner decisions: [[05-scenarios/S01-municipal-treason/cadre/review-checklists/s01-2026-11-27-as-built-alignment|S01 As-Built Reconciliation]].

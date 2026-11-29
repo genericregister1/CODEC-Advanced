@@ -2,17 +2,12 @@
 id: S01-DOC-012
 title: S01 Logical Network Architecture
 type: scenario-architecture
-status: validated
-version: "1.0.0"
+status: in-review
+version: "1.0.1"
 owner: course-owner
 audience: [cadre]
 export: exclude
-last_reviewed: 2026-09-23
-reviewers:
-  - technical-reviewer
-  - instructional-reviewer
-approved_by: TCOD
-release_date: 2026-09-23
+last_reviewed: 2026-11-29
 tags: [S01, architecture, network, range]
 scenario: S01
 ---
@@ -58,8 +53,8 @@ The German VPS/WireGuard and GAME NET path described by the cyber-range project 
 | Fake-Internet/shared-services plane | external-looking starting environment | public S01 targets and approved shared services | no direct AD/DC/SMB path; no real-Internet dependency |
 | Team public VPS/CMS | independent mutable public target | team can modify its own target | no AD membership/trust/hidden AD shortcut |
 | Exercise RF/Wi-Fi | local terrain/access environment | own team path after credential disclosure | wrong-team access denied; no common mutable L2 state |
-| `PLS-ROZ-01` application boundary | radio application exposure | Wi-Fi reaches intended app; AD side behaves as normal workstation | no Wi-Fi SMB/RDP/WinRM, forwarding/NAT/L2 bridge or direct AD bypass |
-| `RPI-ROZ-CTRL` Linux/radio zone | radio controller and controlled pivot | own-AD routed/proxied reachability after intended progression | not domain joined; no unrestricted bridge; no Day-13 LLMNR visibility |
+| `PLS-ROZ-01` application boundary | radio application exposure | intended Case A i-OTO app; authorized Case B internal Windows access exists | no unauthorized Case A host management, forwarding/NAT/L2 bridge or direct AD bypass; effective Case A restriction unverified |
+| `RPI-ROZ-CTRL` Linux/radio zone | radio controller and controlled pivot | own-AD routed/proxied reachability after intended progression | not domain joined; no unrestricted bridge; no unintended Windows L2/name-resolution shortcut; old event superseded |
 | Employee workstation zone | ordinary endpoints | AD/DNS/GPO and role resources | no broad initial-network management exposure |
 | Sensitive-agenda workstation zone | higher-sensitivity endpoints | AD/DNS/GPO and approved file/app flows | no shortcut from fake Internet/RF |
 | Server zone | identity/data services | required domain protocols and role-based SMB | no fake-Internet/direct initial-Wi-Fi ingress |
@@ -79,7 +74,7 @@ At minimum the range must instantiate:
 - `PLS-SEK-01`; and
 - one independent public VPS/CMS for the syndicate namespace.
 
-A separate Day-13 event-emitter host becomes path-critical only if the deployment cannot generate the required scoped Windows-side condition from the intended existing Windows context.
+No special Day-13 name-resolution emitter is required. The intended later-stage clue is a controlled Elena domain-profile EML; its content correspondence and release operation require review.
 
 ## Key reachability requirements
 
@@ -91,7 +86,8 @@ A separate Day-13 event-emitter host becomes path-critical only if the deploymen
 | Fake Internet | any municipal AD network | denied |
 | Team fake-Internet context | own public VPS/CMS | allowed |
 | Team RF/Wi-Fi | own `PLS-ROZ-01` radio application | allowed in intended state |
-| Team RF/Wi-Fi | `PLS-ROZ-01` Windows management / AD services | denied |
+| Team Case A RF/Wi-Fi | `PLS-ROZ-01` Windows management / AD services | prohibited unless separately approved; effective negative test pending |
+| Assigned Case B exercise source | Own `PLS-ROZ-01` Windows WinRM | approved scoped access, observed in accepted tests |
 | `PLS-ROZ-01` AD side | own domain services | allowed as normal domain member |
 | `PLS-ROZ-01` | own `RPI-ROZ-CTRL` | allowed for radio function |
 | `RPI-ROZ-CTRL` | required own-AD services | controlled routed/proxied access |
@@ -113,3 +109,9 @@ Canonical namespaces:
 - C: `pliesovce-c.reb` / `PLIESOVCEC`
 
 Short hostnames remain canonical across isolated instances.
+
+## 27 November 2026 implementation reconciliation
+
+**Accepted fleet:** A/B/C each have two virtual servers (`PLS-DC01`, `PLS-SRV01`), ten virtual workstations (KUL, MAT, SEK, VED-01/02, KON, EKO-01, EVI, SLU, IT), physical dual-homed ROZ, and physical non-domain Pi. `PLS-EKO-02` and jump host are not live. Source range Case A is field/Wi-Fi and Case B is Pi-facing/authorized exercise source; this is **not** instructional `LAB-05` or gate numbering. Physical subnets/VMIDs/port maps remain external to the course. Negative routing sampled, not exhaustively audited. Public VPS/CMS and the final-objective LAN are separate unverified requirements.
+
+**Case A ambiguity:** a B diagnostic recorded WinRM listener on both addresses and disabled physical Windows firewall profiles, with authorized Case B WinRM working. No trustworthy Case A ingress test was supplied. Preserve strict no bridge/routing/management shortcuts as a course boundary, not a purported verified firewall fact.

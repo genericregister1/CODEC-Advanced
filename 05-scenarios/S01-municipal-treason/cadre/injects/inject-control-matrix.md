@@ -2,17 +2,12 @@
 id: S01-DOC-121
 title: S01 Inject Control Matrix
 type: scenario-inject-matrix
-status: validated
-version: "1.0.0"
+status: in-review
+version: "1.0.1"
 owner: course-owner
 audience: [cadre]
 export: exclude
-last_reviewed: 2026-09-23
-reviewers:
-  - technical-reviewer
-  - instructional-reviewer
-approved_by: TCOD
-release_date: 2026-09-23
+last_reviewed: 2026-11-29
 tags: [S01, injects, matrix]
 scenario: S01
 ---
@@ -28,7 +23,7 @@ scenario: S01
 | S01-INJ-005 | Day 11 | syndicate | Correct Wi-Fi credential recovered | syndicate cadre | Team transitions to radio-control environment. |
 | S01-INJ-006 | Day 11 | syndicate | Pi path fails or team stalls | range master / cadre | Restore or clarify radio-maintenance path without giving answers. |
 | S01-INJ-007 | Day 12/13 | syndicate | Archive context misunderstood | intelligence support | Guide evidence correlation without revealing culprit. |
-| S01-INJ-008 | Day 13 | syndicate | Approved Windows-side position reached | range master | Arm scoped `zuzana.kustarova` / `PLS-MAT-01` condition. |
+| S01-INJ-008 | Day 13 | syndicate | Approved Windows-side position reached | range master | Review scoped `zuzana.kustarova` / `PLS-MAT-01` condition. |
 | S01-INJ-009 | Day 14 | syndicate | Archive evidence threshold met | intelligence support / cadre | Confirm significance of mayor / `nina.d` pattern. |
 | S01-INJ-010 | Day 14/15 | syndicate | Delegated-control path reached | chief instructor / cadre | Authorize protected validation marker. |
 | S01-INJ-011 | Day 15 | combined-team | Minimum evidence and schedule gate accepted | chief instructor | Release final objective tasking. |
@@ -39,3 +34,7 @@ scenario: S01
 - Injects may be withheld if the triggering state has not occurred and no fail-forward has been approved.
 - Injects may be released early only if the chief instructor determines the course objective requires it.
 - Global wording must not reveal another syndicate's mutable state.
+
+## 27 November 2026 implementation reconciliation
+
+For `S01-INJ-008`, the trigger is an approved ROZ Windows context followed by cadre review of the **Elena ordinary domain-profile EML** and prospective Zuzana Matrika access. No backend event arming. Message existence was tested; live content correspondence was waived/unverified and must be approved or rechecked before delivery. Record per-syndicate authorization; never expose the actual message, secret or file path through a student-triggered release without separate review.

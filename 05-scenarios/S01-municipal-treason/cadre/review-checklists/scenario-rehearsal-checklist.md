@@ -32,9 +32,9 @@ A full end-to-end rehearsal is required before S01 progresses to `0.9.0 in-revie
 | Day-9 pause/resume test | yes | yes | Must be technical, not tabletop only. |
 | Day-10 VPS/CMS artifact recovery test | yes | yes | Confirm required artifacts. |
 | Wi-Fi credential test | yes | yes | Confirm A/B/C separation. |
-| Radio/Pi transition test | yes | yes | Confirm Etela/radio path and Pi access. |
+| Radio/Pi transition test | yes | yes | Confirm i-OTO control app, separately approved student Pi handoff and scoped Case B access; negative Case A tests. |
 | Controlled AD pivot test | yes | yes | Confirm allowed and blocked traffic. |
-| Day-13 Windows-side event test | yes | yes | Confirm not visible from Pi. |
+| Day-13 Elena EML/Matrika transition | yes | yes | Verify physical ROZ local-vs-domain Elena, message presence/content or explicit waiver, Zuzana narrow rights; no required LLMNR event, negative Pi shortcut tests. |
 | Archive evidence discovery test | yes | yes | Confirm corpus placement and evidence tiers. |
 | Delegated service/domain-validation path test | yes | yes | Confirm protected marker reachability. |
 | Day-15 final-objective gate test | yes | yes | May be tabletop for supported-element coordination if final environment exists separately. |
@@ -53,3 +53,7 @@ Record:
 - pass/fail per phase;
 - defects and mitigation;
 - go/no-go decision.
+
+## 27 November 2026 implementation reconciliation
+
+Rehearsal acceptance must not convert 27 November **known-credential** validation into an actual student-discovered path. Record separately: full CMS/RF access; i-OTO Pi handoff; EML current-content issue; virtual admin reuse in correct forest; Lucia's read-only Matrika inbox; native mayor/service ACLs versus executed effects; 16 central SMB shares and 1,461-file subset; restore/continuity waiver (36 snapshots + 36 ROSE archives do not prove restoration); and pre/post Day-15 non-AD facility controls. Run per syndicate, preserve the fixed Day-9 suspension, and record untested results as OPEN.

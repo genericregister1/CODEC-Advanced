@@ -64,3 +64,7 @@ Manual reviewers should focus on:
 ## Remaining gates before `1.0.0 validated`
 
 The gates listed in [[s01-0-9-blocker-list|S01 0.9.0 Review Gate Register]] must be closed, waived, or explicitly accepted by the course owner before any later `1.0.0 validated` release.
+
+## 27 November 2026 implementation reconciliation
+
+The 27 November enterprise was accepted within scoped tests, with known exceptions and waivers, and the 0.9.0 repository documentation now requires as-built reconciliation. Earlier Pass 6 statements of completed file consistency are historical to that revision; not a current executed export/rehearsal PASS. `S01-RANGE-001` stays 0.9.0 in-review. Outstanding Case A Windows service exposure, Elena EML password-content consistency, Pi SSH handoff, full CMS/RF, tiered corpus clue content, final facility and signed 10-gate governance prevent automatic 1.0.0 validated promotion.

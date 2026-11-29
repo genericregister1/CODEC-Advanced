@@ -2,17 +2,12 @@
 id: S01-DOC-151
 title: S01 Intervention Playbook
 type: scenario-intervention-playbook
-status: validated
-version: "1.0.0"
+status: in-review
+version: "1.0.1"
 owner: course-owner
 audience: [cadre]
 export: exclude
-last_reviewed: 2026-09-23
-reviewers:
-  - technical-reviewer
-  - instructional-reviewer
-approved_by: TCOD
-release_date: 2026-09-23
+last_reviewed: 2026-11-29
 tags: [S01, interventions, playbook]
 scenario: S01
 ---
@@ -44,3 +39,7 @@ scenario: S01
 ## Fail-forward principle
 
 Fail-forward actions should provide the minimum authorized opportunity necessary to continue learning. They must be logged and considered during assessment.
+
+## 27 November 2026 implementation reconciliation
+
+When ST080→ST090 stalls, assess authorized Elena *domain-profile EML presence* and instructor evidence-stage approval; do not attempt to arm an obsolete name-resolution event or rely on Dana Krištofíková's nonexistent separate share. Any current clue-content mismatch must be logged as REVIEW/UNVERIFIED/waived pending owner decision, not patched by inventing a credential. Preserve stop-work on unintended Pi/Case A Windows shortcut, forbidden direct AD routing, management-plane or cross-forest exposure.

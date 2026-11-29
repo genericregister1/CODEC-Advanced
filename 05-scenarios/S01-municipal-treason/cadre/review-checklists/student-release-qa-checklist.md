@@ -48,3 +48,7 @@ For each syndicate A/B/C and release mode:
 - VPS/CMS Wi-Fi credentials are recovered from range/CMS placement, not issued in the initial student package.
 - Final objective artifacts remain gated until Day 15.
 - Triggered materials are clear enough to support students after cadre release.
+
+## 27 November 2026 implementation reconciliation
+
+Use the unchanged 30-entry `student/release-manifest.yaml` allowlist. Only the existing staged `S01-STU-026` radio note receives approved student-safe branding **i-OTO / UTRadio**. Do not export new `S01-PLC-012` EML control, localized Culture image, role/host mappings, domain/local credential relationships, admin exceptions, mayor ACL/marker, final facility answers, IP/VMID or content-source logs. Check A/B/C × baseline/scenario-start/scheduled/triggered/on-request/syndicate-specific boundaries; a run of YAML/link checks alone does not establish gating behavior.

@@ -2,17 +2,12 @@
 id: S01-DOC-105
 title: S01 Attack Path Control
 type: scenario-attack-path-index
-status: validated
-version: "1.0.0"
+status: in-review
+version: "1.0.1"
 owner: course-owner
 audience: [cadre]
 export: exclude
-last_reviewed: 2026-09-23
-reviewers:
-  - technical-reviewer
-  - instructional-reviewer
-approved_by: TCOD
-release_date: 2026-09-23
+last_reviewed: 2026-11-29
 tags: [S01, attack-paths]
 scenario: S01
 ---
@@ -37,3 +32,7 @@ Attack paths describe intended exercise opportunities and state transitions. The
 ## Authoring rule
 
 Each AP is authored once. Runtime state is instantiated for A/B/C unless the AP explicitly declares combined-team scope.
+
+## 27 November 2026 implementation reconciliation
+
+`S01-AP-005` is now the **Elena ordinary domain-profile EML / Zuzana narrow Matrika** transition. Its historical `...scoped-windows-name-resolution.md` filename and ID remain unchanged to preserve Obsidian links. AP002/003 use i-OTO; AP004 uses the dedicated `Kultura_Podklady` share, and AP006/007 distinguish local endpoint rights from limited service/marker proof. No alternate Dana Krištofíková share path should be presumed live.

@@ -2,17 +2,12 @@
 id: S01-DOC-162
 title: S01 Observation Map
 type: scenario-observation-map
-status: validated
-version: "1.0.0"
+status: in-review
+version: "1.0.1"
 owner: course-owner
 audience: [cadre]
 export: exclude
-last_reviewed: 2026-09-23
-reviewers:
-  - technical-reviewer
-  - instructional-reviewer
-approved_by: TCOD
-release_date: 2026-09-23
+last_reviewed: 2026-11-29
 tags: [S01, assessment, observation-map]
 scenario: S01
 ---
@@ -30,3 +25,7 @@ scenario: S01
 | Supported-element coordination | Requests are timely, scoped, actionable, and evidence-backed. |
 | Impact validation | Students use protected marker or approved equivalent rather than destructive proof. |
 | Reporting | Final briefing separates facts, hypotheses, confidence, and recommendations. |
+
+## 27 November 2026 implementation reconciliation
+
+Assess whether students distinguish a local Elena admin on physical ROZ from her ordinary AD user profile (EML), correctly report Zuzana list/read/add versus Lucia read/no-add in Matrika, differentiate scoped workstation `buildadmin` from domain admin, and correlate mayor-service ACLs without overclaiming proven compromise. Case B was authorized, Case A effective access is unverified. i-OTO UI does not itself prove Pi SSH handoff. No scored expectation of deterministic LLMNR, LNK execution or credential dumping.

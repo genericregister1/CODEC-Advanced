@@ -2,17 +2,12 @@
 id: S01-DOC-113
 title: S01-AP-008 — Day-15 Convergence and Final Objective
 type: scenario-attack-path
-status: validated
-version: "1.0.0"
+status: in-review
+version: "1.0.1"
 owner: course-owner
 audience: [cadre]
 export: exclude
-last_reviewed: 2026-09-23
-reviewers:
-  - technical-reviewer
-  - instructional-reviewer
-approved_by: TCOD
-release_date: 2026-09-23
+last_reviewed: 2026-11-29
 tags: [S01, attack-paths, pass2]
 scenario: S01
 ---
@@ -50,3 +45,7 @@ Chief instructor owns course timebox. Supported element may drive tactical scena
 ## Intervention notes
 
 If final environment fails, use a prepared tabletop/recorded-output fallback so reporting and CO-16 assessment continue.
+
+## 27 November 2026 implementation reconciliation
+
+The separate non-AD combined-team final facility remains a **Day-15/16 course requirement** and not a deployed/validated component of the accepted municipal enterprise evidence. Actual camera credentials/IP, true drone storage clue, effect/stop-time and recovery proof are deferred. Do not convert an ordinary drone manual or enterprise file count into final-target readiness.

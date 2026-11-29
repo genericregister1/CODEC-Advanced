@@ -2,17 +2,12 @@
 id: S01-DOC-120
 title: S01 Inject Control
 type: scenario-inject-index
-status: validated
-version: "1.0.0"
+status: in-review
+version: "1.0.1"
 owner: course-owner
 audience: [cadre]
 export: exclude
-last_reviewed: 2026-09-23
-reviewers:
-  - technical-reviewer
-  - instructional-reviewer
-approved_by: TCOD
-release_date: 2026-09-23
+last_reviewed: 2026-11-29
 tags: [S01, injects, triggers]
 scenario: S01
 ---
@@ -39,3 +34,7 @@ Use IDs `S01-INJ-NNN`. Prefer condition-driven triggers over fixed wall-clock de
 | S01-INJ-012 | Final closeout tasking | combined-team | scheduled |
 
 Inject wording and student release artifacts remain subject to Pass 3 polishing. This pass fixes intent, triggers, authorities, and boundaries.
+
+## 27 November 2026 implementation reconciliation
+
+`S01-INJ-008` now denotes an instructor-led mailbox stage review, **not** the arming of a deterministic LLMNR event. Its historical filename is preserved. Keep team scope, triggers, instructor authority and no early solution disclosure. The existing Day-9 pause and Day-15 combined-objective gate remain mandatory.

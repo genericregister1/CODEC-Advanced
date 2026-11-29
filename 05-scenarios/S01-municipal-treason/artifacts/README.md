@@ -49,3 +49,7 @@ Artifact control files in this directory are cadre/range-reference material. The
 - [[elena-transition-image-instructions|Elena Transition Image Instructions]]
 - [[final-objective-artifacts|Final Objective Artifacts]]
 - [[validation-marker-control|Validation Marker Control]]
+
+## 27 November 2026 implementation reconciliation
+
+The source reference PNG is unchanged; actual deployed Culture filename is `ked_robis_s_idiotmi.png` on the dedicated PLS-KUL-01 `Kultura_Podklady` SMB share, with source/deployed hash correspondence not attested. New cadence-critical controlled class is **Elena's 19 locally stored physical EMLs per forest**, including the later intended Zuzana clue (PLC-012), not a new export artifact. The central 1,461-file historical v3 subset differs from the original generator counts. Final CMS, RF and FPV/camera clue presence remain unverified. Cadre control index and as-built review hold details; baseline student content must not include them.

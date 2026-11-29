@@ -2,17 +2,12 @@
 id: S01-DOC-017
 title: S01 Scenario State and Continuity
 type: scenario-architecture
-status: validated
-version: "1.0.0"
+status: in-review
+version: "1.0.1"
 owner: course-owner
 audience: [cadre]
 export: exclude
-last_reviewed: 2026-09-23
-reviewers:
-  - technical-reviewer
-  - instructional-reviewer
-approved_by: TCOD
-release_date: 2026-09-23
+last_reviewed: 2026-11-29
 tags: [S01, architecture, state, continuity, recovery]
 scenario: S01
 ---
@@ -29,7 +24,7 @@ State classes that must be preserved when material to progression include:
 - team Wi-Fi credential/release state;
 - radio application/controller state;
 - internal host/AD/credential relationship state;
-- scoped Windows-side Day-13 event readiness/consumption state;
+- cadre approval of the Elena mailbox clue stage and its evidence acceptance (not a technical mailbox lock);
 - archive write/manager coordination state;
 - support-element request/release state;
 - archive/mayor/domain-impact validation state;
@@ -55,8 +50,8 @@ Infrastructure may remain powered on, suspend, checkpoint, snapshot, or use anot
 | `CP-D08` | Day-8 public recon / terrain state; no Day-10 artifact release yet |
 | `CP-D10` | team public-web progression plus recovered own Wi-Fi/default-credential hint state |
 | `CP-D11` | team radio/Wi-Fi progression complete; Linux pivot ready; AD reachable without pre-provided domain credentials |
-| `CP-D12` | deliberately limited regular-user / radio-operator Windows state; later scoped transition not yet consumed |
-| `CP-D13` | scoped Windows credential-transition complete; narrow archive-write / support-request state prepared |
+| `CP-D12` | deliberately limited regular-user / radio-operator Windows state; later Elena ordinary domain-profile mailbox clue still to be assessed |
+| `CP-D13` | approved Elena-domain-profile clue and Zuzana inbox transition evidence accepted; narrow archive-write / support-request state prepared |
 | `CP-D14` | archive/mayor/domain-impact state preserved; final-objective lead available according to timing |
 | `CP-D15-PREMERGE` | A/B/C municipal states still isolated immediately before combined-team gate |
 | `CP-D15-POSTMERGE` | combined-team entitlement to final objective active; municipal A/B/C AD remains isolated |
@@ -92,3 +87,7 @@ Combined student team -> one shared final-objective non-AD LAN
 
 A/B/C municipal AD instances remain isolated from one another and from the final LAN.
 ```
+
+## 27 November 2026 implementation reconciliation
+
+The accepted 27 November 2026 virtual estate retained **one** disk-only `lab-final-recovery` snapshot and one protected ROSE OFF archive per VM (36/36), after removing older stage snapshots/archives. Thus `CP-D08`…`CP-D15-POSTMERGE` are **logical course-stage recovery labels**, not as-built snapshot names. No full integrity or restore rehearsal occurred (operator waiver); physical recovery operator-confirmed without supplied image hashes. Staged runtime continuity, Day-9 suspension, pre/post Day-15 recovery and per-team isolation still require course rehearsal. Stage `ST080/090` concerns controlled mailbox/Matrika evidence, no deterministic network event.

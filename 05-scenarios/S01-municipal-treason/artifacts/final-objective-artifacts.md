@@ -65,3 +65,7 @@ Primary success is the combined team's ability to provide actionable support to 
 ## Open implementation items
 
 The exact final-objective facility name, device inventory, credentials, network addressing, and underlying range technology may remain external until implementation and rehearsal.
+
+## 27 November 2026 implementation reconciliation
+
+The accepted enterprise build did **not** verify the separate Day-15/16 combined non-AD facility. Camera IP/credentials, true drone-storage location, available effects and before/after authorized stop/recovery tests were explicitly deferred. Maintain the original camera/alarm/sensor/support requirements and CO-16 timebox as course design; do not fabricate planted final clues or open the release gate.

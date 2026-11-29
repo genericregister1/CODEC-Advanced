@@ -2,17 +2,12 @@
 id: S01-DOC-161
 title: S01 Objective Map
 type: scenario-objective-map
-status: validated
-version: "1.0.0"
+status: in-review
+version: "1.0.1"
 owner: course-owner
 audience: [cadre]
 export: exclude
-last_reviewed: 2026-09-23
-reviewers:
-  - technical-reviewer
-  - instructional-reviewer
-approved_by: TCOD
-release_date: 2026-09-23
+last_reviewed: 2026-11-29
 tags: [S01, assessment, objective-map]
 scenario: S01
 ---
@@ -31,3 +26,7 @@ scenario: S01
 | S01-OBJ-008 | AP-007 | Protected validation marker or approved equivalent |
 | S01-OBJ-009 | AP-008 | Final-objective support product |
 | S01-OBJ-010 | AP-001..AP-008 | Final report and briefing |
+
+## 27 November 2026 implementation reconciliation
+
+Map `S01-AP-005`, `S01-EV-006/007` and their existing `S01-OBJ` outcomes to evidence of the **approved Elena mailbox → Zuzana narrow Matrika stage**, not a mandatory NetNTLM transcript. No new or removed `S01-OBJ` IDs. AP006/007 distinguish local virtual endpoint admin from verified narrow AD ACLs and marker read; marker alone is not a demonstrated directory-replication effect. External final objective remains separate and open.

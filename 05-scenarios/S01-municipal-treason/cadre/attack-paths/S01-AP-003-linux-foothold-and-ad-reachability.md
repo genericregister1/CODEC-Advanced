@@ -2,17 +2,12 @@
 id: S01-DOC-108
 title: S01-AP-003 — Linux Foothold and Controlled AD Reachability
 type: scenario-attack-path
-status: validated
-version: "1.0.0"
+status: in-review
+version: "1.0.1"
 owner: course-owner
 audience: [cadre]
 export: exclude
-last_reviewed: 2026-09-23
-reviewers:
-  - technical-reviewer
-  - instructional-reviewer
-approved_by: TCOD
-release_date: 2026-09-23
+last_reviewed: 2026-11-29
 tags: [S01, attack-paths, pass2]
 scenario: S01
 ---
@@ -50,3 +45,7 @@ No L2 bridging, no Wi-Fi-to-AD shortcut, no cross-syndicate reachability, no pre
 ## Intervention notes
 
 This is an essential path. Technical failure may justify Level-4 recovery or Level-5 controlled fail-forward to preserve scenario continuity.
+
+## 27 November 2026 implementation reconciliation
+
+Controller is a separate **non-domain physical Pi** (i-OTO controller v0.3.0). Linux controller SSH/health and pairing were operator tested, but the exact approved student transition to that access from the i-OTO application is not proved in a student rehearsal. Preserve own-forest routed/proxied intended service access and negative bridge/shortcut controls. Original deterministic LLMNR event is not a path dependency; the Elena domain-profile EML stage is separate.

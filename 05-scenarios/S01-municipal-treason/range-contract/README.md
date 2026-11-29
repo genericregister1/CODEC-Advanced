@@ -54,3 +54,7 @@ S01 scenario, S01 range contract and range implementation are independently vers
 ## Validation principle
 
 Validation is requirement-based. “The range is up” is not sufficient. Mandatory requirements must have a recorded PASS or an explicitly approved exception before live S01 delivery.
+
+## 27 November 2026 implementation reconciliation
+
+The normative `range-contract.yaml` retains all **51 original S01-RC IDs** and `0.9.0 in-review` status. IDs `LLMNR-001/002/003` explicitly document supersession rather than deletion. `01-range-requirements.md` mirrors normative statements and `02-validation-matrix.md` distinguishes scoped technical acceptance, operator waivers and unverified course delivery requirements. No validation row implies a blanket end-to-end PASS. Formal wording replacement requires course-owner approval before an accepted contract release.

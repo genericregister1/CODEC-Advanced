@@ -2,17 +2,12 @@
 id: S01-DOC-016
 title: S01 Shared Range Services
 type: scenario-architecture
-status: validated
-version: "1.0.0"
+status: in-review
+version: "1.0.1"
 owner: course-owner
 audience: [cadre]
 export: exclude
-last_reviewed: 2026-09-23
-reviewers:
-  - technical-reviewer
-  - instructional-reviewer
-approved_by: TCOD
-release_date: 2026-09-23
+last_reviewed: 2026-11-29
 tags: [S01, architecture, shared-services, isolation]
 scenario: S01
 ---
@@ -61,3 +56,7 @@ All teams may observe the common simulated municipal terrain/RF environment, but
 ## Support/release state
 
 Supporting-element responses, releases and access/effect decisions are syndicate-scoped by default. A team cannot see another team's RFI, release, trigger or progression state unless a later scenario mechanic explicitly declares a shared/global event.
+
+## 27 November 2026 implementation reconciliation
+
+Actual enterprise technical acceptance does not verify three independent public CMS instances, DNS split-view, distinct RF credentials, transport entitlements, staged release or final objective. Some Pi and B/C local administrator secret values were intentionally reused in isolated labs; do not construe this as proven shared trust or as evidence that wrong-team RF association passes. Preserve negative no-management/no-cross-syndicate/no-bridge requirements and verify before course release.

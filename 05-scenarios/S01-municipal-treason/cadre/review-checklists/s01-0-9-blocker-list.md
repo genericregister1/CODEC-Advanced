@@ -40,9 +40,9 @@ These items do **not** require additional repository authoring before `0.9.0 in-
 | S01-GATE-001 | Full end-to-end scenario rehearsal | Completed rehearsal record covering Day 8 through final closeout, with deviations and corrective actions. | chief instructor / range master |
 | S01-GATE-002 | Range-contract validation | PASS/FAIL record for mandatory `S01-RANGE-001` requirements, including negative isolation tests. | range master |
 | S01-GATE-003 | CMS/VPS artifact placement | Evidence that Wi-Fi/default-password email, hidden CMS proof, unpublished/admin artifacts, and benign/noise content are placed and recoverable as intended. | range/content owner |
-| S01-GATE-004 | Archive corpus placement | Evidence that the full generated archive corpus and mission-critical planted artifacts align with the archive-corpus manifest. | content owner / range master |
-| S01-GATE-005 | Elena transition image placement | Evidence that `stupid-colleagues.png` exists at the approved Dana/`PLS-KUL-01` location and supports the Elena/`PLS-ROZ-01` transition. | range/content owner |
-| S01-GATE-006 | Mayor → `svc_backup_ops` → validation marker path | Evidence that the relationship is discoverable, technically coherent, and does not rely on direct mayor control of protected Domain Admin objects. | range master |
+| S01-GATE-004 | Archive corpus placement | Evidence that the accepted 1,461-file v3 deployed subset and separately validated critical story-tier artifacts align with the archive-corpus manifest. | content owner / range master |
+| S01-GATE-005 | Elena transition image placement | Evidence that deployed `ked_robis_s_idiotmi.png` at `PLS-KUL-01` Kultura_Podklady (source `stupid-colleagues.png` binary parity pending) and supports the Elena/`PLS-ROZ-01` transition. | range/content owner |
+| S01-GATE-006 | Mayor → `svc_backup_ops` → validation marker path | Native 6/6 delegated ACL assertions/forest accepted, marker svc read/no-add; executed service reset/replication and intended student path not demonstrated. | range master |
 | S01-GATE-007 | Final-objective environment validation | Evidence that combined-team access, camera/security-system access, prohibited routing to municipal AD, and Day-16 timebox behavior work as intended. | range master / chief instructor |
 | S01-GATE-008 | Staged-release operation rehearsal | Rehearsal showing that scheduled/triggered materials are released by explicit artifact ID or another approved gated method. | chief instructor / cadre |
 | S01-GATE-009 | Student release leak-check sign-off | Completed disclosure-leak and student-release QA checklist signed by chief instructor and range master. | chief instructor / range master |
@@ -61,3 +61,7 @@ These items do **not** require additional repository authoring before `0.9.0 in-
 ## Promotion guidance
 
 S01 may be treated as `0.9.0 in-review` after this overlay is applied and validation tooling passes. Promotion to `1.0.0 validated` requires the manual review and validation gates above to be closed, waived, or explicitly accepted by the course owner.
+
+## 27 November 2026 implementation reconciliation
+
+**Current Gate dispositions (27 November evidence):** `GATE-001` OPEN (no end-to-end Day 8–16 rehearsal); `002` PARTIAL (scoped enterprise acceptance, no signed 51-ID full contract); `003` OPEN (CMS/VPS and split DNS); `004` PARTIAL (file parity yes, tiered narrative coverage not verified); `005` PARTIAL (localized PNG path/read yes, binary equality unknown); `006` PARTIAL (native ACLs and marker access yes, no executed reset/replication); `007` OPEN (final facility/camera/storage clue); `008` OPEN (staged release test); `009` OPEN (new overlay export/leak signoff); `010` OPEN (formal signoff). No signatures supplied or fabricated. Current repo status stays 0.9.0 in-review; the former claim that no substantive file-level correction remained is historical to the prior review.

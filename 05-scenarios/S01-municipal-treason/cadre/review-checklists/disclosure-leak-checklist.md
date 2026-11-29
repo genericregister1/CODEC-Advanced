@@ -49,3 +49,7 @@ Before release, review should be performed by at least:
 ## Stop-release conditions
 
 Stop release if any early package exposes path-critical credentials, mayor culpability, final-objective location, validation marker location, or hidden scenario-control logic before its release condition.
+
+## 27 November 2026 implementation reconciliation
+
+Re-run baseline/scenario-start/each triggered release **after** overlay. Search for new solution material including physical ROZ local admin vs Elena domain profile, the `Kultura_Podklady` localized image location, physical mailbox EML pathname/content, Zuzana Matrika and Lucia narrow rights, virtual `buildadmin` relationship, mayor non-protected service identity, protected marker, i-OTO controller details, real IPs/VMIDs, camera/FPV facility, and any actual operational credentials. Historic filename refs in cadre documents are not authorization for student export. Old Day-13 LLMNR spoiler is no longer a required path, but unintended exposures remain a safety issue.

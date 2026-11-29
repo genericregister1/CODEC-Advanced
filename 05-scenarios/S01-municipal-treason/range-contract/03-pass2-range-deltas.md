@@ -2,17 +2,12 @@
 id: S01-DOC-170
 title: S01 Range Contract Pass 2 Deltas
 type: scenario-range-contract-deltas
-status: validated
-version: "1.0.0"
+status: in-review
+version: "1.0.1"
 owner: course-owner
 audience: [cadre]
 export: exclude
-last_reviewed: 2026-09-23
-reviewers:
-  - technical-reviewer
-  - instructional-reviewer
-approved_by: TCOD
-release_date: 2026-09-23
+last_reviewed: 2026-11-29
 tags: [S01, range-contract, pass2]
 scenario: S01
 ---
@@ -38,3 +33,7 @@ The authoritative machine-readable requirements are in `range-contract.yaml`. Th
 ## Important boundary
 
 The course repository does not prescribe exact IP addressing, firewall syntax, hypervisor layout, credential seeding automation, or device implementation. It prescribes the observable behavior and validation conditions the external range must satisfy.
+
+## 27 November 2026 implementation reconciliation
+
+This Pass 2 record is **historical** wherever it demands a deterministic scoped LLMNR/NetNTLM event or Etela maintenance-panel SSH disclosure. The approved newer instructional intent is Elena's ordinary domain-profile EML → Zuzana Matrika inbox, with exact message content waived/unverified; actual radio is i-OTO. Retain the original requirement IDs for traceability. The separate Pi handoff, Case A negative boundary and external final facility require owner review and rehearsal.

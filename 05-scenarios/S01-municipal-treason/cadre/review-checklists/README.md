@@ -37,3 +37,7 @@ This directory contains cadre-facing review and readiness checklists for S01 Pas
 - [[s01-0-9-blocker-list|S01 0.9.0 Review Gate Register]]
 - [[s01-validation-evidence-index|S01 Validation Evidence Index]]
 - [[s01-manual-review-signoff-template|S01 Manual Review Sign-off Template]]
+
+## 27 November 2026 implementation reconciliation
+
+New current evidence/navigation record: [[05-scenarios/S01-municipal-treason/cadre/review-checklists/s01-2026-11-27-as-built-alignment|S01 27 November As-Built Reconciliation]]. Preserve historical Pass4/5 reports as history and the blank manual sign-off form. Current 10-gate statuses must be read from the as-built record and validation matrix; do not interpret older one-time checklist entries as new test results.

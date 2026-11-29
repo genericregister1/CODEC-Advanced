@@ -2,17 +2,12 @@
 id: S01-DOC-043
 title: S01 Accepted Implementation Alignment
 type: scenario-range-contract-alignment
-status: validated
-version: "1.0.0"
+status: in-review
+version: "1.0.1"
 owner: course-owner
 audience: [cadre, range-reference]
 export: exclude
-last_reviewed: 2026-10-09
-reviewers:
-  - technical-reviewer
-  - instructional-reviewer
-approved_by: TCOD
-release_date: 2026-10-09
+last_reviewed: 2026-11-29
 tags: [S01, range-contract, implementation-alignment, validation]
 scenario: S01
 ---
@@ -47,3 +42,7 @@ The range validation packet must include evidence for:
 ## Scope boundary
 
 This document is a course-side alignment record. The external cyber-range repository remains authoritative for concrete deployment procedure, secrets, operator-only bootstrap records, VM identities, exact backup commands and live infrastructure state.
+
+## 27 November 2026 implementation reconciliation
+
+The accepted 27 November 2026 implementation supersedes older i-OTO/Etela, LLMNR, OU, LAPS/no-reuse and backup-state assertions to the extent they conflict: actual i-OTO v2.0.4; Elena-domain EML clue; English `OU=Pliesovce`; ten virtual `buildadmin` locals/forest; Case B authorized WinRM; 16 central SMB shares, 1,461 historic files/forest, 363 virtual placements/forest plus 19 physical EMLs/forest; narrow Matrika Zuzana Modify versus Lucia Read; six native delegated ACL assertions/forest; one protected `lab-final-recovery` OFF snapshot and ROSE backup/VM, restore integrity waived. External CMS/RF, Case A negative exposure, Pi student handoff, complete stage rehearsal and final facility remain open. Normative contract text uses original IDs (especially superseded `LLMNR-*`) pending course-owner approval, not automatic version promotion. See [[05-scenarios/S01-municipal-treason/cadre/review-checklists/s01-2026-11-27-as-built-alignment|As-built evidence]].

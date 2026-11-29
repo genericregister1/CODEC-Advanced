@@ -2,18 +2,13 @@
 id: S01-DOC-021
 title: S01 Student Artifact Control Manifest
 type: scenario-artifact-control
-status: validated
-version: "1.0.0"
+status: in-review
+version: "1.0.1"
 owner: course-owner
 audience:
 - cadre
 export: exclude
-last_reviewed: 2026-09-23
-reviewers:
-  - technical-reviewer
-  - instructional-reviewer
-approved_by: TCOD
-release_date: 2026-09-23
+last_reviewed: 2026-11-29
 tags:
 - S01
 - artifact-control
@@ -43,3 +38,7 @@ This file records student-visible artifact classes created or represented throug
 ## Non-release controls
 
 Do not include cadre architecture diagrams, attack-path files, inject-control files, range-contract validation details, hidden trigger logic, solution wording, early Wi-Fi credentials, validation marker locations, or final-objective details in generated student packages before their release conditions.
+
+## 27 November 2026 implementation reconciliation
+
+This document itself is **cadre-only** and remains excluded from the student release manifest. An additional in-range class, Elena physical domain-profile **local EML archive** (19 placements per forest), is now part of the Day-13 cadre control and is distinct from the CMS Wi-Fi artifact. It is not a scheduled/triggered export item. The image reference source file and the actual `Kultura_Podklady` filename differ; the larger full original corpus numbers are generator history, while accepted deployed central history has 1,461 files/forest. No path, mailbox filename, password, privileged account relationship or marker may be added to student baseline/scenario-start.

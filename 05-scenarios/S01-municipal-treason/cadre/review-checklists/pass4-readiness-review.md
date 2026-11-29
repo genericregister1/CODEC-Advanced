@@ -57,3 +57,7 @@ Pass 4 is complete when this checklist is satisfied.
 - Validation marker concept.
 - Final-objective student/support brief concept.
 - Rehearsal checklist.
+
+## 27 November 2026 implementation reconciliation
+
+This is a **historical review snapshot** and must not be read as final 27 November 2026 enterprise or delivery approval. Later operator-accepted i-OTO, mailbox-based transition, local administrator exceptions, archive subset and single recovery baseline supersede incompatible historical assumptions. Current evidence and owner decisions: [[05-scenarios/S01-municipal-treason/cadre/review-checklists/s01-2026-11-27-as-built-alignment|S01 As-Built Reconciliation]].

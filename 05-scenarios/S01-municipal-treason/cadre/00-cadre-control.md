@@ -2,17 +2,12 @@
 id: S01-DOC-100
 title: S01 Cadre Control Overview
 type: scenario-cadre-control
-status: validated
-version: "1.0.0"
+status: in-review
+version: "1.0.1"
 owner: course-owner
 audience: [cadre]
 export: exclude
-last_reviewed: 2026-09-23
-reviewers:
-  - technical-reviewer
-  - instructional-reviewer
-approved_by: TCOD
-release_date: 2026-09-23
+last_reviewed: 2026-11-29
 tags: [S01, cadre-control, pass2]
 scenario: S01
 ---
@@ -52,3 +47,7 @@ S01 is not a command-by-command checklist. Cadre manage scenario state, pacing, 
 ## Documentation rule
 
 Cadre record every material inject, intervention, recovery action, supported-element request, gate decision, and final validation in the delivery log for the cohort.
+
+## 27 November 2026 implementation reconciliation
+
+As-built control precedence: the operator accepted the i-OTO / physical Pi and mailbox-based intended transition instead of the original Etela/mandatory LLMNR design. Content-match, student Pi SSH handoff and Case A effective management boundary are open verification items. `stefan.sykora` remains cadre-only primary culprit by fiction; accepted marker rights are not an executed domain-replication proof. See [[05-scenarios/S01-municipal-treason/cadre/review-checklists/s01-2026-11-27-as-built-alignment|As-built Reconciliation]].

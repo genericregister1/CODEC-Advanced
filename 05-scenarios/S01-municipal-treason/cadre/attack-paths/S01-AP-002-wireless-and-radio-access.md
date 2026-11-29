@@ -2,17 +2,12 @@
 id: S01-DOC-107
 title: S01-AP-002 — Wireless and Radio Access
 type: scenario-attack-path
-status: validated
-version: "1.0.0"
+status: in-review
+version: "1.0.1"
 owner: course-owner
 audience: [cadre]
 export: exclude
-last_reviewed: 2026-09-23
-reviewers:
-  - technical-reviewer
-  - instructional-reviewer
-approved_by: TCOD
-release_date: 2026-09-23
+last_reviewed: 2026-11-29
 tags: [S01, attack-paths, pass2]
 scenario: S01
 ---
@@ -50,3 +45,7 @@ Wrong-team Wi-Fi use must fail. Windows management services from Wi-Fi are not p
 ## Intervention notes
 
 Range defects in Wi-Fi/authentication are handled by range master; missed artifact reasoning is handled by syndicate cadre contextual clue.
+
+## 27 November 2026 implementation reconciliation
+
+The actual radio system is **i-OTO v2.0.4 / UTRadio s.r.o.**, not Etela. Its visible UI provides Wi-Fi maintenance/control and controller status, but the original planned SSH-access-material reveal was not demonstrated. Case A app-first design remains required; physical Windows Case A management exposure is unresolved, while authorized Case B internal WinRM was tested. Real RF credentials/wrong-team tests remain open. No unrestricted host/AD access is authorized.

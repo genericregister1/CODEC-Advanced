@@ -6,27 +6,28 @@ scenario_id: S01
 compatible_scenario_versions:
 - 0.9.0
 implementation_authority: external-cyber-range-repository
-last_reviewed: '2026-08-21'
+last_reviewed: '2026-11-29'
 requirements:
 - id: S01-RC-TOPO-001
   category: topology
   criticality: mandatory
-  statement: Provide exactly three parallel Municipal Treason enterprise instances derived from one canonical logical enterprise design, one for Syndicate A, B, and
-    C.
+  statement: Provide exactly three parallel Municipal Treason enterprise instances derived from one canonical 
+    logical enterprise design, one for Syndicate A, B, and C.
   verification: inspection-and-inventory-test
   rationale: The course teaches one scenario while preserving independent team state.
 - id: S01-RC-IDENT-001
   category: identity
   criticality: mandatory
-  statement: Use pliesovce-a.reb / PLIESOVCEA, pliesovce-b.reb / PLIESOVCEB, and pliesovce-c.reb / PLIESOVCEC for the three instances; canonical short names and
-    identity design otherwise remain equivalent.
+  statement: Use pliesovce-a.reb / PLIESOVCEA, pliesovce-b.reb / PLIESOVCEB, and pliesovce-c.reb / PLIESOVCEC 
+    for the three instances; canonical short names and identity design otherwise remain equivalent.
   verification: identity-and-dns-inspection
   rationale: Stable namespaces prevent ambiguity and support templated content.
 - id: S01-RC-ISOL-001
   category: isolation
   criticality: mandatory
-  statement: Before the Day-15 final-objective gate, A/B/C enterprises and mutable team state shall be logically isolated from one another with no cross-team routing,
-    authentication, modification, recovery coupling, or state influence.
+  statement: Before the Day-15 final-objective gate, A/B/C enterprises and mutable team state shall be 
+    logically isolated from one another with no cross-team routing, authentication, modification, recovery 
+    coupling, or state influence.
   verification: positive-negative-connectivity-and-state-test
   rationale: Cross-team leakage invalidates fairness and scenario independence.
 - id: S01-RC-STATE-001
@@ -38,318 +39,379 @@ requirements:
 - id: S01-RC-INGRESS-001
   category: access-control
   criticality: mandatory
-  statement: Student ingress shall enforce per-syndicate entitlement to only the assigned S01 surfaces and approved shared services.
+  statement: Student ingress shall enforce per-syndicate entitlement to only the assigned S01 surfaces and 
+    approved shared services.
   verification: student-role-route-and-service-matrix
   rationale: Infrastructure transport must preserve the same isolation as scenario networks.
 - id: S01-RC-MGMT-001
   category: management-boundary
   criticality: mandatory
-  statement: Management Wi-Fi, hypervisor/orchestration, backup/recovery, and cadre control planes shall be unreachable and non-targetable from student and scenario
-    target networks.
+  statement: Management Wi-Fi, hypervisor/orchestration, backup/recovery, and cadre control planes shall be 
+    unreachable and non-targetable from student and scenario target networks.
   verification: negative-discovery-routing-and-authentication-test
   rationale: Management exposure is a safety and integrity failure.
 - id: S01-RC-SHARED-001
   category: shared-services
   criticality: mandatory
-  statement: Provide approved shared simulated-Internet, fake-DNS, transport and support services without creating an undocumented direct path into municipal AD.
+  statement: Provide approved shared simulated-Internet, fake-DNS, transport and support services without 
+    creating an undocumented direct path into municipal AD.
   verification: inspection-and-negative-reachability-test
   rationale: Shared services support realism but must not bypass scenario progression.
 - id: S01-RC-SHARED-002
   category: shared-services
   criticality: mandatory
-  statement: Shared infrastructure shall not create unpartitioned student-controlled mutable state before Day 15; any mutable public, RF/radio, release, validation,
-    or progression state shall be independent or strongly partitioned per syndicate.
+  statement: Shared infrastructure shall not create unpartitioned student-controlled mutable state before Day 
+    15; any mutable public, RF/radio, release, validation, or progression state shall be independent or 
+    strongly partitioned per syndicate.
   verification: state-partition-test
   rationale: Shared substrate is acceptable only when scenario state remains independent.
 - id: S01-RC-WEB-001
   category: public-web
   criticality: mandatory
-  statement: Provide one independently mutable Linux-hosted public municipal VPS/CMS for each syndicate namespace, outside AD and reachable through the fake Internet.
+  statement: Provide one independently mutable Linux-hosted public municipal VPS/CMS for each syndicate 
+    namespace, outside AD and reachable through the fake Internet.
   verification: service-health-and-mutable-state-isolation-test
   rationale: The public site is the Day-8/Day-10 web bridge.
 - id: S01-RC-WEB-002
   category: public-web
   criticality: mandatory
-  statement: A public VPS/CMS shall not be domain joined and shall not expose an undocumented trust, management path, or direct network shortcut into municipal AD.
+  statement: A public VPS/CMS shall not be domain joined and shall not expose an undocumented trust, 
+    management path, or direct network shortcut into municipal AD.
   verification: configuration-inspection-and-negative-reachability-test
   rationale: Web compromise must not trivially collapse the later access model.
 - id: S01-RC-DNS-001
   category: dns
   criticality: mandatory
-  statement: Provide team-safe external/fake-Internet and internal AD-integrated resolution for each pliesovce-X.reb namespace; external clients shall not receive
-    internal AD SRV/host records and cross-team internal resolution shall not create usable reachability.
+  statement: Provide team-safe external/fake-Internet and internal AD-integrated resolution for each 
+    pliesovce-X.reb namespace; external clients shall not receive internal AD SRV/host records and cross-team 
+    internal resolution shall not create usable reachability.
   verification: external-internal-dns-answer-matrix
   rationale: The same namespace must work coherently without leaking internal or cross-team state.
 - id: S01-RC-RF-001
   category: wireless
   criticality: mandatory
-  statement: Provide a common observable municipal RF/terrain environment containing three distinct usable syndicate-local wireless paths.
+  statement: Provide a common observable municipal RF/terrain environment containing three distinct usable 
+    syndicate-local wireless paths.
   verification: approved-field-equipment-discovery-test
   rationale: Day-8 terrain activity is common while access remains team-specific.
 - id: S01-RC-RF-002
   category: wireless
   criticality: mandatory
-  statement: Use distinct A/B/C wireless credentials such that the credential recovered from a team public VPS/CMS enables only that team wireless path and wrong-team
-    use fails.
+  statement: Use distinct A/B/C wireless credentials such that the credential recovered from a team public 
+    VPS/CMS enables only that team wireless path and wrong-team use fails.
   verification: team-specific-positive-negative-authentication-test
   rationale: Wi-Fi access is explicitly linked to the Day-10 web artifact.
 - id: S01-RC-RF-003
   category: wireless
   criticality: mandatory
-  statement: Wi-Fi handshake capture / PSK cracking shall not be required for S01 progression and shall not be intentionally configured as a supported bypass of the
-    VPS-derived credential path.
+  statement: Wi-Fi handshake capture / PSK cracking shall not be required for S01 progression and shall not be
+    intentionally configured as a supported bypass of the VPS-derived credential path.
   verification: design-inspection-and-path-rehearsal
   rationale: Owner decision removes the obsolete cracking mechanic from the required path.
 - id: S01-RC-ROZ-001
   category: radio-workstation
   criticality: mandatory
-  statement: PLS-ROZ-01 shall be a domain-joined Windows radio-operator workstation whose syndicate- local Wi-Fi side exposes only the intended radio-control application
-    surface.
-  verification: wifi-side-service-matrix
+  statement: Provide a domain-joined physical PLS-ROZ-01 with i-OTO Windows Control Suite v2.0.4 as the 
+    intended Case A radio-application surface and authorized Case B internal Windows access. Effective Case A 
+    Windows-management exposure must be explicitly tested and approved, not presumed app-only.
+  verification: case-a-and-case-b-positive-negative-service-matrix
   rationale: The radio application is a scenario surface; unrestricted Windows host access is not.
 - id: S01-RC-ROZ-002
   category: radio-workstation
   criticality: mandatory
-  statement: PLS-ROZ-01 shall not forward, NAT, or Layer-2 bridge Wi-Fi traffic into AD and shall not expose unintended SMB, RDP, WinRM, or other Windows-management
-    services from the Wi-Fi side.
-  verification: configuration-inspection-and-negative-path-test
+  statement: Prohibit PLS-ROZ-01 forwarding, NAT, Layer-2 bridging, unauthorized Case A Windows-management 
+    ingress, and direct Wi-Fi-to-AD shortcuts. Scope and validate intentional Case B WinRM Windows access 
+    separately; reconcile the observed listener/firewall diagnostic with actual Case A reachability.
+  verification: case-a-negative-and-case-b-authorized-service-tests
   rationale: Prevents an unintended Wi-Fi-to-AD shortcut.
 - id: S01-RC-RPI-001
   category: radio-controller
   criticality: mandatory
-  statement: RPI-ROZ-CTRL shall be a non-domain-joined Linux/Raspberry-Pi radio-control system with an independent logical instance per syndicate.
+  statement: RPI-ROZ-CTRL shall be a non-domain-joined Linux/Raspberry-Pi radio-control system with an 
+    independent logical instance per syndicate.
   verification: configuration-inspection
   rationale: This is an explicit course-owner decision.
 - id: S01-RC-RPI-002
   category: radio-controller
   criticality: mandatory
-  statement: After the intended radio-control progression, RPI-ROZ-CTRL shall provide controlled routed/proxied reachability to required services in only its owning
-    syndicate AD environment without becoming an unrestricted bridge.
+  statement: After the intended radio-control progression, RPI-ROZ-CTRL shall provide controlled 
+    routed/proxied reachability to required services in only its owning syndicate AD environment without 
+    becoming an unrestricted bridge.
   verification: allowed-service-and-route-matrix
   rationale: Provides the intended internal pivot position while preserving boundaries.
 - id: S01-RC-RPI-003
   category: radio-controller
   criticality: mandatory
-  statement: RPI-ROZ-CTRL shall be outside the Windows Layer-2/multicast context used for the scoped Day-13 name-resolution condition and shall not observe or capture
-    that condition.
-  verification: negative-event-observation-test
+  statement: Keep the non-domain Pi outside unintended Windows L2/broadcast and multicast credential-exposure 
+    contexts. A Day-13 LLMNR/NetNTLM event is no longer a required S01 transition; negative segmentation tests
+    are still required.
+  verification: pi-to-windows-l2-negative-visibility-test
   rationale: Prevents the credential-transition state from becoming available too early.
 - id: S01-RC-LLMNR-001
   category: credential-transition
   criticality: mandatory
-  statement: Provide one deterministic syndicate-local Windows-side LLMNR/NetNTLM condition at the intended later scenario stage.
-  verification: stage-gated-behavior-test
-  rationale: Required later credential-transition opportunity must be reliable for delivery.
+  statement: Superseding the former mandatory LLMNR/NetNTLM event, provide a syndicate-local approved 
+    later-stage credential clue in the Elena domain-profile EML archive, with evidence of a valid intended 
+    relationship to Zuzana Matrika access before course release. Presence alone does not establish current 
+    clue-content correspondence.
+  verification: mailbox-presence-content-correspondence-and-stage-review
+  rationale: Historical LLMNR requirement ID retained for traceability; approved later-stage mailbox 
+    transition replaces obsolete mandatory network event.
 - id: S01-RC-LLMNR-002
   category: credential-transition
   criticality: mandatory
-  statement: LLMNR may remain enabled globally, but the useful Windows-side name-resolution condition shall be stage-gated, syndicate-local, and negative from unrelated
-    segments, the Linux pivot context, and pre-stage student positions.
+  statement: Do not depend on a stage-gated name-resolution event. Control and test unintended 
+    LLMNR/NBNS/multicast exposure and premature Windows-management paths from the Pi, initial Wi-Fi, unrelated
+    networks and other syndicates; the approved mailbox disclosure is a cadre-controlled instructional gate, 
+    not a proven technical lock.
   verification: pre-stage-and-unrelated-context-negative-test
-  rationale: Preserves intended sequencing while accepting globally enabled LLMNR as the lab baseline.
+  rationale: Historical LLMNR requirement ID retained for traceability; approved later-stage mailbox 
+    transition replaces obsolete mandatory network event.
 - id: S01-RC-HOST-001
   category: systems
   criticality: mandatory
-  statement: Instantiate and keep healthy at minimum PLS-DC01, PLS-SRV01, PLS-ROZ-01, RPI-ROZ-CTRL, PLS-KUL-01, PLS-MAT-01, PLS-SEK-01, and one public VPS/CMS per
-    syndicate.
-  verification: inventory-health-and-service-test
+  statement: Maintain the accepted 12-VM virtual enterprise and two physical endpoints per syndicate, 
+    including PLS-DC01, PLS-SRV01, ten virtual workstations, physical PLS-ROZ-01 and physical non-domain Pi. 
+    Validate the separately required public VPS/CMS per syndicate independently; no live PLS-EKO-02 or jump 
+    host is assumed.
+  verification: enterprise-inventory-plus-separate-cms-service-test
   rationale: These systems are path-critical at Pass 1 state level.
 - id: S01-RC-AD-001
   category: identity-state
   criticality: mandatory
-  statement: Implement the canonical single-forest/single-domain AD model, OU/group/share/GPO baseline, and scenario-relevant identity/delegation relationships defined
-    by S01 for each syndicate instance.
-  verification: ad-object-and-policy-inspection
+  statement: Maintain the accepted English-rooted OU=Pliesovce directory, historical role/resource-group 
+    design, 18 enabled domain-account population and relevant narrow service/delegation relationships. Keep 
+    local buildadmin reuse limited to the ten virtual workstations of each forest and distinguish it from 
+    domain users; prove active memberships and policies separately.
+  verification: documented-ou-group-user-inventory-and-targeted-acl-test
   rationale: The range must instantiate the authoritative course-side identity model.
 - id: S01-RC-ADCS-001
   category: identity-security
   criticality: mandatory
-  statement: AD CS shall be present only for infrastructure certificate support such as LDAPS and shall not introduce vulnerable certificate templates, ESC-style certificate-abuse
-    paths, or an intended student exploitation route.
+  statement: AD CS shall be present only for infrastructure certificate support such as LDAPS and shall not 
+    introduce vulnerable certificate templates, ESC-style certificate-abuse paths, or an intended student 
+    exploitation route.
   verification: adcs-template-and-ca-security-review
   rationale: AD CS is accepted as infrastructure support, not as S01 attack terrain.
 - id: S01-RC-GPO-001
   category: identity-security
   criticality: mandatory
-  statement: Verify GPO/endpoint hardening for SMBv1, SMB signing posture, LDAP signing/channel binding posture, NTLM posture, local administrator membership, firewall
-    profiles, RDP/WinRM/admin-source restrictions, PowerShell/audit logging, DC spooler posture, and DNS/time controls.
-  verification: gpo-and-endpoint-hardening-inspection
-  rationale: Implemented GPOs must be evidenced against the security baseline rather than assumed by name alone.
+  statement: Verify actual GPO/endpoint posture including SMBv1, signing, LDAP/NTLM, logging, firewall, WinRM 
+    and local account policies with intentional exercise exceptions documented. Do not claim production 
+    hardening, blanket LAPS/no-reuse, mandatory SMB signing or Case A management isolation based solely on 
+    policy names or scoped tests.
+  verification: gpo-endpoint-evidence-and-training-exception-review
+  rationale: Implemented GPOs must be evidenced against the security baseline rather than assumed by name 
+    alone.
 - id: S01-RC-SHARE-001
   category: scenario-data
   criticality: mandatory
-  statement: Before artifact/corpus placement and live delivery, evidence-bearing shares and NTFS paths shall use scenario role/resource groups rather than broad generic
-    write access such as Domain Users Change on normal shares.
+  statement: Before artifact/corpus placement and live delivery, evidence-bearing shares and NTFS paths shall 
+    use scenario role/resource groups rather than broad generic write access such as Domain Users Change on 
+    normal shares.
   verification: share-and-ntfs-acl-matrix
-  rationale: Temporary broad build permissions must not become the delivery baseline for evidence-bearing content.
+  rationale: Temporary broad build permissions must not become the delivery baseline for evidence-bearing 
+    content.
 - id: S01-RC-DATA-001
   category: scenario-data
   criticality: mandatory
-  statement: Preserve syndicate-local scenario data relationships required by the later path, including limited PLS-KUL-01 state, narrow matrika/archive write state,
-    archive- manager/PLS-SEK-01 state, mayor delegation/data state, and team-scoped public-VPS artifacts.
-  verification: acl-content-and-state-inspection
+  statement: Preserve the accepted Culture_Podklady clue, Elena physical domain-profile EML, Matrika narrow 
+    Modify versus Lucia Read relationship, Lucia Secretariat local-admin context, source-vs-deployed archive 
+    subset, delegated service access and separately planned team VPS/mission clues. Validate key clue contents
+    and complete intended evidence tiers before formal release.
+  verification: targeted-share-mail-ntfs-artifact-content-and-state-matrix
   rationale: Later Pass 2 controls depend on these state relationships.
 - id: S01-RC-ACCESS-001
   category: access-control
   criticality: mandatory
-  statement: Suspend all student S01 access throughout Day 9 while M13/M14 run in LAB-05; no student S01 operations or scenario progression may occur during the pause.
+  statement: Suspend all student S01 access throughout Day 9 while M13/M14 run in LAB-05; no student S01 
+    operations or scenario progression may occur during the pause.
   verification: student-role-access-denial-matrix
   rationale: Day 9 is an instructional pause, not a hidden scenario day.
 - id: S01-RC-STATE-002
   category: state-preservation
   criticality: mandatory
-  statement: Preserve the approved end-of-Day-8 state so Day 10 resumes from an equivalent state with no assumed Day-9 progression.
+  statement: Preserve the approved end-of-Day-8 state so Day 10 resumes from an equivalent state with no 
+    assumed Day-9 progression.
   verification: pause-resume-rehearsal
   rationale: The course requires continuity, not a specific snapshot technology.
 - id: S01-RC-STATE-003
   category: state-preservation
   criticality: recommended
-  statement: Support coherent logical recovery points CP-D08, CP-D10, CP-D11, CP-D12, CP-D13, CP-D14, CP-D15-PREMERGE and CP-D15-POSTMERGE or equivalent validated
-    state markers.
-  verification: checkpoint-recovery-rehearsal
+  statement: Support the reference logical stage checkpoints CP-D08 through CP-D15-POSTMERGE or equivalent 
+    validated state markers. The accepted 27 November recovery baseline is one final OFF snapshot and 
+    protected backup per virtual machine, not eight existing per-stage snapshots; actual delivery 
+    checkpointing requires separate validation.
+  verification: logical-checkpoint-and-recovery-rehearsal
   rationale: Later day boundaries should be recoverable without replaying the whole scenario.
 - id: S01-RC-RESET-001
   category: reset-recovery
   criticality: mandatory
-  statement: Provide controlled recovery for service, host, public VPS, one syndicate enterprise, shared-service plane, final-objective environment, and whole-range
-    failure scopes as appropriate.
+  statement: Provide controlled recovery for service, host, public VPS, one syndicate enterprise, 
+    shared-service plane, final-objective environment, and whole-range failure scopes as appropriate.
   verification: fault-and-recovery-rehearsal
   rationale: Delivery must recover from faults without cross-team contamination.
 - id: S01-RC-RESET-002
   category: reset-recovery
   criticality: mandatory
-  statement: One-team or one-target recovery shall not alter unaffected syndicate state; shared- service recovery shall restore correct partitioning and final-objective
-    recovery shall not modify municipal AD state.
+  statement: One-team or one-target recovery shall not alter unaffected syndicate state; shared- service 
+    recovery shall restore correct partitioning and final-objective recovery shall not modify municipal AD 
+    state.
   verification: before-after-cross-team-state-comparison
   rationale: Recovery itself must preserve scenario fairness and isolation.
 - id: S01-RC-SUPPORT-001
   category: supporting-services
   criticality: recommended
-  statement: Support team-scoped request/release/progression state for cadre, liaison, and supported-element interaction without leaking another syndicate status
-    or artifacts.
+  statement: Support team-scoped request/release/progression state for cadre, liaison, and supported-element 
+    interaction without leaking another syndicate status or artifacts.
   verification: team-scoped-workflow-test
-  rationale: CO-16 requires coordination with the supported element and exercise-control roles; exact scripts belong to scenario-control content.
+  rationale: CO-16 requires coordination with the supported element and exercise-control roles; exact scripts 
+    belong to scenario-control content.
 - id: S01-RC-FINAL-001
   category: final-objective
   criticality: mandatory
-  statement: Before the Day-15 gate, the final-objective environment shall be inaccessible to students; after the gate, the combined team shall be able to access
-    one logical shared non-AD objective environment.
+  statement: Before the Day-15 gate, the final-objective environment shall be inaccessible to students; after 
+    the gate, the combined team shall be able to access one logical shared non-AD objective environment.
   verification: pre-gate-negative-and-post-gate-positive-test
   rationale: The convergence point is explicit scenario state.
 - id: S01-RC-FINAL-002
   category: final-objective
   criticality: mandatory
-  statement: The final-objective LAN shall contain the required camera/sensor/security-system roles at the level finalized for delivery and shall have no route or
-    trust to any A/B/C municipal AD instance.
+  statement: The final-objective LAN shall contain the required camera/sensor/security-system roles at the 
+    level finalized for delivery and shall have no route or trust to any A/B/C municipal AD instance.
   verification: inventory-and-negative-ad-reachability-test
   rationale: Final activity is intentionally separate from the municipal domains.
 - id: S01-RC-FINAL-003
   category: final-objective
   criticality: mandatory
-  statement: Day-15 convergence shall change student entitlement to the final-objective environment without creating A↔B↔C AD routing or trust.
+  statement: Day-15 convergence shall change student entitlement to the final-objective environment without 
+    creating A↔B↔C AD routing or trust.
   verification: pre-post-gate-isolation-matrix
   rationale: Students converge; municipal enterprises do not.
 - id: S01-RC-VALID-001
   category: validation
   criticality: mandatory
-  statement: Before Phase 2 go/no-go, the selected external range implementation release shall have a recorded result against every mandatory requirement in the bound
-    S01 range-contract version, with any accepted exception explicitly documented.
+  statement: Before Phase 2 go/no-go, the selected external range implementation release shall have a recorded
+    result against every mandatory requirement in the bound S01 range-contract version, with any accepted 
+    exception explicitly documented.
   verification: validation-record-review
   rationale: The contract is only useful when implementation compliance is evidenced.
 - id: S01-RC-VALID-002
   category: validation
   criticality: mandatory
-  statement: Validation shall include both positive-path tests and negative-path/isolation tests, plus Day-8→Day-10 continuity and representative recovery rehearsals.
+  statement: Validation shall include both positive-path tests and negative-path/isolation tests, plus 
+    Day-8→Day-10 continuity and representative recovery rehearsals.
   verification: validation-plan-and-evidence-review
   rationale: Negative properties are core S01 requirements, not optional hardening.
 - id: S01-RC-WEB-003
   category: public-web
   criticality: mandatory
-  statement: Each public VPS/CMS shall support the required scenario state in which SQL-injection-derived application access can lead to admin-only CMS content containing
-    the team Wi-Fi credential, default-domain-password clue, and at least one hidden scenario artifact. OS-level VPS access may exist as optional advanced confirmation
-    but shall not be required for progression.
+  statement: Each public VPS/CMS shall support the required scenario state in which SQL-injection-derived 
+    application access can lead to admin-only CMS content containing the team Wi-Fi credential, 
+    default-domain-password clue, and at least one hidden scenario artifact. OS-level VPS access may exist as 
+    optional advanced confirmation but shall not be required for progression.
   verification: web-state-and-artifact-rehearsal
-  rationale: Pass 2 fixes the required Day-10 web path while avoiding a mandatory public-VPS operating-system compromise.
+  rationale: Pass 2 fixes the required Day-10 web path while avoiding a mandatory public-VPS operating-system 
+    compromise.
 - id: S01-RC-WEB-004
   category: public-web
   criticality: mandatory
-  statement: Optional VPS operating-system access shall not create any direct route, trust, credential bridge, or management path into the municipal AD environment.
+  statement: Optional VPS operating-system access shall not create any direct route, trust, credential bridge,
+    or management path into the municipal AD environment.
   verification: negative-reachability-and-trust-test
   rationale: Public web success must deliver scenario artifacts, not collapse the AD progression.
 - id: S01-RC-CRED-001
   category: credential-state
   criticality: mandatory
-  statement: Populate each syndicate public VPS/CMS with a scenario artifact from andrej.kovac to elena.blazkova containing the correct syndicate SSID PLIES_A, PLIES_B,
-    or PLIES_C, the corresponding Wi-Fi password Passw0rd!-A, Passw0rd!-B, or Passw0rd!-C, and the default domain password clue Passw0rd!.
+  statement: Populate each syndicate public VPS/CMS with a scenario artifact from andrej.kovac to 
+    elena.blazkova containing the correct syndicate SSID PLIES_A, PLIES_B, or PLIES_C, the corresponding Wi-Fi
+    password Passw0rd!-A, Passw0rd!-B, or Passw0rd!-C, and the default domain password clue Passw0rd!.
   verification: artifact-content-and-team-template-inspection
   rationale: Student Wi-Fi access and first AD reasoning depend on this fixed Pass 2 artifact.
 - id: S01-RC-RPI-004
   category: radio-controller
   criticality: mandatory
-  statement: After intended progression, RPI-ROZ-CTRL shall support student pivot/proxy use to required AD services including DNS, LDAP/LDAPS as implemented, Kerberos,
-    SMB, RPC/endpoint services needed for normal AD enumeration, HTTP/HTTPS to internal services if present, and WinRM where intentionally used by the scenario.
+  statement: After intended progression, RPI-ROZ-CTRL shall support student pivot/proxy use to required AD 
+    services including DNS, LDAP/LDAPS as implemented, Kerberos, SMB, RPC/endpoint services needed for normal 
+    AD enumeration, HTTP/HTTPS to internal services if present, and WinRM where intentionally used by the 
+    scenario.
   verification: allowed-service-matrix-test
   rationale: Pass 2 fixes the operational service classes expected from the controlled Linux pivot.
 - id: S01-RC-RPI-005
   category: radio-controller
   criticality: mandatory
-  statement: RPI-ROZ-CTRL and the Wi-Fi/radio path shall negatively test for LLMNR/NBNS capture from the Pi position, mitm6-style shortcut availability from the Pi
-    position, cross-syndicate reachability, direct Wi-Fi-to-AD bypass, and premature observation of the Day-13 Windows-side condition.
-  verification: negative-shortcut-and-premature-event-test
+  statement: Test no unintended Pi-side LLMNR/NBNS/IPv6 or other Windows Layer-2 shortcut, no cross-syndicate 
+    traffic, no direct Case A Wi-Fi-to-AD bypass and no management-plane reachability. No deterministic Day-13
+    event is required; retain explicit negative isolation evidence.
+  verification: pi-wifi-cross-scope-negative-reachability-test
   rationale: The Pi is a controlled pivot, not a general responder/relay or bridging environment.
 - id: S01-RC-ROZ-003
   category: radio-workstation
   criticality: mandatory
-  statement: PLS-ROZ-01 shall expose the intended unsafe maintenance/admin panel behavior that permits predefined radio-maintenance actions and provides Pi access
-    material only after the appropriate Wi-Fi/radio-control progression.
-  verification: stage-gated-radio-maintenance-panel-test
-  rationale: Pass 2 defines the radio-to-Pi transition as an unsafe maintenance/admin control panel rather than a generic shell walkthrough.
+  statement: Implement the i-OTO v2.0.4 / UTRadio s.r.o. control application, its documented Wi-Fi 
+    service/maintenance UI and Pi-controller integration. Document and rehearse the separately approved 
+    student handoff to Pi access; do not require an unverified legacy SSH-credential-reveal panel.
+  verification: app-source-configuration-and-approved-pi-handoff-rehearsal
+  rationale: Pass 2 defines the radio-to-Pi transition as an unsafe maintenance/admin control panel rather 
+    than a generic shell walkthrough.
 - id: S01-RC-ROZ-004
   category: radio-workstation
   criticality: mandatory
-  statement: A discoverable scenario artifact such as stupid-colleagues.png shall support the intended elena.blazkova / PLS-ROZ-01 Windows-side local-admin transition
-    without exposing privileged material prematurely from the Linux pivot.
-  verification: artifact-placement-and-stage-visibility-test
+  statement: Maintain the controlled Elena local-administrator clue on PLS-KUL-01 in 
+    Kultura_Podklady/Fotografie/ked_robis_s_idiotmi.png. The repository reference asset remains 
+    stupid-colleagues.png; verify deployed byte correspondence before asserting binary identity. Distinguish 
+    the ROZ local admin from Elena ordinary domain identity, and prevent premature disclosure.
+  verification: share-read-identity-and-deployed-image-parity-test
   rationale: The scoped Windows-side stage must become reachable before the later name-resolution condition.
 - id: S01-RC-LLMNR-003
   category: credential-transition
   criticality: mandatory
-  statement: The deterministic Windows-side name-resolution condition shall be associated with zuzana.kustarova on PLS-MAT-01 and shall become observable only from
-    the approved Windows-side position reached after the elena.blazkova / PLS-ROZ-01 stage.
-  verification: stage-specific-positive-negative-event-test
-  rationale: Pass 2 fixes the emitter and observation precondition while preserving the no-Pi-observation boundary.
+  statement: Superseding the planned Zuzana/PLS-MAT-01 name-resolution event, document the Elena 
+    domain-profile message clue and the separate Zuzana Matrika inbox rights as the intended Windows-side 
+    transition. Validate authorized access, evidence ordering and clue-content consistency before delivery; do
+    not claim a live student progression rehearsal.
+  verification: authorized-mailbox-to-matrika-transition-review
+  rationale: Historical LLMNR requirement ID retained for traceability; approved later-stage mailbox 
+    transition replaces obsolete mandatory network event.
 - id: S01-RC-AD-002
   category: identity-state
   criticality: mandatory
-  statement: Represent andrej.kovac as the normal IT administrator identity, GG_IT as the implemented normal IT role group, adm.andrej.kovac as the protected privileged
-    administrator identity, and svc_backup_ops as a non-protected delegated operations/service identity reachable through the mayor delegation chain.
+  statement: Represent andrej.kovac as the normal IT administrator identity, GG_IT as the implemented normal 
+    IT role group, adm.andrej.kovac as the protected privileged administrator identity, and svc_backup_ops as 
+    a non-protected delegated operations/service identity reachable through the mayor delegation chain.
   verification: identity-and-acl-inspection
-  rationale: Pass 2 resolves the mayor escalation chain without granting direct mayor control over protected Domain Admin objects.
+  rationale: Pass 2 resolves the mayor escalation chain without granting direct mayor control over protected 
+    Domain Admin objects.
 - id: S01-RC-AD-003
   category: identity-state
   criticality: mandatory
-  statement: stefan.sykora shall not directly reset or control protected Domain Admin objects; the accepted domain-impact path shall proceed through the non-protected
-    svc_backup_ops service identity or an explicitly approved controlled equivalent.
+  statement: stefan.sykora shall not directly reset or control protected Domain Admin objects; the accepted 
+    domain-impact path shall proceed through the non-protected svc_backup_ops service identity or an 
+    explicitly approved controlled equivalent.
   verification: protected-object-boundary-and-acl-test
   rationale: Preserves realistic privileged-object boundaries and avoids brittle direct-DA reset design.
 - id: S01-RC-VALID-003
   category: validation
   criticality: mandatory
-  statement: Provide a dedicated protected domain-compromise validation marker or flag that can be retrieved or demonstrated by students as the primary domain-impact
-    success condition. Stronger proof of equivalent capability may be accepted only by cadre adjudication and shall not be the sole required marker.
-  verification: validation-object-positive-and-destructive-action-negative-test
+  statement: Provide a protected, per-forest validation marker reachable through the approved delegated 
+    service path, or a cadre-approved equivalent proof. Marker readability by svc_backup_ops establishes 
+    scoped authorized access, not by itself a demonstrated password reset, credential replication or 
+    domain-wide compromise.
+  verification: protected-marker-scope-and-authorized-proof-review
   rationale: Pass 2 avoids making credential-database extraction the only proof of success.
 - id: S01-RC-FINAL-004
   category: final-objective
   criticality: mandatory
-  statement: The final objective environment shall support simulated cyber support to a supported element at a guerilla FPV drone production facility, including controlled
-    camera, alarm, lighting, HVAC, sensor, or security-system style effects as selected by implementation.
+  statement: The final objective environment shall support simulated cyber support to a supported element at a
+    guerilla FPV drone production facility, including controlled camera, alarm, lighting, HVAC, sensor, or 
+    security-system style effects as selected by implementation.
   verification: final-objective-service-and-effect-rehearsal
   rationale: Pass 2 fixes the final-objective mission type while leaving exact device implementation external.
 - id: S01-RC-FINAL-005
   category: final-objective
   criticality: mandatory
-  statement: The final objective shall include a hard exercise-control boundary that allows the supported element to control tactical scenario timing while the chief
-    instructor retains course timebox authority for Day-16 reporting, briefing, handback, and AAR.
+  statement: The final objective shall include a hard exercise-control boundary that allows the supported 
+    element to control tactical scenario timing while the chief instructor retains course timebox authority 
+    for Day-16 reporting, briefing, handback, and AAR.
   verification: final-day-timebox-and-control-rehearsal
   rationale: The final objective must not consume protected course closeout time.

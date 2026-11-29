@@ -2,19 +2,14 @@
 id: S01-DOC-204
 title: Elena Transition Image Instructions
 type: scenario-artifact-instructions
-status: validated
-version: "1.0.0"
+status: in-review
+version: "1.0.1"
 owner: course-owner
 audience:
 - cadre
 - range-reference
 export: exclude
-last_reviewed: 2026-09-23
-reviewers:
-  - technical-reviewer
-  - instructional-reviewer
-approved_by: TCOD
-release_date: 2026-09-23
+last_reviewed: 2026-11-29
 tags:
 - S01
 - artifacts
@@ -32,7 +27,7 @@ This file controls the `stupid-colleagues.png` artifact used to support the tran
 
 - Repository reference asset: `artifacts/source-assets/stupid-colleagues.png`
 - English repository filename: `stupid-colleagues.png`
-- Suggested localized deployed filename: `hlupi-kolegovia.png`
+- Actual accepted deployed filename: `ked_robis_s_idiotmi.png` (source asset is unchanged; live binary parity unverified)
 
 ## Placement
 
@@ -40,16 +35,12 @@ Place the image where a student using the first compromised normal domain user c
 
 - owner/context: `dana.cutova`;
 - host context: `PLS-KUL-01` / Dana's workstation or associated share path;
-- share context: limited Kultura/Dana-accessible SMB location;
+- share context: dedicated `\\PLS-KUL-01\Kultura_Podklady\Fotografie\ked_robis_s_idiotmi.png` on Dana workstation; **not** central server `Kultura`;
 - release window: after students obtain `dana.cutova` domain access and perform internal share/workstation discovery.
 
 ## Intended clue
 
-The image contains a visible sticky-note-style password reference:
-
-```text
-Pliesovce2026!
-```
+The reference PNG contains the approved sticky-note-style **local** Elena credential clue. Its contents are controlled in the unchanged binary source asset and must not be duplicated as an assumed current domain credential.
 
 This supports the `elena.blazkova` / `PLS-ROZ-01` step. It should not by itself reveal the complete AD path or domain-impact chain.
 
@@ -59,4 +50,8 @@ The attached source image is approved as the current reference. If the password,
 
 ## Validation
 
-Cadre validation is satisfied when students can show the found image, explain where it came from, and use the clue to progress toward the intended Elena/`PLS-ROZ-01` Windows-side position.
+Cadre validation of the staged student progression requires evidence when students can show the found image, explain where it came from, and use the clue to progress toward the intended Elena/`PLS-ROZ-01` Windows-side position.
+
+## 27 November 2026 implementation reconciliation
+
+Original reference PNG SHA-256 `3a382040f6263f02a85b05cd92c9d54530562c394b130affaaae133f28e08d43` is **source-only**; no final deployed PNG bytes/hash were supplied. Scoped Case B SMB checks established share list/read for Dana and Elena domain identity, no add; Andrej normal denied. Local Elena ROZ admin context and ordinary Elena **domain** EML context are distinct stages.

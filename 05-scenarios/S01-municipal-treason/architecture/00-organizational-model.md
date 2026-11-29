@@ -2,17 +2,12 @@
 id: S01-DOC-011
 title: S01 Organizational Model
 type: scenario-architecture
-status: validated
-version: "1.0.0"
+status: in-review
+version: "1.0.1"
 owner: course-owner
 audience: [cadre]
 export: exclude
-last_reviewed: 2026-09-23
-reviewers:
-  - technical-reviewer
-  - instructional-reviewer
-approved_by: TCOD
-release_date: 2026-09-23
+last_reviewed: 2026-11-29
 tags: [S01, architecture, organization]
 scenario: S01
 ---
@@ -54,12 +49,12 @@ Separate from the main AD trust boundary:
 
 | Identity | Municipal role | Canonical technical relevance | Initial disclosure |
 |---|---|---|---|
-| `stefan.sykora` — Ing. Štefan Sýkora | starosta | leadership identity; intentional broad delegated password/group-management rights; not Domain Admin | public role; AD rights discovered later |
-| `zuzana.rievajova` — Zuzana Rievajová | deputy mayor / council | leadership and council-group membership | public role |
+| `stefan.sykora` — Ing. Štefan Sýkora | starosta | leadership identity; specific, narrow service-account reset delegation (not broad AD group-control); not Domain Admin | public role; AD rights discovered later |
+| `zuzana.rievajova` — Zuzana Rievajová | deputy mayor / council | leadership technical group; separate fictional council role is not proof of council-group membership | public role |
 | `lucia.novakova` — Mgr. Lucia Nováková | secretariat / archive-compatible role | `PLS-SEK-01`; later archive-manager relationship | not path-disclosed at start |
 | `andrea.grnacova` — Ing. Andrea Grnáčová | municipal control/audit | controller role and workstation | public role |
 | `ivana.pantikova` — Ing. Ivana Pántiková | economics | finance role and `PLS-EKO-01` | public role |
-| `dominika.strharska` — Ing. Dominika Strhárska | economics / housing / ČOV | multi-agenda role and `PLS-EKO-02` | public role |
+| `dominika.strharska` — Ing. Dominika Strhárska | economics / housing / ČOV | profiles on `PLS-EVI-01` and `PLS-SLU-01`; no live `PLS-EKO-02` | public role |
 | `zuzana.kustarova` — Ing. Zuzana Kuštárová | taxes/fees and matrika | `PLS-MAT-01`; narrow archive-write relationship | public role; technical rights later discovered |
 | `dana.kristofikova` — Mgr. Dana Krištofíková | resident/building/construction agendas | `PLS-EVI-01` and sensitive-data roles | public role |
 | `dana.cutova` — Dana Cútová | culture / wages / cash desk | `PLS-KUL-01`; first regular-user identity required by later scenario logic | public role |
@@ -93,3 +88,7 @@ Separate organizations remain outside the municipal AD trust boundary unless a l
 ## Scenario significance
 
 The municipal environment contains citizen/administrative records, financial information, official correspondence, council material, property information, technical-service information, and communications functions. Compromise can therefore affect administrative continuity, the local information environment, and the wider fictional stabilization mission.
+
+## 27 November 2026 implementation reconciliation
+
+Civil posts remain authoritative fictional narrative roles. Actual historical *technical* placement differs: Andrea `Users/Economy` / `GG_Economy` on KON, Ivana `Users/Taxes` / `GG_Taxes` on EKO, Dana Krištofíková `Users/Culture` / `GG_Culture` on EVI, Dominika `Users/Economy` / `GG_Economy` on both EVI and SLU, and Elena `Users/Culture` with `GG_Radio_Operators` on physical ROZ. These are not new civil appointments. Active account count is 18/forest; extra proposed council accounts are not established. The mayor's one narrow `svc_backup_ops` reset ACE and the service's replication group rights are verified as ACLs, not executed control of protected administrators.

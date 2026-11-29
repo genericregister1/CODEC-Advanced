@@ -36,3 +36,9 @@ This index defines the evidence records expected after S01 enters `0.9.0 in-revi
 ## Repository boundary
 
 This file lists required evidence. It does not require the evidence artifacts themselves to be committed to the course repository. Cohort-specific screenshots, exported logs, range validation output, deployment-specific records, or signature pages may be stored in the approved review or validation record system for that course run.
+
+## 27 November 2026 implementation reconciliation
+
+## Evidence reconciliation — scope rather than new gate closure
+
+The accepted as-built handover plus its referred native AD/validation/closeout records are **external** evidence and must not be copied as credential-bearing logs into this repository. `S01-EVID-VAL-002`: 18/18 domain auth each, native ACL 6/6 each; A 0/10 attempted local-admin with non-A expected secret explicitly accepted inconclusive; B/C each 10/10; B/C/A central 16/16 admin shares and targeted Culture/Matrika/marker tests. `S01-EVID-VAL-004`: 1,461 historical files/forest and 363 virtual placements/forest parity accepted; mission-tier document presence open. `S01-EVID-VAL-005`: image path/read yes; reference-vs-deployed binary equality open. `S01-EVID-VAL-006`: mayor-service ACL and marker permission only, no executed reset/replication. `S01-EVID-VAL-001/003/007/008/009/010`: missing complete rehearsal, CMS, facility, release QA and formal approval respectively. Final virtual recovery 36/36 OFF snapshots/archives; integrity/restore waived; physical recovery operator-confirmed. New EML correspondence was REVIEW/UNVERIFIED and operator-waived; course-owner acceptance remains required. See [[05-scenarios/S01-municipal-treason/cadre/review-checklists/s01-2026-11-27-as-built-alignment|As-built Reconciliation]].

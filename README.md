@@ -40,18 +40,18 @@ The repository is being developed directory by directory. A directory-level 0.9.
 
 ## Primary Entry Points
 
-| Role or need                                                              | Entry point                            |
-| ------------------------------------------------------------------------- | -------------------------------------- |
-| Course identity, objectives, policy, requirements, and release governance | [[00-course/README\|Course Home]]      |
-| Program architecture, sequence, traceability, and scheduling              | [[01-program/README\|Program Home]]    |
-| Module content and presentations                                          | [[02-modules/README\|Modules]]         |
-| Lab and range setup, validation, reset, and troubleshooting               | [[03-labs/README\|Laboratories]]       |
-| Evidence, checks, M12, and Phase 2 observation artifacts                  | [[04-assessments/README\|Assessments]] |
-| Phase 2 scenario design and control                                       | [[05-scenarios/README\|Scenarios]]     |
-| Student and instructor resources                                          | [[06-resources/README\|Resources]]     |
-| AARs and improvement tracking                                             | [[07-reviews/README\|Reviews]]         |
-| Authoring templates                                                       | [[08-templates/README\|Templates]]     |
-| Validation, export, scaffolding, and presentation tooling                 | [[09-tools/README\|Repository Tools]]  |
+| Role or need | Entry point |
+|---|---|
+| Course identity, objectives, policy, requirements, and release governance | [[00-course/README|Course Home]] |
+| Program architecture, sequence, traceability, and scheduling | [[01-program/README|Program Home]] |
+| Module content and presentations | [[02-modules/README|Modules]] |
+| Lab and range setup, validation, reset, and troubleshooting | [[03-labs/README|Laboratories]] |
+| Evidence, checks, M12, and Phase 2 observation artifacts | [[04-assessments/README|Assessments]] |
+| Phase 2 scenario design and control | [[05-scenarios/README|Scenarios]] |
+| Student and instructor resources | [[06-resources/README|Resources]] |
+| AARs and improvement tracking | [[07-reviews/README|Reviews]] |
+| Authoring templates | [[08-templates/README|Templates]] |
+| Validation, export, scaffolding, and presentation tooling | [[09-tools/README|Repository Tools]] |
 
 ## Delivery Model
 
@@ -89,11 +89,23 @@ The repository is being developed directory by directory. A directory-level 0.9.
 
 See [[AUTHORING-STANDARD|Repository Authoring Standard]] and [[PRESENTATION-STANDARD|Presentation Standard]].
 
+## Instructor Linux Quick Start
+
+From a private Git clone on Parrot, Kali or Debian, as the normal instructor account:
+
+```bash
+bash 09-tools/bootstrap_linux.sh
+bash 09-tools/present.sh M04
+```
+
+The bootstrap prepares the local toolchain; the launcher builds and opens one module with cadre speaker notes. The complete private repository is the cadre working package. Students receive only approved exports. See [[09-tools/README|Repository Tools]] and [[09-tools/presentations/README|Presentation Tools]].
+
 ## Validation and Export
 
 Run structural and metadata validation from the repository root:
 
 ```bash
+source .venv/bin/activate
 python 09-tools/validate_vault.py
 ```
 

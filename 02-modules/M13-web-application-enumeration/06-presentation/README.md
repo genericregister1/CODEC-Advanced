@@ -29,19 +29,20 @@ The deck supports a four-hour M13 block:
 - optional screenshotting; and
 - M13-to-M14 handoff packet.
 
-## Preview Locally
+## Run the Presentation
+
+From the repository root, after the one-time Linux setup:
 
 ```bash
-cd ../../../09-tools/presentations
-npm install
-python build_presentations.py --module M13 --profile standalone-cadre
-python -m http.server 8000 --directory ../../../dist/presentations
+bash 09-tools/present.sh M13
 ```
+
+The launcher rebuilds the cadre deck, starts a loopback-only server for this module, and opens the browser when a desktop session is available. Press `S` for speaker view and `Ctrl+C` in the terminal to stop. Use `--profile standalone-student` for a notes-free preview. See [[09-tools/presentations/README|Presentation Tools]] for setup, export and troubleshooting.
 
 ## Import Package
 
 ```bash
-python build_presentations.py --module M13 --profile app-import
+.venv/bin/python 09-tools/presentations/build_presentations.py --module M13 --profile app-import
 ```
 
 The ZIP is written under `dist/presentations/app-import`.

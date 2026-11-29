@@ -3,6 +3,7 @@ from __future__ import annotations
 
 import argparse
 import html
+import json
 import re
 import shutil
 import sys
@@ -55,9 +56,19 @@ def merge_notes(slides: str, notes: dict[str, str]) -> str:
 def runtime_paths(root: Path) -> tuple[Path, Path, Path]:
     reveal = root / "09-tools/presentations/node_modules/reveal.js"
     if not reveal.exists():
-        raise RuntimeError("reveal.js is not installed; run npm install in 09-tools/presentations")
+        raise RuntimeError("reveal.js is not installed; run npm ci in 09-tools/presentations")
     theme = root / "06-resources/shared-media/reveal-theme/course-theme.css"
-    return reveal, reveal / "dist", theme
+    dist = reveal / "dist"
+    required = ("reveal.js", "reveal.css", "theme/black.css", "plugin/markdown.js",
+                "plugin/highlight.js", "plugin/monokai.css", "plugin/notes.js")
+    missing = [name for name in required if not (dist / name).is_file()]
+    if missing:
+        raise RuntimeError(f"Incomplete reveal.js 6 runtime: {', '.join(missing)}; run npm ci")
+    version = json.loads((reveal / "package.json").read_text(encoding="utf-8"))["version"]
+    expected = json.loads((root / "09-tools/presentations/package.json").read_text(encoding="utf-8"))["dependencies"]["reveal.js"]
+    if version != expected:
+        raise RuntimeError(f"Installed reveal.js {version}; expected {expected}; run npm ci")
+    return reveal, dist, theme
 
 
 def html_template(title: str, markdown: str, manifest: dict) -> str:
@@ -71,7 +82,7 @@ def html_template(title: str, markdown: str, manifest: dict) -> str:
   <title>{html.escape(title)}</title>
   <link rel="stylesheet" href="reveal/dist/reveal.css">
   <link rel="stylesheet" href="reveal/dist/theme/black.css">
-  <link rel="stylesheet" href="reveal/plugin/highlight/monokai.css">
+  <link rel="stylesheet" href="reveal/dist/plugin/monokai.css">
   <link rel="stylesheet" href="course-theme.css">
 </head>
 <body>
@@ -81,9 +92,9 @@ def html_template(title: str, markdown: str, manifest: dict) -> str:
 </section>
 </div></div>
 <script src="reveal/dist/reveal.js"></script>
-<script src="reveal/plugin/markdown/markdown.js"></script>
-<script src="reveal/plugin/highlight/highlight.js"></script>
-<script src="reveal/plugin/notes/notes.js"></script>
+<script src="reveal/dist/plugin/markdown.js"></script>
+<script src="reveal/dist/plugin/highlight.js"></script>
+<script src="reveal/dist/plugin/notes.js"></script>
 <script>
   Reveal.initialize({{
         {config},
@@ -113,7 +124,7 @@ def build_one(root: Path, module: Path, profile: str, out_root: Path) -> None:
                 if asset.is_file() and asset.name != ".gitkeep":
                     archive.write(asset, Path("assets") / asset.relative_to(assets))
         return
-    reveal, _, theme = runtime_paths(root)
+    reveal, runtime, theme = runtime_paths(root)
     if profile == "standalone-cadre":
         notes = load_notes(presentation / manifest.get("speaker_notes", "speaker-notes.md"))
         slides = merge_notes(slides, notes)
@@ -121,9 +132,8 @@ def build_one(root: Path, module: Path, profile: str, out_root: Path) -> None:
     if target.exists():
         shutil.rmtree(target)
     target.mkdir(parents=True)
-    shutil.copytree(reveal / "dist", target / "reveal/dist")
-    for plugin in ("markdown", "highlight", "notes"):
-        shutil.copytree(reveal / "plugin" / plugin, target / f"reveal/plugin/{plugin}")
+    shutil.copytree(runtime, target / "reveal/dist")
+    shutil.copy2(reveal / "LICENSE", target / "reveal/LICENSE")
     shutil.copy2(theme, target / "course-theme.css")
     assets = presentation / "assets"
     if assets.exists():

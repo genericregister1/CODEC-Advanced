@@ -2,38 +2,34 @@
 id: PRES-M10-README
 title: M10 Presentation
 type: presentation-readme
-status: validated
-version: "1.0.0"
+status: in-review
+version: "1.0.1"
 owner: TCOD
 audience: [cadre]
 export: exclude
 last_reviewed: 2026-09-22
 tags: [presentation, revealjs, active-directory, ad-cs, esc1]
 module: M10
-reviewers:
-  - technical-reviewer
-  - instructional-reviewer
-approved_by: TCOD
-release_date: 2026-09-22
 ---
 
 # M10 Presentation
 
 `slides.md` is the authoritative student-safe Reveal.js source. `speaker-notes.md` is cadre-only.
 
-## Preview Locally
+## Run the Presentation
+
+From the repository root, after the one-time Linux setup:
 
 ```bash
-cd ../../../09-tools/presentations
-npm install
-python build_presentations.py --module M10 --profile standalone-cadre
-python -m http.server 8000 --directory ../../../dist/presentations
+bash 09-tools/present.sh M10
 ```
+
+The launcher rebuilds the cadre deck, starts a loopback-only server for this module, and opens the browser when a desktop session is available. Press `S` for speaker view and `Ctrl+C` in the terminal to stop. Use `--profile standalone-student` for a notes-free preview. See [[09-tools/presentations/README|Presentation Tools]] for setup, export and troubleshooting.
 
 ## Import Package
 
 ```bash
-python build_presentations.py --module M10 --profile app-import
+.venv/bin/python 09-tools/presentations/build_presentations.py --module M10 --profile app-import
 ```
 
 The ZIP is written under `dist/presentations/app-import`.

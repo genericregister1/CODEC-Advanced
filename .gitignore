@@ -35,3 +35,7 @@ Thumbs.db
 
 # Installed third-party plugin binaries
 .obsidian/plugins/dataview/
+
+# Node.js dependencies and local logs
+node_modules/
+npm-debug.log*

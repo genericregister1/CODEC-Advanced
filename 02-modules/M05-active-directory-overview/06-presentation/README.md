@@ -2,19 +2,14 @@
 id: PRES-M05-README
 title: M05 Presentation
 type: presentation-readme
-status: validated
-version: "1.0.0"
+status: in-review
+version: "1.0.1"
 owner: TCOD
 audience: [cadre]
 export: exclude
 last_reviewed: 2026-08-28
 tags: [presentation, revealjs, active-directory]
 module: M05
-reviewers:
-  - technical-reviewer
-  - instructional-reviewer
-approved_by: TCOD
-release_date: 2026-08-28
 ---
 
 # M05 Presentation
@@ -70,30 +65,29 @@ All assets are original course diagrams and are safe for student presentation bu
 From the repository root:
 
 ```bash
-python 09-tools/presentations/validate_presentations.py
+.venv/bin/python 09-tools/presentations/validate_presentations.py
 ```
 
-## Preview Locally
+## Run the Presentation
+
+From the repository root, after the one-time Linux setup:
 
 ```bash
-cd 09-tools/presentations
-npm install
-python build_presentations.py --module M05 --profile standalone-cadre
-python -m http.server 8000 --directory ../../dist/presentations
+bash 09-tools/present.sh M05
 ```
 
-Open `http://localhost:8000/` and select M05.
+The launcher rebuilds the cadre deck, starts a loopback-only server for this module, and opens the browser when a desktop session is available. Press `S` for speaker view and `Ctrl+C` in the terminal to stop. Use `--profile standalone-student` for a notes-free preview. See [[09-tools/presentations/README|Presentation Tools]] for setup, export and troubleshooting.
 
 ## Build Student-Safe Standalone Deck
 
 ```bash
-python 09-tools/presentations/build_presentations.py --module M05 --profile standalone-student
+.venv/bin/python 09-tools/presentations/build_presentations.py --module M05 --profile standalone-student
 ```
 
 ## Build Application-Import Package
 
 ```bash
-python 09-tools/presentations/build_presentations.py --module M05 --profile app-import
+.venv/bin/python 09-tools/presentations/build_presentations.py --module M05 --profile app-import
 ```
 
 The ZIP is written under `dist/presentations/app-import`. Inspect the package before delivery. It must contain the manifest, student-safe slides, and approved assets only; it must not contain `speaker-notes.md` or other cadre files.

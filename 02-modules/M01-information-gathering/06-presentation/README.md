@@ -20,19 +20,20 @@ module: M01
 
 The deck is intentionally minimal. It frames authorization, research hygiene, sensitive OSINT categories, DNS/CT workflow, search operators, and the evidence checkpoint. Detailed browser tables, DNS tables, and Google search-operator references remain in student notes or the course-wide quick reference.
 
-## Preview Locally
+## Run the Presentation
+
+From the repository root, after the one-time Linux setup:
 
 ```bash
-cd ../../../09-tools/presentations
-npm install
-python build_presentations.py --module M01 --profile standalone-cadre
-python -m http.server 8000 --directory ../../../dist/presentations
+bash 09-tools/present.sh M01
 ```
+
+The launcher rebuilds the cadre deck, starts a loopback-only server for this module, and opens the browser when a desktop session is available. Press `S` for speaker view and `Ctrl+C` in the terminal to stop. Use `--profile standalone-student` for a notes-free preview. See [[09-tools/presentations/README|Presentation Tools]] for setup, export and troubleshooting.
 
 ## Import Package
 
 ```bash
-python build_presentations.py --module M01 --profile app-import
+.venv/bin/python 09-tools/presentations/build_presentations.py --module M01 --profile app-import
 ```
 
 The ZIP is written under `dist/presentations/app-import`.

@@ -23,19 +23,20 @@ release_date: 2026-09-22
 
 The presentation supports a two-hour module. Ligolo-ng is the required student-follow practical. Proxychains, portproxy, and persistence-awareness are instructor quick demonstrations or compressed discussion items as timing requires.
 
-## Preview Locally
+## Run the Presentation
+
+From the repository root, after the one-time Linux setup:
 
 ```bash
-cd ../../../09-tools/presentations
-npm install
-python build_presentations.py --module M11 --profile standalone-cadre
-python -m http.server 8000 --directory ../../../dist/presentations
+bash 09-tools/present.sh M11
 ```
+
+The launcher rebuilds the cadre deck, starts a loopback-only server for this module, and opens the browser when a desktop session is available. Press `S` for speaker view and `Ctrl+C` in the terminal to stop. Use `--profile standalone-student` for a notes-free preview. See [[09-tools/presentations/README|Presentation Tools]] for setup, export and troubleshooting.
 
 ## Import Package
 
 ```bash
-python build_presentations.py --module M11 --profile app-import
+.venv/bin/python 09-tools/presentations/build_presentations.py --module M11 --profile app-import
 ```
 
 The ZIP is written under `dist/presentations/app-import`.

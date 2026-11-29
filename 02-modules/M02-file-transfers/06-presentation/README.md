@@ -2,19 +2,14 @@
 id: PRES-M02-README
 title: M02 Presentation
 type: presentation-readme
-status: validated
-version: "1.0.0"
+status: in-review
+version: "1.0.1"
 owner: TCOD
 audience: [cadre]
 export: exclude
 last_reviewed: 2026-08-26
 tags: [presentation, revealjs, file-transfer]
 module: M02
-reviewers:
-  - technical-reviewer
-  - instructional-reviewer
-approved_by: TCOD
-release_date: 2026-08-26
 ---
 
 # M02 Presentation
@@ -23,22 +18,21 @@ release_date: 2026-08-26
 
 The primary deck supports the 45-minute `P1-M02-01` concept and demonstration block. Optional-method slides are placed after the core summary and may be skipped without breaking the narrative.
 
-## Preview Locally
+## Run the Presentation
+
+From the repository root, after the one-time Linux setup:
 
 ```bash
-cd ../../../09-tools/presentations
-npm install
-python build_presentations.py --module M02 --profile standalone-cadre
-python -m http.server 8000 --directory ../../../dist/presentations
+bash 09-tools/present.sh M02
 ```
 
-Open the generated M02 deck from the local index.
+The launcher rebuilds the cadre deck, starts a loopback-only server for this module, and opens the browser when a desktop session is available. Press `S` for speaker view and `Ctrl+C` in the terminal to stop. Use `--profile standalone-student` for a notes-free preview. See [[09-tools/presentations/README|Presentation Tools]] for setup, export and troubleshooting.
 
 ## Student and App Packages
 
 ```bash
-python build_presentations.py --module M02 --profile standalone-student
-python build_presentations.py --module M02 --profile app-import
+.venv/bin/python 09-tools/presentations/build_presentations.py --module M02 --profile standalone-student
+.venv/bin/python 09-tools/presentations/build_presentations.py --module M02 --profile app-import
 ```
 
 Generated files are written under `dist/presentations` and are not authoritative source files.

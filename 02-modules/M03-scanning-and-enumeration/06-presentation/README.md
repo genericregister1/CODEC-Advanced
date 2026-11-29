@@ -18,31 +18,28 @@ module: M03
 
 The core deck supports the 75-minute concept block. Appendix slides support selected demonstrations and optional expansion. Complete command workflows remain in the student notes and LAB-02 quick reference so the deck can focus on decisions and interpretation.
 
-## Local Standalone Build
+## Run the Presentation
 
-From the repository root:
+From the repository root, after the one-time Linux setup:
 
 ```bash
-cd 09-tools/presentations
-npm install
-python build_presentations.py --module M03 --profile standalone-cadre
-python -m http.server 8000 --directory ../../dist/presentations
+bash 09-tools/present.sh M03
 ```
 
-Open the generated M03 presentation through the local HTTP server. Do not open the generated HTML directly when browser security restrictions prevent asset loading.
+The launcher rebuilds the cadre deck, starts a loopback-only server for this module, and opens the browser when a desktop session is available. Press `S` for speaker view and `Ctrl+C` in the terminal to stop. Use `--profile standalone-student` for a notes-free preview. See [[09-tools/presentations/README|Presentation Tools]] for setup, export and troubleshooting.
 
 ## Student-Safe Standalone Build
 
 ```bash
 cd 09-tools/presentations
-python build_presentations.py --module M03 --profile standalone-student
+.venv/bin/python 09-tools/presentations/build_presentations.py --module M03 --profile standalone-student
 ```
 
 ## Application Import Package
 
 ```bash
 cd 09-tools/presentations
-python build_presentations.py --module M03 --profile app-import
+.venv/bin/python 09-tools/presentations/build_presentations.py --module M03 --profile app-import
 ```
 
 The generated ZIP is written under `dist/presentations/app-import`. Generated `dist/` files are non-authoritative and must not be edited manually.

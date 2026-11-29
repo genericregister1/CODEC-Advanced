@@ -2,18 +2,13 @@
 id: DOC-004
 title: Presentation Standard
 type: presentation-standard
-status: validated
-version: "1.0.0"
+status: in-review
+version: "1.0.1"
 owner: course-owner
 audience: [cadre]
 export: exclude
 last_reviewed: 2026-07-29
 tags: []
-reviewers:
-  - technical-reviewer
-  - instructional-reviewer
-approved_by: TCOD
-release_date: 2026-08-17
 ---
 
 # Presentation Standard
@@ -37,14 +32,14 @@ Do not add YAML frontmatter to `slides.md`; reveal.js uses `---` as a horizontal
 
 ## Local Delivery
 
+On Parrot/Kali/Debian, run the one-time bootstrap from the repository root:
+
 ```bash
-cd 09-tools/presentations
-npm install
-python build_presentations.py --profile standalone-cadre
-python -m http.server 8000 --directory ../../dist/presentations
+bash 09-tools/bootstrap_linux.sh
+bash 09-tools/present.sh M04
 ```
 
-Open `http://localhost:8000/` and select the generated module deck.
+The launcher builds the selected deck and serves only that directory on loopback. Cadre is the default profile; use `--profile standalone-student` for a student preview or `--profile app-import` to generate the import ZIP. Cadre speaker notes are embedded in generated HTML; never distribute a cadre deck or expose its local server to the network. See [[09-tools/presentations/README|Presentation Tools]] for full operating instructions, keyboard controls and portable standalone use.
 
 ## Generated Profiles
 

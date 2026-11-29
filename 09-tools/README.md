@@ -2,30 +2,34 @@
 id: DOC-110
 title: Repository Tools
 type: tools-home
-status: validated
-version: "1.0.0"
+status: in-review
+version: "1.0.1"
 owner: course-owner
 audience: [cadre]
 export: exclude
 last_reviewed: 2026-09-23
-reviewers:
-  - technical-reviewer
-  - instructional-reviewer
-approved_by: TCOD
-release_date: 2026-09-23
 tags: [tools, validation, export]
 ---
 # Repository Tools
 
 Repository tools support validation, export, scaffolding, presentation packaging, and scenario student-release generation. Run them from the repository root unless a tool-specific README states otherwise.
 
-## Python Setup
+## Instructor Linux Setup
+
+From the repository root on Parrot, Kali or Debian, as the normal instructor account:
 
 ```bash
-python -m venv .venv
-# Windows: .venv\Scriptsctivate
-# Linux/macOS: source .venv/bin/activate
-pip install -e .
+bash 09-tools/bootstrap_linux.sh
+# Optional HTML/PDF student export dependencies:
+bash 09-tools/bootstrap_linux.sh --with-pdf
+```
+
+The bootstrap creates `.venv`, installs declared Python dependencies and the locked reveal.js runtime, validates the repository, and builds M00 as an installation smoke check. Use `--no-apt` if OS packages are already installed. No cadre exporter is needed: the private full repository is the cadre package. Do not distribute the repository to students.
+
+For the remaining Python examples, activate the local environment first:
+
+```bash
+source .venv/bin/activate
 ```
 
 ## Core Validation
@@ -54,7 +58,13 @@ python 09-tools/presentations/validate_presentations.py
 python 09-tools/presentations/build_presentations.py --profile app-import
 ```
 
-Standalone presentation builds require npm dependencies in `09-tools/presentations`.
+Launch one module without manually starting a server:
+
+```bash
+bash 09-tools/present.sh M04
+```
+
+The launcher defaults to cadre mode and serves only that module on loopback. `--profile standalone-student` previews the student deck; `--profile app-import` creates the ZIP for the web app. Standalone builds use the locked npm runtime installed by the bootstrap.
 
 ## Scenario Student Releases
 

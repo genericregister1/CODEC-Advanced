@@ -21,6 +21,7 @@ EXCLUDED_DIRECTORIES = {
     "env",
     ".cache",
     "__pycache__",
+    "node_modules",
     "dist",
     "build",
 }

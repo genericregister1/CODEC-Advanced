@@ -2,19 +2,14 @@
 id: PRES-M07-README
 title: M07 Presentation
 type: presentation-readme
-status: validated
-version: "1.0.0"
+status: in-review
+version: "1.0.1"
 owner: TCOD
 audience: [cadre]
 export: exclude
 last_reviewed: 2026-08-29
 tags: [presentation, revealjs, active-directory, post-compromise, enumeration]
 module: M07
-reviewers:
-  - technical-reviewer
-  - instructional-reviewer
-approved_by: TCOD
-release_date: 2026-08-29
 ---
 
 # M07 Presentation
@@ -39,30 +34,29 @@ Do not add working private command packs, exact credentials, live domain answers
 ## Validate
 
 ```bash
-python 09-tools/presentations/validate_presentations.py
+.venv/bin/python 09-tools/presentations/validate_presentations.py
 ```
 
-## Preview Locally
+## Run the Presentation
+
+From the repository root, after the one-time Linux setup:
 
 ```bash
-cd ../../../09-tools/presentations
-npm install
-python build_presentations.py --module M07 --profile standalone-cadre
-python -m http.server 8000 --directory ../../dist/presentations
+bash 09-tools/present.sh M07
 ```
 
-Open `http://localhost:8000/` and select M07.
+The launcher rebuilds the cadre deck, starts a loopback-only server for this module, and opens the browser when a desktop session is available. Press `S` for speaker view and `Ctrl+C` in the terminal to stop. Use `--profile standalone-student` for a notes-free preview. See [[09-tools/presentations/README|Presentation Tools]] for setup, export and troubleshooting.
 
 ## Build Student-Safe Standalone Deck
 
 ```bash
-python build_presentations.py --module M07 --profile standalone-student
+.venv/bin/python 09-tools/presentations/build_presentations.py --module M07 --profile standalone-student
 ```
 
 ## Build Application-Import Package
 
 ```bash
-python build_presentations.py --module M07 --profile app-import
+.venv/bin/python 09-tools/presentations/build_presentations.py --module M07 --profile app-import
 ```
 
 Inspect generated packages before delivery. The student and app-import profiles must not contain `speaker-notes.md`, populated command packs, credentials, real BloodHound solution paths, or cadre-only fallback outputs.

@@ -9,6 +9,6 @@
   "scripts": {
     "validate": "python validate_presentations.py",
     "build": "python build_presentations.py --profile standalone-cadre",
-    "serve": "python -m http.server 8000 --directory ../../dist/presentations"
+    "serve": "python run_presentation.py"
   }
 }

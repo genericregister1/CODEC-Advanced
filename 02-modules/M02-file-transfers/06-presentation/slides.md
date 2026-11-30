@@ -52,7 +52,7 @@ Move an **approved file** between authorized systems while preserving:
 
 ## File Roles and Connection Roles
 
-![File source, destination, client, service, and direction](roles-and-direction.svg)
+![File source, destination, client, service, and direction](assets/roles-and-direction.svg)
 
 ---
 
@@ -86,7 +86,7 @@ State **relative to which system or service** you mean upload or download.
 
 ## Method-Selection Model
 
-![M02 method-selection sequence](decision-model.svg)
+![M02 method-selection sequence](assets/decision-model.svg)
 
 ---
 
@@ -266,7 +266,7 @@ Matching SHA-256 proves content equality at verification time—not authorizatio
 
 ## Troubleshoot Systematically
 
-![Systematic transfer troubleshooting sequence](troubleshooting.svg)
+![Systematic transfer troubleshooting sequence](assets/troubleshooting.svg)
 
 ---
 

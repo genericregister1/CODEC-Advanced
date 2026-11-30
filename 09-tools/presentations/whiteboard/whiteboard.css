@@ -1,0 +1,61 @@
+/* Standalone drawing layer; independent from authored slides and course theme. */
+.reveal .codec-wb-canvas {
+  position: absolute;
+  z-index: 20;
+  display: block;
+  pointer-events: none;
+  touch-action: none;
+}
+.reveal .codec-wb-canvas.codec-wb-active { pointer-events: auto; cursor: crosshair; }
+.reveal .codec-wb-canvas.codec-wb-eraser { cursor: cell; }
+.reveal .codec-wb-canvas.codec-wb-board { background: #ffffff; }
+.reveal .codec-wb-toolbar {
+  position: absolute;
+  z-index: 30;
+  top: 10px;
+  right: 12px;
+  max-width: calc(100% - 24px);
+  font: 14px/1.35 system-ui, sans-serif;
+  color: #f4f4f5;
+  text-align: left;
+  touch-action: manipulation;
+}
+.reveal .codec-wb-panel {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: flex-end;
+  gap: 5px;
+  max-width: min(760px, calc(100vw - 24px));
+  padding: 8px;
+  margin-top: 5px;
+  background: #20242b;
+  border: 1px solid #6b7280;
+  border-radius: 6px;
+  box-shadow: 0 2px 8px #0006;
+}
+.reveal .codec-wb-toolbar > button { display: block; margin-left: auto; }
+.reveal .codec-wb-toolbar button,
+.reveal .codec-wb-toolbar select {
+  font: inherit;
+  background: #323842;
+  color: #f4f4f5;
+  border: 1px solid #818995;
+  border-radius: 4px;
+  min-height: 34px;
+  padding: 4px 8px;
+  cursor: pointer;
+}
+.reveal .codec-wb-toolbar button[aria-pressed="true"] { background: #dceaff; color: #132743; border-color: #9ac5ff; }
+.reveal .codec-wb-toolbar button:disabled,
+.reveal .codec-wb-toolbar select:disabled { opacity: .48; cursor: default; }
+.reveal .codec-wb-toolbar :focus-visible { outline: 2px solid #ffdf35; outline-offset: 2px; }
+.reveal .codec-wb-toolbar label { display: flex; align-items: center; gap: 4px; padding: 0 3px; }
+.reveal .codec-wb-toolbar input[type="range"] { width: 76px; }
+.reveal .codec-wb-toolbar [data-wb="status"] { font-size: 12px; color: #e2e8f0; }
+.reveal .codec-wb-toolbar[hidden],
+.reveal .codec-wb-panel[hidden],
+.reveal .codec-wb-canvas[hidden] { display: none !important; }
+@media print {
+  .reveal .codec-wb-toolbar, .reveal .codec-wb-canvas { display: none !important; }
+}

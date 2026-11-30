@@ -322,7 +322,7 @@ Follow instructor direction for evidence retention and `baseline` snapshot resto
 
 ## Optional Expansion
 
-Complete optional workflows are in [[../../02-modules/M02-file-transfers/02-student-notes#15. Optional — Archive Transfer|M02 student notes]]. Optional methods are activated only after core readiness:
+Complete optional workflows are in [[02-modules/M02-file-transfers/02-student-notes#15. Optional — Archive Transfer|M02 student notes]]. Optional methods are activated only after core readiness:
 
 - archive transfer;
 - Windows SCP;

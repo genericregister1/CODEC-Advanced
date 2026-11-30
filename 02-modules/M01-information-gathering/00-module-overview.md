@@ -144,7 +144,7 @@ The following support the objectives but are not separate assessed performance r
 | Reinforced course objective | [[../../00-course/course-objectives#CO-01\|CO-01]] — authorization, scope, source/target/path, evidence, and stop-work discipline |
 | Required POI activity | `P1-M01-01` |
 | Direct laboratory | None. M01 uses classroom demonstrations, approved public resources, and `zonetransfer.me` only. |
-| Downstream relationship | [[../M02-file-transfers/00-module-overview\|M02]] and [[../M03-scanning-and-enumeration/00-module-overview\|M03]] consume the operating discipline; instructor briefs remain authoritative for exact downstream targets. |
+| Downstream relationship | [[02-modules/M02-file-transfers/00-module-overview\|M02]] and [[../M03-scanning-and-enumeration/00-module-overview\|M03]] consume the operating discipline; instructor briefs remain authoritative for exact downstream targets. |
 
 ## Completion Evidence
 

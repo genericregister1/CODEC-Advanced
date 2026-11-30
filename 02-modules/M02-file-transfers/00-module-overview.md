@@ -130,10 +130,10 @@ M01 research and evidence discipline supports M02, but M02 does not depend on a 
 
 | Relationship                 | Mapping                                                                                                                                                                                                              |
 | ---------------------------- | -------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| Primary course objective     | [[../../00-course/course-objectives#CO-03 — File Transfers\|CO-03]]                                                                                                                                                  |
-| Reinforced course objectives | [[../../00-course/course-objectives#CO-01 — Authorization, Scope, Safety, and Evidence Discipline\|CO-01]]; [[../../00-course/course-objectives#CO-02 — Information Collection, Analysis, and Communication\|CO-02]] |
+| Primary course objective     | [[00-course/course-objectives#CO-03 — File Transfers\|CO-03]]                                                                                                                                                  |
+| Reinforced course objectives | [[00-course/course-objectives#CO-01 — Authorization, Scope, Safety, and Evidence Discipline\|CO-01]]; [[00-course/course-objectives#CO-02 — Information Collection, Analysis, and Communication\|CO-02]] |
 | Required POI activities      | `P1-M02-01`; `P1-M02-LAB`                                                                                                                                                                                            |
-| Direct laboratory            | [[../../03-labs/LAB-01-file-transfers/02-quick-reference\|LAB-01 — File Transfers]]                                                                                                                                  |
+| Direct laboratory            | [[03-labs/LAB-01-file-transfers/02-quick-reference\|LAB-01 — File Transfers]]                                                                                                                                  |
 
 ## Downstream Enablement
 
@@ -168,6 +168,6 @@ An unresolved readiness gap blocks unsupervised file-transfer activity in later 
 ## Student Navigation
 
 - [[02-modules/M02-file-transfers/02-student-notes|Student notes]]
-- [[../../03-labs/LAB-01-file-transfers/02-quick-reference|LAB-01 quick reference]]
-- [[../../04-assessments/reporting/lightweight-evidence-report|Lightweight evidence report]]
+- [[03-labs/LAB-01-file-transfers/02-quick-reference|LAB-01 quick reference]]
+- [[04-assessments/reporting/lightweight-evidence-report|Lightweight evidence report]]
 - Use the M02 presentation package supplied for the cohort.

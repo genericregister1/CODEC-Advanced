@@ -88,7 +88,7 @@ The expected controlled hashes are recorded in `assets/exercise-files/SHA256SUMS
 
 ### Evidence and fallback
 
-- [ ] Prepare one blank copy of [[../../04-assessments/reporting/lightweight-evidence-report|the lightweight evidence report]] per student.
+- [ ] Prepare one blank copy of [[04-assessments/reporting/lightweight-evidence-report|the lightweight evidence report]] per student.
 - [ ] Review `assets/demonstrations/expected-core-output.txt`.
 - [ ] Select one controlled failure from `assets/demonstrations/troubleshooting-scenarios.md`.
 - [ ] Confirm how infrastructure-prevented observations will be recorded.

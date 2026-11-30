@@ -25,7 +25,7 @@ release_date: 2026-08-26
 
 | Lab                                                                              | M02 role                                                                               | Student reference                                                                  | Cadre references                                                                                                                                                 |
 | -------------------------------------------------------------------------------- | -------------------------------------------------------------------------------------- | ---------------------------------------------------------------------------------- | ---------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| [[../../03-labs/LAB-01-file-transfers/00-lab-overview\|LAB-01 — File Transfers]] | Required HTTP, SCP, SMB, verification, troubleshooting, evidence, and cleanup practice | [[../../03-labs/LAB-01-file-transfers/02-quick-reference\|LAB-01 quick reference]] | [[../../03-labs/LAB-01-file-transfers/01-lab-guide\|LAB-01 guide]]; [[../../03-labs/LAB-01-file-transfers/03-validation-checklist\|LAB-01 validation checklist]] |
+| [[03-labs/LAB-01-file-transfers/00-lab-overview\|LAB-01 — File Transfers]] | Required HTTP, SCP, SMB, verification, troubleshooting, evidence, and cleanup practice | [[03-labs/LAB-01-file-transfers/02-quick-reference\|LAB-01 quick reference]] | [[03-labs/LAB-01-file-transfers/01-lab-guide\|LAB-01 guide]]; [[03-labs/LAB-01-file-transfers/03-validation-checklist\|LAB-01 validation checklist]] |
 
 LAB-01 owns topology, accounts, service installation, snapshots, reset, validation, and infrastructure troubleshooting. M02 owns the instructional sequence, readiness standard, evidence expectations, and method classifications.
 
@@ -115,7 +115,7 @@ WebDAV practical configuration, TFTP, RDP redirection, shared folders, administr
 
 ## Evidence Requirements
 
-Use [[../../04-assessments/reporting/lightweight-evidence-report|the course lightweight evidence report]]. The independent record must identify:
+Use [[04-assessments/reporting/lightweight-evidence-report|the course lightweight evidence report]]. The independent record must identify:
 
 - source and destination systems;
 - exact destination path;

@@ -37,7 +37,7 @@ M13 must establish three messages:
 
 Complete before delivery:
 
-1. Review [[00-module-overview]], [[02-student-notes]], and [[04-instructor-checks]].
+1. Review [[02-modules/M13-web-application-enumeration/00-module-overview]], [[02-modules/M13-web-application-enumeration/02-student-notes]], and [[02-modules/M13-web-application-enumeration/04-instructor-checks]].
 2. Validate LAB-05 with [[../../03-labs/LAB-05-web-app/03-validation-checklist|LAB-05 validation checklist]].
 3. Confirm source/target addressing:
    - Kali/source: `10.10.9.1/24`;

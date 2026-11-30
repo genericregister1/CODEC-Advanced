@@ -3,7 +3,7 @@ id: DOC-111
 title: Reveal.js Presentation Tools
 type: presentation-tools
 status: in-review
-version: "1.0.1"
+version: "1.0.2"
 owner: course-owner
 audience: [cadre]
 export: exclude
@@ -37,7 +37,28 @@ The launcher validates source, builds the selected module with speaker notes, an
 
 **Cadre deck HTML embeds notes even when they are not visible. Never distribute it.** Loopback restricts network exposure, not access by other local users. Do not bind a cadre server to all interfaces or share the vault directory.
 
-## 3. Student and web-app delivery
+## 3. Whiteboard and slide annotations (standalone)
+
+Both standalone profiles include the local CODEC drawing layer. No additional npm package, network connection or application configuration is needed. The existing app-import ZIP format is unchanged; the web app continues to manage its own whiteboard.
+
+Open **Whiteboard** at the top right of the projected slide window. Use **Annotate** to draw over the current slide, or **Board** for a blank white surface. Draw with a mouse, touch or stylus. Select an ink colour and width, toggle the eraser, undo the last stroke or clear the current surface (confirmation required). **Done** returns to navigation with slide annotations visible; the blank board is hidden. Reopen the corresponding mode to continue editing. The toolbar can be collapsed using its Whiteboard button.
+
+| Control | Action |
+| --- | --- |
+| `Shift+A` | Toggle slide annotation mode |
+| `Shift+W` | Toggle blank whiteboard mode |
+| `Ctrl+Z` (or `Cmd+Z`) while drawing | Undo the last pen or eraser stroke |
+| `Esc` | Close drawing controls first; then normal Reveal overview behaviour |
+| Arrow keys / Space | Navigate slides (when not editing a toolbar input) |
+| `S` / `F` | Speaker view / fullscreen, as before |
+
+Each horizontal/vertical slide has its own annotation and board surfaces; fragments share the same slide. Changing slides exits drawing mode and restores any annotations for the destination slide. The annotation canvas follows the scaled slide stage; the board covers the presentation viewport. Draw on the actual projected slide window, not the speaker-view preview. Drawing controls and ink are suppressed during Reveal overview, blackout, print/PDF and in embedded preview frames. Touch drawing captures the active pointer; use the toolbar or keyboard to return to navigation.
+
+Drawings live in memory in the current deck window only. Reloading, closing the window or rebuilding the deck discards them. **Save PNG** explicitly downloads the current drawing surface (transparent annotation ink, or white-background board); it is not a screenshot of the slide and does not restore an editable drawing. Nothing is written to the source vault, localStorage, the generated deck or student packages. Treat saved instructor drawings as cadre material and do not distribute them without a separate disclosure review. No annotation synchronization with speaker view, other tabs, remote viewers or the custom web app is provided.
+
+Before delivery, smoke-test the actual deck with the installed reveal.js runtime: draw on a slide, navigate away and return, draw on the board, erase/undo/clear, save a PNG, check fullscreen and speaker view, and confirm the student profile has no cadre notes. The original source Markdown remains unchanged.
+
+## 4. Student and web-app delivery
 
 ```bash
 # Preview student deck locally (no merged cadre notes)
@@ -56,13 +77,14 @@ python3 -m http.server 8000 --bind 127.0.0.1 --directory .
 
 Open `http://127.0.0.1:8000/index.html`. The deck includes reveal.js runtime, theme, assets and license. No Node.js installation is needed on the receiving machine. Inspect all student and app-import outputs for disclosure before release. Import the ZIP through the existing custom platform's import interface; the platform itself is not part of this bootstrap.
 
-## 4. Advanced build and validation
+## 5. Advanced build and validation
 
 From the repository root (Linux examples):
 
 ```bash
 source .venv/bin/activate
 python 09-tools/presentations/validate_presentations.py
+python 09-tools/presentations/test_whiteboard.py -v
 python 09-tools/presentations/build_presentations.py --profile app-import
 python 09-tools/presentations/build_presentations.py --profile standalone-student
 python 09-tools/presentations/build_presentations.py --profile standalone-cadre
@@ -70,7 +92,7 @@ python 09-tools/presentations/build_presentations.py --profile standalone-cadre
 
 Without `--module`, the builder processes all modules. Outputs are under `dist/presentations/<profile>/`; each standalone deck has its own directory, and each app-import package is a ZIP. Do not serve the common `dist/presentations` parent because it can contain cadre and student content together.
 
-## 5. Maintenance and troubleshooting
+## 6. Maintenance and troubleshooting
 
 - After `git pull`, rerun the bootstrap if dependencies change; every launcher invocation rebuilds current source. If only slides change, restart the launcher and refresh the browser.
 - To repair npm dependencies: `npm --prefix 09-tools/presentations ci --ignore-scripts --no-audit --no-fund`.

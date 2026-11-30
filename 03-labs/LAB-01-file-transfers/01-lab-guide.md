@@ -22,7 +22,7 @@ release_date: 2026-08-18
 
 ## Purpose
 
-LAB-01 provides the isolated environment required by [[../../02-modules/M02-file-transfers/00-module-overview|M02 — File Transfers]]. The lab is designed for fundamentals:
+LAB-01 provides the isolated environment required by [[02-modules/M02-file-transfers/00-module-overview|M02 — File Transfers]]. The lab is designed for fundamentals:
 
 - Python HTTP from Kali to Ubuntu and Windows;
 - authenticated SCP between Kali and Ubuntu;

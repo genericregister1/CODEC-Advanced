@@ -28,7 +28,7 @@ release_date: 2026-08-26
 | [[../../00-course/assessment-strategy\|Assessment Strategy]] | Formative observation and evidence handling |
 | [[../../01-program/program-of-instruction\|Program of Instruction]] | `P1-M03-01` and `P1-M03-LAB` allocation |
 | [[../../01-program/course-traceability-matrix\|Course Traceability Matrix]] | CO-04 implementation and evidence relationship |
-| [[../M02-file-transfers/00-module-overview\|M02 — File Transfers]] | Source-system, path, output, integrity, evidence, and cleanup practices |
+| [[02-modules/M02-file-transfers/00-module-overview\|M02 — File Transfers]] | Source-system, path, output, integrity, evidence, and cleanup practices |
 | [[../M04-exploitation-basics/00-module-overview\|M04 — Exploitation Basics]] | Required Kioptrix evidence handoff and ownership boundary |
 | [[../../03-labs/LAB-02-scanning-enumeration-exploitation/01-lab-guide\|LAB-02 Guide]] | Topology, target build, services, snapshots, reset, and validation |
 | [[../../03-labs/LAB-02-scanning-enumeration-exploitation/03-validation-checklist\|LAB-02 Validation]] | Delivery acceptance baseline |

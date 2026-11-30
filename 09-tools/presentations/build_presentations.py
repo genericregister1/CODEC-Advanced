@@ -84,6 +84,7 @@ def html_template(title: str, markdown: str, manifest: dict) -> str:
   <link rel="stylesheet" href="reveal/dist/theme/black.css">
   <link rel="stylesheet" href="reveal/dist/plugin/highlight/monokai.css">
   <link rel="stylesheet" href="course-theme.css">
+  <link rel="stylesheet" href="whiteboard/whiteboard.css">
 </head>
 <body>
 <div class="reveal"><div class="slides">
@@ -95,11 +96,12 @@ def html_template(title: str, markdown: str, manifest: dict) -> str:
 <script src="reveal/dist/plugin/markdown.js"></script>
 <script src="reveal/dist/plugin/highlight.js"></script>
 <script src="reveal/dist/plugin/notes.js"></script>
+<script src="whiteboard/whiteboard.js"></script>
 <script>
   Reveal.initialize({{
         {config},
         plugins: [ RevealMarkdown, RevealHighlight, RevealNotes ]
-  }});
+  }}).then(() => CodecWhiteboard.mount(Reveal));
 </script>
 </body>
 </html>
@@ -125,6 +127,10 @@ def build_one(root: Path, module: Path, profile: str, out_root: Path) -> None:
                     archive.write(asset, Path("assets") / asset.relative_to(assets))
         return
     reveal, runtime, theme = runtime_paths(root)
+    whiteboard = root / "09-tools/presentations/whiteboard"
+    for name in ("whiteboard.js", "whiteboard.css"):
+        if not (whiteboard / name).is_file():
+            raise RuntimeError(f"Missing standalone whiteboard asset: {name}")
     if profile == "standalone-cadre":
         notes = load_notes(presentation / manifest.get("speaker_notes", "speaker-notes.md"))
         slides = merge_notes(slides, notes)
@@ -135,6 +141,9 @@ def build_one(root: Path, module: Path, profile: str, out_root: Path) -> None:
     shutil.copytree(runtime, target / "reveal/dist")
     shutil.copy2(reveal / "LICENSE", target / "reveal/LICENSE")
     shutil.copy2(theme, target / "course-theme.css")
+    for name in ("whiteboard.js", "whiteboard.css"):
+        (target / "whiteboard").mkdir(exist_ok=True)
+        shutil.copy2(whiteboard / name, target / "whiteboard" / name)
     assets = presentation / "assets"
     if assets.exists():
         shutil.copytree(assets, target / "assets", dirs_exist_ok=True, ignore=shutil.ignore_patterns(".gitkeep"))

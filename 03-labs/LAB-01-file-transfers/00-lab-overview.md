@@ -22,7 +22,7 @@ release_date: 2026-08-18
 
 ## Purpose
 
-LAB-01 provides the isolated Ubuntu and Windows environment used by [[../../02-modules/M02-file-transfers/00-module-overview|M02 — File Transfers]]. The required readiness baseline supports:
+LAB-01 provides the isolated Ubuntu and Windows environment used by [[02-modules/M02-file-transfers/00-module-overview|M02 — File Transfers]]. The required readiness baseline supports:
 
 - Kali Python HTTP to Ubuntu and Windows;
 - authenticated SCP between Kali and Ubuntu;
